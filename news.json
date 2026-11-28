@@ -1,6 +1,55 @@
 {
- "updated": "2026-11-28T16:52:50.607065+00:00",
+ "updated": "2026-11-28T22:48:45.062218+00:00",
  "items": [
+  {
+   "source": "NPR",
+   "title": "Video shows what could be oil rising from SS United States",
+   "url": "https://www.npr.org/2026/11/28/nx-s1-6054099/video-shows-what-could-be-oil-rising-from-ss-united-states",
+   "date": "2026-11-28T22:28:41+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+   "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+   "date": "2026-11-28T21:47:53+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-28T21:24:22+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+   "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-28T19:54:16+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "EPA Sees No Elevated Lead in Water After Iowa Detonation, but Key Data Is Still to Come",
+   "url": "https://www.nytimes.com/2026/11/28/climate/iowa-blast-water-lead-levels.html",
+   "date": "2026-11-28T17:54:22+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
+   "url": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-28T17:30:49+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Google told to cease building Belgian datacentre over lack of planning permit",
+   "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+   "date": "2026-11-28T17:09:41+00:00",
+   "t": {}
+  },
   {
    "source": "GUARDIAN",
    "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
@@ -37,59 +86,11 @@
    "t": {}
   },
   {
-   "source": "AL JAZEERA",
-   "title": "The perfect storm behind Congo’s deadliest Ebola outbreak",
-   "url": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak?traffic_source=rss",
-   "date": "2026-11-28T11:27:34+00:00",
-   "t": {}
-  },
-  {
    "source": "BBC",
    "title": "First hippo born at safari park in more than 40 years",
    "url": "https://www.bbc.co.uk/news/videos/cm0qjlv9lelzo?at_medium=RSS&at_campaign=rss",
    "date": "2026-11-28T07:57:30+00:00",
    "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Tribute to farmer who 'saved rare cattle breed'",
-   "url": "https://www.bbc.co.uk/news/articles/cv0l36eeky32o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-28T07:44:51+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Viaduct gardens vision on show as group gets access",
-   "url": "https://www.bbc.co.uk/news/articles/cw4gnd2gkmzko?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-28T07:22:22+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Stunted sprouts: heatwaves and drought take toll on festive vegetable",
-   "url": "https://www.theguardian.com/business/2026/nov/28/sprouts-smaller-than-usual-heatwaves-drought-festive-vegetable",
-   "date": "2026-11-28T06:00:34+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-   "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-28T01:55:33+00:00",
-   "t": {
-    "ar": "لا يزال مئات الآلاف بدون كهرباء بعد يوم من تعرض الولايات المتحدة لعواصف عيد الشكر",
-    "el": "Εκατοντάδες χιλιάδες εξακολουθούν να μένουν χωρίς ρεύμα μια μέρα μετά τις καταιγίδες των Ευχαριστιών στις ΗΠΑ"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "The US army just detonated a poison bomb over Iowa | Steven Donziger",
-   "url": "https://www.theguardian.com/commentisfree/2026/nov/27/army-lead-poison-bomb-iowa",
-   "date": "2026-11-27T19:30:18+00:00",
-   "t": {
-    "ar": "قام الجيش الأمريكي للتو بتفجير قنبلة سامة فوق ولاية أيوا | ستيفن دونزيجر",
-    "el": "Ο αμερικανικός στρατός μόλις πυροδότησε μια δηλητηριώδη βόμβα πάνω από την Αϊόβα | Στίβεν Ντόνζιγκερ"
-   }
   },
   {
    "source": "NYTIMES",
@@ -125,22 +126,6 @@
     "ar": "تشير الأدلة إلى أن الجيش كان على علم مبكرًا بمخاطر المتفجرات في ولاية أيوا",
     "de": "Beweise deuten darauf hin, dass die Armee viel früher von der Explosionsgefahr in Iowa wusste",
     "el": "Ο στρατός γνώριζε πολύ νωρίτερα για τον κίνδυνο έκρηξης στην Αϊόβα, τα στοιχεία δείχνουν"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "An Explosion Is Coming to Iowa. And Residents Can’t Do a Thing About It.",
-   "url": "https://www.nytimes.com/2026/11/24/us/iowa-ammunition-plant-lead-explosion-middletown.html",
-   "date": "2026-11-26T14:49:49+00:00",
-   "t": {
-    "pt": "Uma explosão está chegando a Iowa. E os residentes não podem fazer nada a respeito.",
-    "es": "Se acerca una explosión a Iowa. Y los residentes no pueden hacer nada al respecto.",
-    "it": "Un'esplosione sta arrivando in Iowa. E i residenti non possono farci niente.",
-    "zh": "爱荷华州即将发生爆炸。居民对此无能为力。",
-    "fr": "Une explosion arrive dans l’Iowa. Et les habitants ne peuvent rien y faire.",
-    "ar": "انفجار قادم إلى ولاية ايوا. ولا يستطيع السكان فعل شيء حيال ذلك.",
-    "de": "In Iowa kommt es zu einer Explosion. Und die Bewohner können nichts dagegen tun.",
-    "el": "Μια έκρηξη έρχεται στην Αϊόβα. Και οι κάτοικοι δεν μπορούν να κάνουν τίποτα γι 'αυτό."
    }
   },
   {
@@ -256,20 +241,11 @@
    }
   },
   {
-   "source": "NPR",
-   "title": "These deer walk 300 miles a year. The race is on to save their migration",
-   "url": "https://www.npr.org/2026/11/24/nx-s1-6022517/wildlife-migration-wyoming-deer-yellowstone",
-   "date": "2026-11-24T22:52:44+00:00",
-   "t": {
-    "pt": "Esses cervos caminham 300 milhas por ano. A corrida começou para salvar sua migração",
-    "es": "Estos ciervos caminan 300 millas al año. La carrera para salvar su migración ha comenzado",
-    "it": "Questi cervi percorrono 300 miglia all'anno. È iniziata la corsa per salvare la loro migrazione",
-    "zh": "这些鹿每年行走 300 英里。拯救他们迁徙的竞赛已经开始",
-    "fr": "Ces cerfs parcourent 300 milles par an. La course est lancée pour sauver leur migration",
-    "ar": "تمشي هذه الغزلان مسافة 300 ميل في السنة. السباق مستمر لإنقاذ هجرتهم",
-    "de": "Diese Hirsche laufen 300 Meilen pro Jahr. Der Wettlauf um die Rettung ihrer Migration ist eröffnet",
-    "el": "Αυτά τα ελάφια περπατούν 300 μίλια το χρόνο. Ο αγώνας είναι σε εξέλιξη για να σωθεί η μετανάστευση τους"
-   }
+   "source": "DW",
+   "title": "Uganda minister at COP31: 'We need a just transition'",
+   "url": "https://www.dw.com/en/uganda-minister-at-cop31-we-need-a-just-transition/a-79997209?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-11-23T13:18:00+00:00",
+   "t": {}
   }
  ]
 }
