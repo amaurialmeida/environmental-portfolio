@@ -1,103 +1,197 @@
 {
- "updated": "2026-11-29T03:45:22.870807+00:00",
+ "updated": "2026-11-29T13:20:35.102008+00:00",
  "items": [
+  {
+   "source": "BBC",
+   "title": "Blue Planet III shows thriving bluefin tuna",
+   "url": "https://www.bbc.co.uk/news/videos/cmewvnnwrrwxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T12:31:23+00:00",
+   "t": {
+    "pt": "Blue Planet III mostra atum rabilho próspero",
+    "es": "Blue Planet III muestra el próspero atún rojo",
+    "it": "Blue Planet III mostra un fiorente tonno rosso",
+    "zh": "蓝色星球 III 展示了欣欣向荣的蓝鳍金枪鱼",
+    "fr": "Blue Planet III montre un thon rouge en plein essor",
+    "ar": "يُظهر Blue Planet III أسماك التونة ذات الزعانف الزرقاء المزدهرة",
+    "de": "Blue Planet III zeigt blühenden Roten Thun",
+    "el": "Ο Blue Planet III παρουσιάζει ακμάζοντα ερυθρό τόνο"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "The stone that helped Darwin study earthworms",
+   "url": "https://www.bbc.co.uk/news/articles/c60mdlv0zevro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-29T11:31:19+00:00",
+   "t": {
+    "pt": "A pedra que ajudou Darwin a estudar minhocas",
+    "es": "La piedra que ayudó a Darwin a estudiar las lombrices de tierra",
+    "it": "La pietra che aiutò Darwin a studiare i lombrichi",
+    "zh": "帮助达尔文研究蚯蚓的石头",
+    "fr": "La pierre qui a aidé Darwin à étudier les vers de terre",
+    "ar": "الحجر الذي ساعد داروين في دراسة ديدان الأرض",
+    "de": "Der Stein, der Darwin bei der Erforschung von Regenwürmern half",
+    "el": "Η πέτρα που βοήθησε τον Δαρβίνο να μελετήσει τους γαιοσκώληκες"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Blue Planet fund honouring David Attenborough appears to be cut by £200m",
+   "url": "https://www.theguardian.com/environment/2026/nov/29/blue-planet-fund-honouring-david-attenborough-appears-cut",
+   "date": "2026-11-29T08:00:04+00:00",
+   "t": {
+    "pt": "O fundo Blue Planet em homenagem a David Attenborough parece ter sido cortado em £ 200 milhões",
+    "es": "El fondo Blue Planet en honor a David Attenborough parece sufrir un recorte de £ 200 millones",
+    "it": "Il fondo Blue Planet in onore di David Attenborough sembra essere tagliato di 200 milioni di sterline",
+    "zh": "纪念大卫·阿滕伯勒的蓝色星球基金似乎被削减了 2 亿英镑",
+    "fr": "Le fonds Blue Planet honorant David Attenborough semble être réduit de 200 millions de livres sterling",
+    "ar": "يبدو أن صندوق Blue Planet الذي يكرم ديفيد أتينبورو قد تم تخفيضه بمقدار 200 مليون جنيه إسترليني",
+    "de": "Der Blue Planet-Fonds zu Ehren von David Attenborough scheint um 200 Millionen Pfund gekürzt zu werden",
+    "el": "Το ταμείο Blue Planet προς τιμήν του David Attenborough φαίνεται να περικόπτεται κατά 200 εκατομμύρια λίρες"
+   }
+  },
   {
    "source": "NYTIMES",
    "title": "EPA Sees No Elevated Lead in Water After Iowa Detonation, but Key Data Is Still to Come",
    "url": "https://www.nytimes.com/2026/11/28/climate/iowa-blast-water-lead-levels.html",
    "date": "2026-11-29T02:51:49+00:00",
-   "t": {}
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Pilot ordered to abort landing as earthquake shakes LAX",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
-   "date": "2026-11-29T00:25:48+00:00",
-   "t": {}
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-   "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
-   "date": "2026-11-28T22:52:21+00:00",
-   "t": {}
+   "t": {
+    "pt": "EPA não vê aumento de chumbo na água após a detonação em Iowa, mas dados importantes ainda estão por vir",
+    "es": "La EPA no ve niveles elevados de plomo en el agua después de la detonación en Iowa, pero los datos clave aún están por llegar",
+    "it": "L'EPA non rileva livelli elevati di piombo nell'acqua dopo la detonazione dell'Iowa, ma i dati chiave devono ancora arrivare",
+    "zh": "爱荷华州爆炸后，美国环保局发现水中的铅含量没有升高，但关键数据尚未公布",
+    "fr": "L'EPA ne constate aucune teneur élevée en plomb dans l'eau après la détonation dans l'Iowa, mais des données clés sont encore à venir",
+    "ar": "وكالة حماية البيئة لا ترى ارتفاعًا في مستوى الرصاص في الماء بعد انفجار ولاية أيوا، لكن البيانات الأساسية لم تأت بعد",
+    "de": "Die EPA erkennt nach der Detonation in Iowa keinen erhöhten Bleigehalt im Wasser, wichtige Daten stehen jedoch noch aus",
+    "el": "Η EPA δεν βλέπει αυξημένο μόλυβδο στο νερό μετά την έκρηξη στην Αϊόβα, αλλά τα βασικά δεδομένα πρόκειται να έρθουν ακόμη"
+   }
   },
   {
    "source": "NPR",
    "title": "Video shows what could be oil rising from SS United States",
    "url": "https://www.npr.org/2026/11/28/nx-s1-6054099/video-shows-what-could-be-oil-rising-from-ss-united-states",
    "date": "2026-11-28T22:28:41+00:00",
-   "t": {}
+   "t": {
+    "pt": "Vídeo mostra o que poderia ser petróleo subindo do SS Estados Unidos",
+    "es": "Video muestra lo que podría ser petróleo saliendo de SS Estados Unidos",
+    "it": "Il video mostra quello che potrebbe essere il petrolio in aumento dalle SS degli Stati Uniti",
+    "zh": "视频显示石油可能从 SS United 升起",
+    "fr": "Une vidéo montre ce que pourrait être le pétrole provenant du SS États-Unis",
+    "ar": "يُظهر الفيديو ما يمكن أن يكون ارتفاع النفط من SS United States",
+    "de": "Das Video zeigt, was Öl sein könnte, das aus der SS der Vereinigten Staaten steigt",
+    "el": "Το βίντεο δείχνει τι θα μπορούσε να είναι το πετρέλαιο που ανεβαίνει από τα SS Ηνωμένες Πολιτείες"
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
    "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
    "date": "2026-11-28T21:47:53+00:00",
-   "t": {}
+   "t": {
+    "pt": "Rios transbordam no Peru e no Equador enquanto o poderoso El Niño inunda a região",
+    "es": "Ríos se desbordan en Perú y Ecuador mientras el poderoso El Niño inunda la región",
+    "it": "I fiumi straripano in Perù ed Ecuador mentre il potente El Niño inonda la regione",
+    "zh": "厄尔尼诺现象严重，秘鲁和厄瓜多尔河流泛滥",
+    "fr": "Les rivières débordent au Pérou et en Équateur alors que le puissant El Niño inonde la région",
+    "ar": "تفيض الأنهار في بيرو والإكوادور حيث تغمر منطقة النينيو القوية",
+    "de": "Flüsse treten in Peru und Ecuador über die Ufer, während der starke El Niño die Region überschwemmt",
+    "el": "Ποτάμια ξεχειλίζουν στο Περού και στον Ισημερινό ως ισχυρή περιοχή του Ελ Νίνιο"
+   }
   },
   {
    "source": "BBC",
    "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
    "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
    "date": "2026-11-28T21:24:22+00:00",
-   "t": {}
+   "t": {
+    "pt": "Não há níveis elevados de chumbo na água potável após a explosão em Iowa, conclui a EPA",
+    "es": "No hay niveles elevados de plomo en el agua potable después de la explosión de Iowa, según la EPA",
+    "it": "Nessun livello elevato di piombo nell'acqua potabile a seguito dell'esplosione dell'Iowa, rileva l'EPA",
+    "zh": "美国环保局发现，爱荷华州爆炸后饮用水中的铅含量没有升高",
+    "fr": "Aucun niveau de plomb élevé dans l'eau potable après l'explosion de l'Iowa, selon l'EPA",
+    "ar": "وجدت وكالة حماية البيئة أنه لا توجد مستويات مرتفعة من الرصاص في مياه الشرب بعد انفجار ولاية أيوا",
+    "de": "Laut EPA gibt es nach der Explosion in Iowa keine erhöhten Bleiwerte im Trinkwasser",
+    "el": "Δεν υπάρχουν αυξημένα επίπεδα μολύβδου στο πόσιμο νερό μετά την έκρηξη στην Αϊόβα, διαπιστώνει η EPA"
+   }
   },
   {
    "source": "BBC",
    "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
    "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
    "date": "2026-11-28T19:54:16+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
-   "url": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-28T17:30:49+00:00",
-   "t": {}
+   "t": {
+    "pt": "Desfile do Dia de Ação de Graças da Macy's retorna pelo 100º ano após adiamento histórico",
+    "es": "El Desfile del Día de Acción de Gracias de Macy's regresa por 100 años después de un aplazamiento histórico",
+    "it": "La parata del Giorno del Ringraziamento di Macy ritorna per il centenario dopo uno storico rinvio",
+    "zh": "梅西百货感恩节大游行历史性推迟100周年后回归",
+    "fr": "Le défilé de Thanksgiving de Macy revient pour son 100e anniversaire après un report historique",
+    "ar": "يعود موكب عيد الشكر لميسي للعام المائة بعد تأجيل تاريخي",
+    "de": "Macy's Thanksgiving Day Parade kehrt nach historischer Verschiebung zum 100. Mal zurück",
+    "el": "Η παρέλαση της Ημέρας των Ευχαριστιών του Macy επιστρέφει για 100η χρονιά μετά την ιστορική αναβολή"
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "Google told to cease building Belgian datacentre over lack of planning permit",
    "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
    "date": "2026-11-28T17:09:41+00:00",
-   "t": {}
+   "t": {
+    "pt": "Google disse para parar de construir datacenter belga por falta de licença de planejamento",
+    "es": "Se le pide a Google que deje de construir un centro de datos belga por falta de permiso de planificación",
+    "it": "Google ha detto di cessare la costruzione di un datacenter belga per mancanza di permesso di costruzione",
+    "zh": "谷歌因缺乏规划许可而被告知停止建设比利时数据中心",
+    "fr": "Google doit cesser de construire un centre de données belge faute de permis de construire",
+    "ar": "طلبت شركة Google التوقف عن بناء مركز بيانات بلجيكي بسبب عدم وجود تصريح تخطيط",
+    "de": "Google hat wegen fehlender Baugenehmigung angewiesen, den Bau eines belgischen Rechenzentrums einzustellen",
+    "el": "Η Google είπε να σταματήσει την κατασκευή βελγικού κέντρου δεδομένων λόγω έλλειψης πολεοδομικής άδειας"
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
    "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
    "date": "2026-11-28T16:00:44+00:00",
-   "t": {}
+   "t": {
+    "pt": "A repressão de Trump destrói as esperanças dos EUA para os guatemaltecos deslocados pela crise climática",
+    "es": "La represión de Trump destruye las esperanzas de Estados Unidos para los guatemaltecos desplazados por la crisis climática",
+    "it": "La repressione di Trump manda in frantumi le speranze degli Stati Uniti per i guatemaltechi sfollati a causa della crisi climatica",
+    "zh": "特朗普的镇压行动粉碎了美国对因气候危机而流离失所的危地马拉人的希望",
+    "fr": "La répression de Trump brise les espoirs américains pour les Guatémaltèques déplacés par la crise climatique",
+    "ar": "حطمت حملة ترامب آمال الولايات المتحدة بشأن الغواتيماليين النازحين بسبب أزمة المناخ",
+    "de": "Das Vorgehen von Trump zerstört die Hoffnungen der USA für die durch die Klimakrise vertriebenen Guatemalteken",
+    "el": "Η καταστολή του Τραμπ γκρεμίζει τις ελπίδες των ΗΠΑ για τους Γουατεμάλας που εκτοπίστηκαν λόγω της κλιματικής κρίσης"
+   }
   },
   {
    "source": "NYTIMES",
    "title": "California Cities Are Adding Extra Insurance Against El Niño",
    "url": "https://www.nytimes.com/2026/11/28/climate/el-nino-floods-california-insurance.html",
    "date": "2026-11-28T15:50:40+00:00",
-   "t": {}
+   "t": {
+    "pt": "Cidades da Califórnia estão adicionando seguro extra contra El Niño",
+    "es": "Las ciudades de California están agregando seguros adicionales contra El Niño",
+    "it": "Le città della California stanno aggiungendo un'assicurazione extra contro El Niño",
+    "zh": "加州各城市正在增加针对厄尔尼诺现象的额外保险",
+    "fr": "Les villes californiennes ajoutent une assurance supplémentaire contre El Niño",
+    "ar": "مدن كاليفورنيا تضيف تأمينًا إضافيًا ضد ظاهرة النينيو",
+    "de": "Kalifornische Städte schließen zusätzliche Versicherung gegen El Niño ab",
+    "el": "Οι πόλεις της Καλιφόρνια προσθέτουν επιπλέον ασφάλιση κατά του El Niño"
+   }
   },
   {
    "source": "DW",
    "title": "AI-generated lawsuits flood German courts",
    "url": "https://www.dw.com/en/ai-generated-lawsuits-flood-german-courts/a-80076247?maca=en-rss-en-all-1573-rdf",
    "date": "2026-11-28T14:13:00+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "The picture-perfect California beach where visitors keep dying",
-   "url": "https://www.theguardian.com/us-news/2026/nov/28/california-panther-beach-danger",
-   "date": "2026-11-28T12:00:40+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "First hippo born at safari park in more than 40 years",
-   "url": "https://www.bbc.co.uk/news/videos/cm0qjlv9lelzo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-28T07:57:30+00:00",
-   "t": {}
+   "t": {
+    "pt": "Ações judiciais geradas por IA inundam os tribunais alemães",
+    "es": "Las demandas generadas por IA inundan los tribunales alemanes",
+    "it": "Le cause legali generate dall’intelligenza artificiale invadono i tribunali tedeschi",
+    "zh": "人工智能生成的诉讼涌入德国法院",
+    "fr": "Les procès générés par l’IA inondent les tribunaux allemands",
+    "ar": "الدعاوى القضائية التي أنشأها الذكاء الاصطناعي تغمر المحاكم الألمانية",
+    "de": "KI-generierte Klagen überschwemmen deutsche Gerichte",
+    "el": "Οι αγωγές που δημιουργούνται από την τεχνητή νοημοσύνη κατακλύζουν τα γερμανικά δικαστήρια"
+   }
   },
   {
    "source": "NYTIMES",
@@ -106,7 +200,13 @@
    "date": "2026-11-27T15:18:58+00:00",
    "t": {
     "ar": "محادثات المناخ انهارت، لكن \"عصر الكهرباء\" مستمر، كما يقول رئيس الطاقة",
-    "el": "Οι συνομιλίες για το κλίμα κατέρρευσαν, αλλά η «εποχή της ηλεκτρικής ενέργειας» προχωρά, λέει ο επικεφαλής ενέργειας"
+    "el": "Οι συνομιλίες για το κλίμα κατέρρευσαν, αλλά η «εποχή της ηλεκτρικής ενέργειας» προχωρά, λέει ο επικεφαλής ενέργειας",
+    "pt": "As negociações sobre o clima implodiram, mas a ‘era da eletricidade’ continua, afirma o chefe de energia",
+    "es": "Las conversaciones sobre el clima implosionaron, pero la “era de la electricidad” continúa, dice el jefe de energía",
+    "it": "I colloqui sul clima sono implosi, ma “l’era dell’elettricità” continua, afferma il responsabile dell’energia",
+    "zh": "能源主管表示，气候谈判破裂，但“电力时代”仍在继续",
+    "fr": "Les négociations sur le climat ont implosé, mais « l’ère de l’électricité » continue, déclare le chef de l’énergie",
+    "de": "Klimaverhandlungen sind implodiert, aber das „Zeitalter der Elektrizität“ schreitet voran, sagt Energiechef"
    }
   },
   {
@@ -116,7 +216,13 @@
    "date": "2026-11-26T22:57:32+00:00",
    "t": {
     "de": "Dem Repräsentantenhaus wird ein umfassender Gesetzentwurf zur Genehmigung einer Reform vorgelegt. Kritiker wollen es stoppen",
-    "el": "Στη Βουλή κατατίθεται νομοσχέδιο μεταρρυθμίσεων σαρωτικών αδειών. Οι κριτικοί θέλουν να το σταματήσουν"
+    "el": "Στη Βουλή κατατίθεται νομοσχέδιο μεταρρυθμίσεων σαρωτικών αδειών. Οι κριτικοί θέλουν να το σταματήσουν",
+    "pt": "Um amplo projeto de lei de reforma de licenças está sendo encaminhado à Câmara. Os críticos querem parar com isso",
+    "es": "Un amplio proyecto de ley de reforma de permisos se dirige a la Cámara. Los críticos quieren detenerlo",
+    "it": "Un ampio disegno di legge di riforma delle autorizzazioni è diretto alla Camera. I critici vogliono fermarlo",
+    "zh": "一项全面的许可改革法案即将提交众议院。批评者想要阻止它",
+    "fr": "Un vaste projet de réforme des permis est présenté à la Chambre. Les critiques veulent l'arrêter",
+    "ar": "يتجه مشروع قانون إصلاح التصاريح الشامل إلى مجلس النواب. ويريد النقاد إيقافه"
    }
   },
   {
@@ -245,6 +351,38 @@
     "ar": "البقع النفطية في مضيق هرمز تضر بالبيئة",
     "de": "Ölteppiche in der Straße von Hormus schädigen die Umwelt",
     "el": "Οι πετρελαιοκηλίδες στα στενά του Ορμούζ βλάπτουν το περιβάλλον"
+   }
+  },
+  {
+   "source": "DW",
+   "title": "Uganda minister at COP31: 'We need a just transition'",
+   "url": "https://www.dw.com/en/uganda-minister-at-cop31-we-need-a-just-transition/a-79997209?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-11-23T13:18:00+00:00",
+   "t": {
+    "pt": "Ministro do Uganda na COP31: 'Precisamos de uma transição justa'",
+    "es": "Ministro de Uganda en la COP31: \"Necesitamos una transición justa\"",
+    "it": "Il ministro dell'Uganda alla COP31: 'Abbiamo bisogno di una transizione giusta'",
+    "zh": "乌干达部长在 COP31 上：“我们需要公正的过渡”",
+    "fr": "Ministre ougandais à la COP31 : « Nous avons besoin d’une transition juste »",
+    "ar": "وزير أوغندي في COP31: \"نحن بحاجة إلى انتقال عادل\"",
+    "de": "Uganda-Minister auf COP31: „Wir brauchen einen gerechten Übergang“",
+    "el": "Υπουργός της Ουγκάντα στο COP31: «Χρειαζόμαστε μια δίκαιη μετάβαση»"
+   }
+  },
+  {
+   "source": "DW",
+   "title": "COP deadlock prompts calls for a reset of climate diplomacy",
+   "url": "https://www.dw.com/en/cop-deadlock-prompts-calls-for-a-reset-of-climate-diplomacy/a-80020494?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-11-23T13:03:00+00:00",
+   "t": {
+    "pt": "Impasse na COP leva a apelos por uma redefinição da diplomacia climática",
+    "es": "El estancamiento de la COP provoca llamados a restablecer la diplomacia climática",
+    "it": "Lo stallo della COP spinge a chiedere un ripristino della diplomazia climatica",
+    "zh": "缔约方会议僵局促使人们呼吁重新调整气候外交",
+    "fr": "L’impasse de la COP suscite des appels à une réinitialisation de la diplomatie climatique",
+    "ar": "يؤدي الجمود في مؤتمر الأطراف إلى دعوات لإعادة ضبط دبلوماسية المناخ",
+    "de": "Der Stillstand bei der COP löst Forderungen nach einem Neustart der Klimadiplomatie aus",
+    "el": "Το αδιέξοδο της COP προκαλεί εκκλήσεις για επαναφορά της διπλωματίας για το κλίμα"
    }
   }
  ]
