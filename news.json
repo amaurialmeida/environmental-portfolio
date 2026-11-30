@@ -1,112 +1,180 @@
 {
- "updated": "2026-11-30T03:25:58.373718+00:00",
+ "updated": "2026-11-30T15:22:05.350778+00:00",
  "items": [
   {
+   "source": "BBC",
+   "title": "Rail line and roads closed by flooding as heavy rain sweeps in",
+   "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T14:58:28+00:00",
+   "t": {
+    "pt": "Linha ferroviária e estradas fechadas por inundações devido à forte chuva",
+    "es": "Línea ferroviaria y carreteras cerradas por inundaciones mientras azotan fuertes lluvias",
+    "it": "Ferrovie e strade chiuse per allagamenti a causa della forte pioggia",
+    "zh": "大雨袭来，铁路线和道路因洪水而封闭",
+    "fr": "La voie ferrée et les routes fermées par les inondations alors que de fortes pluies s'abattent",
+    "ar": "أغلقت خطوط السكك الحديدية والطرق بسبب الفيضانات مع هطول أمطار غزيرة",
+    "de": "Bahnstrecke und Straßen wegen heftigen Regens wegen Überschwemmung gesperrt",
+    "el": "Σιδηροδρομική γραμμή και δρόμοι έκλεισαν από πλημμύρες καθώς σαρώνει σφοδρή βροχή"
+   }
+  },
+  {
+   "source": "DW",
+   "title": "Baby boomers flood into retirement – How to save Germany's pension system",
+   "url": "https://www.dw.com/en/baby-boomers-flood-into-retirement-how-to-save-germany-s-pension-system/a-80096866?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-11-30T14:40:00+00:00",
+   "t": {
+    "pt": "Os baby boomers chegam à aposentadoria – Como salvar o sistema de pensões da Alemanha",
+    "es": "Los baby boomers se jubilan: cómo salvar el sistema de pensiones alemán",
+    "it": "I baby boomer si riversano in pensione – Come salvare il sistema pensionistico tedesco",
+    "zh": "婴儿潮一代涌入退休金——如何拯救德国养老金体系",
+    "fr": "Les baby-boomers affluent vers la retraite – Comment sauver le système de retraite allemand",
+    "ar": "جيل طفرة المواليد يتجهون نحو التقاعد – كيفية إنقاذ نظام التقاعد في ألمانيا",
+    "de": "Babyboomer strömen in den Ruhestand – So retten Sie das deutsche Rentensystem",
+    "el": "Οι baby boomers πλημμυρίζουν στη σύνταξη – Πώς να σώσετε το συνταξιοδοτικό σύστημα της Γερμανίας"
+   }
+  },
+  {
    "source": "GUARDIAN",
-   "title": "Snowy Hydro warned government of ‘significant pressure’ on cost six months before blowout disclosed, inquiry told",
-   "url": "https://www.theguardian.com/australia-news/2026/nov/30/snowy-hydro-inquiry-expansion-blow-out-cost",
-   "date": "2026-11-30T02:26:21+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Flights delayed across US on one of busiest travel days of the year",
-   "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-30T01:28:40+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
-   "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-30T00:20:52+00:00",
-   "t": {}
+   "title": "Wilson government needs to plug 500-megawatt power shortfall by mid-2029, energy market operator says",
+   "url": "https://www.theguardian.com/environment/2026/dec/01/jess-wilson-coalition-victoria-energy-power-supply-shortage",
+   "date": "2026-11-30T13:01:53+00:00",
+   "t": {
+    "pt": "O governo de Wilson precisa suprir o déficit de energia de 500 megawatts até meados de 2029, diz operador do mercado de energia",
+    "es": "El gobierno de Wilson necesita cubrir el déficit de energía de 500 megavatios para mediados de 2029, dice el operador del mercado energético",
+    "it": "Il governo Wilson deve colmare il deficit energetico di 500 megawatt entro la metà del 2029, afferma l’operatore del mercato energetico",
+    "zh": "能源市场运营商表示，威尔逊政府需要在 2029 年中期之前弥补 500 兆瓦的电力缺口",
+    "fr": "Le gouvernement Wilson doit combler un déficit électrique de 500 mégawatts d’ici la mi-2029, selon l’opérateur du marché de l’énergie",
+    "ar": "يقول مشغل سوق الطاقة إن حكومة ويلسون تحتاج إلى سد نقص الطاقة بمقدار 500 ميجاوات بحلول منتصف عام 2029",
+    "de": "Laut Energiemarktbetreiber muss die Regierung von Wilson bis Mitte 2029 einen Stromausfall von 500 Megawatt schließen",
+    "el": "Η κυβέρνηση της Wilson πρέπει να καλύψει το έλλειμμα ισχύος 500 μεγαβάτ μέχρι τα μέσα του 2029, λέει ο χειριστής της ενεργειακής αγοράς"
+   }
   },
   {
    "source": "AL JAZEERA",
-   "title": "How Gambian women turn plastic waste into livelihoods",
-   "url": "https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss",
-   "date": "2026-11-30T00:11:05+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Ella Baron on Andy Burnham and Rosebank – cartoon",
-   "url": "https://www.theguardian.com/commentisfree/picture/2026/nov/29/ella-baron-andy-burnham-rosebank-cartoon-north-sea-oilfield",
-   "date": "2026-11-29T18:05:26+00:00",
+   "title": "New trend in climate policy: Every country for itself?",
+   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/11/30/new-trend-in-climate-policy-every-country-for-itself?traffic_source=rss",
+   "date": "2026-11-30T12:08:41+00:00",
    "t": {
-    "pt": "Ella Baron sobre Andy Burnham e Rosebank – desenho animado",
-    "es": "Ella Baron sobre Andy Burnham y Rosebank – dibujos animados",
-    "it": "Ella Baron su Andy Burnham e Rosebank – cartone animato",
-    "zh": "艾拉·巴伦 (Ella Baron) 谈安迪·伯纳姆 (Andy Burnham) 和罗斯班克 (Rosebank) – 卡通",
-    "fr": "Ella Baron sur Andy Burnham et Rosebank – dessin animé",
-    "ar": "إيلا بارون عن آندي بورنهام وروزبانك – كارتون",
-    "de": "Ella Baron über Andy Burnham und Rosebank – Cartoon",
-    "el": "Η Ella Baron στο Andy Burnham and Rosebank – καρτούν"
+    "pt": "Nova tendência na política climática: cada país por si?",
+    "es": "Nueva tendencia en política climática: ¿Cada país por sí mismo?",
+    "it": "Nuova tendenza nella politica climatica: ogni paese per sé?",
+    "zh": "气候政策新趋势：每个国家都为自己着想？",
+    "fr": "Nouvelle tendance en matière de politique climatique : chacun pour soi ?",
+    "ar": "اتجاه جديد في سياسة المناخ: كل بلد لنفسه؟",
+    "de": "Neuer Trend in der Klimapolitik: Jedes Land für sich?",
+    "el": "Νέα τάση στην πολιτική για το κλίμα: Κάθε χώρα για τον εαυτό της;"
    }
   },
   {
    "source": "GUARDIAN",
-   "title": "The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial",
-   "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-social-animals-nature-can-teach-us-about-life-but-not-how-to-live",
-   "date": "2026-11-29T17:25:14+00:00",
+   "title": "‘On the ocean, you can’t doubt yourself’: first Hawaiian women traditional navigators on sailing, storms and kuleana",
+   "url": "https://www.theguardian.com/environment/2026/nov/30/pacific-hawaii-polynesia-micronesia-female-traditional-navigators-women-pwo",
+   "date": "2026-11-30T12:00:54+00:00",
    "t": {
-    "pt": "A visão do Guardian sobre os animais sociais: a natureza pode nos ensinar sobre a vida, mas não como viver | Redação",
-    "es": "La visión de The Guardian sobre los animales sociales: la naturaleza puede enseñarnos sobre la vida, pero no cómo vivir | Redacción",
-    "it": "Il punto di vista del Guardian sugli animali sociali: la natura può insegnarci sulla vita, ma non come vivere | Editoriale",
-    "zh": "《卫报》对群居动物的看法：大自然可以教会我们生活，但不能教我们如何生活 |社论",
-    "fr": "Le point de vue du Guardian sur les animaux sociaux : la nature peut nous apprendre la vie, mais pas comment vivre | Éditorial",
-    "ar": "وجهة نظر صحيفة الغارديان حول الحيوانات الاجتماعية: الطبيعة يمكن أن تعلمنا عن الحياة، ولكن ليس كيف نعيش | افتتاحية",
-    "de": "Die Guardian-Sicht auf soziale Tiere: Die Natur kann uns etwas über das Leben lehren, aber nicht, wie man lebt | Leitartikel",
-    "el": "Η άποψη του Guardian για τα κοινωνικά ζώα: η φύση μπορεί να μας διδάξει για τη ζωή, αλλά όχι πώς να ζούμε | Συντακτική"
+    "pt": "‘No oceano, você não pode duvidar de si mesmo’: primeiras mulheres havaianas navegadoras tradicionais em vela, tempestades e kuleana",
+    "es": "“En el océano, no puedes dudar de ti mismo”: las primeras navegantes tradicionales hawaianas sobre la vela, las tormentas y la kuleana",
+    "it": "“Sull’oceano non puoi dubitare di te stessa”: le prime donne hawaiane navigatrici tradizionali sulla vela, le tempeste e la kuleana",
+    "zh": "“在海洋上，你不能怀疑自己”：第一位夏威夷女性传统航海家在航行、风暴和库莱纳方面",
+    "fr": "« Sur l'océan, vous ne pouvez pas douter de vous-même » : premières femmes hawaïennes navigatrices traditionnelles sur la voile, les tempêtes et le kuleana",
+    "ar": "\"في المحيط، لا يمكنك الشك في نفسك\": أول نساء هاواي الملاحات التقليديات في الإبحار والعواصف والكوليانا",
+    "de": "„Auf dem Meer kann man nicht an sich selbst zweifeln“: Erste traditionelle hawaiianische Navigatorinnen über Segeln, Stürme und Kuleana",
+    "el": "«Στον ωκεανό, δεν μπορείς να αμφιβάλλεις για τον εαυτό σου»: οι πρώτες γυναίκες της Χαβάης παραδοσιακές πλοηγοί στην ιστιοπλοΐα, τις καταιγίδες και την κουλεάνα"
    }
   },
   {
    "source": "GUARDIAN",
-   "title": "Beaver releases in England in doubt after two found dead with disease lethal to cattle",
-   "url": "https://www.theguardian.com/world/2026/nov/29/beaver-releases-in-england-in-doubt-after-two-found-dead-with-disease-lethal-to-cattle",
-   "date": "2026-11-29T17:04:41+00:00",
+   "title": "‘A sense of history’: Chelsea flower show to celebrate endangered Scottish forest",
+   "url": "https://www.theguardian.com/environment/2026/nov/30/chelsea-flower-show-garden-scotland-highlands-endangered-caledonian-forest-highlands",
+   "date": "2026-11-30T11:28:34+00:00",
    "t": {
-    "pt": "Soltura de castor na Inglaterra está em dúvida depois que dois são encontrados mortos com doença letal para o gado",
-    "es": "La liberación de castores en Inglaterra está en duda después de que dos fueran encontrados muertos con una enfermedad letal para el ganado",
-    "it": "Beaver viene liberato in Inghilterra in dubbio dopo che due di loro sono stati trovati morti con una malattia letale per il bestiame",
-    "zh": "英格兰海狸的释放存疑，两人被发现死于对牛致命的疾病",
-    "fr": "Des castors sont relâchés en Angleterre dans le doute après que deux d'entre eux ont été retrouvés morts d'une maladie mortelle pour le bétail",
-    "ar": "إطلاق القندس في إنجلترا موضع شك بعد العثور على اثنين ميتين بسبب مرض مميت للماشية",
-    "de": "In England wird ein Biber im Zweifel freigelassen, nachdem zwei Tiere mit einer für Rinder tödlichen Krankheit tot aufgefunden wurden",
-    "el": "Ο Beaver απελευθερώνεται στην Αγγλία με αμφιβολία, αφού δύο βρέθηκαν νεκροί με ασθένεια θανατηφόρα για τα βοοειδή"
+    "pt": "‘Um sentido de história’: exposição de flores em Chelsea para celebrar a floresta escocesa ameaçada",
+    "es": "“Un sentido de la historia”: exposición floral de Chelsea para celebrar el bosque escocés en peligro de extinción",
+    "it": "“Un senso della storia”: mostra floreale del Chelsea per celebrare la foresta scozzese in via di estinzione",
+    "zh": "“历史感”：切尔西花展庆祝濒临灭绝的苏格兰森林",
+    "fr": "« Un sens de l’histoire » : une exposition florale à Chelsea pour célébrer la forêt écossaise en voie de disparition",
+    "ar": "\"إحساس بالتاريخ\": عرض زهور تشيلسي للاحتفال بالغابات الاسكتلندية المهددة بالانقراض",
+    "de": "„Ein Sinn für Geschichte“: Chelsea-Blumenschau zur Feier des gefährdeten schottischen Waldes",
+    "el": "«Μια αίσθηση ιστορίας»: Έκθεση λουλουδιών στην Τσέλσι για τον εορτασμό του απειλούμενου σκωτσέζικου δάσους"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "A simple way Democrats can ease energy prices – and fight the climate crisis | Aaron Regunberg",
+   "url": "https://www.theguardian.com/commentisfree/2026/nov/30/democrats-energy-prices-climate-crisis",
+   "date": "2026-11-30T11:00:59+00:00",
+   "t": {
+    "pt": "Uma maneira simples de os democratas aliviarem os preços da energia – e combaterem a crise climática | Aaron Regenberg",
+    "es": "Una forma sencilla en que los demócratas pueden reducir los precios de la energía y luchar contra la crisis climática | Aaron Regunberg",
+    "it": "Un modo semplice con cui i democratici possono abbassare i prezzi dell’energia e combattere la crisi climatica | Aaron Regenberg",
+    "zh": "民主党降低能源价格并应对气候危机的简单方法亚伦·雷根伯格",
+    "fr": "Un moyen simple pour les démocrates de réduire les prix de l’énergie – et de lutter contre la crise climatique | Aaron Regunberg",
+    "ar": "طريقة بسيطة يستطيع الديمقراطيون من خلالها تخفيف أسعار الطاقة – ومحاربة أزمة المناخ | آرون ريجونبيرج",
+    "de": "Eine einfache Möglichkeit für Demokraten, die Energiepreise zu senken – und die Klimakrise zu bekämpfen | Aaron Regunberg",
+    "el": "Ένας απλός τρόπος που οι Δημοκρατικοί μπορούν να χαλαρώσουν τις τιμές της ενέργειας – και να καταπολεμήσουν την κλιματική κρίση | Aaron Regunberg"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "A New Headache for Retailers Selling Cozy Winter Sweaters: El Niño",
+   "url": "https://www.nytimes.com/2026/11/30/climate/el-nino-winter-clothes-coats-retailers.html",
+   "date": "2026-11-30T10:04:02+00:00",
+   "t": {
+    "pt": "Uma nova dor de cabeça para varejistas que vendem suéteres aconchegantes de inverno: El Niño",
+    "es": "Un nuevo dolor de cabeza para los minoristas que venden cómodos suéteres de invierno: El Niño",
+    "it": "Un nuovo mal di testa per i rivenditori che vendono comodi maglioni invernali: El Niño",
+    "zh": "销售舒适冬季毛衣的零售商面临的新难题：厄尔尼诺现象",
+    "fr": "Un nouveau casse-tête pour les détaillants vendant des pulls d’hiver douillets : El Niño",
+    "ar": "صداع جديد لتجار التجزئة الذين يبيعون السترات الشتوية المريحة: ظاهرة النينيو",
+    "de": "Ein neues Problem für Einzelhändler, die gemütliche Winterpullover verkaufen: El Niño",
+    "el": "Ένας νέος πονοκέφαλος για τους λιανοπωλητές που πωλούν άνετα χειμωνιάτικα πουλόβερ: El Niño"
    }
   },
   {
    "source": "BBC",
-   "title": "Flood risk and travel warning as heavy rain to hit Scotland",
-   "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-29T15:53:06+00:00",
+   "title": "'Artificial light threatens bat populations'",
+   "url": "https://www.bbc.co.uk/news/articles/cmn0lrpgd5k9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T06:28:01+00:00",
    "t": {
-    "pt": "Risco de inundação e alerta de viagem com fortes chuvas atingindo a Escócia",
-    "es": "Riesgo de inundaciones y advertencia de viaje debido a que fuertes lluvias azotarán Escocia",
-    "it": "Rischio di inondazioni e allerta sui viaggi a causa di forti piogge che colpiranno la Scozia",
-    "zh": "大雨袭击苏格兰，洪水风险和旅行警告",
-    "fr": "Risque d'inondation et avertissement de voyage alors que de fortes pluies devraient frapper l'Écosse",
-    "ar": "خطر الفيضانات وتحذير من السفر مع هطول أمطار غزيرة على اسكتلندا",
-    "de": "Hochwassergefahr und Reisewarnung, da starker Regen Schottland heimsucht",
-    "el": "Κίνδυνος πλημμύρας και προειδοποίηση ταξιδιού καθώς η σφοδρή βροχόπτωση θα πλήξει τη Σκωτία"
+    "pt": "‘Luz artificial ameaça populações de morcegos’",
+    "es": "'La luz artificial amenaza a las poblaciones de murciélagos'",
+    "it": "\"La luce artificiale minaccia le popolazioni di pipistrelli\"",
+    "zh": "“人造光威胁蝙蝠种群”",
+    "fr": "« La lumière artificielle menace les populations de chauves-souris »",
+    "ar": "\"الضوء الاصطناعي يهدد مجموعات الخفافيش\"",
+    "de": "„Künstliches Licht bedroht Fledermauspopulationen“",
+    "el": "«Το τεχνητό φως απειλεί τους πληθυσμούς των νυχτερίδων»"
    }
   },
   {
    "source": "BBC",
-   "title": "Blue Planet III shows thriving bluefin tuna",
-   "url": "https://www.bbc.co.uk/news/videos/cmewvnnwrrwxo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-29T12:31:23+00:00",
+   "title": "Scientist, 100, protects rare plant 70 years on",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2vw4mee9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T06:09:29+00:00",
    "t": {
-    "pt": "Blue Planet III mostra atum rabilho próspero",
-    "es": "Blue Planet III muestra el próspero atún rojo",
-    "it": "Blue Planet III mostra un fiorente tonno rosso",
-    "zh": "蓝色星球 III 展示了欣欣向荣的蓝鳍金枪鱼",
-    "fr": "Blue Planet III montre un thon rouge en plein essor",
-    "ar": "يُظهر Blue Planet III أسماك التونة ذات الزعانف الزرقاء المزدهرة",
-    "de": "Blue Planet III zeigt blühenden Roten Thun",
-    "el": "Ο Blue Planet III παρουσιάζει ακμάζοντα ερυθρό τόνο"
+    "pt": "Cientista, 100 anos, protege planta rara 70 anos depois",
+    "es": "Científico de 100 años protege una planta rara 70 años después",
+    "it": "Scienziato, 100 anni, protegge piante rare da 70 anni",
+    "zh": "100 岁科学家保护稀有植物 70 年来",
+    "fr": "Un scientifique de 100 ans protège une plante rare 70 ans plus tard",
+    "ar": "عالم يبلغ من العمر 100 عامًا يحمي نباتًا نادرًا بعد 70 عامًا",
+    "de": "Der 100-jährige Wissenschaftler schützt seltene Pflanzen 70 Jahre später",
+    "el": "Επιστήμονας, 100, προστατεύει σπάνιο φυτό 70 χρόνια μετά"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Nature chiefs to 'remove barriers' for jobseekers",
+   "url": "https://www.bbc.co.uk/news/articles/ck4gn0y44gqqo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T06:05:48+00:00",
+   "t": {
+    "pt": "Chefes da natureza vão ‘remover barreiras’ para quem procura emprego",
+    "es": "Los jefes de la naturaleza \"eliminarán barreras\" para quienes buscan empleo",
+    "it": "I responsabili della natura devono “rimuovere le barriere” per le persone in cerca di lavoro",
+    "zh": "自然酋长为求职者“消除障碍”",
+    "fr": "Les chefs de la nature vont « supprimer les barrières » pour les demandeurs d'emploi",
+    "ar": "رؤساء الطبيعة إلى \"إزالة الحواجز\" أمام الباحثين عن عمل",
+    "de": "Naturschutzbeauftragte sollen „Barrieren“ für Arbeitssuchende beseitigen",
+    "el": "Nature chiefs να «άρουν τα εμπόδια» για όσους αναζητούν εργασία"
    }
   },
   {
@@ -203,22 +271,6 @@
     "zh": "一项全面的许可改革法案即将提交众议院。批评者想要阻止它",
     "fr": "Un vaste projet de réforme des permis est présenté à la Chambre. Les critiques veulent l'arrêter",
     "ar": "يتجه مشروع قانون إصلاح التصاريح الشامل إلى مجلس النواب. ويريد النقاد إيقافه"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "The Army Knew Much Earlier of the Explosive Risk in Iowa, Evidence Suggests",
-   "url": "https://www.nytimes.com/2026/11/26/us/iowa-lead-ammunition-stockpile-history.html",
-   "date": "2026-11-26T16:50:50+00:00",
-   "t": {
-    "pt": "O Exército sabia muito antes do risco de explosão em Iowa, sugerem as evidências",
-    "es": "El ejército sabía mucho antes del riesgo de explosivos en Iowa, sugiere la evidencia",
-    "it": "L’esercito sapeva molto prima del rischio esplosivo in Iowa, le prove suggeriscono",
-    "zh": "有证据表明，陆军很早就知道爱荷华州的爆炸风险",
-    "fr": "L'armée était au courant beaucoup plus tôt du risque d'explosion dans l'Iowa, selon des preuves",
-    "ar": "تشير الأدلة إلى أن الجيش كان على علم مبكرًا بمخاطر المتفجرات في ولاية أيوا",
-    "de": "Beweise deuten darauf hin, dass die Armee viel früher von der Explosionsgefahr in Iowa wusste",
-    "el": "Ο στρατός γνώριζε πολύ νωρίτερα για τον κίνδυνο έκρηξης στην Αϊόβα, τα στοιχεία δείχνουν"
    }
   },
   {
@@ -331,22 +383,6 @@
     "ar": "البقع النفطية في مضيق هرمز تضر بالبيئة",
     "de": "Ölteppiche in der Straße von Hormus schädigen die Umwelt",
     "el": "Οι πετρελαιοκηλίδες στα στενά του Ορμούζ βλάπτουν το περιβάλλον"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Uganda minister at COP31: 'We need a just transition'",
-   "url": "https://www.dw.com/en/uganda-minister-at-cop31-we-need-a-just-transition/a-79997209?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-11-23T13:18:00+00:00",
-   "t": {
-    "pt": "Ministro do Uganda na COP31: 'Precisamos de uma transição justa'",
-    "es": "Ministro de Uganda en la COP31: \"Necesitamos una transición justa\"",
-    "it": "Il ministro dell'Uganda alla COP31: 'Abbiamo bisogno di una transizione giusta'",
-    "zh": "乌干达部长在 COP31 上：“我们需要公正的过渡”",
-    "fr": "Ministre ougandais à la COP31 : « Nous avons besoin d’une transition juste »",
-    "ar": "وزير أوغندي في COP31: \"نحن بحاجة إلى انتقال عادل\"",
-    "de": "Uganda-Minister auf COP31: „Wir brauchen einen gerechten Übergang“",
-    "el": "Υπουργός της Ουγκάντα στο COP31: «Χρειαζόμαστε μια δίκαιη μετάβαση»"
    }
   }
  ]
