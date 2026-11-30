@@ -1,21 +1,33 @@
 {
- "updated": "2026-11-29T21:44:41.340354+00:00",
+ "updated": "2026-11-30T03:25:58.373718+00:00",
  "items": [
   {
+   "source": "GUARDIAN",
+   "title": "Snowy Hydro warned government of ‘significant pressure’ on cost six months before blowout disclosed, inquiry told",
+   "url": "https://www.theguardian.com/australia-news/2026/nov/30/snowy-hydro-inquiry-expansion-blow-out-cost",
+   "date": "2026-11-30T02:26:21+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Flights delayed across US on one of busiest travel days of the year",
+   "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T01:28:40+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+   "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-30T00:20:52+00:00",
+   "t": {}
+  },
+  {
    "source": "AL JAZEERA",
-   "title": "Arsenal survive VAR controversy to rescue stormy 2-2 draw with Man City",
-   "url": "https://www.aljazeera.com/sports/2026/11/29/arsenal-survive-var-controversy-to-rescue-stormy-2-2-draw-with-man-city?traffic_source=rss",
-   "date": "2026-11-29T18:57:53+00:00",
-   "t": {
-    "pt": "Arsenal sobrevive à controvérsia do VAR para resgatar o tempestuoso empate de 2 a 2 com o Man City",
-    "es": "El Arsenal sobrevive a la controversia del VAR para rescatar el tormentoso empate 2-2 con el Man City",
-    "it": "L'Arsenal sopravvive alla controversia del VAR e salva il tempestoso pareggio per 2-2 contro il Manchester City",
-    "zh": "阿森纳在VAR争议中幸免于难，最终2-2战平曼城",
-    "fr": "Arsenal survit à la controverse du VAR pour sauver un match nul 2-2 avec Man City",
-    "ar": "أرسنال ينجو من جدل VAR لينقذ التعادل العاصف 2-2 مع مانشستر سيتي",
-    "de": "Arsenal übersteht VAR-Kontroverse und rettet ein turbulentes 2:2-Unentschieden gegen Man City",
-    "el": "Η Άρσεναλ επιβίωσε από τη διαμάχη του VAR για να σώσει τη θυελλώδη ισοπαλία 2-2 με τη Μάντσεστερ Σίτι"
-   }
+   "title": "How Gambian women turn plastic waste into livelihoods",
+   "url": "https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss",
+   "date": "2026-11-30T00:11:05+00:00",
+   "t": {}
   },
   {
    "source": "GUARDIAN",
@@ -82,22 +94,6 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
-   "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
-   "date": "2026-11-29T15:00:12+00:00",
-   "t": {
-    "pt": "Margaret Atwood se junta à luta contra a construção da ‘torre de sushi para pássaros’ na ilha canadense",
-    "es": "Margaret Atwood se une a la lucha contra la construcción de una “torre de sushi para pájaros” en una isla canadiense",
-    "it": "Margaret Atwood si unisce alla lotta contro la costruzione della “torre del sushi per uccelli” sull’isola canadese",
-    "zh": "玛格丽特·阿特伍德加入反对在加拿大岛上建造“鸟寿司塔”的斗争",
-    "fr": "Margaret Atwood se joint à la lutte contre la construction d'une « tour à sushis aux oiseaux » sur une île canadienne",
-    "ar": "مارغريت أتوود تنضم إلى المعركة ضد بناء \"برج سوشي الطيور\" في الجزيرة الكندية",
-    "de": "Margaret Atwood beteiligt sich am Kampf gegen den Bau eines „Vogel-Sushi-Turms“ auf der kanadischen Insel",
-    "el": "Η Margaret Atwood συμμετέχει στον αγώνα ενάντια στην κατασκευή του «πύργου σούσι πτηνών» στο καναδικό νησί"
-   }
-  },
-  {
    "source": "BBC",
    "title": "Blue Planet III shows thriving bluefin tuna",
    "url": "https://www.bbc.co.uk/news/videos/cmewvnnwrrwxo?at_medium=RSS&at_campaign=rss",
@@ -111,22 +107,6 @@
     "ar": "يُظهر Blue Planet III أسماك التونة ذات الزعانف الزرقاء المزدهرة",
     "de": "Blue Planet III zeigt blühenden Roten Thun",
     "el": "Ο Blue Planet III παρουσιάζει ακμάζοντα ερυθρό τόνο"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "The stone that helped Darwin study earthworms",
-   "url": "https://www.bbc.co.uk/news/articles/c60mdlv0zevro?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-29T11:31:19+00:00",
-   "t": {
-    "pt": "A pedra que ajudou Darwin a estudar minhocas",
-    "es": "La piedra que ayudó a Darwin a estudiar las lombrices de tierra",
-    "it": "La pietra che aiutò Darwin a studiare i lombrichi",
-    "zh": "帮助达尔文研究蚯蚓的石头",
-    "fr": "La pierre qui a aidé Darwin à étudier les vers de terre",
-    "ar": "الحجر الذي ساعد داروين في دراسة ديدان الأرض",
-    "de": "Der Stein, der Darwin bei der Erforschung von Regenwürmern half",
-    "el": "Η πέτρα που βοήθησε τον Δαρβίνο να μελετήσει τους γαιοσκώληκες"
    }
   },
   {
@@ -159,22 +139,6 @@
     "ar": "يُظهر الفيديو ما يمكن أن يكون ارتفاع النفط من SS United States",
     "de": "Das Video zeigt, was Öl sein könnte, das aus der SS der Vereinigten Staaten steigt",
     "el": "Το βίντεο δείχνει τι θα μπορούσε να είναι το πετρέλαιο που ανεβαίνει από τα SS Ηνωμένες Πολιτείες"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
-   "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-28T21:24:22+00:00",
-   "t": {
-    "pt": "Não há níveis elevados de chumbo na água potável após a explosão em Iowa, conclui a EPA",
-    "es": "No hay niveles elevados de plomo en el agua potable después de la explosión de Iowa, según la EPA",
-    "it": "Nessun livello elevato di piombo nell'acqua potabile a seguito dell'esplosione dell'Iowa, rileva l'EPA",
-    "zh": "美国环保局发现，爱荷华州爆炸后饮用水中的铅含量没有升高",
-    "fr": "Aucun niveau de plomb élevé dans l'eau potable après l'explosion de l'Iowa, selon l'EPA",
-    "ar": "وجدت وكالة حماية البيئة أنه لا توجد مستويات مرتفعة من الرصاص في مياه الشرب بعد انفجار ولاية أيوا",
-    "de": "Laut EPA gibt es nach der Explosion in Iowa keine erhöhten Bleiwerte im Trinkwasser",
-    "el": "Δεν υπάρχουν αυξημένα επίπεδα μολύβδου στο πόσιμο νερό μετά την έκρηξη στην Αϊόβα, διαπιστώνει η EPA"
    }
   },
   {
