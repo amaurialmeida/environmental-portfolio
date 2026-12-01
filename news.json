@@ -1,20 +1,260 @@
 {
- "updated": "2026-11-30T15:22:05.350778+00:00",
+ "updated": "2026-12-01T06:51:30.367974+00:00",
  "items": [
   {
    "source": "BBC",
-   "title": "Rail line and roads closed by flooding as heavy rain sweeps in",
-   "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-30T14:58:28+00:00",
+   "title": "Chalk streams set to be restored as part of project",
+   "url": "https://www.bbc.co.uk/news/articles/cm2d9rzy5wnjo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T06:22:38+00:00",
    "t": {
-    "pt": "Linha ferroviária e estradas fechadas por inundações devido à forte chuva",
-    "es": "Línea ferroviaria y carreteras cerradas por inundaciones mientras azotan fuertes lluvias",
-    "it": "Ferrovie e strade chiuse per allagamenti a causa della forte pioggia",
-    "zh": "大雨袭来，铁路线和道路因洪水而封闭",
-    "fr": "La voie ferrée et les routes fermées par les inondations alors que de fortes pluies s'abattent",
-    "ar": "أغلقت خطوط السكك الحديدية والطرق بسبب الفيضانات مع هطول أمطار غزيرة",
-    "de": "Bahnstrecke und Straßen wegen heftigen Regens wegen Überschwemmung gesperrt",
-    "el": "Σιδηροδρομική γραμμή και δρόμοι έκλεισαν από πλημμύρες καθώς σαρώνει σφοδρή βροχή"
+    "pt": "Fluxos de giz definidos para serem restaurados como parte do projeto",
+    "es": "Los arroyos de tiza se restaurarán como parte del proyecto",
+    "it": "I flussi di gesso verranno ripristinati come parte del progetto",
+    "zh": "作为项目的一部分，粉笔流将被恢复",
+    "fr": "Les cours d'eau de craie devraient être restaurés dans le cadre du projet",
+    "ar": "من المقرر استعادة تيارات الطباشير كجزء من المشروع",
+    "de": "Im Rahmen des Projekts sollen Kreidebäche wiederhergestellt werden",
+    "el": "Οι ροές κιμωλίας πρόκειται να αποκατασταθούν ως μέρος του έργου"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "London council raises fly-tipping fines to £5k",
+   "url": "https://www.bbc.co.uk/news/articles/cmqlq9zpv64zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T06:12:52+00:00",
+   "t": {
+    "pt": "Conselho de Londres aumenta multas por gorjetas para £ 5 mil",
+    "es": "El ayuntamiento de Londres aumenta las multas por dejar propinas a £5.000",
+    "it": "Il consiglio comunale di Londra aumenta le multe per le discariche volanti a 5mila sterline",
+    "zh": "伦敦议会将非法倾倒垃圾罚款提高至 5,000 英镑",
+    "fr": "Le conseil de Londres augmente les amendes pour déversements aériens à 5 000 £",
+    "ar": "مجلس لندن يرفع غرامات البقشيش إلى 5 آلاف جنيه استرليني",
+    "de": "Der Londoner Stadtrat erhöht die Geldstrafen für Fly-Tipping auf 5.000 £",
+    "el": "Το δημοτικό συμβούλιο του Λονδίνου αυξάνει τα πρόστιμα σε 5 χιλιάδες λίρες"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "The habitat haven that risks becoming a wildlife island",
+   "url": "https://www.bbc.co.uk/news/articles/crx204wg4zj8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T06:09:59+00:00",
+   "t": {
+    "pt": "O refúgio de habitat que corre o risco de se tornar uma ilha de vida selvagem",
+    "es": "El paraíso del hábitat que corre el riesgo de convertirse en una isla de vida silvestre",
+    "it": "Il paradiso dell’habitat che rischia di diventare un’isola faunistica",
+    "zh": "栖息地天堂有可能成为野生动物岛",
+    "fr": "Le refuge de l'habitat qui risque de devenir une île faunique",
+    "ar": "ملاذ الموائل الذي يخاطر بالتحول إلى جزيرة للحياة البرية",
+    "de": "Der Lebensraum, der Gefahr läuft, zu einer Wildtierinsel zu werden",
+    "el": "Το καταφύγιο ενδιαιτημάτων που κινδυνεύει να γίνει νησί άγριας ζωής"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "U.N. Releases ‘Nature Relationship Index’ to Compare Countries",
+   "url": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
+   "date": "2026-12-01T05:01:06+00:00",
+   "t": {
+    "pt": "ONU lança ‘Índice de Relacionamento com a Natureza’ para comparar países",
+    "es": "La ONU publica un 'índice de relaciones con la naturaleza' para comparar países",
+    "it": "L’ONU pubblica l’“Indice delle relazioni con la natura” per confrontare i paesi",
+    "zh": "联合国发布“自然关系指数”来比较各国",
+    "fr": "L’ONU publie un « Indice des relations avec la nature » pour comparer les pays",
+    "ar": "الأمم المتحدة تصدر \"مؤشر العلاقة مع الطبيعة\" لمقارنة الدول",
+    "de": "UN veröffentlicht „Nature Relationship Index“ zum Ländervergleich",
+    "el": "Ο ΟΗΕ δημοσιεύει τον «Δείκτη Σχέσεων Φύσης» για σύγκριση χωρών"
+   }
+  },
+  {
+   "source": "DW",
+   "title": "California braced for 'life-threatening' flooding as storm approaches",
+   "url": "https://www.dw.com/en/california-braced-for-life-threatening-flooding-as-storm-approaches/a-80102667?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-01T04:36:00+00:00",
+   "t": {
+    "pt": "Califórnia se prepara para inundações 'com risco de vida' à medida que a tempestade se aproxima",
+    "es": "California se prepara para inundaciones \"que amenazan la vida\" a medida que se acerca la tormenta",
+    "it": "La California si prepara ad affrontare inondazioni “pericolose per la vita” mentre la tempesta si avvicina",
+    "zh": "风暴逼近，加州准备应对“危及生命”的洪水",
+    "fr": "La Californie se prépare à des inondations « potentiellement mortelles » à l’approche de la tempête",
+    "ar": "استعدت ولاية كاليفورنيا لفيضانات \"تهدد الحياة\" مع اقتراب العاصفة",
+    "de": "Kalifornien bereitete sich auf „lebensbedrohliche“ Überschwemmungen vor, als der Sturm nahte",
+    "el": "Η Καλιφόρνια προετοιμάζεται για «απειλητικές για τη ζωή» πλημμύρες καθώς πλησιάζει η καταιγίδα"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Celebrity-backed protesters march to protect Adelaide parklands as MotoGP tree felling begins",
+   "url": "https://www.theguardian.com/environment/2026/dec/01/cate-blanchett-sia-paul-kelly-celebs-march-adelaide-motogp-tree-felling",
+   "date": "2026-12-01T04:22:29+00:00",
+   "t": {
+    "pt": "Manifestantes apoiados por celebridades marcham para proteger os parques de Adelaide enquanto começa a derrubada de árvores da MotoGP",
+    "es": "Manifestantes respaldados por celebridades marchan para proteger los parques de Adelaida mientras comienza la tala de árboles en MotoGP",
+    "it": "I manifestanti sostenuti dalle celebrità marciano per proteggere i parchi di Adelaide mentre inizia l'abbattimento degli alberi della MotoGP",
+    "zh": "随着MotoGP树木砍伐开始，名人支持的抗议者游行保护阿德莱德公园绿地",
+    "fr": "Des manifestants soutenus par des célébrités défilent pour protéger les parcs d'Adélaïde alors que l'abattage des arbres du MotoGP commence",
+    "ar": "يسير المتظاهرون المدعومين من المشاهير لحماية حدائق أديلايد مع بدء قطع الأشجار في سباق الدراجات النارية",
+    "de": "Von Prominenten unterstützte Demonstranten marschieren zum Schutz der Parkanlagen in Adelaide, während mit dem Fällen der MotoGP-Bäume begonnen wird",
+    "el": "Διαδηλωτές που υποστηρίζονται από διασημότητες κάνουν πορεία για να προστατεύσουν τα πάρκα της Αδελαΐδας καθώς αρχίζει η κοπή δέντρων στο MotoGP"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Los Angeles Rain Isn’t Rare, but This Storm’s Intensity Might Be",
+   "url": "https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html",
+   "date": "2026-12-01T02:44:37+00:00",
+   "t": {
+    "pt": "A chuva em Los Angeles não é rara, mas a intensidade desta tempestade pode ser",
+    "es": "La lluvia en Los Ángeles no es rara, pero la intensidad de esta tormenta podría serlo",
+    "it": "La pioggia a Los Angeles non è rara, ma l'intensità di questa tempesta potrebbe esserlo",
+    "zh": "洛杉矶的降雨并不罕见，但这场风暴的强度可能会",
+    "fr": "La pluie à Los Angeles n’est pas rare, mais l’intensité de cette tempête pourrait l’être",
+    "ar": "أمطار لوس أنجلوس ليست نادرة، لكن شدة هذه العاصفة قد تكون نادرة",
+    "de": "Regen in Los Angeles ist nicht selten, aber die Intensität dieses Sturms könnte es sein",
+    "el": "Η βροχή του Λος Άντζελες δεν είναι σπάνια, αλλά η ένταση αυτής της καταιγίδας μπορεί να είναι"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+   "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T02:05:08+00:00",
+   "t": {
+    "pt": "Los Angeles se prepara para tempestades e inundações repentinas com risco de vida",
+    "es": "Los Ángeles se prepara para tormentas e inundaciones repentinas que \"ponen en peligro la vida\"",
+    "it": "Los Angeles si prepara a tempeste “pericolose per la vita” e inondazioni improvvise",
+    "zh": "洛杉矶为“危及生命”的风暴和山洪做好准备",
+    "fr": "Los Angeles se prépare à des tempêtes et des crues soudaines « potentiellement mortelles »",
+    "ar": "تستعد لوس أنجلوس للعواصف والفيضانات \"التي تهدد الحياة\".",
+    "de": "Los Angeles bereitet sich auf „lebensbedrohliche“ Stürme und Sturzfluten vor",
+    "el": "Το Λος Άντζελες προετοιμάζεται για «απειλητικές για τη ζωή» καταιγίδες και ξαφνικές πλημμύρες"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "US warns of ‘significant deterioration in China’s investment climate’",
+   "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
+   "date": "2026-11-30T22:10:16+00:00",
+   "t": {
+    "pt": "EUA alertam para “deterioração significativa no clima de investimento da China”",
+    "es": "Estados Unidos advierte sobre un “deterioro significativo del clima de inversión en China”",
+    "it": "Gli Stati Uniti avvertono di un “significativo deterioramento del clima degli investimenti in Cina”",
+    "zh": "美国警告“中国投资环境显着恶化”",
+    "fr": "Les États-Unis mettent en garde contre une « détérioration significative du climat d’investissement en Chine »",
+    "ar": "الولايات المتحدة تحذر من \"تدهور كبير في مناخ الاستثمار في الصين\"",
+    "de": "USA warnen vor „erheblicher Verschlechterung des chinesischen Investitionsklimas“",
+    "el": "Οι ΗΠΑ προειδοποιούν για «σημαντική επιδείνωση του επενδυτικού κλίματος της Κίνας»"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Gas giant releases millions of kilograms of carcinogenic air pollutant into atmosphere near Darwin",
+   "url": "https://www.theguardian.com/environment/2026/dec/01/gas-giant-releases-millions-of-kilograms-of-carcinogenic-air-pollutant-into-atmosphere-near-darwin",
+   "date": "2026-11-30T22:00:05+00:00",
+   "t": {
+    "pt": "Gigante gasoso libera milhões de quilos de poluentes atmosféricos cancerígenos na atmosfera perto de Darwin",
+    "es": "Gigante gaseoso libera millones de kilogramos de contaminante atmosférico cancerígeno a la atmósfera cerca de Darwin",
+    "it": "Il gigante gassoso rilascia milioni di chilogrammi di inquinanti atmosferici cancerogeni nell'atmosfera vicino a Darwin",
+    "zh": "天然气巨头向达尔文附近的大气中释放了数百万公斤的致癌空气污染物",
+    "fr": "Une géante gazeuse rejette des millions de kilogrammes de polluant atmosphérique cancérigène dans l'atmosphère près de Darwin",
+    "ar": "يطلق عملاق الغاز ملايين الكيلوجرامات من ملوثات الهواء المسببة للسرطان في الغلاف الجوي بالقرب من داروين",
+    "de": "Gasriese setzt in der Nähe von Darwin Millionen Kilogramm krebserregenden Luftschadstoffs in die Atmosphäre frei",
+    "el": "Ο γίγαντας αερίων απελευθερώνει εκατομμύρια κιλά καρκινογόνου ατμοσφαιρικού ρύπου στην ατμόσφαιρα κοντά στο Δαρβίνο"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Los Angeles residents urged to work from home amid ‘life-threatening’ storm",
+   "url": "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work",
+   "date": "2026-11-30T20:44:12+00:00",
+   "t": {
+    "pt": "Moradores de Los Angeles são incentivados a trabalhar em casa em meio a uma tempestade com risco de vida",
+    "es": "Se insta a los residentes de Los Ángeles a trabajar desde casa en medio de una tormenta que 'pone en peligro sus vidas'",
+    "it": "I residenti di Los Angeles sono invitati a lavorare da casa in mezzo a una tempesta “pericolosa per la vita”.",
+    "zh": "洛杉矶居民在“危及生命”的风暴中敦促在家工作",
+    "fr": "Les habitants de Los Angeles sont invités à travailler à domicile au milieu d’une tempête « potentiellement mortelle »",
+    "ar": "حث سكان لوس أنجلوس على العمل من المنزل وسط عاصفة “تهدد حياتهم”.",
+    "de": "Einwohner von Los Angeles werden aufgefordert, inmitten eines „lebensbedrohlichen“ Sturms von zu Hause aus zu arbeiten",
+    "el": "Οι κάτοικοι του Λος Άντζελες παροτρύνθηκαν να εργαστούν από το σπίτι εν μέσω καταιγίδας «απειλητικής για τη ζωή»."
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Kenyan conservationist arrested after search reveals guns, tusks and skins",
+   "url": "https://www.aljazeera.com/news/2026/11/30/kenyan-conservationist-arrested-after-search-reveals-guns-tusks-and-skins?traffic_source=rss",
+   "date": "2026-11-30T20:38:40+00:00",
+   "t": {
+    "pt": "Conservacionista queniano é preso após busca revelar armas, presas e peles",
+    "es": "Conservacionista keniano arrestado después de que una búsqueda revelara armas, colmillos y pieles",
+    "it": "Ambientalista keniano arrestato dopo una perquisizione ha rivelato pistole, zanne e pelli",
+    "zh": "肯尼亚自然资源保护主义者在搜查中发现枪支、象牙和兽皮后被捕",
+    "fr": "Un défenseur de l'environnement kenyan arrêté après que des recherches ont révélé des armes à feu, des défenses et des peaux",
+    "ar": "تم القبض على ناشط كيني في مجال الحفاظ على البيئة بعد أن كشف البحث عن بنادق وأنياب وجلود",
+    "de": "Kenianischer Naturschützer wurde verhaftet, nachdem bei der Durchsuchung Waffen, Stoßzähne und Felle gefunden wurden",
+    "el": "Κενυάτης οικολόγος συνελήφθη μετά από έρευνα που αποκάλυψε όπλα, χαυλιόδοντες και δέρματα"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
+   "url": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
+   "date": "2026-11-30T19:48:14+00:00",
+   "t": {
+    "pt": "Delia Smith se junta à campanha contra o datacenter de £ 1,2 bilhão em Norfolk",
+    "es": "Delia Smith se une a la campaña contra el centro de datos de Norfolk valorado en £1.200 millones",
+    "it": "Delia Smith si unisce alla campagna contro il datacenter di Norfolk da 1,2 miliardi di sterline",
+    "zh": "迪莉娅·史密斯 (Delia Smith) 加入反对耗资 12 亿英镑的诺福克数据中心的运动",
+    "fr": "Delia Smith se joint à la campagne contre le centre de données de Norfolk, évalué à 1,2 milliard de livres sterling",
+    "ar": "ديليا سميث تنضم إلى الحملة ضد مركز بيانات نورفولك بقيمة 1.2 مليار جنيه إسترليني",
+    "de": "Delia Smith beteiligt sich an Kampagne gegen 1,2 Milliarden Pfund teures Rechenzentrum in Norfolk",
+    "el": "Η Delia Smith συμμετέχει στην εκστρατεία ενάντια στο κέντρο δεδομένων Norfolk αξίας 1,2 δισ. λιρών"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Sweater Weather Is Canceled. Blame El Niño.",
+   "url": "https://www.nytimes.com/2026/11/30/climate/el-nino-winter-clothes-coats-retailers.html",
+   "date": "2026-11-30T19:43:33+00:00",
+   "t": {
+    "pt": "O clima do suéter foi cancelado. Culpa do El Niño.",
+    "es": "Se cancela el clima del suéter. Culpa a El Niño.",
+    "it": "Il tempo del maglione è cancellato. Tutta colpa di El Niño.",
+    "zh": "毛衣天气取消。归咎于厄尔尼诺现象。",
+    "fr": "La météo des pulls est annulée. La faute à El Niño.",
+    "ar": "تم إلغاء الطقس سترة. إلقاء اللوم على ظاهرة النينيو.",
+    "de": "Sweater Weather ist abgesagt. Schuld ist El Niño.",
+    "el": "Ο καιρός για το πουλόβερ ακυρώθηκε. Κατηγορήστε τον Ελ Νίνιο."
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
+   "url": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
+   "date": "2026-11-30T19:27:23+00:00",
+   "t": {
+    "pt": "Moradores de Los Angeles recebem avisos de evacuação antes da tempestade de inverno nos EUA",
+    "es": "Los residentes de Los Ángeles reciben advertencias de evacuación antes de la tormenta invernal en EE. UU.",
+    "it": "I residenti di Los Angeles ricevono avvisi di evacuazione prima della tempesta invernale negli Stati Uniti",
+    "zh": "美国冬季风暴来临前洛杉矶居民收到疏散警告",
+    "fr": "Les habitants de Los Angeles reçoivent des avertissements d'évacuation avant la tempête hivernale aux États-Unis",
+    "ar": "سكان لوس أنجلوس يتلقون تحذيرات بالإخلاء قبل العاصفة الشتوية في الولايات المتحدة",
+    "de": "Einwohner von Los Angeles erhalten vor dem Wintersturm in den USA Evakuierungswarnungen",
+    "el": "Οι κάτοικοι του Λος Άντζελες λαμβάνουν προειδοποιήσεις εκκένωσης ενόψει της χειμερινής καταιγίδας στις ΗΠΑ"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "California Cities Are Adding Extra Insurance Against El Niño",
+   "url": "https://www.nytimes.com/2026/11/28/climate/el-nino-floods-california-insurance.html",
+   "date": "2026-11-30T16:59:38+00:00",
+   "t": {
+    "pt": "Cidades da Califórnia estão adicionando seguro extra contra El Niño",
+    "es": "Las ciudades de California están agregando seguros adicionales contra El Niño",
+    "it": "Le città della California stanno aggiungendo un'assicurazione extra contro El Niño",
+    "zh": "加州各城市正在增加针对厄尔尼诺现象的额外保险",
+    "fr": "Les villes californiennes ajoutent une assurance supplémentaire contre El Niño",
+    "ar": "مدن كاليفورنيا تضيف تأمينًا إضافيًا ضد ظاهرة النينيو",
+    "de": "Kalifornische Städte schließen zusätzliche Versicherung gegen El Niño ab",
+    "el": "Οι πόλεις της Καλιφόρνια προσθέτουν επιπλέον ασφάλιση κατά του El Niño"
    }
   },
   {
@@ -34,163 +274,19 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "Wilson government needs to plug 500-megawatt power shortfall by mid-2029, energy market operator says",
-   "url": "https://www.theguardian.com/environment/2026/dec/01/jess-wilson-coalition-victoria-energy-power-supply-shortage",
-   "date": "2026-11-30T13:01:53+00:00",
+   "source": "DW",
+   "title": "Wars, climate crisis, energy insecurity fuel support for disruptive politics",
+   "url": "https://www.dw.com/en/wars-climate-crisis-energy-insecurity-fuel-support-for-disruptive-politics/a-80076740?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-11-29T05:15:00+00:00",
    "t": {
-    "pt": "O governo de Wilson precisa suprir o déficit de energia de 500 megawatts até meados de 2029, diz operador do mercado de energia",
-    "es": "El gobierno de Wilson necesita cubrir el déficit de energía de 500 megavatios para mediados de 2029, dice el operador del mercado energético",
-    "it": "Il governo Wilson deve colmare il deficit energetico di 500 megawatt entro la metà del 2029, afferma l’operatore del mercato energetico",
-    "zh": "能源市场运营商表示，威尔逊政府需要在 2029 年中期之前弥补 500 兆瓦的电力缺口",
-    "fr": "Le gouvernement Wilson doit combler un déficit électrique de 500 mégawatts d’ici la mi-2029, selon l’opérateur du marché de l’énergie",
-    "ar": "يقول مشغل سوق الطاقة إن حكومة ويلسون تحتاج إلى سد نقص الطاقة بمقدار 500 ميجاوات بحلول منتصف عام 2029",
-    "de": "Laut Energiemarktbetreiber muss die Regierung von Wilson bis Mitte 2029 einen Stromausfall von 500 Megawatt schließen",
-    "el": "Η κυβέρνηση της Wilson πρέπει να καλύψει το έλλειμμα ισχύος 500 μεγαβάτ μέχρι τα μέσα του 2029, λέει ο χειριστής της ενεργειακής αγοράς"
-   }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "New trend in climate policy: Every country for itself?",
-   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/11/30/new-trend-in-climate-policy-every-country-for-itself?traffic_source=rss",
-   "date": "2026-11-30T12:08:41+00:00",
-   "t": {
-    "pt": "Nova tendência na política climática: cada país por si?",
-    "es": "Nueva tendencia en política climática: ¿Cada país por sí mismo?",
-    "it": "Nuova tendenza nella politica climatica: ogni paese per sé?",
-    "zh": "气候政策新趋势：每个国家都为自己着想？",
-    "fr": "Nouvelle tendance en matière de politique climatique : chacun pour soi ?",
-    "ar": "اتجاه جديد في سياسة المناخ: كل بلد لنفسه؟",
-    "de": "Neuer Trend in der Klimapolitik: Jedes Land für sich?",
-    "el": "Νέα τάση στην πολιτική για το κλίμα: Κάθε χώρα για τον εαυτό της;"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "‘On the ocean, you can’t doubt yourself’: first Hawaiian women traditional navigators on sailing, storms and kuleana",
-   "url": "https://www.theguardian.com/environment/2026/nov/30/pacific-hawaii-polynesia-micronesia-female-traditional-navigators-women-pwo",
-   "date": "2026-11-30T12:00:54+00:00",
-   "t": {
-    "pt": "‘No oceano, você não pode duvidar de si mesmo’: primeiras mulheres havaianas navegadoras tradicionais em vela, tempestades e kuleana",
-    "es": "“En el océano, no puedes dudar de ti mismo”: las primeras navegantes tradicionales hawaianas sobre la vela, las tormentas y la kuleana",
-    "it": "“Sull’oceano non puoi dubitare di te stessa”: le prime donne hawaiane navigatrici tradizionali sulla vela, le tempeste e la kuleana",
-    "zh": "“在海洋上，你不能怀疑自己”：第一位夏威夷女性传统航海家在航行、风暴和库莱纳方面",
-    "fr": "« Sur l'océan, vous ne pouvez pas douter de vous-même » : premières femmes hawaïennes navigatrices traditionnelles sur la voile, les tempêtes et le kuleana",
-    "ar": "\"في المحيط، لا يمكنك الشك في نفسك\": أول نساء هاواي الملاحات التقليديات في الإبحار والعواصف والكوليانا",
-    "de": "„Auf dem Meer kann man nicht an sich selbst zweifeln“: Erste traditionelle hawaiianische Navigatorinnen über Segeln, Stürme und Kuleana",
-    "el": "«Στον ωκεανό, δεν μπορείς να αμφιβάλλεις για τον εαυτό σου»: οι πρώτες γυναίκες της Χαβάης παραδοσιακές πλοηγοί στην ιστιοπλοΐα, τις καταιγίδες και την κουλεάνα"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "‘A sense of history’: Chelsea flower show to celebrate endangered Scottish forest",
-   "url": "https://www.theguardian.com/environment/2026/nov/30/chelsea-flower-show-garden-scotland-highlands-endangered-caledonian-forest-highlands",
-   "date": "2026-11-30T11:28:34+00:00",
-   "t": {
-    "pt": "‘Um sentido de história’: exposição de flores em Chelsea para celebrar a floresta escocesa ameaçada",
-    "es": "“Un sentido de la historia”: exposición floral de Chelsea para celebrar el bosque escocés en peligro de extinción",
-    "it": "“Un senso della storia”: mostra floreale del Chelsea per celebrare la foresta scozzese in via di estinzione",
-    "zh": "“历史感”：切尔西花展庆祝濒临灭绝的苏格兰森林",
-    "fr": "« Un sens de l’histoire » : une exposition florale à Chelsea pour célébrer la forêt écossaise en voie de disparition",
-    "ar": "\"إحساس بالتاريخ\": عرض زهور تشيلسي للاحتفال بالغابات الاسكتلندية المهددة بالانقراض",
-    "de": "„Ein Sinn für Geschichte“: Chelsea-Blumenschau zur Feier des gefährdeten schottischen Waldes",
-    "el": "«Μια αίσθηση ιστορίας»: Έκθεση λουλουδιών στην Τσέλσι για τον εορτασμό του απειλούμενου σκωτσέζικου δάσους"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "A simple way Democrats can ease energy prices – and fight the climate crisis | Aaron Regunberg",
-   "url": "https://www.theguardian.com/commentisfree/2026/nov/30/democrats-energy-prices-climate-crisis",
-   "date": "2026-11-30T11:00:59+00:00",
-   "t": {
-    "pt": "Uma maneira simples de os democratas aliviarem os preços da energia – e combaterem a crise climática | Aaron Regenberg",
-    "es": "Una forma sencilla en que los demócratas pueden reducir los precios de la energía y luchar contra la crisis climática | Aaron Regunberg",
-    "it": "Un modo semplice con cui i democratici possono abbassare i prezzi dell’energia e combattere la crisi climatica | Aaron Regenberg",
-    "zh": "民主党降低能源价格并应对气候危机的简单方法亚伦·雷根伯格",
-    "fr": "Un moyen simple pour les démocrates de réduire les prix de l’énergie – et de lutter contre la crise climatique | Aaron Regunberg",
-    "ar": "طريقة بسيطة يستطيع الديمقراطيون من خلالها تخفيف أسعار الطاقة – ومحاربة أزمة المناخ | آرون ريجونبيرج",
-    "de": "Eine einfache Möglichkeit für Demokraten, die Energiepreise zu senken – und die Klimakrise zu bekämpfen | Aaron Regunberg",
-    "el": "Ένας απλός τρόπος που οι Δημοκρατικοί μπορούν να χαλαρώσουν τις τιμές της ενέργειας – και να καταπολεμήσουν την κλιματική κρίση | Aaron Regunberg"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "A New Headache for Retailers Selling Cozy Winter Sweaters: El Niño",
-   "url": "https://www.nytimes.com/2026/11/30/climate/el-nino-winter-clothes-coats-retailers.html",
-   "date": "2026-11-30T10:04:02+00:00",
-   "t": {
-    "pt": "Uma nova dor de cabeça para varejistas que vendem suéteres aconchegantes de inverno: El Niño",
-    "es": "Un nuevo dolor de cabeza para los minoristas que venden cómodos suéteres de invierno: El Niño",
-    "it": "Un nuovo mal di testa per i rivenditori che vendono comodi maglioni invernali: El Niño",
-    "zh": "销售舒适冬季毛衣的零售商面临的新难题：厄尔尼诺现象",
-    "fr": "Un nouveau casse-tête pour les détaillants vendant des pulls d’hiver douillets : El Niño",
-    "ar": "صداع جديد لتجار التجزئة الذين يبيعون السترات الشتوية المريحة: ظاهرة النينيو",
-    "de": "Ein neues Problem für Einzelhändler, die gemütliche Winterpullover verkaufen: El Niño",
-    "el": "Ένας νέος πονοκέφαλος για τους λιανοπωλητές που πωλούν άνετα χειμωνιάτικα πουλόβερ: El Niño"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "'Artificial light threatens bat populations'",
-   "url": "https://www.bbc.co.uk/news/articles/cmn0lrpgd5k9o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-30T06:28:01+00:00",
-   "t": {
-    "pt": "‘Luz artificial ameaça populações de morcegos’",
-    "es": "'La luz artificial amenaza a las poblaciones de murciélagos'",
-    "it": "\"La luce artificiale minaccia le popolazioni di pipistrelli\"",
-    "zh": "“人造光威胁蝙蝠种群”",
-    "fr": "« La lumière artificielle menace les populations de chauves-souris »",
-    "ar": "\"الضوء الاصطناعي يهدد مجموعات الخفافيش\"",
-    "de": "„Künstliches Licht bedroht Fledermauspopulationen“",
-    "el": "«Το τεχνητό φως απειλεί τους πληθυσμούς των νυχτερίδων»"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Scientist, 100, protects rare plant 70 years on",
-   "url": "https://www.bbc.co.uk/news/articles/c6vg2vw4mee9o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-30T06:09:29+00:00",
-   "t": {
-    "pt": "Cientista, 100 anos, protege planta rara 70 anos depois",
-    "es": "Científico de 100 años protege una planta rara 70 años después",
-    "it": "Scienziato, 100 anni, protegge piante rare da 70 anni",
-    "zh": "100 岁科学家保护稀有植物 70 年来",
-    "fr": "Un scientifique de 100 ans protège une plante rare 70 ans plus tard",
-    "ar": "عالم يبلغ من العمر 100 عامًا يحمي نباتًا نادرًا بعد 70 عامًا",
-    "de": "Der 100-jährige Wissenschaftler schützt seltene Pflanzen 70 Jahre später",
-    "el": "Επιστήμονας, 100, προστατεύει σπάνιο φυτό 70 χρόνια μετά"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Nature chiefs to 'remove barriers' for jobseekers",
-   "url": "https://www.bbc.co.uk/news/articles/ck4gn0y44gqqo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-30T06:05:48+00:00",
-   "t": {
-    "pt": "Chefes da natureza vão ‘remover barreiras’ para quem procura emprego",
-    "es": "Los jefes de la naturaleza \"eliminarán barreras\" para quienes buscan empleo",
-    "it": "I responsabili della natura devono “rimuovere le barriere” per le persone in cerca di lavoro",
-    "zh": "自然酋长为求职者“消除障碍”",
-    "fr": "Les chefs de la nature vont « supprimer les barrières » pour les demandeurs d'emploi",
-    "ar": "رؤساء الطبيعة إلى \"إزالة الحواجز\" أمام الباحثين عن عمل",
-    "de": "Naturschutzbeauftragte sollen „Barrieren“ für Arbeitssuchende beseitigen",
-    "el": "Nature chiefs να «άρουν τα εμπόδια» για όσους αναζητούν εργασία"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "EPA Sees No Elevated Lead in Water After Iowa Detonation, but Key Data Is Still to Come",
-   "url": "https://www.nytimes.com/2026/11/28/climate/iowa-blast-water-lead-levels.html",
-   "date": "2026-11-29T02:51:49+00:00",
-   "t": {
-    "pt": "EPA não vê aumento de chumbo na água após a detonação em Iowa, mas dados importantes ainda estão por vir",
-    "es": "La EPA no ve niveles elevados de plomo en el agua después de la detonación en Iowa, pero los datos clave aún están por llegar",
-    "it": "L'EPA non rileva livelli elevati di piombo nell'acqua dopo la detonazione dell'Iowa, ma i dati chiave devono ancora arrivare",
-    "zh": "爱荷华州爆炸后，美国环保局发现水中的铅含量没有升高，但关键数据尚未公布",
-    "fr": "L'EPA ne constate aucune teneur élevée en plomb dans l'eau après la détonation dans l'Iowa, mais des données clés sont encore à venir",
-    "ar": "وكالة حماية البيئة لا ترى ارتفاعًا في مستوى الرصاص في الماء بعد انفجار ولاية أيوا، لكن البيانات الأساسية لم تأت بعد",
-    "de": "Die EPA erkennt nach der Detonation in Iowa keinen erhöhten Bleigehalt im Wasser, wichtige Daten stehen jedoch noch aus",
-    "el": "Η EPA δεν βλέπει αυξημένο μόλυβδο στο νερό μετά την έκρηξη στην Αϊόβα, αλλά τα βασικά δεδομένα πρόκειται να έρθουν ακόμη"
+    "pt": "Guerras, crise climática e insegurança energética alimentam o apoio a políticas disruptivas",
+    "es": "Las guerras, la crisis climática y la inseguridad energética alimentan el apoyo a políticas disruptivas",
+    "it": "Guerre, crisi climatica e insicurezza energetica alimentano il sostegno a politiche dirompenti",
+    "zh": "战争、气候危机、能源不安全助长了对破坏性政治的支持",
+    "fr": "Les guerres, la crise climatique et l’insécurité énergétique alimentent le soutien à des politiques perturbatrices",
+    "ar": "الحروب وأزمة المناخ وانعدام أمن الطاقة تغذي الدعم للسياسات التخريبية",
+    "de": "Kriege, Klimakrise und Energieunsicherheit fördern die Unterstützung disruptiver Politik",
+    "el": "Οι πόλεμοι, η κλιματική κρίση, η ενεργειακή ανασφάλεια τροφοδοτούν την υποστήριξη για ανατρεπτικές πολιτικές"
    }
   },
   {
@@ -210,22 +306,6 @@
    }
   },
   {
-   "source": "NYTIMES",
-   "title": "California Cities Are Adding Extra Insurance Against El Niño",
-   "url": "https://www.nytimes.com/2026/11/28/climate/el-nino-floods-california-insurance.html",
-   "date": "2026-11-28T15:50:41+00:00",
-   "t": {
-    "pt": "Cidades da Califórnia estão adicionando seguro extra contra El Niño",
-    "es": "Las ciudades de California están agregando seguros adicionales contra El Niño",
-    "it": "Le città della California stanno aggiungendo un'assicurazione extra contro El Niño",
-    "zh": "加州各城市正在增加针对厄尔尼诺现象的额外保险",
-    "fr": "Les villes californiennes ajoutent une assurance supplémentaire contre El Niño",
-    "ar": "مدن كاليفورنيا تضيف تأمينًا إضافيًا ضد ظاهرة النينيو",
-    "de": "Kalifornische Städte schließen zusätzliche Versicherung gegen El Niño ab",
-    "el": "Οι πόλεις της Καλιφόρνια προσθέτουν επιπλέον ασφάλιση κατά του El Niño"
-   }
-  },
-  {
    "source": "DW",
    "title": "AI-generated lawsuits flood German courts",
    "url": "https://www.dw.com/en/ai-generated-lawsuits-flood-german-courts/a-80076247?maca=en-rss-en-all-1573-rdf",
@@ -239,22 +319,6 @@
     "ar": "الدعاوى القضائية التي أنشأها الذكاء الاصطناعي تغمر المحاكم الألمانية",
     "de": "KI-generierte Klagen überschwemmen deutsche Gerichte",
     "el": "Οι αγωγές που δημιουργούνται από την τεχνητή νοημοσύνη κατακλύζουν τα γερμανικά δικαστήρια"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
-   "url": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
-   "date": "2026-11-27T15:18:58+00:00",
-   "t": {
-    "ar": "محادثات المناخ انهارت، لكن \"عصر الكهرباء\" مستمر، كما يقول رئيس الطاقة",
-    "el": "Οι συνομιλίες για το κλίμα κατέρρευσαν, αλλά η «εποχή της ηλεκτρικής ενέργειας» προχωρά, λέει ο επικεφαλής ενέργειας",
-    "pt": "As negociações sobre o clima implodiram, mas a ‘era da eletricidade’ continua, afirma o chefe de energia",
-    "es": "Las conversaciones sobre el clima implosionaron, pero la “era de la electricidad” continúa, dice el jefe de energía",
-    "it": "I colloqui sul clima sono implosi, ma “l’era dell’elettricità” continua, afferma il responsabile dell’energia",
-    "zh": "能源主管表示，气候谈判破裂，但“电力时代”仍在继续",
-    "fr": "Les négociations sur le climat ont implosé, mais « l’ère de l’électricité » continue, déclare le chef de l’énergie",
-    "de": "Klimaverhandlungen sind implodiert, aber das „Zeitalter der Elektrizität“ schreitet voran, sagt Energiechef"
    }
   },
   {
@@ -306,22 +370,6 @@
    }
   },
   {
-   "source": "DW",
-   "title": "Climate loss and damage fund exists, but the money doesn't",
-   "url": "https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-11-25T09:49:00+00:00",
-   "t": {
-    "pt": "O fundo para perdas e danos climáticos existe, mas o dinheiro não",
-    "es": "Existe un fondo para pérdidas y daños climáticos, pero el dinero no",
-    "it": "Il fondo per le perdite e i danni climatici esiste, ma i soldi no",
-    "zh": "气候损失和损害基金存在，但资金不存在",
-    "fr": "Un fonds pour les pertes et dommages climatiques existe, mais pas l’argent",
-    "ar": "صندوق الخسائر والأضرار المناخية موجود، لكن الأموال غير موجودة",
-    "de": "Der Fonds für Klimaverluste und -schäden existiert, das Geld jedoch nicht",
-    "el": "Ταμείο για την απώλεια και τη ζημιά του κλίματος υπάρχει, αλλά τα χρήματα δεν υπάρχουν"
-   }
-  },
-  {
    "source": "NATURE",
    "title": "An in situ redox-converted molecule for all-perovskite tandem solar cells",
    "url": "https://www.nature.com/articles/s41586-026-11465-9",
@@ -335,54 +383,6 @@
     "ar": "جزيء محوّل من الأكسدة والاختزال في الموقع للخلايا الشمسية الترادفية ذات البيروفسكايت",
     "de": "Ein in situ redoxkonvertiertes Molekül für reine Perowskit-Tandemsolarzellen",
     "el": "Ένα in situ οξειδοαναγωγικό μόριο που μετατρέπεται για διαδοχικά ηλιακά κύτταρα εξολοκλήρου περοβσκίτη"
-   }
-  },
-  {
-   "source": "NATURE",
-   "title": "An extremophile transgene improves drought resistance and yield in cereals",
-   "url": "https://www.nature.com/articles/s41586-026-11151-w",
-   "date": "2026-11-25T00:00:00+00:00",
-   "t": {
-    "pt": "Um transgene extremófilo melhora a resistência à seca e o rendimento dos cereais",
-    "es": "Un transgén extremófilo mejora la resistencia a la sequía y el rendimiento de los cereales",
-    "it": "Un transgene estremofilo migliora la resistenza alla siccità e la resa dei cereali",
-    "zh": "极端微生物转基因可提高谷物的抗旱性和产量",
-    "fr": "Un transgène extrémophile améliore la résistance à la sécheresse et le rendement des céréales",
-    "ar": "تعمل الجينات المحورة للظروف القاسية على تحسين مقاومة الجفاف وإنتاجية الحبوب",
-    "de": "Ein extremophiles Transgen verbessert die Trockenresistenz und den Ertrag von Getreide",
-    "el": "Ένα ακραίο φιλικό διαγονίδιο βελτιώνει την αντοχή στην ξηρασία και την απόδοση στα δημητριακά"
-   }
-  },
-  {
-   "source": "NATURE",
-   "title": "Disturbances and climate drive tree elevational shifts",
-   "url": "https://www.nature.com/articles/s41586-026-11354-1",
-   "date": "2026-11-25T00:00:00+00:00",
-   "t": {
-    "pt": "Perturbações e clima provocam mudanças na elevação das árvores",
-    "es": "Las perturbaciones y el clima impulsan los cambios de elevación de los árboles",
-    "it": "I disturbi e il clima determinano spostamenti dell’elevazione degli alberi",
-    "zh": "干扰和气候导致树木海拔变化",
-    "fr": "Les perturbations et le climat entraînent des changements d’altitude des arbres",
-    "ar": "تؤدي الاضطرابات والمناخ إلى تحولات في ارتفاع الأشجار",
-    "de": "Störungen und Klima führen zu Höhenverschiebungen der Bäume",
-    "el": "Οι διαταραχές και το κλίμα οδηγούν τις υψομετρικές μετατοπίσεις των δέντρων"
-   }
-  },
-  {
-   "source": "NPR",
-   "title": "Oil slicks in the Strait of Hormuz are harming the environment",
-   "url": "https://www.npr.org/2026/11/24/nx-s1-6051361-e1/oil-slicks-in-the-strait-of-hormuz-are-harming-the-environment",
-   "date": "2026-11-24T22:52:50+00:00",
-   "t": {
-    "pt": "Manchas de petróleo no Estreito de Ormuz estão prejudicando o meio ambiente",
-    "es": "Las mareas negras en el Estrecho de Ormuz dañan el medio ambiente",
-    "it": "Le maree nere nello Stretto di Hormuz stanno danneggiando l’ambiente",
-    "zh": "霍尔木兹海峡的浮油正在危害环境",
-    "fr": "Les marées noires dans le détroit d’Ormuz nuisent à l’environnement",
-    "ar": "البقع النفطية في مضيق هرمز تضر بالبيئة",
-    "de": "Ölteppiche in der Straße von Hormus schädigen die Umwelt",
-    "el": "Οι πετρελαιοκηλίδες στα στενά του Ορμούζ βλάπτουν το περιβάλλον"
    }
   }
  ]
