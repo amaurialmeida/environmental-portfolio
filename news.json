@@ -1,123 +1,187 @@
 {
- "updated": "2026-12-02T04:25:37.040184+00:00",
+ "updated": "2026-12-03T04:58:28.262811+00:00",
  "items": [
   {
-   "source": "DW",
-   "title": "California storm: At least one person missing, feared dead",
-   "url": "https://www.dw.com/en/california-storm-at-least-one-person-missing-feared-dead/a-80112786?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-02T04:03:00+00:00",
+   "source": "GUARDIAN",
+   "title": "Albanese government approves largest coalmine expansion in NSW history",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
+   "date": "2026-12-03T02:29:51+00:00",
    "t": {
-    "pt": "Tempestade na Califórnia: pelo menos uma pessoa desaparecida, temida morte",
-    "es": "Tormenta en California: al menos una persona desaparecida y se teme muerta",
-    "it": "Tempesta in California: almeno una persona scomparsa, si teme sia morta",
-    "zh": "加州风暴：至少一人失踪，恐已死亡",
-    "fr": "Tempête en Californie : au moins une personne portée disparue et on craint qu'elle soit morte",
-    "ar": "عاصفة كاليفورنيا: شخص واحد على الأقل في عداد المفقودين، ويخشى أن يكون ميتا",
-    "de": "Sturm in Kalifornien: Mindestens eine Person vermisst, vermutlich tot",
-    "el": "Καταιγίδα στην Καλιφόρνια: Τουλάχιστον ένα άτομο αγνοείται, υπάρχει φόβος νεκρός"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "'Gnarly' storm causes flash flooding and rescues across southern California",
-   "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-02T02:37:27+00:00",
-   "t": {
-    "pt": "Tempestade 'Gnarly' causa inundações repentinas e resgates no sul da Califórnia",
-    "es": "Tormenta 'retorcida' causa inundaciones repentinas y rescates en todo el sur de California",
-    "it": "La tempesta \"nodosa\" provoca inondazioni improvvise e soccorsi in tutta la California meridionale",
-    "zh": "“粗糙”风暴导致南加州山洪暴发并开展救援",
-    "fr": "Une tempête « noueuse » provoque des crues soudaines et des sauvetages dans le sud de la Californie",
-    "ar": "تتسبب العاصفة \"Gnarly\" في حدوث فيضانات مفاجئة وعمليات إنقاذ في جميع أنحاء جنوب كاليفورنيا",
-    "de": "„Gnarly“ Sturm verursacht Sturzfluten und Rettungsaktionen in ganz Südkalifornien",
-    "el": "Η «Gnarly» καταιγίδα προκαλεί ξαφνικές πλημμύρες και διασώσεις στη νότια Καλιφόρνια"
+    "pt": "Governo albanês aprova a maior expansão de mina de carvão na história de NSW",
+    "es": "El gobierno albanés aprueba la mayor expansión de una mina de carbón en la historia de Nueva Gales del Sur",
+    "it": "Il governo albanese approva la più grande espansione di miniere di carbone nella storia del NSW",
+    "zh": "阿尔巴尼亚政府批准新南威尔士州历史上最大规模的煤矿扩建",
+    "fr": "Le gouvernement albanais approuve la plus grande extension de mine de charbon de l'histoire de Nouvelle-Galles du Sud",
+    "ar": "الحكومة الألبانية توافق على أكبر توسعة لمنجم فحم في تاريخ نيو ساوث ويلز",
+    "de": "Die albanische Regierung genehmigt die größte Kohlebergwerkserweiterung in der Geschichte von New South Wales",
+    "el": "Η αλβανική κυβέρνηση εγκρίνει τη μεγαλύτερη επέκταση ανθρακωρυχείου στην ιστορία της ΝΝΟ"
    }
   },
   {
    "source": "GUARDIAN",
-   "title": "One person missing and many others rescued as powerful storm hits southern California",
-   "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
-   "date": "2026-12-02T01:21:48+00:00",
+   "title": "A hedgehog in NZ scampered a record-breaking 4km in one night ... and that’s a big worry",
+   "url": "https://www.theguardian.com/environment/2026/dec/03/this-nz-hedgehog-scampered-a-record-breaking-4km-in-one-night-and-thats-a-big-worry",
+   "date": "2026-12-03T02:19:42+00:00",
    "t": {
-    "pt": "Uma pessoa desaparecida e muitas outras resgatadas quando uma forte tempestade atinge o sul da Califórnia",
-    "es": "Una persona desaparecida y muchas otras rescatadas mientras una poderosa tormenta azota el sur de California",
-    "it": "Una persona scomparsa e molte altre salvate mentre una potente tempesta colpisce la California meridionale",
-    "zh": "强烈风暴袭击南加州，一人失踪，多人获救",
-    "fr": "Une personne portée disparue et de nombreuses autres sauvées alors qu'une puissante tempête frappe le sud de la Californie",
-    "ar": "فقد شخص واحد وتم إنقاذ العديد من الآخرين عندما ضربت عاصفة قوية جنوب كاليفورنيا",
-    "de": "Eine Person wird vermisst und viele andere gerettet, als ein heftiger Sturm Südkalifornien heimsucht",
-    "el": "Ένα άτομο αγνοείται και πολλοί άλλοι διασώθηκαν καθώς ισχυρή καταιγίδα πλήττει τη νότια Καλιφόρνια"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "England's waste mountains are growing. Why are they so hard to stop?",
-   "url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-02T01:19:35+00:00",
-   "t": {
-    "pt": "As montanhas de resíduos da Inglaterra estão a crescer. Por que eles são tão difíceis de parar?",
-    "es": "Las montañas de desechos de Inglaterra están creciendo. ¿Por qué son tan difíciles de detener?",
-    "it": "Le montagne di rifiuti dell’Inghilterra stanno crescendo. Perché sono così difficili da fermare?",
-    "zh": "英格兰的荒山正在增长。为什么他们如此难以阻止？",
-    "fr": "Les montagnes de déchets d’Angleterre s’agrandissent. Pourquoi sont-ils si difficiles à arrêter ?",
-    "ar": "جبال النفايات في إنجلترا تنمو. لماذا يصعب إيقافهم؟",
-    "de": "Englands Müllberge wachsen. Warum ist es so schwer, sie zu stoppen?",
-    "el": "Τα απόβλητα βουνά της Αγγλίας μεγαλώνουν. Γιατί είναι τόσο δύσκολο να σταματήσουν;"
+    "pt": "Um ouriço na Nova Zelândia correu um recorde de 4 km em uma noite... e isso é uma grande preocupação",
+    "es": "Un erizo en Nueva Zelanda corrió un récord de 4 km en una noche... y eso es una gran preocupación",
+    "it": "Un riccio in Nuova Zelanda ha percorso la distanza record di 4 km in una notte... e questa è una grande preoccupazione",
+    "zh": "新西兰一只刺猬一晚上跑了破纪录的 4 公里……这是一个大问题",
+    "fr": "En Nouvelle-Zélande, un hérisson a parcouru un parcours record de 4 km en une nuit... et c'est très inquiétant",
+    "ar": "قنفذ في نيوزيلندا يقطع مسافة قياسية تبلغ 4 كيلومترات في ليلة واحدة... وهذا مصدر قلق كبير",
+    "de": "Ein Igel in Neuseeland hat in einer Nacht rekordverdächtige 4 km zurückgelegt ... und das ist ein großer Grund zur Sorge",
+    "el": "Ένας σκαντζόχοιρος στη Νέα Ζηλανδία διέσχισε ένα ρεκόρ 4 χιλιομέτρων σε μια νύχτα ... και αυτό είναι μια μεγάλη ανησυχία"
    }
   },
   {
    "source": "GUARDIAN",
-   "title": "Aletheia Casey’s A Lost Place – in pictures",
-   "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/02/australian-artist-aletheia-casey-a-lost-place-in-pictures",
-   "date": "2026-12-02T00:53:48+00:00",
+   "title": "‘We were told it was impossible’: world’s largest wildlife bridge opens in Los Angeles",
+   "url": "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-bridge-wildlife-crossing",
+   "date": "2026-12-03T01:31:42+00:00",
    "t": {
-    "pt": "A Lost Place, de Aletheia Casey – em fotos",
-    "es": "Un lugar perdido de Aletheia Casey – en imágenes",
-    "it": "A Lost Place di Aletheia Casey – in immagini",
-    "zh": "阿勒西娅·凯西 (Aletheia Casey) 的《失落之地》——图片中",
-    "fr": "A Lost Place d’Aletheia Casey – en images",
-    "ar": "أليثيا كيسي \"المكان المفقود\" - بالصور",
-    "de": "Aletheia Caseys A Lost Place – in Bildern",
-    "el": "Το Aletheia Casey’s A Lost Place – σε φωτογραφίες"
+    "pt": "‘Disseram-nos que era impossível’: a maior ponte sobre vida selvagem do mundo é inaugurada em Los Angeles",
+    "es": "“Nos dijeron que era imposible”: se abre el puente de vida silvestre más grande del mundo en Los Ángeles",
+    "it": "“Ci avevano detto che era impossibile”: a Los Angeles viene inaugurato il più grande ponte naturalistico del mondo",
+    "zh": "“我们被告知这是不可能的”：世界上最大的野生动物桥梁在洛杉矶开放",
+    "fr": "« On nous a dit que c’était impossible » : le plus grand pont faunique du monde ouvre ses portes à Los Angeles",
+    "ar": "\"قيل لنا أن ذلك مستحيل\": افتتاح أكبر جسر للحياة البرية في العالم في لوس أنجلوس",
+    "de": "„Uns wurde gesagt, es sei unmöglich“: In Los Angeles wird die größte Wildtierbrücke der Welt eröffnet",
+    "el": "«Μας είπαν ότι ήταν αδύνατο»: η μεγαλύτερη γέφυρα άγριας ζωής στον κόσμο ανοίγει στο Λος Άντζελες"
    }
   },
   {
    "source": "NYTIMES",
-   "title": "Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.",
-   "url": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
-   "date": "2026-12-02T00:00:05+00:00",
+   "title": "Storm Pummels Southern California With Heavy Rain, Flooding and Mudflows: What to Know",
+   "url": "https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html",
+   "date": "2026-12-03T01:05:11+00:00",
    "t": {
-    "pt": "O aquecimento global cruzou uma linha sinistra. Por alguns dias, pelo menos.",
-    "es": "El calentamiento global ha cruzado una línea siniestra. Al menos durante unos días.",
-    "it": "Il riscaldamento globale ha oltrepassato un limite inquietante. Per qualche giorno, almeno.",
-    "zh": "全球变暖已经跨越了不祥的界限。至少几天。",
-    "fr": "Le réchauffement climatique a franchi une ligne inquiétante. Pendant quelques jours, au moins.",
-    "ar": "لقد تجاوزت ظاهرة الاحتباس الحراري خطا مشؤوما. لبضعة أيام على الأقل.",
-    "de": "Die globale Erwärmung hat eine bedrohliche Grenze überschritten. Zumindest für ein paar Tage.",
-    "el": "Η υπερθέρμανση του πλανήτη έχει περάσει μια δυσοίωνη γραμμή. Για λίγες μέρες τουλάχιστον."
+    "pt": "Tempestade atinge o sul da Califórnia com fortes chuvas, inundações e fluxos de lama: o que saber",
+    "es": "Tormenta azota el sur de California con fuertes lluvias, inundaciones y corrientes de lodo: lo que debe saber",
+    "it": "La tempesta colpisce la California meridionale con forti piogge, inondazioni e colate di fango: cosa sapere",
+    "zh": "风暴袭击南加州，带来大雨、洪水和泥石流：需要了解什么",
+    "fr": "Une tempête frappe le sud de la Californie avec de fortes pluies, des inondations et des coulées de boue : ce qu'il faut savoir",
+    "ar": "العاصفة تضرب جنوب كاليفورنيا بأمطار غزيرة وفيضانات وتدفقات طينية: ما يجب معرفته",
+    "de": "Sturm verwüstet Südkalifornien mit starkem Regen, Überschwemmungen und Schlammlawinen: Was Sie wissen sollten",
+    "el": "Καταιγίδα χτυπά τη Νότια Καλιφόρνια με ισχυρή βροχή, πλημμύρες και λασποροές: Τι πρέπει να γνωρίζετε"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Meet the people working to save NI's coastline from climate change",
+   "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-03T00:01:49+00:00",
+   "t": {
+    "pt": "Conheça as pessoas que trabalham para salvar a costa da NI das mudanças climáticas",
+    "es": "Conozca a las personas que trabajan para salvar la costa de NI del cambio climático",
+    "it": "Incontra le persone che lavorano per salvare la costa di NI dal cambiamento climatico",
+    "zh": "认识那些致力于拯救 NI 海岸线免受气候变化影响的人们",
+    "fr": "Rencontrez les personnes qui travaillent pour sauver le littoral de NI du changement climatique",
+    "ar": "تعرف على الأشخاص الذين يعملون على إنقاذ ساحل NI من تغير المناخ",
+    "de": "Lernen Sie die Menschen kennen, die daran arbeiten, die Küste von NI vor dem Klimawandel zu schützen",
+    "el": "Γνωρίστε τους ανθρώπους που εργάζονται για να σώσουν την ακτογραμμή του NI από την κλιματική αλλαγή"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "What video is real and what's fake from California storm?",
+   "url": "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T23:24:12+00:00",
+   "t": {
+    "pt": "Qual vídeo é real e o que é falso da tempestade na Califórnia?",
+    "es": "¿Qué video es real y cuál es falso de la tormenta de California?",
+    "it": "Quale video è reale e cosa è falso della tempesta in California?",
+    "zh": "加州风暴的视频哪些是真实的，哪些是假的？",
+    "fr": "Quelle vidéo est réelle et laquelle est fausse sur la tempête californienne ?",
+    "ar": "ما هو الفيديو الحقيقي وما هو المزيف من عاصفة كاليفورنيا؟",
+    "de": "Welches Video vom Sturm in Kalifornien ist echt und was ist eine Fälschung?",
+    "el": "Ποιο βίντεο είναι αληθινό και ποιο ψεύτικο από την καταιγίδα στην Καλιφόρνια;"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "What footage is real and what's fake from the California floods?",
+   "url": "https://www.bbc.co.uk/news/videos/c63rg757lgpxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T23:02:26+00:00",
+   "t": {
+    "pt": "Quais imagens são reais e quais são falsas das enchentes na Califórnia?",
+    "es": "¿Qué imágenes son reales y cuáles son falsas de las inundaciones de California?",
+    "it": "Quali filmati sono reali e quali sono falsi delle inondazioni in California?",
+    "zh": "加州洪水中的哪些镜头是真实的，哪些是假的？",
+    "fr": "Quelles images sont réelles et lesquelles sont fausses des inondations en Californie ?",
+    "ar": "ما هي اللقطات الحقيقية وما هي الصور المزيفة من فيضانات كاليفورنيا؟",
+    "de": "Welche Aufnahmen der Überschwemmungen in Kalifornien sind echt und welche sind gefälscht?",
+    "el": "Ποια πλάνα είναι αληθινά και τι ψεύτικα από τις πλημμύρες στην Καλιφόρνια;"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Lead azide detonation in Iowa left no toxic dust, independent testing team says",
+   "url": "https://www.theguardian.com/us-news/2026/dec/02/iowa-lead-detonation-toxicity-testing",
+   "date": "2026-12-02T22:02:28+00:00",
+   "t": {
+    "pt": "A detonação de azida de chumbo em Iowa não deixou poeira tóxica, afirma equipe de testes independente",
+    "es": "La detonación de azida de plomo en Iowa no dejó polvo tóxico, según un equipo de pruebas independiente",
+    "it": "La detonazione di piombo azide in Iowa non ha lasciato polvere tossica, afferma un team di test indipendente",
+    "zh": "独立测试小组称，爱荷华州叠氮化铅爆炸没有留下有毒粉尘",
+    "fr": "La détonation de l'azoture de plomb dans l'Iowa n'a laissé aucune poussière toxique, selon une équipe de test indépendante",
+    "ar": "يقول فريق اختبار مستقل إن تفجير أزيد الرصاص في ولاية أيوا لم يترك أي غبار سام",
+    "de": "Die Detonation von Bleiazid in Iowa hinterließ keinen giftigen Staub, sagt ein unabhängiges Testteam",
+    "el": "Η έκρηξη αζιδίου μολύβδου στην Αϊόβα δεν άφησε τοξική σκόνη, λέει η ανεξάρτητη ομάδα δοκιμών"
    }
   },
   {
    "source": "NYTIMES",
-   "title": "House Passes BAAJA Permitting Bill, Sending to Trump to Sign",
-   "url": "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html",
-   "date": "2026-12-01T23:51:35+00:00",
+   "title": "Independent Scientists Find No Lead Contamination After Iowa Army Blast",
+   "url": "https://www.nytimes.com/2026/12/02/climate/lead-contamination-iowa.html",
+   "date": "2026-12-02T21:52:34+00:00",
    "t": {
-    "pt": "Câmara aprova projeto de lei de permissão BAAJA e envia Trump para assinar",
-    "es": "La Cámara de Representantes aprueba el proyecto de ley de permisos BAAJA y lo envía a Trump para que lo firme",
-    "it": "La Camera approva la legge di autorizzazione BAAJA, inviandola a Trump per firmarla",
-    "zh": "众议院通过 BAAJA 许可法案，送特朗普签署",
-    "fr": "House adopte le projet de loi d'autorisation BAAJA et l'envoie à Trump pour qu'il le signe",
-    "ar": "مجلس النواب يمرر مشروع قانون السماح لـ BAAJA، ويرسله إلى ترامب للتوقيع",
-    "de": "Repräsentantenhaus verabschiedet BAAJA-Genehmigungsgesetz und schickt es Trump zur Unterzeichnung",
-    "el": "Το Σώμα εγκρίνει το νομοσχέδιο για τις άδειες BAAJA, το οποίο στέλνει στον Τραμπ για να υπογράψει"
+    "pt": "Cientistas independentes não encontram contaminação por chumbo após a explosão do exército de Iowa",
+    "es": "Científicos independientes no encuentran contaminación por plomo después de la explosión del ejército de Iowa",
+    "it": "Scienziati indipendenti non trovano contaminazione da piombo dopo l'esplosione dell'esercito dell'Iowa",
+    "zh": "独立科学家发现爱荷华州军队爆炸后没有铅污染",
+    "fr": "Des scientifiques indépendants ne découvrent aucune contamination par le plomb après l'explosion de l'armée de l'Iowa",
+    "ar": "لم يجد العلماء المستقلون أي تلوث بالرصاص بعد انفجار جيش ولاية أيوا",
+    "de": "Unabhängige Wissenschaftler stellen nach der Explosion der Armee in Iowa keine Bleiverunreinigung fest",
+    "el": "Ανεξάρτητοι επιστήμονες δεν βρήκαν μόλυνση από μόλυβδο μετά την έκρηξη του στρατού της Αϊόβα"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "E.P.A. Limits States’ Ability to Block Pipelines Using Clean Water Act",
+   "url": "https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html",
+   "date": "2026-12-02T21:38:17+00:00",
+   "t": {
+    "pt": "EPA Limita a capacidade dos estados de bloquear oleodutos usando a Lei da Água Limpa",
+    "es": "E.P.A. Limita la capacidad de los estados para bloquear tuberías mediante la Ley de Agua Limpia",
+    "it": "E.P.A. Limita la capacità degli Stati di bloccare le condutture utilizzando il Clean Water Act",
+    "zh": "环保局限制各州使用清洁水法案堵塞管道的能力",
+    "fr": "E.P.A. Limite la capacité des États à bloquer les pipelines en utilisant la Clean Water Act",
+    "ar": "وكالة حماية البيئة (EPA) يحد من قدرة الولايات على منع خطوط الأنابيب باستخدام قانون المياه النظيفة",
+    "de": "E.P.A. Beschränkt die Möglichkeiten der Staaten, Pipelines mithilfe des Clean Water Act zu blockieren",
+    "el": "Η Ε.Π.Α. Περιορίζει την ικανότητα των κρατών να μπλοκάρουν αγωγούς με χρήση του νόμου για το καθαρό νερό"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Public inquiry call after toxic waste documentary",
+   "url": "https://www.bbc.co.uk/news/articles/c3j4rq072er7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T20:27:07+00:00",
+   "t": {
+    "pt": "Chamada de inquérito público após documentário sobre resíduos tóxicos",
+    "es": "Convocatoria de investigación pública tras documental sobre residuos tóxicos",
+    "it": "Richiesta di inchiesta pubblica dopo il documentario sui rifiuti tossici",
+    "zh": "有毒废物纪录片后公开询问",
+    "fr": "Appel d’enquête publique après un documentaire sur les déchets toxiques",
+    "ar": "دعوة للتحقيق العام بعد فيلم وثائقي عن النفايات السامة",
+    "de": "Öffentlicher Fragebogen nach Dokumentation über Giftmüll",
+    "el": "Πρόσκληση δημόσιας έρευνας μετά από ντοκιμαντέρ για τα τοξικά απόβλητα"
    }
   },
   {
    "source": "NYTIMES",
    "title": "Lawmakers Call for Investigation Into Handling of Toxic Explosives in Iowa",
    "url": "https://www.nytimes.com/2026/12/01/climate/iowa-lead-azide-army-blast-investigation.html",
-   "date": "2026-12-01T23:27:43+00:00",
+   "date": "2026-12-02T16:33:57+00:00",
    "t": {
     "pt": "Legisladores pedem investigação sobre o manuseio de explosivos tóxicos em Iowa",
     "es": "Legisladores piden una investigación sobre el manejo de explosivos tóxicos en Iowa",
@@ -130,115 +194,67 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "Flooding, water rescues and torrential rain as storm pummels California - in pictures",
-   "url": "https://www.theguardian.com/us-news/gallery/2026/dec/01/california-storm-rain-flooding-pictures",
-   "date": "2026-12-01T22:51:19+00:00",
+   "source": "NATURE",
+   "title": "How rainforest swallows savannah",
+   "url": "https://www.nature.com/articles/d41586-026-03614-x",
+   "date": "2026-12-02T00:00:00+00:00",
    "t": {
-    "pt": "Inundações, resgates de água e chuvas torrenciais enquanto a tempestade atinge a Califórnia - em fotos",
-    "es": "Inundaciones, rescates acuáticos y lluvias torrenciales mientras la tormenta azota California: en imágenes",
-    "it": "Inondazioni, salvataggi idrici e piogge torrenziali mentre la tempesta colpisce la California - in immagini",
-    "zh": "暴风雨袭击加州，洪水、水上救援和暴雨——图片中",
-    "fr": "Inondations, sauvetages aquatiques et pluies torrentielles alors que la tempête frappe la Californie – en images",
-    "ar": "فيضانات وإنقاذ من المياه وأمطار غزيرة مع اجتياح العاصفة كاليفورنيا - بالصور",
-    "de": "Überschwemmungen, Wasserrettungen und sintflutartige Regenfälle, während der Sturm Kalifornien heimsucht – in Bildern",
-    "el": "Πλημμύρες, διασώσεις από το νερό και καταρρακτώδης βροχή καθώς η καταιγίδα πλήττει την Καλιφόρνια - σε φωτογραφίες"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Democrats Are Quietly Rewriting Their Climate Agenda",
-   "url": "https://www.nytimes.com/2026/12/01/climate/democrats-climate-agenda-congress-states.html",
-   "date": "2026-12-01T22:05:31+00:00",
-   "t": {
-    "pt": "Os democratas estão reescrevendo silenciosamente a sua agenda climática",
-    "es": "Los demócratas están reescribiendo silenciosamente su agenda climática",
-    "it": "I democratici stanno riscrivendo silenziosamente la loro agenda sul clima",
-    "zh": "民主党人正在悄悄改写他们的气候议程",
-    "fr": "Les démocrates réécrivent tranquillement leur programme climatique",
-    "ar": "الديمقراطيون يعيدون كتابة أجندتهم المناخية بهدوء",
-    "de": "Die Demokraten schreiben stillschweigend ihre Klimaagenda um",
-    "el": "Οι Δημοκρατικοί ξαναγράφουν ήσυχα την ατζέντα τους για το κλίμα"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "US House advances Trump-backed energy permitting bill",
-   "url": "https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries",
-   "date": "2026-12-01T20:09:20+00:00",
-   "t": {
-    "pt": "Câmara dos EUA avança projeto de licença de energia apoiado por Trump",
-    "es": "Cámara de Representantes de EE.UU. avanza proyecto de ley de permisos energéticos respaldado por Trump",
-    "it": "La Camera degli Stati Uniti avanza la legge sui permessi energetici sostenuta da Trump",
-    "zh": "美国众议院推进特朗普支持的能源许可法案",
-    "fr": "La Chambre des représentants avance le projet de loi sur les permis énergétiques soutenu par Trump",
-    "ar": "مجلس النواب الأمريكي يتقدم بمشروع قانون السماح بالطاقة المدعوم من ترامب",
-    "de": "Das US-Repräsentantenhaus bringt den von Trump unterstützten Gesetzentwurf zur Energiegenehmigung voran",
-    "el": "Η Βουλή των ΗΠΑ προωθεί νομοσχέδιο για τις ενεργειακές άδειες που υποστηρίζεται από τον Τραμπ"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
-   "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-01T20:00:58+00:00",
-   "t": {
-    "pt": "Ver: Tempestade traz chuvas torrenciais e inundações repentinas ao sul da Califórnia",
-    "es": "Ver: Tormenta trae lluvias torrenciales e inundaciones repentinas al sur de California",
-    "it": "Guarda: La tempesta porta piogge torrenziali e inondazioni improvvise nel sud della California",
-    "zh": "观看：风暴给南加州带来暴雨和山洪",
-    "fr": "Regarder : La tempête apporte des pluies torrentielles et des crues soudaines dans le sud de la Californie",
-    "ar": "شاهد: العاصفة تجلب أمطارًا غزيرة وفيضانات مفاجئة إلى جنوب كاليفورنيا",
-    "de": "Beobachten Sie: Der Sturm bringt sintflutartige Regenfälle und Sturzfluten nach Südkalifornien",
-    "el": "Παρακολουθήστε: Καταιγίδα φέρνει καταρρακτώδεις βροχές και ξαφνικές πλημμύρες στη νότια Καλιφόρνια"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "I was rescued by boat but heavy rain ruined my car",
-   "url": "https://www.bbc.co.uk/news/videos/cm1j69r7l102o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-01T15:28:54+00:00",
-   "t": {
-    "pt": "Fui resgatado de barco, mas a chuva forte estragou meu carro",
-    "es": "Fui rescatado en bote pero una fuerte lluvia arruinó mi auto",
-    "it": "Sono stato salvato in barca ma la forte pioggia ha rovinato la mia macchina",
-    "zh": "我被船救了，但大雨毁了我的车",
-    "fr": "J'ai été secouru par bateau mais de fortes pluies ont détruit ma voiture",
-    "ar": "تم إنقاذي بالقارب لكن الأمطار الغزيرة دمرت سيارتي",
-    "de": "Ich wurde mit dem Boot gerettet, aber heftiger Regen hat mein Auto ruiniert",
-    "el": "Διασώθηκα με βάρκα αλλά η δυνατή βροχή κατέστρεψε το αυτοκίνητό μου"
+    "pt": "Como a floresta tropical engole a savana",
+    "es": "Cómo la selva tropical se traga la sabana",
+    "it": "Come la foresta pluviale ingoia la savana",
+    "zh": "热带雨林如何吞噬大草原",
+    "fr": "Comment la forêt tropicale avale la savane",
+    "ar": "كيف تبتلع الغابات المطيرة السافانا",
+    "de": "Wie der Regenwald die Savanne verschluckt",
+    "el": "Πώς το τροπικό δάσος καταπίνει τη σαβάνα"
    }
   },
   {
    "source": "NATURE",
-   "title": "Protected areas must take future ecosystem change into account",
-   "url": "https://www.nature.com/articles/d41586-026-03909-z",
-   "date": "2026-12-01T00:00:00+00:00",
+   "title": "Microbes remain stable in a changing Arctic",
+   "url": "https://www.nature.com/articles/d41586-026-03685-w",
+   "date": "2026-12-02T00:00:00+00:00",
    "t": {
-    "pt": "As áreas protegidas devem levar em conta as futuras mudanças no ecossistema",
-    "es": "Las áreas protegidas deben tener en cuenta los cambios futuros de los ecosistemas",
-    "it": "Le aree protette devono tenere conto dei futuri cambiamenti degli ecosistemi",
-    "zh": "保护区必须考虑未来生态系统的变化",
-    "fr": "Les zones protégées doivent prendre en compte les changements futurs des écosystèmes",
-    "ar": "يجب أن تأخذ المناطق المحمية تغير النظام البيئي في الاعتبار في المستقبل",
-    "de": "Schutzgebiete müssen künftige Ökosystemveränderungen berücksichtigen",
-    "el": "Οι προστατευόμενες περιοχές πρέπει να λαμβάνουν υπόψη τη μελλοντική αλλαγή του οικοσυστήματος"
+    "pt": "Os micróbios permanecem estáveis num Ártico em mudança",
+    "es": "Los microbios permanecen estables en un Ártico cambiante",
+    "it": "I microbi rimangono stabili in un Artico in cambiamento",
+    "zh": "微生物在不断变化的北极保持稳定",
+    "fr": "Les microbes restent stables dans un Arctique en mutation",
+    "ar": "تظل الميكروبات مستقرة في القطب الشمالي المتغير",
+    "de": "Mikroben bleiben in einer sich verändernden Arktis stabil",
+    "el": "Τα μικρόβια παραμένουν σταθερά σε μια μεταβαλλόμενη Αρκτική"
    }
   },
   {
    "source": "NATURE",
-   "title": "Warning: this product contains fluorocarbons",
-   "url": "https://www.nature.com/articles/d41586-026-03726-4",
-   "date": "2026-12-01T00:00:00+00:00",
+   "title": "Prion strain evolution across a species barrier viewed at molecular scale",
+   "url": "https://www.nature.com/articles/s41586-026-11392-9",
+   "date": "2026-12-02T00:00:00+00:00",
    "t": {
-    "pt": "Atenção: este produto contém fluorocarbonos",
-    "es": "Advertencia: este producto contiene fluorocarbonos",
-    "it": "Avvertenza: questo prodotto contiene fluorocarburi",
-    "zh": "警告：本产品含有碳氟化合物",
-    "fr": "Attention : ce produit contient des fluorocarbures",
-    "ar": "تحذير: هذا المنتج يحتوي على الفلوروكربونات",
-    "de": "Warnung: Dieses Produkt enthält Fluorkohlenwasserstoffe",
-    "el": "Προειδοποίηση: αυτό το προϊόν περιέχει φθοράνθρακες"
+    "pt": "Evolução da cepa de príon através de uma barreira de espécies vista em escala molecular",
+    "es": "Evolución de cepas de priones a través de una barrera de especies vista a escala molecular",
+    "it": "Evoluzione del ceppo di prioni attraverso una barriera di specie vista su scala molecolare",
+    "zh": "从分子尺度观察跨越物种屏障的朊病毒菌株进化",
+    "fr": "Evolution des souches de prions à travers une barrière d'espèces vue à l'échelle moléculaire",
+    "ar": "تطور سلالة البريون عبر حاجز الأنواع الذي يتم عرضه على المستوى الجزيئي",
+    "de": "Entwicklung von Prionenstämmen über eine Artenbarriere hinweg, betrachtet auf molekularer Ebene",
+    "el": "Εξέλιξη του στελέχους πριόν σε ένα φράγμα ειδών που παρατηρείται σε μοριακή κλίμακα"
+   }
+  },
+  {
+   "source": "NATURE",
+   "title": "Biotic facilitation drives forest expansion in a Congo Basin rainforest–savanna mosaic",
+   "url": "https://www.nature.com/articles/s41586-026-11347-0",
+   "date": "2026-12-02T00:00:00+00:00",
+   "t": {
+    "pt": "A facilitação biótica impulsiona a expansão florestal num mosaico de floresta tropical e savana da Bacia do Congo",
+    "es": "La facilitación biótica impulsa la expansión forestal en un mosaico de selva y sabana de la cuenca del Congo",
+    "it": "La facilitazione biotica guida l’espansione delle foreste in un mosaico di foresta pluviale e savana del bacino del Congo",
+    "zh": "生物促进推动刚果盆地雨林-稀树草原马赛克的森林扩张",
+    "fr": "La facilitation biotique stimule l’expansion forestière dans une mosaïque forêt tropicale et savane du bassin du Congo",
+    "ar": "يؤدي التيسير الحيوي إلى توسع الغابات في فسيفساء السافانا والغابات المطيرة في حوض الكونغو",
+    "de": "Biotische Erleichterung treibt die Waldausbreitung in einem Regenwald-Savannen-Mosaik im Kongobecken voran",
+    "el": "Η βιοτική διευκόλυνση οδηγεί την επέκταση των δασών σε ένα μωσαϊκό τροπικού δάσους-σαβάνας στη λεκάνη του Κονγκό"
    }
   },
   {
@@ -322,22 +338,6 @@
    }
   },
   {
-   "source": "NATURE",
-   "title": "Orangutans face bleak future after Indonesia’s devastating wildfires",
-   "url": "https://www.nature.com/articles/d41586-026-03828-z",
-   "date": "2026-11-26T00:00:00+00:00",
-   "t": {
-    "pt": "Orangotangos enfrentam futuro sombrio após os devastadores incêndios florestais na Indonésia",
-    "es": "Los orangutanes afrontan un futuro sombrío tras los devastadores incendios forestales de Indonesia",
-    "it": "Gli oranghi affrontano un futuro tetro dopo i devastanti incendi dell’Indonesia",
-    "zh": "印度尼西亚毁灭性山火过后，红毛猩猩面临黯淡的未来",
-    "fr": "Les orangs-outans font face à un avenir sombre après les incendies de forêt dévastateurs en Indonésie",
-    "ar": "يواجه إنسان الغاب مستقبلاً قاتماً بعد حرائق الغابات المدمرة في إندونيسيا",
-    "de": "Nach den verheerenden Waldbränden in Indonesien steht den Orang-Utans eine düstere Zukunft bevor",
-    "el": "Οι ουρακοτάγκοι αντιμετωπίζουν ζοφερό μέλλον μετά τις καταστροφικές πυρκαγιές της Ινδονησίας"
-   }
-  },
-  {
    "source": "DW",
    "title": "Climate loss and damage fund exists, but the money doesn't",
    "url": "https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf",
@@ -354,22 +354,6 @@
    }
   },
   {
-   "source": "NATURE",
-   "title": "An in situ redox-converted molecule for all-perovskite tandem solar cells",
-   "url": "https://www.nature.com/articles/s41586-026-11465-9",
-   "date": "2026-11-25T00:00:00+00:00",
-   "t": {
-    "pt": "Uma molécula convertida redox in situ para células solares em tandem totalmente perovskita",
-    "es": "Una molécula convertida en redox in situ para células solares en tándem totalmente de perovskita",
-    "it": "Una molecola convertita redox in situ per celle solari tandem interamente costituite da perovskite",
-    "zh": "用于全钙钛矿串联太阳能电池的原位氧化还原转换分子",
-    "fr": "Une molécule convertie en redox in situ pour les cellules solaires tandem entièrement pérovskites",
-    "ar": "جزيء محوّل من الأكسدة والاختزال في الموقع للخلايا الشمسية الترادفية ذات البيروفسكايت",
-    "de": "Ein in situ redoxkonvertiertes Molekül für reine Perowskit-Tandemsolarzellen",
-    "el": "Ένα in situ οξειδοαναγωγικό μόριο που μετατρέπεται για διαδοχικά ηλιακά κύτταρα εξολοκλήρου περοβσκίτη"
-   }
-  },
-  {
    "source": "NPR",
    "title": "Oil slicks in the Strait of Hormuz are harming the environment",
    "url": "https://www.npr.org/2026/11/24/nx-s1-6051361-e1/oil-slicks-in-the-strait-of-hormuz-are-harming-the-environment",
@@ -383,6 +367,22 @@
     "ar": "البقع النفطية في مضيق هرمز تضر بالبيئة",
     "de": "Ölteppiche in der Straße von Hormus schaden der Umwelt",
     "el": "Οι πετρελαιοκηλίδες στα στενά του Ορμούζ βλάπτουν το περιβάλλον"
+   }
+  },
+  {
+   "source": "DW",
+   "title": "Uganda minister at COP31: 'We need a just transition'",
+   "url": "https://www.dw.com/en/uganda-minister-at-cop31-we-need-a-just-transition/a-79997209?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-11-23T13:18:00+00:00",
+   "t": {
+    "pt": "Ministro do Uganda na COP31: 'Precisamos de uma transição justa'",
+    "es": "Ministro de Uganda en la COP31: \"Necesitamos una transición justa\"",
+    "it": "Il ministro dell'Uganda alla COP31: 'Abbiamo bisogno di una transizione giusta'",
+    "zh": "乌干达部长在 COP31 上：“我们需要公正的过渡”",
+    "fr": "Ministre ougandais à la COP31 : « Nous avons besoin d’une transition juste »",
+    "ar": "وزير أوغندي في COP31: \"نحن بحاجة إلى انتقال عادل\"",
+    "de": "Uganda-Minister auf COP31: „Wir brauchen einen gerechten Übergang“",
+    "el": "Υπουργός της Ουγκάντα στο COP31: «Χρειαζόμαστε μια δίκαιη μετάβαση»"
    }
   }
  ]
