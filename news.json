@@ -1,196 +1,244 @@
 {
- "updated": "2026-12-03T04:58:28.262811+00:00",
+ "updated": "2026-12-04T05:55:43.345607+00:00",
  "items": [
   {
    "source": "GUARDIAN",
-   "title": "Albanese government approves largest coalmine expansion in NSW history",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
-   "date": "2026-12-03T02:29:51+00:00",
+   "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+   "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+   "date": "2026-12-04T05:24:32+00:00",
    "t": {
-    "pt": "Governo albanês aprova a maior expansão de mina de carvão na história de NSW",
-    "es": "El gobierno albanés aprueba la mayor expansión de una mina de carbón en la historia de Nueva Gales del Sur",
-    "it": "Il governo albanese approva la più grande espansione di miniere di carbone nella storia del NSW",
-    "zh": "阿尔巴尼亚政府批准新南威尔士州历史上最大规模的煤矿扩建",
-    "fr": "Le gouvernement albanais approuve la plus grande extension de mine de charbon de l'histoire de Nouvelle-Galles du Sud",
-    "ar": "الحكومة الألبانية توافق على أكبر توسعة لمنجم فحم في تاريخ نيو ساوث ويلز",
-    "de": "Die albanische Regierung genehmigt die größte Kohlebergwerkserweiterung in der Geschichte von New South Wales",
-    "el": "Η αλβανική κυβέρνηση εγκρίνει τη μεγαλύτερη επέκταση ανθρακωρυχείου στην ιστορία της ΝΝΟ"
+    "pt": "Carney abandona a meta de emissões do Canadá para 2030 enquanto a Câmara aprova projeto de lei para acelerar projetos de infraestrutura",
+    "es": "Carney abandona el objetivo de emisiones de Canadá para 2030 mientras la Cámara aprueba un proyecto de ley para acelerar proyectos de infraestructura",
+    "it": "Carney abbandona l’obiettivo canadese sulle emissioni per il 2030 mentre il Parlamento approva la legge per accelerare i progetti infrastrutturali",
+    "zh": "众议院通过快速通道基础设施项目法案，卡尼放弃加拿大 2030 年排放目标",
+    "fr": "Carney abandonne l’objectif d’émissions du Canada pour 2030 alors que House adopte un projet de loi visant à accélérer les projets d’infrastructure",
+    "ar": "يتخلى كارني عن هدف الانبعاثات في كندا لعام 2030 بينما يمرر مجلس النواب مشروع قانون لتسريع مشاريع البنية التحتية",
+    "de": "Carney gibt Kanadas Emissionsziel für 2030 auf, während das Repräsentantenhaus einen Gesetzentwurf zur Beschleunigung von Infrastrukturprojekten verabschiedet",
+    "el": "Ο Carney παραιτείται από τον στόχο του Καναδά για τις εκπομπές του 2030 καθώς η Βουλή εγκρίνει νομοσχέδιο για έργα υποδομής ταχείας παρακολούθησης"
    }
   },
   {
    "source": "GUARDIAN",
-   "title": "A hedgehog in NZ scampered a record-breaking 4km in one night ... and that’s a big worry",
-   "url": "https://www.theguardian.com/environment/2026/dec/03/this-nz-hedgehog-scampered-a-record-breaking-4km-in-one-night-and-thats-a-big-worry",
-   "date": "2026-12-03T02:19:42+00:00",
+   "title": "Cop31 host Turkey leads push to sink shipping carbon levy",
+   "url": "https://www.theguardian.com/environment/2026/dec/04/turkey-global-shipping-carbon-levy",
+   "date": "2026-12-04T05:00:36+00:00",
    "t": {
-    "pt": "Um ouriço na Nova Zelândia correu um recorde de 4 km em uma noite... e isso é uma grande preocupação",
-    "es": "Un erizo en Nueva Zelanda corrió un récord de 4 km en una noche... y eso es una gran preocupación",
-    "it": "Un riccio in Nuova Zelanda ha percorso la distanza record di 4 km in una notte... e questa è una grande preoccupazione",
-    "zh": "新西兰一只刺猬一晚上跑了破纪录的 4 公里……这是一个大问题",
-    "fr": "En Nouvelle-Zélande, un hérisson a parcouru un parcours record de 4 km en une nuit... et c'est très inquiétant",
-    "ar": "قنفذ في نيوزيلندا يقطع مسافة قياسية تبلغ 4 كيلومترات في ليلة واحدة... وهذا مصدر قلق كبير",
-    "de": "Ein Igel in Neuseeland hat in einer Nacht rekordverdächtige 4 km zurückgelegt ... und das ist ein großer Grund zur Sorge",
-    "el": "Ένας σκαντζόχοιρος στη Νέα Ζηλανδία διέσχισε ένα ρεκόρ 4 χιλιομέτρων σε μια νύχτα ... και αυτό είναι μια μεγάλη ανησυχία"
+    "pt": "Turquia, anfitriã da Cop31, lidera pressão para reduzir a taxa de carbono no transporte marítimo",
+    "es": "Turquía, anfitrión de la Cop31, lidera la iniciativa para reducir el impuesto al carbono en el transporte marítimo",
+    "it": "La Turchia, che ospita la Cop31, guida la spinta per ridurre la tassa sulle emissioni di carbonio delle spedizioni",
+    "zh": "第三十一届缔约方大会主办国土耳其带头推动降低航运碳税",
+    "fr": "La Turquie, hôte de la Cop31, mène une campagne visant à réduire la taxe sur le carbone dans le transport maritime",
+    "ar": "تقود تركيا المضيفة لـ Cop31 الجهود الرامية إلى خفض ضريبة الكربون على الشحن",
+    "de": "Cop31-Gastgeber Türkei führt Vorstoß zur Senkung der CO2-Abgabe für die Schifffahrt an",
+    "el": "Η Τουρκία που φιλοξενεί το Cop31 ηγείται της ώθησης για τη μείωση της εισφοράς άνθρακα στη ναυτιλία"
    }
   },
   {
    "source": "GUARDIAN",
-   "title": "‘We were told it was impossible’: world’s largest wildlife bridge opens in Los Angeles",
-   "url": "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-bridge-wildlife-crossing",
-   "date": "2026-12-03T01:31:42+00:00",
+   "title": "I have spent my life studying the impact of our rapidly heating world. How can the PM approve this coalmine? | Lesley Hughes",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/04/hunter-valley-coal-mine-approve-federal-government-climate-environment-ecology",
+   "date": "2026-12-04T04:21:26+00:00",
    "t": {
-    "pt": "‘Disseram-nos que era impossível’: a maior ponte sobre vida selvagem do mundo é inaugurada em Los Angeles",
-    "es": "“Nos dijeron que era imposible”: se abre el puente de vida silvestre más grande del mundo en Los Ángeles",
-    "it": "“Ci avevano detto che era impossibile”: a Los Angeles viene inaugurato il più grande ponte naturalistico del mondo",
-    "zh": "“我们被告知这是不可能的”：世界上最大的野生动物桥梁在洛杉矶开放",
-    "fr": "« On nous a dit que c’était impossible » : le plus grand pont faunique du monde ouvre ses portes à Los Angeles",
-    "ar": "\"قيل لنا أن ذلك مستحيل\": افتتاح أكبر جسر للحياة البرية في العالم في لوس أنجلوس",
-    "de": "„Uns wurde gesagt, es sei unmöglich“: In Los Angeles wird die größte Wildtierbrücke der Welt eröffnet",
-    "el": "«Μας είπαν ότι ήταν αδύνατο»: η μεγαλύτερη γέφυρα άγριας ζωής στον κόσμο ανοίγει στο Λος Άντζελες"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Storm Pummels Southern California With Heavy Rain, Flooding and Mudflows: What to Know",
-   "url": "https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html",
-   "date": "2026-12-03T01:05:11+00:00",
-   "t": {
-    "pt": "Tempestade atinge o sul da Califórnia com fortes chuvas, inundações e fluxos de lama: o que saber",
-    "es": "Tormenta azota el sur de California con fuertes lluvias, inundaciones y corrientes de lodo: lo que debe saber",
-    "it": "La tempesta colpisce la California meridionale con forti piogge, inondazioni e colate di fango: cosa sapere",
-    "zh": "风暴袭击南加州，带来大雨、洪水和泥石流：需要了解什么",
-    "fr": "Une tempête frappe le sud de la Californie avec de fortes pluies, des inondations et des coulées de boue : ce qu'il faut savoir",
-    "ar": "العاصفة تضرب جنوب كاليفورنيا بأمطار غزيرة وفيضانات وتدفقات طينية: ما يجب معرفته",
-    "de": "Sturm verwüstet Südkalifornien mit starkem Regen, Überschwemmungen und Schlammlawinen: Was Sie wissen sollten",
-    "el": "Καταιγίδα χτυπά τη Νότια Καλιφόρνια με ισχυρή βροχή, πλημμύρες και λασποροές: Τι πρέπει να γνωρίζετε"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Meet the people working to save NI's coastline from climate change",
-   "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-03T00:01:49+00:00",
-   "t": {
-    "pt": "Conheça as pessoas que trabalham para salvar a costa da NI das mudanças climáticas",
-    "es": "Conozca a las personas que trabajan para salvar la costa de NI del cambio climático",
-    "it": "Incontra le persone che lavorano per salvare la costa di NI dal cambiamento climatico",
-    "zh": "认识那些致力于拯救 NI 海岸线免受气候变化影响的人们",
-    "fr": "Rencontrez les personnes qui travaillent pour sauver le littoral de NI du changement climatique",
-    "ar": "تعرف على الأشخاص الذين يعملون على إنقاذ ساحل NI من تغير المناخ",
-    "de": "Lernen Sie die Menschen kennen, die daran arbeiten, die Küste von NI vor dem Klimawandel zu schützen",
-    "el": "Γνωρίστε τους ανθρώπους που εργάζονται για να σώσουν την ακτογραμμή του NI από την κλιματική αλλαγή"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "What video is real and what's fake from California storm?",
-   "url": "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-02T23:24:12+00:00",
-   "t": {
-    "pt": "Qual vídeo é real e o que é falso da tempestade na Califórnia?",
-    "es": "¿Qué video es real y cuál es falso de la tormenta de California?",
-    "it": "Quale video è reale e cosa è falso della tempesta in California?",
-    "zh": "加州风暴的视频哪些是真实的，哪些是假的？",
-    "fr": "Quelle vidéo est réelle et laquelle est fausse sur la tempête californienne ?",
-    "ar": "ما هو الفيديو الحقيقي وما هو المزيف من عاصفة كاليفورنيا؟",
-    "de": "Welches Video vom Sturm in Kalifornien ist echt und was ist eine Fälschung?",
-    "el": "Ποιο βίντεο είναι αληθινό και ποιο ψεύτικο από την καταιγίδα στην Καλιφόρνια;"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "What footage is real and what's fake from the California floods?",
-   "url": "https://www.bbc.co.uk/news/videos/c63rg757lgpxo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-02T23:02:26+00:00",
-   "t": {
-    "pt": "Quais imagens são reais e quais são falsas das enchentes na Califórnia?",
-    "es": "¿Qué imágenes son reales y cuáles son falsas de las inundaciones de California?",
-    "it": "Quali filmati sono reali e quali sono falsi delle inondazioni in California?",
-    "zh": "加州洪水中的哪些镜头是真实的，哪些是假的？",
-    "fr": "Quelles images sont réelles et lesquelles sont fausses des inondations en Californie ?",
-    "ar": "ما هي اللقطات الحقيقية وما هي الصور المزيفة من فيضانات كاليفورنيا؟",
-    "de": "Welche Aufnahmen der Überschwemmungen in Kalifornien sind echt und welche sind gefälscht?",
-    "el": "Ποια πλάνα είναι αληθινά και τι ψεύτικα από τις πλημμύρες στην Καλιφόρνια;"
+    "pt": "Passei a minha vida a estudar o impacto do nosso mundo em rápido aquecimento. Como pode o PM aprovar esta mina de carvão? | Lesley Hughes",
+    "es": "He pasado mi vida estudiando el impacto de nuestro mundo que se calienta rápidamente. ¿Cómo puede el primer ministro aprobar esta mina de carbón? | Lesley Hughes",
+    "it": "Ho trascorso la mia vita a studiare l’impatto del nostro mondo in rapido riscaldamento. Come può il Primo Ministro approvare questa miniera di carbone? | Lesley Hughes",
+    "zh": "我一生都在研究快速变暖的世界所带来的影响。总理怎么能批准这个煤矿呢？ |莱斯利·休斯",
+    "fr": "J’ai passé ma vie à étudier l’impact de notre monde qui se réchauffe rapidement. Comment le Premier ministre peut-il approuver cette mine de charbon ? | Lesley Hughes",
+    "ar": "لقد أمضيت حياتي في دراسة تأثير عالمنا الذي يسخن بسرعة. كيف يمكن لرئيس الوزراء الموافقة على منجم الفحم هذا؟ | ليزلي هيوز",
+    "de": "Ich habe mein Leben damit verbracht, die Auswirkungen unserer sich schnell erwärmenden Welt zu untersuchen. Wie kann der Premierminister diese Kohlemine genehmigen? | Lesley Hughes",
+    "el": "Έχω περάσει τη ζωή μου μελετώντας τον αντίκτυπο του ταχέως θερμαινόμενου κόσμου μας. Πώς μπορεί ο πρωθυπουργός να εγκρίνει αυτό το ανθρακωρυχείο; | Λέσλι Χιουζ"
    }
   },
   {
    "source": "GUARDIAN",
-   "title": "Lead azide detonation in Iowa left no toxic dust, independent testing team says",
-   "url": "https://www.theguardian.com/us-news/2026/dec/02/iowa-lead-detonation-toxicity-testing",
-   "date": "2026-12-02T22:02:28+00:00",
+   "title": "Minns denies pledge to end logging a bid to head off Greens at election after Victorian success",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
+   "date": "2026-12-04T04:11:09+00:00",
    "t": {
-    "pt": "A detonação de azida de chumbo em Iowa não deixou poeira tóxica, afirma equipe de testes independente",
-    "es": "La detonación de azida de plomo en Iowa no dejó polvo tóxico, según un equipo de pruebas independiente",
-    "it": "La detonazione di piombo azide in Iowa non ha lasciato polvere tossica, afferma un team di test indipendente",
-    "zh": "独立测试小组称，爱荷华州叠氮化铅爆炸没有留下有毒粉尘",
-    "fr": "La détonation de l'azoture de plomb dans l'Iowa n'a laissé aucune poussière toxique, selon une équipe de test indépendante",
-    "ar": "يقول فريق اختبار مستقل إن تفجير أزيد الرصاص في ولاية أيوا لم يترك أي غبار سام",
-    "de": "Die Detonation von Bleiazid in Iowa hinterließ keinen giftigen Staub, sagt ein unabhängiges Testteam",
-    "el": "Η έκρηξη αζιδίου μολύβδου στην Αϊόβα δεν άφησε τοξική σκόνη, λέει η ανεξάρτητη ομάδα δοκιμών"
+    "pt": "Minns nega promessa de acabar com o registro de uma tentativa de impedir os Verdes nas eleições após o sucesso de Victoria",
+    "es": "Minns niega su promesa de poner fin a la tala y un intento de evitar a los Verdes en las elecciones después del éxito victoriano",
+    "it": "Minns nega l'impegno a porre fine al tentativo di sconfiggere i Verdi alle elezioni dopo il successo vittoriano",
+    "zh": "明尼苏达州否认承诺在维多利亚州取得成功后停止在选举中阻止绿党的努力",
+    "fr": "Minns nie son engagement à mettre fin à l'enregistrement d'une tentative visant à repousser les Verts aux élections après le succès victorien",
+    "ar": "وينفي مينز تعهده بإنهاء تسجيل محاولة لتجنب حزب الخضر في الانتخابات بعد النجاح في ولاية فيكتوريا",
+    "de": "Minns bestreitet die Zusage, die Protokollierung eines Versuchs, die Grünen bei der Wahl abzuwehren, nach dem Sieg im viktorianischen Parlament einzustellen",
+    "el": "Ο Minns αρνείται τη δέσμευσή του να τερματίσει την καταγραφή μιας προσπάθειας να αποκρούσουν τους Πράσινους στις εκλογές μετά την επιτυχία της Βικτώριας"
    }
   },
   {
-   "source": "NYTIMES",
-   "title": "Independent Scientists Find No Lead Contamination After Iowa Army Blast",
-   "url": "https://www.nytimes.com/2026/12/02/climate/lead-contamination-iowa.html",
-   "date": "2026-12-02T21:52:34+00:00",
+   "source": "AL JAZEERA",
+   "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
+   "url": "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss",
+   "date": "2026-12-04T03:50:26+00:00",
    "t": {
-    "pt": "Cientistas independentes não encontram contaminação por chumbo após a explosão do exército de Iowa",
-    "es": "Científicos independientes no encuentran contaminación por plomo después de la explosión del ejército de Iowa",
-    "it": "Scienziati indipendenti non trovano contaminazione da piombo dopo l'esplosione dell'esercito dell'Iowa",
-    "zh": "独立科学家发现爱荷华州军队爆炸后没有铅污染",
-    "fr": "Des scientifiques indépendants ne découvrent aucune contamination par le plomb après l'explosion de l'armée de l'Iowa",
-    "ar": "لم يجد العلماء المستقلون أي تلوث بالرصاص بعد انفجار جيش ولاية أيوا",
-    "de": "Unabhängige Wissenschaftler stellen nach der Explosion der Armee in Iowa keine Bleiverunreinigung fest",
-    "el": "Ανεξάρτητοι επιστήμονες δεν βρήκαν μόλυνση από μόλυβδο μετά την έκρηξη του στρατού της Αϊόβα"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "E.P.A. Limits States’ Ability to Block Pipelines Using Clean Water Act",
-   "url": "https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html",
-   "date": "2026-12-02T21:38:17+00:00",
-   "t": {
-    "pt": "EPA Limita a capacidade dos estados de bloquear oleodutos usando a Lei da Água Limpa",
-    "es": "E.P.A. Limita la capacidad de los estados para bloquear tuberías mediante la Ley de Agua Limpia",
-    "it": "E.P.A. Limita la capacità degli Stati di bloccare le condutture utilizzando il Clean Water Act",
-    "zh": "环保局限制各州使用清洁水法案堵塞管道的能力",
-    "fr": "E.P.A. Limite la capacité des États à bloquer les pipelines en utilisant la Clean Water Act",
-    "ar": "وكالة حماية البيئة (EPA) يحد من قدرة الولايات على منع خطوط الأنابيب باستخدام قانون المياه النظيفة",
-    "de": "E.P.A. Beschränkt die Möglichkeiten der Staaten, Pipelines mithilfe des Clean Water Act zu blockieren",
-    "el": "Η Ε.Π.Α. Περιορίζει την ικανότητα των κρατών να μπλοκάρουν αγωγούς με χρήση του νόμου για το καθαρό νερό"
+    "pt": "Sydney assa na primeira grande onda de calor da temporada de incêndios florestais na Austrália",
+    "es": "Sydney sufre la primera gran ola de calor de la temporada de incendios forestales en Australia",
+    "it": "Sydney è la prima grande ondata di caldo della stagione degli incendi boschivi in Australia",
+    "zh": "悉尼遭遇澳大利亚丛林火灾季节的第一场重大热浪",
+    "fr": "Sydney est en proie à la première vague de chaleur majeure de la saison des feux de brousse en Australie",
+    "ar": "سيدني تخبز في أول موجة حر كبرى في موسم حرائق الغابات في أستراليا",
+    "de": "In Sydney herrscht die erste große Hitzewelle der australischen Buschfeuersaison",
+    "el": "Το Σίδνεϊ ψήνεται στον πρώτο μεγάλο καύσωνα της εποχής των πυρκαγιών στην Αυστραλία"
    }
   },
   {
    "source": "BBC",
-   "title": "Public inquiry call after toxic waste documentary",
-   "url": "https://www.bbc.co.uk/news/articles/c3j4rq072er7o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-02T20:27:07+00:00",
+   "title": "Carney abandons 2030 climate target as his major projects bill advances",
+   "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T01:41:18+00:00",
    "t": {
-    "pt": "Chamada de inquérito público após documentário sobre resíduos tóxicos",
-    "es": "Convocatoria de investigación pública tras documental sobre residuos tóxicos",
-    "it": "Richiesta di inchiesta pubblica dopo il documentario sui rifiuti tossici",
-    "zh": "有毒废物纪录片后公开询问",
-    "fr": "Appel d’enquête publique après un documentaire sur les déchets toxiques",
-    "ar": "دعوة للتحقيق العام بعد فيلم وثائقي عن النفايات السامة",
-    "de": "Öffentlicher Fragebogen nach Dokumentation über Giftmüll",
-    "el": "Πρόσκληση δημόσιας έρευνας μετά από ντοκιμαντέρ για τα τοξικά απόβλητα"
+    "pt": "Carney abandona meta climática para 2030 à medida que avança seu projeto de lei de grandes projetos",
+    "es": "Carney abandona el objetivo climático para 2030 a medida que avanza su proyecto de ley de principales proyectos",
+    "it": "Carney abbandona l’obiettivo climatico del 2030 mentre i suoi progetti più importanti avanzano",
+    "zh": "随着主要项目法案的推进，卡尼放弃了 2030 年气候目标",
+    "fr": "Carney abandonne son objectif climatique pour 2030 alors que son projet de loi sur les grands projets avance",
+    "ar": "يتخلى كارني عن هدف المناخ لعام 2030 مع تقدم مشروعاته الكبرى",
+    "de": "Carney gibt das Klimaziel für 2030 auf, da sein Gesetzentwurf für Großprojekte voranschreitet",
+    "el": "Ο Carney εγκαταλείπει τον κλιματικό στόχο του 2030 καθώς προχωρά ο λογαριασμός για τα μεγάλα έργα του"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
+   "url": "https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T01:41:14+00:00",
+   "t": {
+    "pt": "Ex-empreiteiro da Nasa roubou roda lunar para vender no Facebook",
+    "es": "Ex contratista de la NASA robó la rueda del vehículo lunar para venderla en Facebook",
+    "it": "Ex appaltatore della NASA ha rubato la ruota del rover lunare per venderla su Facebook",
+    "zh": "前美国宇航局承包商偷走月球车车轮并在 Facebook 上出售",
+    "fr": "Un ancien entrepreneur de la NASA a volé une roue de rover lunaire pour la vendre sur Facebook",
+    "ar": "سرق مقاول سابق في وكالة ناسا عجلة مركبة القمر لبيعها على فيسبوك",
+    "de": "Ehemaliger NASA-Auftragnehmer hat Mondrover-Rad gestohlen, um es auf Facebook zu verkaufen",
+    "el": "Πρώην εργολάβος της Nasa έκλεψε τροχό moon rover για να πουλήσει στο Facebook"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "How 2026 became one of the most extraordinary weather years on record",
+   "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T00:56:00+00:00",
+   "t": {
+    "pt": "Como 2026 se tornou um dos anos climáticos mais extraordinários já registrados",
+    "es": "Cómo 2026 se convirtió en uno de los años climáticos más extraordinarios jamás registrados",
+    "it": "Come il 2026 è diventato uno degli anni meteorologici più straordinari mai registrati",
+    "zh": "2026 年如何成为有记录以来最异常的天气年份之一",
+    "fr": "Comment 2026 est devenue l’une des années météorologiques les plus extraordinaires jamais enregistrées",
+    "ar": "كيف أصبح عام 2026 واحدًا من أكثر الأعوام المناخية استثنائيةً على الإطلاق؟",
+    "de": "Wie 2026 zu einem der außergewöhnlichsten Wetterjahre aller Zeiten wurde",
+    "el": "Πώς το 2026 έγινε ένα από τα πιο ασυνήθιστα καιρικά χρόνια που έχουν καταγραφεί"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "How raising cows taught city kids about their food",
+   "url": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T00:00:08+00:00",
+   "t": {
+    "pt": "Como criar vacas ensinou as crianças da cidade sobre sua alimentação",
+    "es": "Cómo la crianza de vacas enseñó a los niños de la ciudad sobre su comida",
+    "it": "Come allevare mucche ha insegnato ai bambini di città cosa mangiano",
+    "zh": "养牛如何教会城市孩子关于食物的知识",
+    "fr": "Comment élever des vaches a appris aux enfants de la ville à connaître leur alimentation",
+    "ar": "كيف تعلم تربية الأبقار أطفال المدينة عن طعامهم",
+    "de": "Wie Stadtkinder durch die Kühe ihr Essen kennengelernt haben",
+    "el": "Πώς η εκτροφή αγελάδων δίδαξε τα παιδιά της πόλης για το φαγητό τους"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Trump signs permitting bill for development despite environment concerns",
+   "url": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns?traffic_source=rss",
+   "date": "2026-12-03T23:54:34+00:00",
+   "t": {
+    "pt": "Trump assina projeto de lei que permite o desenvolvimento, apesar das preocupações ambientais",
+    "es": "Trump firma proyecto de ley que permite el desarrollo a pesar de preocupaciones ambientales",
+    "it": "Trump firma un disegno di legge per lo sviluppo nonostante le preoccupazioni ambientali",
+    "zh": "尽管存在环境问题，特朗普还是签署了开发许可法案",
+    "fr": "Trump signe un projet de loi autorisant le développement malgré les préoccupations environnementales",
+    "ar": "ترامب يوقع مشروع قانون يسمح بالتنمية على الرغم من المخاوف البيئية",
+    "de": "Trotz Umweltbedenken unterzeichnet Trump ein Genehmigungsgesetz für die Entwicklung",
+    "el": "Ο Τραμπ υπογράφει το νομοσχέδιο για την ανάπτυξη παρά τις περιβαλλοντικές ανησυχίες"
+   }
+  },
+  {
+   "source": "NPR",
+   "title": "Video shows what could be oil rising from SS United States",
+   "url": "https://www.npr.org/2026/12/03/nx-s1-6054099-e1/video-shows-what-could-be-oil-rising-from-ss-united-states",
+   "date": "2026-12-03T22:17:29+00:00",
+   "t": {
+    "pt": "Vídeo mostra o que poderia ser petróleo subindo do SS Estados Unidos",
+    "es": "Video muestra lo que podría ser petróleo saliendo de SS Estados Unidos",
+    "it": "Il video mostra quello che potrebbe essere il petrolio in aumento dalle SS degli Stati Uniti",
+    "zh": "视频显示石油可能从 SS United 升起",
+    "fr": "Une vidéo montre ce que pourrait être le pétrole provenant du SS États-Unis",
+    "ar": "يُظهر الفيديو ما يمكن أن يكون ارتفاع النفط من SS United States",
+    "de": "Das Video zeigt, was Öl sein könnte, das aus der SS der Vereinigten Staaten steigt",
+    "el": "Το βίντεο δείχνει τι θα μπορούσε να είναι το πετρέλαιο που ανεβαίνει από τα SS Ηνωμένες Πολιτείες"
    }
   },
   {
    "source": "NYTIMES",
-   "title": "Lawmakers Call for Investigation Into Handling of Toxic Explosives in Iowa",
-   "url": "https://www.nytimes.com/2026/12/01/climate/iowa-lead-azide-army-blast-investigation.html",
-   "date": "2026-12-02T16:33:57+00:00",
+   "title": "Trump Signs Permitting Bill That Could Curb His Attacks on Wind and Solar",
+   "url": "https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html",
+   "date": "2026-12-03T22:11:33+00:00",
    "t": {
-    "pt": "Legisladores pedem investigação sobre o manuseio de explosivos tóxicos em Iowa",
-    "es": "Legisladores piden una investigación sobre el manejo de explosivos tóxicos en Iowa",
-    "it": "I legislatori chiedono un'indagine sulla gestione degli esplosivi tossici in Iowa",
-    "zh": "立法者呼吁对爱荷华州有毒爆炸物的处理进行调查",
-    "fr": "Les législateurs demandent une enquête sur la manipulation d'explosifs toxiques dans l'Iowa",
-    "ar": "المشرعون يطالبون بالتحقيق في التعامل مع المتفجرات السامة في ولاية أيوا",
-    "de": "Gesetzgeber fordern eine Untersuchung des Umgangs mit giftigen Sprengstoffen in Iowa",
-    "el": "Οι νομοθέτες ζητούν έρευνα για το χειρισμό τοξικών εκρηκτικών στην Αϊόβα"
+    "pt": "Trump assina projeto de lei que poderia conter seus ataques à energia eólica e solar",
+    "es": "Trump firma un proyecto de ley de permisos que podría frenar sus ataques a la energía eólica y solar",
+    "it": "Trump firma un disegno di legge che potrebbe frenare i suoi attacchi all’energia eolica e solare",
+    "zh": "特朗普签署允许法案，可以遏制他对风能和太阳能的攻击",
+    "fr": "Trump signe un projet de loi d'autorisation qui pourrait freiner ses attaques contre l'énergie éolienne et solaire",
+    "ar": "ترامب يوقع على مشروع قانون يسمح بكبح هجماته على طاقة الرياح والطاقة الشمسية",
+    "de": "Trump unterzeichnet ein Genehmigungsgesetz, das seine Angriffe auf Wind- und Solarenergie eindämmen könnte",
+    "el": "Ο Τραμπ υπογράφει νομοσχέδιο που θα μπορούσε να περιορίσει τις επιθέσεις του στην αιολική και την ηλιακή ενέργεια"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Canada’s Boreal Forest Is Reshaped by Logging and Climate Change",
+   "url": "https://www.nytimes.com/2026/11/22/world/canada/canada-boreal-forest-degradation-deforestation-logging.html",
+   "date": "2026-12-03T20:00:00+00:00",
+   "t": {
+    "pt": "A floresta boreal do Canadá é remodelada pela exploração madeireira e pelas mudanças climáticas",
+    "es": "El bosque boreal de Canadá está remodelado por la tala y el cambio climático",
+    "it": "La foresta boreale canadese è stata rimodellata dal disboscamento e dai cambiamenti climatici",
+    "zh": "伐木和气候变化重塑了加拿大的北方森林",
+    "fr": "La forêt boréale du Canada est remodelée par l’exploitation forestière et le changement climatique",
+    "ar": "يتم إعادة تشكيل الغابات الشمالية في كندا عن طريق قطع الأشجار وتغير المناخ",
+    "de": "Kanadas borealer Wald wird durch Abholzung und Klimawandel verändert",
+    "el": "Το Βόρειο Δάσος του Καναδά αναδιαμορφώνεται από την υλοτομία και την κλιματική αλλαγή"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Just How Hot Could It Get?",
+   "url": "https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html",
+   "date": "2026-12-03T18:50:45+00:00",
+   "t": {
+    "pt": "Quão quente poderia ficar?",
+    "es": "¿Qué tan caliente podría llegar a ser?",
+    "it": "Quanto potrebbe diventare caldo?",
+    "zh": "到底能有多热？",
+    "fr": "Jusqu’où pourrait-il faire chaud ?",
+    "ar": "ما مدى سخونة الجو؟",
+    "de": "Wie heiß könnte es werden?",
+    "el": "Πόσο καυτό μπορεί να γίνει;"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "The Filmmakers Training Their Lens on Polar Bears and People",
+   "url": "https://www.nytimes.com/2026/12/03/science/documentary-polar-bears.html",
+   "date": "2026-12-03T10:03:35+00:00",
+   "t": {
+    "pt": "Os cineastas treinando suas lentes sobre ursos polares e pessoas",
+    "es": "Los cineastas enfocan sus lentes en los osos polares y las personas",
+    "it": "I cineasti allenano il loro obiettivo sugli orsi polari e sulle persone",
+    "zh": "电影制片人将镜头对准北极熊和人类",
+    "fr": "Les cinéastes braquent leur objectif sur les ours polaires et les humains",
+    "ar": "يقوم صانعو الأفلام بتدريب عدساتهم على الدببة القطبية والناس",
+    "de": "Die Filmemacher richten ihr Objektiv auf Eisbären und Menschen",
+    "el": "Οι κινηματογραφιστές που εκπαιδεύουν το φακό τους σε πολικές αρκούδες και ανθρώπους"
    }
   },
   {
@@ -335,54 +383,6 @@
     "ar": "اختبار وكالة حماية البيئة للتلوث بالرصاص بعد تفجير أزيد الرصاص في ولاية أيوا",
     "de": "EPA-Test auf Bleiverunreinigung nach Bleiazid-Detonation in Iowa",
     "el": "Δοκιμή EPA για μόλυνση από μόλυβδο μετά από έκρηξη με αζίδιο μολύβδου στην Αϊόβα"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Climate loss and damage fund exists, but the money doesn't",
-   "url": "https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-11-25T09:49:00+00:00",
-   "t": {
-    "pt": "O fundo para perdas e danos climáticos existe, mas o dinheiro não",
-    "es": "Existe un fondo para pérdidas y daños climáticos, pero el dinero no",
-    "it": "Il fondo per le perdite e i danni climatici esiste, ma i soldi no",
-    "zh": "气候损失和损害基金存在，但资金不存在",
-    "fr": "Un fonds pour les pertes et dommages climatiques existe, mais pas l’argent",
-    "ar": "صندوق الخسائر والأضرار المناخية موجود، لكن الأموال غير موجودة",
-    "de": "Der Fonds für Klimaverluste und -schäden existiert, das Geld jedoch nicht",
-    "el": "Ταμείο για την απώλεια και τη ζημιά του κλίματος υπάρχει, αλλά τα χρήματα δεν υπάρχουν"
-   }
-  },
-  {
-   "source": "NPR",
-   "title": "Oil slicks in the Strait of Hormuz are harming the environment",
-   "url": "https://www.npr.org/2026/11/24/nx-s1-6051361-e1/oil-slicks-in-the-strait-of-hormuz-are-harming-the-environment",
-   "date": "2026-11-24T22:52:50+00:00",
-   "t": {
-    "pt": "Manchas de petróleo no Estreito de Ormuz estão prejudicando o meio ambiente",
-    "es": "Las mareas negras en el Estrecho de Ormuz dañan el medio ambiente",
-    "it": "Le maree nere nello Stretto di Hormuz stanno danneggiando l’ambiente",
-    "zh": "霍尔木兹海峡的浮油正在危害环境",
-    "fr": "Les marées noires dans le détroit d’Ormuz nuisent à l’environnement",
-    "ar": "البقع النفطية في مضيق هرمز تضر بالبيئة",
-    "de": "Ölteppiche in der Straße von Hormus schaden der Umwelt",
-    "el": "Οι πετρελαιοκηλίδες στα στενά του Ορμούζ βλάπτουν το περιβάλλον"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Uganda minister at COP31: 'We need a just transition'",
-   "url": "https://www.dw.com/en/uganda-minister-at-cop31-we-need-a-just-transition/a-79997209?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-11-23T13:18:00+00:00",
-   "t": {
-    "pt": "Ministro do Uganda na COP31: 'Precisamos de uma transição justa'",
-    "es": "Ministro de Uganda en la COP31: \"Necesitamos una transición justa\"",
-    "it": "Il ministro dell'Uganda alla COP31: 'Abbiamo bisogno di una transizione giusta'",
-    "zh": "乌干达部长在 COP31 上：“我们需要公正的过渡”",
-    "fr": "Ministre ougandais à la COP31 : « Nous avons besoin d’une transition juste »",
-    "ar": "وزير أوغندي في COP31: \"نحن بحاجة إلى انتقال عادل\"",
-    "de": "Uganda-Minister auf COP31: „Wir brauchen einen gerechten Übergang“",
-    "el": "Υπουργός της Ουγκάντα στο COP31: «Χρειαζόμαστε μια δίκαιη μετάβαση»"
    }
   }
  ]
