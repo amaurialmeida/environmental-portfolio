@@ -1,165 +1,89 @@
 {
- "updated": "2026-12-04T05:55:43.345607+00:00",
+ "updated": "2026-12-04T14:47:40.602892+00:00",
  "items": [
   {
    "source": "GUARDIAN",
-   "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
-   "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-   "date": "2026-12-04T05:24:32+00:00",
-   "t": {
-    "pt": "Carney abandona a meta de emissões do Canadá para 2030 enquanto a Câmara aprova projeto de lei para acelerar projetos de infraestrutura",
-    "es": "Carney abandona el objetivo de emisiones de Canadá para 2030 mientras la Cámara aprueba un proyecto de ley para acelerar proyectos de infraestructura",
-    "it": "Carney abbandona l’obiettivo canadese sulle emissioni per il 2030 mentre il Parlamento approva la legge per accelerare i progetti infrastrutturali",
-    "zh": "众议院通过快速通道基础设施项目法案，卡尼放弃加拿大 2030 年排放目标",
-    "fr": "Carney abandonne l’objectif d’émissions du Canada pour 2030 alors que House adopte un projet de loi visant à accélérer les projets d’infrastructure",
-    "ar": "يتخلى كارني عن هدف الانبعاثات في كندا لعام 2030 بينما يمرر مجلس النواب مشروع قانون لتسريع مشاريع البنية التحتية",
-    "de": "Carney gibt Kanadas Emissionsziel für 2030 auf, während das Repräsentantenhaus einen Gesetzentwurf zur Beschleunigung von Infrastrukturprojekten verabschiedet",
-    "el": "Ο Carney παραιτείται από τον στόχο του Καναδά για τις εκπομπές του 2030 καθώς η Βουλή εγκρίνει νομοσχέδιο για έργα υποδομής ταχείας παρακολούθησης"
-   }
+   "title": "Top US retailers abandon commitments to reduce plastic and toxic chemical use",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/retailers-abandon-commitments-plastic-toxic-chemical-use",
+   "date": "2026-12-04T13:00:53+00:00",
+   "t": {}
+  },
+  {
+   "source": "DW",
+   "title": "Germany's energy transition boosted by first electricity highway",
+   "url": "https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-04T12:43:00+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
+   "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
+   "date": "2026-12-04T12:38:52+00:00",
+   "t": {}
   },
   {
    "source": "GUARDIAN",
-   "title": "Cop31 host Turkey leads push to sink shipping carbon levy",
-   "url": "https://www.theguardian.com/environment/2026/dec/04/turkey-global-shipping-carbon-levy",
-   "date": "2026-12-04T05:00:36+00:00",
-   "t": {
-    "pt": "Turquia, anfitriã da Cop31, lidera pressão para reduzir a taxa de carbono no transporte marítimo",
-    "es": "Turquía, anfitrión de la Cop31, lidera la iniciativa para reducir el impuesto al carbono en el transporte marítimo",
-    "it": "La Turchia, che ospita la Cop31, guida la spinta per ridurre la tassa sulle emissioni di carbonio delle spedizioni",
-    "zh": "第三十一届缔约方大会主办国土耳其带头推动降低航运碳税",
-    "fr": "La Turquie, hôte de la Cop31, mène une campagne visant à réduire la taxe sur le carbone dans le transport maritime",
-    "ar": "تقود تركيا المضيفة لـ Cop31 الجهود الرامية إلى خفض ضريبة الكربون على الشحن",
-    "de": "Cop31-Gastgeber Türkei führt Vorstoß zur Senkung der CO2-Abgabe für die Schifffahrt an",
-    "el": "Η Τουρκία που φιλοξενεί το Cop31 ηγείται της ώθησης για τη μείωση της εισφοράς άνθρακα στη ναυτιλία"
-   }
+   "title": "Republicans attack climate program teaching judges about ties to fossil fuels",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/republicans-attack-climate-science-us-courts-fossil-fuels",
+   "date": "2026-12-04T12:30:52+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Dolphin sightings off west coast of Scotland reach record levels",
+   "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T11:56:19+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "'I can't go home', Nepal flood survivor recalls",
+   "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T11:37:49+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Dolphin sightings hit record levels off west coast of Scotland",
+   "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T11:36:23+00:00",
+   "t": {}
   },
   {
    "source": "GUARDIAN",
-   "title": "I have spent my life studying the impact of our rapidly heating world. How can the PM approve this coalmine? | Lesley Hughes",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/04/hunter-valley-coal-mine-approve-federal-government-climate-environment-ecology",
-   "date": "2026-12-04T04:21:26+00:00",
-   "t": {
-    "pt": "Passei a minha vida a estudar o impacto do nosso mundo em rápido aquecimento. Como pode o PM aprovar esta mina de carvão? | Lesley Hughes",
-    "es": "He pasado mi vida estudiando el impacto de nuestro mundo que se calienta rápidamente. ¿Cómo puede el primer ministro aprobar esta mina de carbón? | Lesley Hughes",
-    "it": "Ho trascorso la mia vita a studiare l’impatto del nostro mondo in rapido riscaldamento. Come può il Primo Ministro approvare questa miniera di carbone? | Lesley Hughes",
-    "zh": "我一生都在研究快速变暖的世界所带来的影响。总理怎么能批准这个煤矿呢？ |莱斯利·休斯",
-    "fr": "J’ai passé ma vie à étudier l’impact de notre monde qui se réchauffe rapidement. Comment le Premier ministre peut-il approuver cette mine de charbon ? | Lesley Hughes",
-    "ar": "لقد أمضيت حياتي في دراسة تأثير عالمنا الذي يسخن بسرعة. كيف يمكن لرئيس الوزراء الموافقة على منجم الفحم هذا؟ | ليزلي هيوز",
-    "de": "Ich habe mein Leben damit verbracht, die Auswirkungen unserer sich schnell erwärmenden Welt zu untersuchen. Wie kann der Premierminister diese Kohlemine genehmigen? | Lesley Hughes",
-    "el": "Έχω περάσει τη ζωή μου μελετώντας τον αντίκτυπο του ταχέως θερμαινόμενου κόσμου μας. Πώς μπορεί ο πρωθυπουργός να εγκρίνει αυτό το ανθρακωρυχείο; | Λέσλι Χιουζ"
-   }
+   "title": "Future of large hydroelectric power project in Scottish Highlands in doubt",
+   "url": "https://www.theguardian.com/business/2026/dec/04/hydroelectric-power-project-scottish-highlands-sse-ofgem",
+   "date": "2026-12-04T11:21:06+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "El Niño Drives Peru’s Anchovies Out of Reach",
+   "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
+   "date": "2026-12-04T10:02:55+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "National Trust buys block of land on Jurassic Coast",
+   "url": "https://www.bbc.co.uk/news/articles/c3y0x9141nd5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T09:58:48+00:00",
+   "t": {}
   },
   {
    "source": "GUARDIAN",
-   "title": "Minns denies pledge to end logging a bid to head off Greens at election after Victorian success",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
-   "date": "2026-12-04T04:11:09+00:00",
-   "t": {
-    "pt": "Minns nega promessa de acabar com o registro de uma tentativa de impedir os Verdes nas eleições após o sucesso de Victoria",
-    "es": "Minns niega su promesa de poner fin a la tala y un intento de evitar a los Verdes en las elecciones después del éxito victoriano",
-    "it": "Minns nega l'impegno a porre fine al tentativo di sconfiggere i Verdi alle elezioni dopo il successo vittoriano",
-    "zh": "明尼苏达州否认承诺在维多利亚州取得成功后停止在选举中阻止绿党的努力",
-    "fr": "Minns nie son engagement à mettre fin à l'enregistrement d'une tentative visant à repousser les Verts aux élections après le succès victorien",
-    "ar": "وينفي مينز تعهده بإنهاء تسجيل محاولة لتجنب حزب الخضر في الانتخابات بعد النجاح في ولاية فيكتوريا",
-    "de": "Minns bestreitet die Zusage, die Protokollierung eines Versuchs, die Grünen bei der Wahl abzuwehren, nach dem Sieg im viktorianischen Parlament einzustellen",
-    "el": "Ο Minns αρνείται τη δέσμευσή του να τερματίσει την καταγραφή μιας προσπάθειας να αποκρούσουν τους Πράσινους στις εκλογές μετά την επιτυχία της Βικτώριας"
-   }
+   "title": "Record rainfall in California triggers widespread flooding and mudslides",
+   "url": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
+   "date": "2026-12-04T09:32:55+00:00",
+   "t": {}
   },
   {
    "source": "AL JAZEERA",
-   "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
-   "url": "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss",
-   "date": "2026-12-04T03:50:26+00:00",
-   "t": {
-    "pt": "Sydney assa na primeira grande onda de calor da temporada de incêndios florestais na Austrália",
-    "es": "Sydney sufre la primera gran ola de calor de la temporada de incendios forestales en Australia",
-    "it": "Sydney è la prima grande ondata di caldo della stagione degli incendi boschivi in Australia",
-    "zh": "悉尼遭遇澳大利亚丛林火灾季节的第一场重大热浪",
-    "fr": "Sydney est en proie à la première vague de chaleur majeure de la saison des feux de brousse en Australie",
-    "ar": "سيدني تخبز في أول موجة حر كبرى في موسم حرائق الغابات في أستراليا",
-    "de": "In Sydney herrscht die erste große Hitzewelle der australischen Buschfeuersaison",
-    "el": "Το Σίδνεϊ ψήνεται στον πρώτο μεγάλο καύσωνα της εποχής των πυρκαγιών στην Αυστραλία"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Carney abandons 2030 climate target as his major projects bill advances",
-   "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-04T01:41:18+00:00",
-   "t": {
-    "pt": "Carney abandona meta climática para 2030 à medida que avança seu projeto de lei de grandes projetos",
-    "es": "Carney abandona el objetivo climático para 2030 a medida que avanza su proyecto de ley de principales proyectos",
-    "it": "Carney abbandona l’obiettivo climatico del 2030 mentre i suoi progetti più importanti avanzano",
-    "zh": "随着主要项目法案的推进，卡尼放弃了 2030 年气候目标",
-    "fr": "Carney abandonne son objectif climatique pour 2030 alors que son projet de loi sur les grands projets avance",
-    "ar": "يتخلى كارني عن هدف المناخ لعام 2030 مع تقدم مشروعاته الكبرى",
-    "de": "Carney gibt das Klimaziel für 2030 auf, da sein Gesetzentwurf für Großprojekte voranschreitet",
-    "el": "Ο Carney εγκαταλείπει τον κλιματικό στόχο του 2030 καθώς προχωρά ο λογαριασμός για τα μεγάλα έργα του"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
-   "url": "https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-04T01:41:14+00:00",
-   "t": {
-    "pt": "Ex-empreiteiro da Nasa roubou roda lunar para vender no Facebook",
-    "es": "Ex contratista de la NASA robó la rueda del vehículo lunar para venderla en Facebook",
-    "it": "Ex appaltatore della NASA ha rubato la ruota del rover lunare per venderla su Facebook",
-    "zh": "前美国宇航局承包商偷走月球车车轮并在 Facebook 上出售",
-    "fr": "Un ancien entrepreneur de la NASA a volé une roue de rover lunaire pour la vendre sur Facebook",
-    "ar": "سرق مقاول سابق في وكالة ناسا عجلة مركبة القمر لبيعها على فيسبوك",
-    "de": "Ehemaliger NASA-Auftragnehmer hat Mondrover-Rad gestohlen, um es auf Facebook zu verkaufen",
-    "el": "Πρώην εργολάβος της Nasa έκλεψε τροχό moon rover για να πουλήσει στο Facebook"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "How 2026 became one of the most extraordinary weather years on record",
-   "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-04T00:56:00+00:00",
-   "t": {
-    "pt": "Como 2026 se tornou um dos anos climáticos mais extraordinários já registrados",
-    "es": "Cómo 2026 se convirtió en uno de los años climáticos más extraordinarios jamás registrados",
-    "it": "Come il 2026 è diventato uno degli anni meteorologici più straordinari mai registrati",
-    "zh": "2026 年如何成为有记录以来最异常的天气年份之一",
-    "fr": "Comment 2026 est devenue l’une des années météorologiques les plus extraordinaires jamais enregistrées",
-    "ar": "كيف أصبح عام 2026 واحدًا من أكثر الأعوام المناخية استثنائيةً على الإطلاق؟",
-    "de": "Wie 2026 zu einem der außergewöhnlichsten Wetterjahre aller Zeiten wurde",
-    "el": "Πώς το 2026 έγινε ένα από τα πιο ασυνήθιστα καιρικά χρόνια που έχουν καταγραφεί"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "How raising cows taught city kids about their food",
-   "url": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-04T00:00:08+00:00",
-   "t": {
-    "pt": "Como criar vacas ensinou as crianças da cidade sobre sua alimentação",
-    "es": "Cómo la crianza de vacas enseñó a los niños de la ciudad sobre su comida",
-    "it": "Come allevare mucche ha insegnato ai bambini di città cosa mangiano",
-    "zh": "养牛如何教会城市孩子关于食物的知识",
-    "fr": "Comment élever des vaches a appris aux enfants de la ville à connaître leur alimentation",
-    "ar": "كيف تعلم تربية الأبقار أطفال المدينة عن طعامهم",
-    "de": "Wie Stadtkinder durch die Kühe ihr Essen kennengelernt haben",
-    "el": "Πώς η εκτροφή αγελάδων δίδαξε τα παιδιά της πόλης για το φαγητό τους"
-   }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Trump signs permitting bill for development despite environment concerns",
-   "url": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns?traffic_source=rss",
-   "date": "2026-12-03T23:54:34+00:00",
-   "t": {
-    "pt": "Trump assina projeto de lei que permite o desenvolvimento, apesar das preocupações ambientais",
-    "es": "Trump firma proyecto de ley que permite el desarrollo a pesar de preocupaciones ambientales",
-    "it": "Trump firma un disegno di legge per lo sviluppo nonostante le preoccupazioni ambientali",
-    "zh": "尽管存在环境问题，特朗普还是签署了开发许可法案",
-    "fr": "Trump signe un projet de loi autorisant le développement malgré les préoccupations environnementales",
-    "ar": "ترامب يوقع مشروع قانون يسمح بالتنمية على الرغم من المخاوف البيئية",
-    "de": "Trotz Umweltbedenken unterzeichnet Trump ein Genehmigungsgesetz für die Entwicklung",
-    "el": "Ο Τραμπ υπογράφει το νομοσχέδιο για την ανάπτυξη παρά τις περιβαλλοντικές ανησυχίες"
-   }
+   "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
+   "date": "2026-12-04T09:09:16+00:00",
+   "t": {}
   },
   {
    "source": "NPR",
@@ -207,38 +131,6 @@
     "ar": "يتم إعادة تشكيل الغابات الشمالية في كندا عن طريق قطع الأشجار وتغير المناخ",
     "de": "Kanadas borealer Wald wird durch Abholzung und Klimawandel verändert",
     "el": "Το Βόρειο Δάσος του Καναδά αναδιαμορφώνεται από την υλοτομία και την κλιματική αλλαγή"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Just How Hot Could It Get?",
-   "url": "https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html",
-   "date": "2026-12-03T18:50:45+00:00",
-   "t": {
-    "pt": "Quão quente poderia ficar?",
-    "es": "¿Qué tan caliente podría llegar a ser?",
-    "it": "Quanto potrebbe diventare caldo?",
-    "zh": "到底能有多热？",
-    "fr": "Jusqu’où pourrait-il faire chaud ?",
-    "ar": "ما مدى سخونة الجو؟",
-    "de": "Wie heiß könnte es werden?",
-    "el": "Πόσο καυτό μπορεί να γίνει;"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "The Filmmakers Training Their Lens on Polar Bears and People",
-   "url": "https://www.nytimes.com/2026/12/03/science/documentary-polar-bears.html",
-   "date": "2026-12-03T10:03:35+00:00",
-   "t": {
-    "pt": "Os cineastas treinando suas lentes sobre ursos polares e pessoas",
-    "es": "Los cineastas enfocan sus lentes en los osos polares y las personas",
-    "it": "I cineasti allenano il loro obiettivo sugli orsi polari e sulle persone",
-    "zh": "电影制片人将镜头对准北极熊和人类",
-    "fr": "Les cinéastes braquent leur objectif sur les ours polaires et les humains",
-    "ar": "يقوم صانعو الأفلام بتدريب عدساتهم على الدببة القطبية والناس",
-    "de": "Die Filmemacher richten ihr Objektiv auf Eisbären und Menschen",
-    "el": "Οι κινηματογραφιστές που εκπαιδεύουν το φακό τους σε πολικές αρκούδες και ανθρώπους"
    }
   },
   {
