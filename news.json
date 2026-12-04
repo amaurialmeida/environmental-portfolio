@@ -1,89 +1,245 @@
 {
- "updated": "2026-12-04T14:47:40.602892+00:00",
+ "updated": "2026-12-04T22:29:42.005640+00:00",
  "items": [
+  {
+   "source": "AL JAZEERA",
+   "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
+   "date": "2026-12-04T21:30:18+00:00",
+   "t": {
+    "pt": "Lewis Hamilton pede esforço internacional urgente de alívio das enchentes em Gaza",
+    "es": "Lewis Hamilton insta a un esfuerzo internacional urgente de ayuda contra las inundaciones en Gaza",
+    "it": "Lewis Hamilton sollecita urgenti interventi internazionali di soccorso in caso di alluvioni a Gaza",
+    "zh": "刘易斯·汉密尔顿敦促国际社会紧急开展加沙洪灾救援工作",
+    "fr": "Lewis Hamilton appelle à une action internationale urgente de secours contre les inondations à Gaza",
+    "ar": "لويس هاميلتون يحث على بذل جهود دولية عاجلة للإغاثة من الفيضانات في غزة",
+    "de": "Lewis Hamilton drängt auf dringende internationale Fluthilfemaßnahmen in Gaza",
+    "el": "Ο Λιούις Χάμιλτον προτρέπει την επείγουσα διεθνή προσπάθεια ανακούφισης από τις πλημμύρες στη Γάζα"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Burnham delays water industry bill after demanding route to public ownership",
+   "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
+   "date": "2026-12-04T19:37:56+00:00",
+   "t": {
+    "pt": "Burnham atrasa projeto de lei do setor de água após exigir caminho para propriedade pública",
+    "es": "Burnham retrasa el proyecto de ley de la industria del agua después de exigir una ruta hacia la propiedad pública",
+    "it": "Burnham ritarda il disegno di legge del settore idrico dopo aver chiesto il passaggio alla proprietà pubblica",
+    "zh": "伯纳姆在要求公有制后推迟了水业法案",
+    "fr": "Burnham retarde le projet de loi sur l’industrie de l’eau après avoir exigé la voie vers la propriété publique",
+    "ar": "برنهام يؤجل مشروع قانون صناعة المياه بعد المطالبة بالطريق إلى الملكية العامة",
+    "de": "Burnham verschiebt den Gesetzentwurf für die Wasserindustrie, nachdem er den Weg in öffentliches Eigentum gefordert hat",
+    "el": "Ο Μπέρνχαμ καθυστερεί τον λογαριασμό της βιομηχανίας ύδρευσης, αφού ζητά τη διαδρομή προς τη δημόσια ιδιοκτησία"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Measuring the Death Valley Rain Record Requires a Human With a Ruler",
+   "url": "https://www.nytimes.com/2026/12/04/weather/death-valley-rain-record.html",
+   "date": "2026-12-04T19:12:38+00:00",
+   "t": {
+    "pt": "Medir o registro de chuva do Vale da Morte requer um ser humano com uma régua",
+    "es": "Para medir el récord de lluvias del Valle de la Muerte se requiere un ser humano con una regla",
+    "it": "Misurare il record di pioggia nella Death Valley richiede un essere umano con un righello",
+    "zh": "测量死亡谷降雨记录需要一个有尺子的人",
+    "fr": "Mesurer le record de pluie dans la Vallée de la Mort nécessite un humain avec une règle",
+    "ar": "يتطلب قياس سجل المطر في وادي الموت وجود إنسان مع مسطرة",
+    "de": "Die Messung des Regenrekords im Death Valley erfordert einen Menschen mit einem Lineal",
+    "el": "Η μέτρηση του αρχείου βροχής στην κοιλάδα του θανάτου απαιτεί έναν άνθρωπο με χάρακα"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Reform deputy calls for transparency after zoo award",
+   "url": "https://www.bbc.co.uk/news/articles/c6x29095xnx0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T17:37:23+00:00",
+   "t": {
+    "pt": "Deputado reformista pede transparência após premiação do zoológico",
+    "es": "Diputado reformista pide transparencia tras premio al zoológico",
+    "it": "Il deputato alla riforma chiede trasparenza dopo l'assegnazione dello zoo",
+    "zh": "动物园获奖后改革代表呼吁透明度",
+    "fr": "Un député réformateur appelle à la transparence après l'attribution du zoo",
+    "ar": "نائب الإصلاح يدعو إلى الشفافية بعد جائزة حديقة الحيوان",
+    "de": "Reformabgeordneter fordert Transparenz nach Zoopreis",
+    "el": "Ο βουλευτής μεταρρυθμίσεων ζητά διαφάνεια μετά τη βράβευση του ζωολογικού κήπου"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Swedish climate academic Andreas Malm expelled from France after arrest",
+   "url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
+   "date": "2026-12-04T17:33:32+00:00",
+   "t": {
+    "pt": "Acadêmico climático sueco Andreas Malm expulso da França após prisão",
+    "es": "El académico sueco sobre clima Andreas Malm expulsado de Francia tras su arresto",
+    "it": "Andreas Malm, accademico svedese sul clima, espulso dalla Francia dopo l'arresto",
+    "zh": "瑞典气候学者安德烈亚斯·马尔姆被捕后被法国驱逐",
+    "fr": "L'universitaire suédois du climat Andreas Malm expulsé de France après son arrestation",
+    "ar": "طرد الأكاديمي السويدي المعني بالمناخ أندرياس مالم من فرنسا بعد اعتقاله",
+    "de": "Der schwedische Klimawissenschaftler Andreas Malm wurde nach seiner Festnahme aus Frankreich ausgewiesen",
+    "el": "Ο Σουηδός ακαδημαϊκός για το κλίμα Andreas Malm απελάθηκε από τη Γαλλία μετά τη σύλληψή του"
+   }
+  },
+  {
+   "source": "DW",
+   "title": "Polar bear triplets born at Danish wildlife park",
+   "url": "https://www.dw.com/en/polar-bear-triplets-born-at-danish-wildlife-park/a-80144391?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-04T15:53:00+00:00",
+   "t": {
+    "pt": "Nascem trigêmeos ursos polares em parque de vida selvagem dinamarquês",
+    "es": "Nacen trillizos de osos polares en un parque natural danés",
+    "it": "Tre gemelli di orsi polari nati nel parco faunistico danese",
+    "zh": "丹麦野生动物园诞生北极熊三胞胎",
+    "fr": "Des triplés d'ours polaires sont nés dans un parc animalier danois",
+    "ar": "ولادة ثلاثة توائم من الدب القطبي في حديقة الحياة البرية الدنماركية",
+    "de": "Eisbären-Drillinge im dänischen Wildpark geboren",
+    "el": "Τρίδυμα πολικής αρκούδας γεννήθηκαν στο πάρκο άγριας ζωής της Δανίας"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
+   "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T14:52:51+00:00",
+   "t": {
+    "pt": "Duas pessoas e um cachorro resgatados de enchentes no Arizona",
+    "es": "Dos personas y un perro rescatados de una rápida inundación en Arizona",
+    "it": "Due persone e un cane salvati dalle acque alluvionali in rapido movimento in Arizona",
+    "zh": "亚利桑那州快速移动的洪水中两人和狗被救出",
+    "fr": "Deux personnes et un chien sauvés des eaux de crue rapides en Arizona",
+    "ar": "تم إنقاذ شخصين وكلب من مياه الفيضانات السريعة في ولاية أريزونا",
+    "de": "Zwei Menschen und ein Hund wurden in Arizona aus schnell fließendem Hochwasser gerettet",
+    "el": "Δύο άνθρωποι και σκύλος διασώθηκαν από τα γρήγορα κινούμενα νερά της πλημμύρας στην Αριζόνα"
+   }
+  },
   {
    "source": "GUARDIAN",
    "title": "Top US retailers abandon commitments to reduce plastic and toxic chemical use",
    "url": "https://www.theguardian.com/us-news/2026/dec/04/retailers-abandon-commitments-plastic-toxic-chemical-use",
    "date": "2026-12-04T13:00:53+00:00",
-   "t": {}
+   "t": {
+    "pt": "Os principais varejistas dos EUA abandonam compromissos de redução do uso de plástico e produtos químicos tóxicos",
+    "es": "Los principales minoristas estadounidenses abandonan sus compromisos de reducir el uso de plástico y productos químicos tóxicos",
+    "it": "I principali rivenditori statunitensi abbandonano gli impegni per ridurre l’uso di plastica e prodotti chimici tossici",
+    "zh": "美国顶级零售商放弃减少塑料和有毒化学品使用的承诺",
+    "fr": "Les principaux détaillants américains abandonnent leurs engagements visant à réduire l’utilisation du plastique et des produits chimiques toxiques",
+    "ar": "يتخلى كبار تجار التجزئة في الولايات المتحدة عن التزاماتهم بالحد من استخدام البلاستيك والمواد الكيميائية السامة",
+    "de": "Führende US-Einzelhändler geben ihre Verpflichtungen zur Reduzierung des Einsatzes von Plastik und giftigen Chemikalien auf",
+    "el": "Οι κορυφαίοι λιανοπωλητές στις ΗΠΑ εγκαταλείπουν τις δεσμεύσεις τους για μείωση της χρήσης πλαστικών και τοξικών χημικών"
+   }
   },
   {
    "source": "DW",
    "title": "Germany's energy transition boosted by first electricity highway",
    "url": "https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-04T12:43:00+00:00",
-   "t": {}
+   "t": {
+    "pt": "Transição energética da Alemanha impulsionada pela primeira rodovia elétrica",
+    "es": "La transición energética de Alemania impulsada por la primera autopista eléctrica",
+    "it": "La transizione energetica della Germania potenziata dalla prima autostrada elettrica",
+    "zh": "首条电力高速公路推动德国能源转型",
+    "fr": "La transition énergétique de l'Allemagne stimulée par la première autoroute électrique",
+    "ar": "تم تعزيز تحول الطاقة في ألمانيا من خلال أول طريق سريع للكهرباء",
+    "de": "Deutschlands Energiewende wird durch die erste Stromautobahn vorangetrieben",
+    "el": "Η ενεργειακή μετάβαση της Γερμανίας ενισχύθηκε από τον πρώτο αυτοκινητόδρομο ηλεκτρικής ενέργειας"
+   }
   },
   {
    "source": "NYTIMES",
    "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
    "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
    "date": "2026-12-04T12:38:52+00:00",
-   "t": {}
+   "t": {
+    "pt": "O número oficial de mortos no Nepal devido às inundações de verão ultrapassa os 5.000",
+    "es": "La cifra oficial de muertos en Nepal por las inundaciones de verano supera los 5.000",
+    "it": "Il bilancio ufficiale delle vittime delle inondazioni estive in Nepal supera le 5.000 unità",
+    "zh": "尼泊尔官方公布的夏季洪水死亡人数已超过 5,000 人",
+    "fr": "Le bilan officiel des inondations au Népal dépasse les 5 000 morts",
+    "ar": "العدد الرسمي للقتلى في نيبال بسبب فيضانات الصيف يتجاوز 5000 شخص",
+    "de": "Nepals offizielle Zahl der Todesopfer durch Überschwemmungen im Sommer steigt auf über 5.000",
+    "el": "Ο επίσημος αριθμός των νεκρών από τις καλοκαιρινές πλημμύρες στο Νεπάλ ξεπέρασε τους 5.000"
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "Republicans attack climate program teaching judges about ties to fossil fuels",
    "url": "https://www.theguardian.com/us-news/2026/dec/04/republicans-attack-climate-science-us-courts-fossil-fuels",
    "date": "2026-12-04T12:30:52+00:00",
-   "t": {}
+   "t": {
+    "pt": "Republicanos atacam programa climático que ensina juízes sobre ligações com combustíveis fósseis",
+    "es": "Los republicanos atacan el programa climático que enseña a los jueces sobre los vínculos con los combustibles fósiles",
+    "it": "I repubblicani attaccano il programma sul clima che insegna ai giudici i legami con i combustibili fossili",
+    "zh": "共和党人攻击向法官教授有关化石燃料关系的气候计划",
+    "fr": "Les Républicains attaquent un programme climatique qui enseigne aux juges les liens avec les combustibles fossiles",
+    "ar": "يهاجم الجمهوريون برنامج المناخ الذي يعلم القضاة العلاقات مع الوقود الأحفوري",
+    "de": "Republikaner greifen Klimaprogramm an, das Richter über Verbindungen zu fossilen Brennstoffen aufklärt",
+    "el": "Οι Ρεπουμπλικάνοι επιτίθενται στο πρόγραμμα για το κλίμα που διδάσκει δικαστές για τους δεσμούς με τα ορυκτά καύσιμα"
+   }
   },
   {
    "source": "BBC",
    "title": "Dolphin sightings off west coast of Scotland reach record levels",
    "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-04T11:56:19+00:00",
-   "t": {}
+   "t": {
+    "pt": "Avistamentos de golfinhos na costa oeste da Escócia atingem níveis recordes",
+    "es": "Los avistamientos de delfines en la costa oeste de Escocia alcanzan niveles récord",
+    "it": "Gli avvistamenti di delfini al largo della costa occidentale della Scozia raggiungono livelli record",
+    "zh": "苏格兰西海岸海豚目击事件达到创纪录水平",
+    "fr": "Les observations de dauphins au large de la côte ouest de l’Écosse atteignent des niveaux records",
+    "ar": "وصلت مشاهدات الدلافين قبالة الساحل الغربي لاسكتلندا إلى مستويات قياسية",
+    "de": "Delfinsichtungen vor der Westküste Schottlands erreichen Rekordwerte",
+    "el": "Οι θεάσεις δελφινιών στα ανοιχτά της δυτικής ακτής της Σκωτίας φτάνουν σε επίπεδα ρεκόρ"
+   }
   },
   {
    "source": "BBC",
    "title": "'I can't go home', Nepal flood survivor recalls",
    "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-04T11:37:49+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Dolphin sightings hit record levels off west coast of Scotland",
-   "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-04T11:36:23+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Future of large hydroelectric power project in Scottish Highlands in doubt",
-   "url": "https://www.theguardian.com/business/2026/dec/04/hydroelectric-power-project-scottish-highlands-sse-ofgem",
-   "date": "2026-12-04T11:21:06+00:00",
-   "t": {}
+   "t": {
+    "pt": "‘Não posso voltar para casa’, lembra sobrevivente da enchente no Nepal",
+    "es": "\"No puedo volver a casa\", recuerda un superviviente de las inundaciones en Nepal",
+    "it": "\"Non posso tornare a casa\", ricorda il sopravvissuto all'alluvione del Nepal",
+    "zh": "尼泊尔洪水幸存者回忆“我无法回家”",
+    "fr": "\"Je ne peux pas rentrer chez moi\", se souvient un survivant des inondations au Népal",
+    "ar": "يتذكر أحد الناجين من الفيضانات في نيبال: \"لا أستطيع العودة إلى منزلي\".",
+    "de": "„Ich kann nicht nach Hause“, erinnert sich ein Überlebender der Überschwemmung in Nepal",
+    "el": "«Δεν μπορώ να πάω σπίτι», θυμάται ο επιζών από τις πλημμύρες του Νεπάλ"
+   }
   },
   {
    "source": "NYTIMES",
    "title": "El Niño Drives Peru’s Anchovies Out of Reach",
    "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
    "date": "2026-12-04T10:02:55+00:00",
-   "t": {}
+   "t": {
+    "pt": "El Niño tira as anchovas do Peru do alcance",
+    "es": "El Niño deja las anchoas del Perú fuera de su alcance",
+    "it": "El Niño spinge le acciughe del Perù fuori portata",
+    "zh": "厄尔尼诺现象导致秘鲁凤尾鱼无法生产",
+    "fr": "El Niño rend les anchois du Pérou hors de portée",
+    "ar": "ظاهرة النينيو تبعد أسماك الأنشوجة في بيرو عن متناولها",
+    "de": "El Niño treibt Perus Sardellen außer Reichweite",
+    "el": "Ο Ελ Νίνιο διώχνει τους γαύρους του Περού εκτός πρόσβασης"
+   }
   },
   {
-   "source": "BBC",
-   "title": "National Trust buys block of land on Jurassic Coast",
-   "url": "https://www.bbc.co.uk/news/articles/c3y0x9141nd5o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-04T09:58:48+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Record rainfall in California triggers widespread flooding and mudslides",
-   "url": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
-   "date": "2026-12-04T09:32:55+00:00",
-   "t": {}
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-   "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
-   "date": "2026-12-04T09:09:16+00:00",
-   "t": {}
+   "source": "NATURE",
+   "title": "‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?",
+   "url": "https://www.nature.com/articles/d41586-026-03759-9",
+   "date": "2026-12-04T00:00:00+00:00",
+   "t": {
+    "pt": "‘Gafanhotos acadêmicos’ estão fervilhando nas mesas de almoço das conferências. Mas eles estão ouvindo as palestras?",
+    "es": "Las “langostas académicas” pululan en las mesas de los almuerzos de las conferencias. ¿Pero están escuchando las conferencias?",
+    "it": "Le “locuste accademiche” brulicano sui tavoli dei pranzi delle conferenze. Ma stanno ascoltando le lezioni?",
+    "zh": "“学术蝗虫”正在涌入会议午餐桌。但他们有在听讲座吗？",
+    "fr": "Les « criquets universitaires » envahissent les tables des conférences. Mais écoutent-ils les conférences ?",
+    "ar": "\"الجراد الأكاديمي\" يحتشد على طاولات الغداء في المؤتمرات. لكن هل يستمعون إلى المحاضرات؟",
+    "de": "„Akademische Heuschrecken“ bevölkern die Mittagstische bei Konferenzen. Aber hören sie den Vorträgen zu?",
+    "el": "Οι «ακαδημαϊκές ακρίδες» είναι συσσωρευμένα τραπέζια μεσημεριανού γεύματος συνεδρίων. Αλλά ακούνε τις διαλέξεις;"
+   }
   },
   {
    "source": "NPR",
@@ -115,22 +271,6 @@
     "ar": "ترامب يوقع على مشروع قانون يسمح بكبح هجماته على طاقة الرياح والطاقة الشمسية",
     "de": "Trump unterzeichnet ein Genehmigungsgesetz, das seine Angriffe auf Wind- und Solarenergie eindämmen könnte",
     "el": "Ο Τραμπ υπογράφει νομοσχέδιο που θα μπορούσε να περιορίσει τις επιθέσεις του στην αιολική και την ηλιακή ενέργεια"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Canada’s Boreal Forest Is Reshaped by Logging and Climate Change",
-   "url": "https://www.nytimes.com/2026/11/22/world/canada/canada-boreal-forest-degradation-deforestation-logging.html",
-   "date": "2026-12-03T20:00:00+00:00",
-   "t": {
-    "pt": "A floresta boreal do Canadá é remodelada pela exploração madeireira e pelas mudanças climáticas",
-    "es": "El bosque boreal de Canadá está remodelado por la tala y el cambio climático",
-    "it": "La foresta boreale canadese è stata rimodellata dal disboscamento e dai cambiamenti climatici",
-    "zh": "伐木和气候变化重塑了加拿大的北方森林",
-    "fr": "La forêt boréale du Canada est remodelée par l’exploitation forestière et le changement climatique",
-    "ar": "يتم إعادة تشكيل الغابات الشمالية في كندا عن طريق قطع الأشجار وتغير المناخ",
-    "de": "Kanadas borealer Wald wird durch Abholzung und Klimawandel verändert",
-    "el": "Το Βόρειο Δάσος του Καναδά αναδιαμορφώνεται από την υλοτομία και την κλιματική αλλαγή"
    }
   },
   {
@@ -179,22 +319,6 @@
     "ar": "تطور سلالة البريون عبر حاجز الأنواع الذي يتم عرضه على المستوى الجزيئي",
     "de": "Entwicklung von Prionenstämmen über eine Artenbarriere hinweg, betrachtet auf molekularer Ebene",
     "el": "Εξέλιξη του στελέχους πριόν σε ένα φράγμα ειδών που παρατηρείται σε μοριακή κλίμακα"
-   }
-  },
-  {
-   "source": "NATURE",
-   "title": "Biotic facilitation drives forest expansion in a Congo Basin rainforest–savanna mosaic",
-   "url": "https://www.nature.com/articles/s41586-026-11347-0",
-   "date": "2026-12-02T00:00:00+00:00",
-   "t": {
-    "pt": "A facilitação biótica impulsiona a expansão florestal num mosaico de floresta tropical e savana da Bacia do Congo",
-    "es": "La facilitación biótica impulsa la expansión forestal en un mosaico de selva y sabana de la cuenca del Congo",
-    "it": "La facilitazione biotica guida l’espansione delle foreste in un mosaico di foresta pluviale e savana del bacino del Congo",
-    "zh": "生物促进推动刚果盆地雨林-稀树草原马赛克的森林扩张",
-    "fr": "La facilitation biotique stimule l’expansion forestière dans une mosaïque forêt tropicale et savane du bassin du Congo",
-    "ar": "يؤدي التيسير الحيوي إلى توسع الغابات في فسيفساء السافانا والغابات المطيرة في حوض الكونغو",
-    "de": "Biotische Erleichterung treibt die Waldausbreitung in einem Regenwald-Savannen-Mosaik im Kongobecken voran",
-    "el": "Η βιοτική διευκόλυνση οδηγεί την επέκταση των δασών σε ένα μωσαϊκό τροπικού δάσους-σαβάνας στη λεκάνη του Κονγκό"
    }
   },
   {
@@ -259,22 +383,6 @@
     "zh": "一项全面的许可改革法案即将提交众议院。批评者想要阻止它",
     "fr": "Un vaste projet de réforme des permis est présenté à la Chambre. Les critiques veulent l'arrêter",
     "ar": "يتجه مشروع قانون إصلاح التصاريح الشامل إلى مجلس النواب. ويريد النقاد إيقافه"
-   }
-  },
-  {
-   "source": "NPR",
-   "title": "EPA testing for lead contamination after lead azide detonation in Iowa",
-   "url": "https://www.npr.org/2026/11/26/nx-s1-6054149/epa-testing-for-lead-contamination-after-lead-azide-detonation-in-iowa",
-   "date": "2026-11-26T09:42:44+00:00",
-   "t": {
-    "pt": "Testes da EPA para contaminação por chumbo após detonação de azida de chumbo em Iowa",
-    "es": "Pruebas de la EPA para detectar contaminación por plomo después de la detonación de azida de plomo en Iowa",
-    "it": "Test EPA per la contaminazione da piombo dopo la detonazione di azide di piombo in Iowa",
-    "zh": "美国环保署对爱荷华州叠氮化铅爆炸后的铅污染进行测试",
-    "fr": "Tests de l'EPA pour la contamination au plomb après la détonation d'azoture de plomb dans l'Iowa",
-    "ar": "اختبار وكالة حماية البيئة للتلوث بالرصاص بعد تفجير أزيد الرصاص في ولاية أيوا",
-    "de": "EPA-Test auf Bleiverunreinigung nach Bleiazid-Detonation in Iowa",
-    "el": "Δοκιμή EPA για μόλυνση από μόλυβδο μετά από έκρηξη με αζίδιο μολύβδου στην Αϊόβα"
    }
   }
  ]
