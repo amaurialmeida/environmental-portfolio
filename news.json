@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-04T22:29:42.005640+00:00",
+ "updated": "2026-12-05T04:19:43.815917+00:00",
  "items": [
+  {
+   "source": "NYTIMES",
+   "title": "‘A Powder Keg’: New Mexico Orders Urgent Nuclear Cleanup at Los Alamos",
+   "url": "https://www.nytimes.com/2026/12/04/climate/new-mexico-los-alamos-radioactive-waste-barrels.html",
+   "date": "2026-12-05T02:31:01+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "El Niño Drives Peru’s Anchovies Out of Reach",
+   "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
+   "date": "2026-12-05T01:27:50+00:00",
+   "t": {
+    "pt": "El Niño tira as anchovas do Peru do alcance",
+    "es": "El Niño deja las anchoas del Perú fuera de su alcance",
+    "it": "El Niño spinge le acciughe del Perù fuori portata",
+    "zh": "厄尔尼诺现象导致秘鲁凤尾鱼无法生产",
+    "fr": "El Niño rend les anchois du Pérou hors de portée",
+    "ar": "ظاهرة النينيو تبعد أسماك الأنشوجة في بيرو عن متناولها",
+    "de": "El Niño treibt Perus Sardellen außer Reichweite",
+    "el": "Ο Ελ Νίνιο διώχνει τους γαύρους του Περού εκτός πρόσβασης"
+   }
+  },
+  {
+   "source": "NPR",
+   "title": "A new law promises speedy construction — but will it harm endangered species?",
+   "url": "https://www.npr.org/2026/12/04/nx-s1-6063953/a-new-law-promises-speedy-construction-but-will-it-harm-endangered-species",
+   "date": "2026-12-04T23:36:42+00:00",
+   "t": {}
+  },
   {
    "source": "AL JAZEERA",
    "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
@@ -210,22 +240,6 @@
    }
   },
   {
-   "source": "NYTIMES",
-   "title": "El Niño Drives Peru’s Anchovies Out of Reach",
-   "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
-   "date": "2026-12-04T10:02:55+00:00",
-   "t": {
-    "pt": "El Niño tira as anchovas do Peru do alcance",
-    "es": "El Niño deja las anchoas del Perú fuera de su alcance",
-    "it": "El Niño spinge le acciughe del Perù fuori portata",
-    "zh": "厄尔尼诺现象导致秘鲁凤尾鱼无法生产",
-    "fr": "El Niño rend les anchois du Pérou hors de portée",
-    "ar": "ظاهرة النينيو تبعد أسماك الأنشوجة في بيرو عن متناولها",
-    "de": "El Niño treibt Perus Sardellen außer Reichweite",
-    "el": "Ο Ελ Νίνιο διώχνει τους γαύρους του Περού εκτός πρόσβασης"
-   }
-  },
-  {
    "source": "NATURE",
    "title": "‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?",
    "url": "https://www.nature.com/articles/d41586-026-03759-9",
@@ -255,22 +269,6 @@
     "ar": "يُظهر الفيديو ما يمكن أن يكون ارتفاع النفط من SS United States",
     "de": "Das Video zeigt, was Öl sein könnte, das aus der SS der Vereinigten Staaten steigt",
     "el": "Το βίντεο δείχνει τι θα μπορούσε να είναι το πετρέλαιο που ανεβαίνει από τα SS Ηνωμένες Πολιτείες"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Trump Signs Permitting Bill That Could Curb His Attacks on Wind and Solar",
-   "url": "https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html",
-   "date": "2026-12-03T22:11:33+00:00",
-   "t": {
-    "pt": "Trump assina projeto de lei que poderia conter seus ataques à energia eólica e solar",
-    "es": "Trump firma un proyecto de ley de permisos que podría frenar sus ataques a la energía eólica y solar",
-    "it": "Trump firma un disegno di legge che potrebbe frenare i suoi attacchi all’energia eolica e solare",
-    "zh": "特朗普签署允许法案，可以遏制他对风能和太阳能的攻击",
-    "fr": "Trump signe un projet de loi d'autorisation qui pourrait freiner ses attaques contre l'énergie éolienne et solaire",
-    "ar": "ترامب يوقع على مشروع قانون يسمح بكبح هجماته على طاقة الرياح والطاقة الشمسية",
-    "de": "Trump unterzeichnet ein Genehmigungsgesetz, das seine Angriffe auf Wind- und Solarenergie eindämmen könnte",
-    "el": "Ο Τραμπ υπογράφει νομοσχέδιο που θα μπορούσε να περιορίσει τις επιθέσεις του στην αιολική και την ηλιακή ενέργεια"
    }
   },
   {
@@ -367,22 +365,6 @@
     "ar": "الدعاوى القضائية التي أنشأها الذكاء الاصطناعي تغمر المحاكم الألمانية",
     "de": "KI-generierte Klagen überschwemmen deutsche Gerichte",
     "el": "Οι αγωγές που δημιουργούνται από την τεχνητή νοημοσύνη κατακλύζουν τα γερμανικά δικαστήρια"
-   }
-  },
-  {
-   "source": "NPR",
-   "title": "A sweeping permitting reform bill is headed to the House. Critics want to stop it",
-   "url": "https://www.npr.org/2026/11/26/nx-s1-6046134/a-sweeping-permitting-reform-bill-is-headed-to-the-house-critics-want-to-stop-it",
-   "date": "2026-11-26T22:57:32+00:00",
-   "t": {
-    "de": "Dem Repräsentantenhaus wird ein umfassender Gesetzentwurf zur Genehmigung einer Reform vorgelegt. Kritiker wollen es stoppen",
-    "el": "Στη Βουλή κατατίθεται νομοσχέδιο μεταρρυθμίσεων σαρωτικών αδειών. Οι κριτικοί θέλουν να το σταματήσουν",
-    "pt": "Um amplo projeto de lei de reforma de licenças está sendo encaminhado à Câmara. Os críticos querem parar com isso",
-    "es": "Un amplio proyecto de ley de reforma de permisos se dirige a la Cámara. Los críticos quieren detenerlo",
-    "it": "Un ampio disegno di legge di riforma delle autorizzazioni è diretto alla Camera. I critici vogliono fermarlo",
-    "zh": "一项全面的许可改革法案即将提交众议院。批评者想要阻止它",
-    "fr": "Un vaste projet de réforme des permis est présenté à la Chambre. Les critiques veulent l'arrêter",
-    "ar": "يتجه مشروع قانون إصلاح التصاريح الشامل إلى مجلس النواب. ويريد النقاد إيقافه"
    }
   }
  ]
