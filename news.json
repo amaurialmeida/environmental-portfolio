@@ -1,12 +1,165 @@
 {
- "updated": "2026-12-05T04:19:43.815917+00:00",
+ "updated": "2026-12-05T14:19:03.906669+00:00",
  "items": [
+  {
+   "source": "GUARDIAN",
+   "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
+   "date": "2026-12-05T12:52:49+00:00",
+   "t": {
+    "pt": "Crescem os temores de que um navio-tanque russo apreendido possa derramar óleo na Costa Jurássica",
+    "es": "Crecen los temores de que el petrolero ruso incautado pueda derramar petróleo en la Costa Jurásica",
+    "it": "Crescono i timori che una petroliera russa sequestrata possa sversare petrolio sulla Jurassic Coast",
+    "zh": "人们越来越担心被扣押的俄罗斯油轮可能会在侏罗纪海岸泄漏石油",
+    "fr": "Les craintes grandissent quant au fait qu'un pétrolier russe saisi pourrait déverser du pétrole sur la côte jurassique",
+    "ar": "تتزايد المخاوف من احتمال تسرب النفط من الناقلة الروسية المحتجزة إلى الساحل الجوراسي",
+    "de": "Es wächst die Befürchtung, dass ein beschlagnahmter russischer Tanker Öl an der Jurassic Coast auslaufen lassen könnte",
+    "el": "Αυξάνονται οι φόβοι ότι το κατασχεθέν ρωσικό τάνκερ θα μπορούσε να χυθεί πετρέλαιο στην ακτή Jurassic"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Wildlife charity launches winter bird appeal",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2xyek507ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-05T11:13:59+00:00",
+   "t": {
+    "pt": "Instituição de caridade para vida selvagem lança apelo às aves de inverno",
+    "es": "Una organización benéfica de vida silvestre lanza un llamamiento para las aves de invierno",
+    "it": "L'organizzazione benefica per la fauna selvatica lancia un appello agli uccelli invernali",
+    "zh": "野生动物慈善机构发起冬季鸟类呼吁",
+    "fr": "Une association caritative pour la faune lance un appel aux oiseaux d'hiver",
+    "ar": "جمعية الحياة البرية الخيرية تطلق نداء الطيور الشتوية",
+    "de": "Wohltätigkeitsorganisation für Wildtiere startet Wintervogel-Appell",
+    "el": "Η φιλανθρωπική οργάνωση Wildlife ξεκινά τη χειμερινή έκκληση για τα πουλιά"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Gaza families face winter storms in fragile, flooded tents",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
+   "date": "2026-12-05T10:54:13+00:00",
+   "t": {
+    "pt": "Famílias de Gaza enfrentam tempestades de inverno em tendas frágeis e inundadas",
+    "es": "Familias de Gaza enfrentan tormentas invernales en frágiles tiendas de campaña inundadas",
+    "it": "Le famiglie di Gaza affrontano le tempeste invernali in tende fragili e allagate",
+    "zh": "加沙家庭在脆弱、被水淹没的帐篷中面临冬季风暴",
+    "fr": "Les familles de Gaza font face aux tempêtes hivernales dans des tentes fragiles et inondées",
+    "ar": "تواجه عائلات غزة العواصف الشتوية في خيام هشة ومغمرة بالمياه",
+    "de": "Familien im Gazastreifen sind in zerbrechlichen, überfluteten Zelten Winterstürmen ausgesetzt",
+    "el": "Οι οικογένειες της Γάζας αντιμετωπίζουν χειμερινές καταιγίδες σε εύθραυστες, πλημμυρισμένες σκηνές"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
+   "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-05T10:09:33+00:00",
+   "t": {
+    "pt": "De inundações a incêndios florestais, como o El Niño está provocando condições climáticas severas em todo o mundo",
+    "es": "Desde inundaciones hasta incendios forestales, cómo El Niño está provocando condiciones climáticas adversas en todo el mundo",
+    "it": "Dalle inondazioni agli incendi, ecco come El Niño sta causando maltempo in tutto il mondo",
+    "zh": "从洪水到野火，厄尔尼诺现象如何在世界各地造成恶劣天气",
+    "fr": "Des inondations aux incendies de forêt, comment El Niño provoque des phénomènes météorologiques extrêmes dans le monde",
+    "ar": "من الفيضانات إلى حرائق الغابات، كيف تقود ظاهرة النينيو الطقس القاسي في جميع أنحاء العالم؟",
+    "de": "Von Überschwemmungen bis hin zu Waldbränden: El Niño sorgt weltweit für Unwetter",
+    "el": "Από τις πλημμύρες μέχρι τις πυρκαγιές, πώς ο Ελ Νίνιο οδηγεί τα έντονα καιρικά φαινόμενα σε όλο τον κόσμο"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook",
+   "url": "https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html",
+   "date": "2026-12-05T10:02:34+00:00",
+   "t": {
+    "pt": "A derrota na lei de energia força os grupos verdes a repensar seu manual",
+    "es": "La derrota del proyecto de ley de energía obliga a los grupos ecologistas a repensar su estrategia",
+    "it": "La sconfitta sulla bolletta energetica costringe i gruppi verdi a ripensare il loro programma",
+    "zh": "能源法案的失败迫使绿色团体重新思考他们的策略",
+    "fr": "La défaite du projet de loi sur l’énergie oblige les groupes verts à repenser leur stratégie",
+    "ar": "الهزيمة على مشروع قانون الطاقة تجبر المجموعات الخضراء على إعادة التفكير في قواعد اللعبة الخاصة بها",
+    "de": "Die Niederlage beim Energiegesetz zwingt grüne Gruppen, ihre Strategie zu überdenken",
+    "el": "Η ήττα στον λογαριασμό ενέργειας αναγκάζει τις Πράσινες Ομάδες να ξανασκεφτούν το βιβλίο τους"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
+   "url": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
+   "date": "2026-12-05T10:00:23+00:00",
+   "t": {
+    "pt": "Chefes dos bombeiros na Inglaterra pedem financiamento para combater inundações em meio a um grande aumento nas chamadas",
+    "es": "Los jefes de bomberos de Inglaterra piden financiación para hacer frente a las inundaciones en medio de un gran aumento de las llamadas",
+    "it": "I capi dei vigili del fuoco in Inghilterra chiedono finanziamenti per affrontare le inondazioni in un forte aumento delle chiamate",
+    "zh": "英格兰消防队长呼吁提供资金应对洪水，救援人数大幅增加",
+    "fr": "Les chefs des pompiers d'Angleterre demandent des fonds pour lutter contre les inondations dans un contexte de forte augmentation des interventions",
+    "ar": "يدعو رؤساء الإطفاء في إنجلترا إلى توفير التمويل لمعالجة الفيضانات وسط ارتفاع كبير في وسائل الشرح",
+    "de": "Feuerwehrchefs in England fordern finanzielle Mittel zur Bekämpfung von Überschwemmungen, da die Zahl der Einsätze stark zunimmt",
+    "el": "Οι αρχηγοί της πυροσβεστικής στην Αγγλία ζητούν χρηματοδότηση για την αντιμετώπιση των πλημμυρών εν μέσω μεγάλης αύξησης των κλήσεων"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
+   "url": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss",
+   "date": "2026-12-05T09:27:29+00:00",
+   "t": {
+    "pt": "‘Chega de cerco’: os residentes de Gaza lutam contra enchentes e doenças",
+    "es": "“Basta de asedio”: los residentes de Gaza luchan contra las inundaciones y las enfermedades",
+    "it": "“Basta con l’assedio”: i residenti di Gaza combattono le inondazioni e le malattie",
+    "zh": "“围困已经够了”：加沙居民与洪水和疾病作斗争",
+    "fr": "« Assez de siège » : les habitants de Gaza luttent contre les inondations et les maladies",
+    "ar": "\"كفى حصاراً\": سكان غزة يكافحون مياه الفيضانات والأمراض",
+    "de": "„Genug mit der Belagerung“: Die Bewohner von Gaza kämpfen mit Überschwemmungen und Krankheiten",
+    "el": "«Αρκετά με την πολιορκία»: Οι κάτοικοι της Γάζας μάχονται με τις πλημμύρες και τις ασθένειες"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Volunteers plant hundreds of wildflowers for bees",
+   "url": "https://www.bbc.co.uk/news/articles/cmzx93y7xkkyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-05T07:13:55+00:00",
+   "t": {
+    "pt": "Voluntários plantam centenas de flores silvestres para abelhas",
+    "es": "Voluntarios plantan cientos de flores silvestres para las abejas",
+    "it": "I volontari piantano centinaia di fiori di campo per le api",
+    "zh": "志愿者为蜜蜂种植数百朵野花",
+    "fr": "Des bénévoles plantent des centaines de fleurs sauvages pour les abeilles",
+    "ar": "يقوم المتطوعون بزراعة مئات الزهور البرية للنحل",
+    "de": "Freiwillige pflanzen Hunderte von Wildblumen für Bienen",
+    "el": "Εθελοντές φυτεύουν εκατοντάδες αγριολούλουδα για τις μέλισσες"
+   }
+  },
+  {
+   "source": "DW",
+   "title": "Pakistan: Militants storm mining project and take foreign hostages",
+   "url": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-05T04:04:00+00:00",
+   "t": {
+    "pt": "Paquistão: Militantes invadem projeto de mineração e fazem reféns estrangeiros",
+    "es": "Pakistán: Militantes asaltan un proyecto minero y toman rehenes extranjeros",
+    "it": "Pakistan: i militanti assaltano un progetto minerario e prendono ostaggi stranieri",
+    "zh": "巴基斯坦：武装分子袭击采矿项目并劫持外国人质",
+    "fr": "Pakistan : des militants prennent d’assaut un projet minier et prennent des otages étrangers",
+    "ar": "باكستان: مسلحون يقتحمون مشروع التعدين ويأخذون رهائن أجانب",
+    "de": "Pakistan: Militante stürmen ein Bergbauprojekt und nehmen ausländische Geiseln",
+    "el": "Πακιστάν: Μαχητές εισβάλλουν στο εξορυκτικό έργο και παίρνουν ξένους ομήρους"
+   }
+  },
   {
    "source": "NYTIMES",
    "title": "‘A Powder Keg’: New Mexico Orders Urgent Nuclear Cleanup at Los Alamos",
    "url": "https://www.nytimes.com/2026/12/04/climate/new-mexico-los-alamos-radioactive-waste-barrels.html",
    "date": "2026-12-05T02:31:01+00:00",
-   "t": {}
+   "t": {
+    "pt": "‘Um barril de pólvora’: Novo México ordena limpeza nuclear urgente em Los Alamos",
+    "es": "‘Un polvorín’: Nuevo México ordena una limpieza nuclear urgente en Los Álamos",
+    "it": "“Una polveriera”: il New Mexico ordina un’urgente pulizia nucleare a Los Alamos",
+    "zh": "“火药桶”：新墨西哥州下令对洛斯阿拉莫斯进行紧急核清理",
+    "fr": "« Une poudrière » : le Nouveau-Mexique ordonne un nettoyage nucléaire urgent à Los Alamos",
+    "ar": "\"برميل بارود\": نيو مكسيكو تأمر بإجراء تنظيف نووي عاجل في لوس ألاموس",
+    "de": "„Ein Pulverfass“: New Mexico ordnet dringende nukleare Säuberung in Los Alamos an",
+    "el": "«A Powder Keg»: Το Νέο Μεξικό παραγγέλνει επείγοντα πυρηνικό καθαρισμό στο Λος Άλαμος"
+   }
   },
   {
    "source": "NYTIMES",
@@ -29,22 +182,15 @@
    "title": "A new law promises speedy construction — but will it harm endangered species?",
    "url": "https://www.npr.org/2026/12/04/nx-s1-6063953/a-new-law-promises-speedy-construction-but-will-it-harm-endangered-species",
    "date": "2026-12-04T23:36:42+00:00",
-   "t": {}
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
-   "date": "2026-12-04T21:30:18+00:00",
    "t": {
-    "pt": "Lewis Hamilton pede esforço internacional urgente de alívio das enchentes em Gaza",
-    "es": "Lewis Hamilton insta a un esfuerzo internacional urgente de ayuda contra las inundaciones en Gaza",
-    "it": "Lewis Hamilton sollecita urgenti interventi internazionali di soccorso in caso di alluvioni a Gaza",
-    "zh": "刘易斯·汉密尔顿敦促国际社会紧急开展加沙洪灾救援工作",
-    "fr": "Lewis Hamilton appelle à une action internationale urgente de secours contre les inondations à Gaza",
-    "ar": "لويس هاميلتون يحث على بذل جهود دولية عاجلة للإغاثة من الفيضانات في غزة",
-    "de": "Lewis Hamilton drängt auf dringende internationale Fluthilfemaßnahmen in Gaza",
-    "el": "Ο Λιούις Χάμιλτον προτρέπει την επείγουσα διεθνή προσπάθεια ανακούφισης από τις πλημμύρες στη Γάζα"
+    "pt": "Uma nova lei promete construção rápida – mas prejudicará espécies ameaçadas?",
+    "es": "Una nueva ley promete una construcción rápida, pero ¿perjudicará a las especies en peligro de extinción?",
+    "it": "Una nuova legge promette una costruzione rapida, ma danneggerà le specie in via di estinzione?",
+    "zh": "一项新法律承诺迅速制定——但它会伤害濒临灭绝的物种吗？",
+    "fr": "Une nouvelle loi promet une construction rapide – mais nuira-t-elle aux espèces menacées ?",
+    "ar": "يعد القانون الجديد بالبناء السريع، لكن هل سيضر بالأنواع المهددة بالانقراض؟",
+    "de": "Ein neues Gesetz verspricht einen zügigen Bau – aber wird es gefährdeten Arten schaden?",
+    "el": "Ένας νέος νόμος υπόσχεται γρήγορη κατασκευή — αλλά θα βλάψει τα απειλούμενα είδη;"
    }
   },
   {
@@ -113,54 +259,6 @@
   },
   {
    "source": "DW",
-   "title": "Polar bear triplets born at Danish wildlife park",
-   "url": "https://www.dw.com/en/polar-bear-triplets-born-at-danish-wildlife-park/a-80144391?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-04T15:53:00+00:00",
-   "t": {
-    "pt": "Nascem trigêmeos ursos polares em parque de vida selvagem dinamarquês",
-    "es": "Nacen trillizos de osos polares en un parque natural danés",
-    "it": "Tre gemelli di orsi polari nati nel parco faunistico danese",
-    "zh": "丹麦野生动物园诞生北极熊三胞胎",
-    "fr": "Des triplés d'ours polaires sont nés dans un parc animalier danois",
-    "ar": "ولادة ثلاثة توائم من الدب القطبي في حديقة الحياة البرية الدنماركية",
-    "de": "Eisbären-Drillinge im dänischen Wildpark geboren",
-    "el": "Τρίδυμα πολικής αρκούδας γεννήθηκαν στο πάρκο άγριας ζωής της Δανίας"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
-   "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-04T14:52:51+00:00",
-   "t": {
-    "pt": "Duas pessoas e um cachorro resgatados de enchentes no Arizona",
-    "es": "Dos personas y un perro rescatados de una rápida inundación en Arizona",
-    "it": "Due persone e un cane salvati dalle acque alluvionali in rapido movimento in Arizona",
-    "zh": "亚利桑那州快速移动的洪水中两人和狗被救出",
-    "fr": "Deux personnes et un chien sauvés des eaux de crue rapides en Arizona",
-    "ar": "تم إنقاذ شخصين وكلب من مياه الفيضانات السريعة في ولاية أريزونا",
-    "de": "Zwei Menschen und ein Hund wurden in Arizona aus schnell fließendem Hochwasser gerettet",
-    "el": "Δύο άνθρωποι και σκύλος διασώθηκαν από τα γρήγορα κινούμενα νερά της πλημμύρας στην Αριζόνα"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Top US retailers abandon commitments to reduce plastic and toxic chemical use",
-   "url": "https://www.theguardian.com/us-news/2026/dec/04/retailers-abandon-commitments-plastic-toxic-chemical-use",
-   "date": "2026-12-04T13:00:53+00:00",
-   "t": {
-    "pt": "Os principais varejistas dos EUA abandonam compromissos de redução do uso de plástico e produtos químicos tóxicos",
-    "es": "Los principales minoristas estadounidenses abandonan sus compromisos de reducir el uso de plástico y productos químicos tóxicos",
-    "it": "I principali rivenditori statunitensi abbandonano gli impegni per ridurre l’uso di plastica e prodotti chimici tossici",
-    "zh": "美国顶级零售商放弃减少塑料和有毒化学品使用的承诺",
-    "fr": "Les principaux détaillants américains abandonnent leurs engagements visant à réduire l’utilisation du plastique et des produits chimiques toxiques",
-    "ar": "يتخلى كبار تجار التجزئة في الولايات المتحدة عن التزاماتهم بالحد من استخدام البلاستيك والمواد الكيميائية السامة",
-    "de": "Führende US-Einzelhändler geben ihre Verpflichtungen zur Reduzierung des Einsatzes von Plastik und giftigen Chemikalien auf",
-    "el": "Οι κορυφαίοι λιανοπωλητές στις ΗΠΑ εγκαταλείπουν τις δεσμεύσεις τους για μείωση της χρήσης πλαστικών και τοξικών χημικών"
-   }
-  },
-  {
-   "source": "DW",
    "title": "Germany's energy transition boosted by first electricity highway",
    "url": "https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-04T12:43:00+00:00",
@@ -173,70 +271,6 @@
     "ar": "تم تعزيز تحول الطاقة في ألمانيا من خلال أول طريق سريع للكهرباء",
     "de": "Deutschlands Energiewende wird durch die erste Stromautobahn vorangetrieben",
     "el": "Η ενεργειακή μετάβαση της Γερμανίας ενισχύθηκε από τον πρώτο αυτοκινητόδρομο ηλεκτρικής ενέργειας"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
-   "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
-   "date": "2026-12-04T12:38:52+00:00",
-   "t": {
-    "pt": "O número oficial de mortos no Nepal devido às inundações de verão ultrapassa os 5.000",
-    "es": "La cifra oficial de muertos en Nepal por las inundaciones de verano supera los 5.000",
-    "it": "Il bilancio ufficiale delle vittime delle inondazioni estive in Nepal supera le 5.000 unità",
-    "zh": "尼泊尔官方公布的夏季洪水死亡人数已超过 5,000 人",
-    "fr": "Le bilan officiel des inondations au Népal dépasse les 5 000 morts",
-    "ar": "العدد الرسمي للقتلى في نيبال بسبب فيضانات الصيف يتجاوز 5000 شخص",
-    "de": "Nepals offizielle Zahl der Todesopfer durch Überschwemmungen im Sommer steigt auf über 5.000",
-    "el": "Ο επίσημος αριθμός των νεκρών από τις καλοκαιρινές πλημμύρες στο Νεπάλ ξεπέρασε τους 5.000"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Republicans attack climate program teaching judges about ties to fossil fuels",
-   "url": "https://www.theguardian.com/us-news/2026/dec/04/republicans-attack-climate-science-us-courts-fossil-fuels",
-   "date": "2026-12-04T12:30:52+00:00",
-   "t": {
-    "pt": "Republicanos atacam programa climático que ensina juízes sobre ligações com combustíveis fósseis",
-    "es": "Los republicanos atacan el programa climático que enseña a los jueces sobre los vínculos con los combustibles fósiles",
-    "it": "I repubblicani attaccano il programma sul clima che insegna ai giudici i legami con i combustibili fossili",
-    "zh": "共和党人攻击向法官教授有关化石燃料关系的气候计划",
-    "fr": "Les Républicains attaquent un programme climatique qui enseigne aux juges les liens avec les combustibles fossiles",
-    "ar": "يهاجم الجمهوريون برنامج المناخ الذي يعلم القضاة العلاقات مع الوقود الأحفوري",
-    "de": "Republikaner greifen Klimaprogramm an, das Richter über Verbindungen zu fossilen Brennstoffen aufklärt",
-    "el": "Οι Ρεπουμπλικάνοι επιτίθενται στο πρόγραμμα για το κλίμα που διδάσκει δικαστές για τους δεσμούς με τα ορυκτά καύσιμα"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Dolphin sightings off west coast of Scotland reach record levels",
-   "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-04T11:56:19+00:00",
-   "t": {
-    "pt": "Avistamentos de golfinhos na costa oeste da Escócia atingem níveis recordes",
-    "es": "Los avistamientos de delfines en la costa oeste de Escocia alcanzan niveles récord",
-    "it": "Gli avvistamenti di delfini al largo della costa occidentale della Scozia raggiungono livelli record",
-    "zh": "苏格兰西海岸海豚目击事件达到创纪录水平",
-    "fr": "Les observations de dauphins au large de la côte ouest de l’Écosse atteignent des niveaux records",
-    "ar": "وصلت مشاهدات الدلافين قبالة الساحل الغربي لاسكتلندا إلى مستويات قياسية",
-    "de": "Delfinsichtungen vor der Westküste Schottlands erreichen Rekordwerte",
-    "el": "Οι θεάσεις δελφινιών στα ανοιχτά της δυτικής ακτής της Σκωτίας φτάνουν σε επίπεδα ρεκόρ"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "'I can't go home', Nepal flood survivor recalls",
-   "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-04T11:37:49+00:00",
-   "t": {
-    "pt": "‘Não posso voltar para casa’, lembra sobrevivente da enchente no Nepal",
-    "es": "\"No puedo volver a casa\", recuerda un superviviente de las inundaciones en Nepal",
-    "it": "\"Non posso tornare a casa\", ricorda il sopravvissuto all'alluvione del Nepal",
-    "zh": "尼泊尔洪水幸存者回忆“我无法回家”",
-    "fr": "\"Je ne peux pas rentrer chez moi\", se souvient un survivant des inondations au Népal",
-    "ar": "يتذكر أحد الناجين من الفيضانات في نيبال: \"لا أستطيع العودة إلى منزلي\".",
-    "de": "„Ich kann nicht nach Hause“, erinnert sich ein Überlebender der Überschwemmung in Nepal",
-    "el": "«Δεν μπορώ να πάω σπίτι», θυμάται ο επιζών από τις πλημμύρες του Νεπάλ"
    }
   },
   {
@@ -349,22 +383,6 @@
     "ar": "يُظهر الفيديو ما يمكن أن يكون ارتفاع النفط من SS United States",
     "de": "Das Video zeigt, was Öl sein könnte, das aus der SS der Vereinigten Staaten steigt",
     "el": "Το βίντεο δείχνει τι θα μπορούσε να είναι το πετρέλαιο που ανεβαίνει από τα SS Ηνωμένες Πολιτείες"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "AI-generated lawsuits flood German courts",
-   "url": "https://www.dw.com/en/ai-generated-lawsuits-flood-german-courts/a-80076247?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-11-28T14:13:00+00:00",
-   "t": {
-    "pt": "Ações judiciais geradas por IA inundam os tribunais alemães",
-    "es": "Las demandas generadas por IA inundan los tribunales alemanes",
-    "it": "Le cause legali generate dall’intelligenza artificiale invadono i tribunali tedeschi",
-    "zh": "人工智能生成的诉讼涌入德国法院",
-    "fr": "Les procès générés par l’IA inondent les tribunaux allemands",
-    "ar": "الدعاوى القضائية التي أنشأها الذكاء الاصطناعي تغمر المحاكم الألمانية",
-    "de": "KI-generierte Klagen überschwemmen deutsche Gerichte",
-    "el": "Οι αγωγές που δημιουργούνται από την τεχνητή νοημοσύνη κατακλύζουν τα γερμανικά δικαστήρια"
    }
   }
  ]
