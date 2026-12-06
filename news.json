@@ -1,40 +1,181 @@
 {
- "updated": "2026-12-06T03:56:18.322980+00:00",
+ "updated": "2026-12-06T13:25:13.661861+00:00",
  "items": [
+  {
+   "source": "GUARDIAN",
+   "title": "‘Dying a silent death’: the lotus flowers are back in Kashmir’s Wular Lake – so why are other species struggling?",
+   "url": "https://www.theguardian.com/environment/2026/dec/06/wular-lake-kashmir-ecological-collapse-lotus-flowers-oxygen-starved-aoe",
+   "date": "2026-12-06T12:00:55+00:00",
+   "t": {
+    "pt": "‘Morrendo uma morte silenciosa’: as flores de lótus estão de volta ao Lago Wular da Caxemira – então por que outras espécies estão lutando?",
+    "es": "“Morir en silencio”: las flores de loto han vuelto al lago Wular de Cachemira. Entonces, ¿por qué otras especies luchan?",
+    "it": "“Morire di una morte silenziosa”: i fiori di loto sono tornati nel lago Wular del Kashmir – allora perché altre specie sono in difficoltà?",
+    "zh": "“默默地死去”：荷花又回到了克什米尔的乌拉尔湖——那么为什么其他物种却在挣扎呢？",
+    "fr": "« Mourir d'une mort silencieuse » : les fleurs de lotus sont de retour dans le lac Wular au Cachemire – alors pourquoi les autres espèces sont-elles en difficulté ?",
+    "ar": "\"الموت الصامت\": عادت زهور اللوتس إلى بحيرة وولار في كشمير - فلماذا تكافح الأنواع الأخرى؟",
+    "de": "„Sterben eines stillen Todes“: Die Lotusblumen sind zurück im Wular-See in Kaschmir – warum haben andere Arten also Probleme?",
+    "el": "«Πεθαίνοντας έναν σιωπηλό θάνατο»: τα λουλούδια του λωτού επιστρέφουν στη λίμνη Wular του Κασμίρ – γιατί λοιπόν άλλα είδη αγωνίζονται;"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
+   "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
+   "date": "2026-12-06T10:02:14+00:00",
+   "t": {
+    "pt": "El Niño está enfraquecendo uma defesa natural fundamental contra o aquecimento",
+    "es": "El Niño está debilitando una defensa natural clave contra el calentamiento",
+    "it": "El Niño sta indebolendo una difesa naturale fondamentale contro il riscaldamento globale",
+    "zh": "厄尔尼诺现象正在削弱抵御气候变暖的重要自然防御机制",
+    "fr": "El Niño affaiblit une défense naturelle essentielle contre le réchauffement",
+    "ar": "ظاهرة النينيو تضعف دفاعًا طبيعيًا رئيسيًا ضد ظاهرة الاحتباس الحراري",
+    "de": "El Niño schwächt eine wichtige natürliche Abwehr gegen die Erwärmung",
+    "el": "Το Ελ Νίνιο αποδυναμώνει μια βασική φυσική άμυνα κατά της υπερθέρμανσης"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.",
+   "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+   "date": "2026-12-06T10:00:19+00:00",
+   "t": {
+    "pt": "Trump renunciou às regras de poluição em uma fábrica no Texas. Está vomitando substâncias cancerígenas.",
+    "es": "Trump renunció a las normas de contaminación en una planta de Texas. Está arrojando carcinógenos.",
+    "it": "Trump ha rinunciato alle norme sull’inquinamento in uno stabilimento del Texas. Sta vomitando agenti cancerogeni.",
+    "zh": "特朗普放弃了德克萨斯州一家工厂的污染规定。它正在喷出致癌物质。",
+    "fr": "Trump a renoncé aux règles sur la pollution dans une usine du Texas. Cela crache des substances cancérigènes.",
+    "ar": "تنازل ترامب عن قواعد التلوث في مصنع في تكساس. إنها تقذف المواد المسرطنة.",
+    "de": "Trump hat die Umweltverschmutzungsvorschriften in einem Werk in Texas außer Kraft gesetzt. Es speit Karzinogene aus.",
+    "el": "Ο Τραμπ παραιτήθηκε από τους κανόνες ρύπανσης σε εργοστάσιο του Τέξας. Εκτοξεύει καρκινογόνες ουσίες."
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Five celestial events to look out for this winter",
+   "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T09:49:06+00:00",
+   "t": {
+    "pt": "Cinco eventos celestiais a serem observados neste inverno",
+    "es": "Cinco eventos celestes a tener en cuenta este invierno",
+    "it": "Cinque eventi celesti a cui prestare attenzione quest'inverno",
+    "zh": "今年冬天值得关注的五个天体事件",
+    "fr": "Cinq événements célestes à surveiller cet hiver",
+    "ar": "خمسة أحداث سماوية يجب الانتباه إليها هذا الشتاء",
+    "de": "Fünf himmlische Ereignisse, auf die Sie diesen Winter achten sollten",
+    "el": "Πέντε ουράνια γεγονότα που πρέπει να προσέξετε αυτόν τον χειμώνα"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Meet the goats soft-launching Scottish-grown cashmere",
+   "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T08:02:46+00:00",
+   "t": {
+    "pt": "Conheça as cabras que lançam caxemira cultivada na Escócia",
+    "es": "Conozca a las cabras que lanzan suavemente la cachemira cultivada en Escocia",
+    "it": "Incontra le capre che lanciano dolcemente il cashmere scozzese",
+    "zh": "认识一下山羊，苏格兰产羊绒的软启动",
+    "fr": "Rencontrez les chèvres qui lancent en douceur du cachemire cultivé en Écosse",
+    "ar": "تعرف على الكشمير الاسكتلندي الذي يطلقه الماعز بشكل ناعم",
+    "de": "Lernen Sie den Ziegen-Kaschmir aus schottischem Anbau kennen",
+    "el": "Γνωρίστε τα κατσίκια που εκτοξεύουν μαλακό κασμίρ Σκωτίας"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+   "date": "2026-12-06T07:27:39+00:00",
+   "t": {
+    "pt": "Surfista na casa dos 20 anos morto em suposto ataque de tubarão na costa sul de NSW",
+    "es": "Surfista de unos 20 años muere en presunto ataque de tiburón en la costa sur de Nueva Gales del Sur",
+    "it": "Surfista ventenne ucciso in un sospetto attacco di squalo sulla costa meridionale del NSW",
+    "zh": "新南威尔士州南海岸 20 多岁冲浪者涉嫌鲨鱼袭击身亡",
+    "fr": "Un surfeur d'une vingtaine d'années tué dans une attaque présumée de requin sur la côte sud de Nouvelle-Galles du Sud",
+    "ar": "قُتل راكب أمواج في العشرينات من عمره في هجوم سمكة قرش مشتبه به على الساحل الجنوبي لولاية نيو ساوث ويلز",
+    "de": "Surfer in den Zwanzigern bei mutmaßlichem Hai-Angriff an der Südküste von New South Wales getötet",
+    "el": "Σέρφερ στα 20 του σκοτώθηκε σε ύποπτη επίθεση καρχαρία στη νότια ακτή της ΝΝΟ"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Rare butterfly's future 'can't be taken for granted'",
+   "url": "https://www.bbc.co.uk/news/articles/cvkg5lpgwnwxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T06:30:24+00:00",
+   "t": {
+    "pt": "O futuro da borboleta rara “não pode ser dado como certo”",
+    "es": "El futuro de una rara mariposa \"no se puede dar por sentado\"",
+    "it": "Il futuro delle farfalle rare “non può essere dato per scontato”",
+    "zh": "稀有蝴蝶的未来“不能被视为理所当然”",
+    "fr": "L’avenir d’un papillon rare « ne peut être tenu pour acquis »",
+    "ar": "مستقبل الفراشة النادرة \"لا يمكن اعتباره أمرا مفروغا منه\"",
+    "de": "Die Zukunft eines seltenen Schmetterlings ist „nicht selbstverständlich“",
+    "el": "Το μέλλον της σπάνιας πεταλούδας «δεν μπορεί να θεωρηθεί δεδομένο»"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Zoo 'delighted' to announce birth of cheetah cubs",
+   "url": "https://www.bbc.co.uk/news/videos/cmgred8qwng4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T06:29:25+00:00",
+   "t": {
+    "pt": "Zoológico 'encantado' em anunciar nascimento de filhotes de chita",
+    "es": "Zoológico \"encantado\" de anunciar el nacimiento de cachorros de guepardo",
+    "it": "Lo zoo è \"felicissimo\" di annunciare la nascita di cuccioli di ghepardo",
+    "zh": "动物园“很高兴”宣布猎豹幼崽的诞生",
+    "fr": "Le zoo est « ravi » d'annoncer la naissance de petits guépards",
+    "ar": "حديقة الحيوان \"مسرورة\" بالإعلان عن ولادة أشبال الفهد",
+    "de": "Der Zoo ist „erfreut“, die Geburt von Gepardenjungen bekannt zu geben",
+    "el": "Ο ζωολογικός κήπος «με χαρά» ανακοινώνει τη γέννηση των τσιτάχ"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
+   "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
+   "date": "2026-12-06T05:45:29+00:00",
+   "t": {
+    "pt": "Fortes chuvas provocam inundações e deslizamentos de terra no Equador à medida que o El Niño se intensifica",
+    "es": "Las fuertes lluvias provocan inundaciones y deslizamientos de tierra en Ecuador mientras El Niño se intensifica",
+    "it": "Le forti piogge provocano inondazioni e frane in Ecuador mentre El Nino si intensifica",
+    "zh": "厄尔尼诺现象加剧，厄瓜多尔暴雨引发洪水和山体滑坡",
+    "fr": "De fortes pluies provoquent des inondations et des glissements de terrain en Équateur alors qu'El Nino s'intensifie",
+    "ar": "تؤدي الأمطار الغزيرة إلى حدوث فيضانات وانهيارات أرضية في الإكوادور مع اشتداد ظاهرة النينيو",
+    "de": "Heftige Regenfälle lösen in Ecuador Überschwemmungen und Erdrutsche aus, da sich El Niño verstärkt",
+    "el": "Ισχυρές βροχοπτώσεις προκάλεσαν πλημμύρες και κατολισθήσεις στον Εκουαδόρ καθώς εντείνεται το Ελ Νίνιο"
+   }
+  },
   {
    "source": "AL JAZEERA",
    "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
    "url": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
    "date": "2026-12-06T03:40:01+00:00",
-   "t": {}
+   "t": {
+    "pt": "Inundações repentinas ferem pelo menos cinco pessoas e deslocam dezenas nos Açores, em Portugal",
+    "es": "Inundaciones repentinas hieren al menos a cinco personas y desplazan a decenas en las Azores de Portugal",
+    "it": "Le inondazioni improvvise ne feriscono almeno cinque e ne sfollano dozzine nelle Azzorre portoghesi",
+    "zh": "葡萄牙亚速尔群岛突发洪水造成至少五人受伤、数十人流离失所",
+    "fr": "Des crues éclair font au moins cinq blessés et déplacent des dizaines de personnes aux Açores au Portugal",
+    "ar": "تسببت الفيضانات المفاجئة في إصابة خمسة أشخاص على الأقل ونزوح العشرات في جزر الأزور بالبرتغال",
+    "de": "Bei Sturzfluten auf den Azoren in Portugal wurden mindestens fünf Menschen verletzt und Dutzende vertrieben",
+    "el": "Τουλάχιστον πέντε τραυματίζονται από πλημμύρες και δεκάδες εκτοπίζονται στις Αζόρες της Πορτογαλίας"
+   }
   },
   {
    "source": "NYTIMES",
    "title": "Democrats Are Quietly Rewriting Their Climate Agenda",
    "url": "https://www.nytimes.com/2026/12/01/climate/democrats-climate-agenda-congress-states.html",
    "date": "2026-12-06T02:33:41+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Five celestial events to look out for this winter",
-   "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-06T00:49:54+00:00",
-   "t": {}
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Cars swept away as floods devastate Portugal’s Azores",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
-   "date": "2026-12-06T00:21:19+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Meet the goats soft-launching Scottish-grown cashmere",
-   "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-05T22:37:56+00:00",
-   "t": {}
+   "t": {
+    "pt": "Os democratas estão reescrevendo silenciosamente a sua agenda climática",
+    "es": "Los demócratas están reescribiendo silenciosamente su agenda climática",
+    "it": "I democratici stanno riscrivendo silenziosamente la loro agenda sul clima",
+    "zh": "民主党人正在悄悄改写他们的气候议程",
+    "fr": "Les démocrates réécrivent tranquillement leur programme climatique",
+    "ar": "الديمقراطيون يعيدون كتابة أجندتهم المناخية بهدوء",
+    "de": "Die Demokraten schreiben stillschweigend ihre Klimaagenda um",
+    "el": "Οι Δημοκρατικοί ξαναγράφουν ήσυχα την ατζέντα τους για το κλίμα"
+   }
   },
   {
    "source": "NYTIMES",
@@ -85,86 +226,6 @@
    }
   },
   {
-   "source": "BBC",
-   "title": "Wildlife charity launches winter bird appeal",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2xyek507ko?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-05T11:13:59+00:00",
-   "t": {
-    "pt": "Instituição de caridade para vida selvagem lança apelo às aves de inverno",
-    "es": "Una organización benéfica de vida silvestre lanza un llamamiento para las aves de invierno",
-    "it": "L'organizzazione benefica per la fauna selvatica lancia un appello agli uccelli invernali",
-    "zh": "野生动物慈善机构发起冬季鸟类呼吁",
-    "fr": "Une association caritative pour la faune lance un appel aux oiseaux d'hiver",
-    "ar": "جمعية الحياة البرية الخيرية تطلق نداء الطيور الشتوية",
-    "de": "Wohltätigkeitsorganisation für Wildtiere startet Wintervogel-Appell",
-    "el": "Η φιλανθρωπική οργάνωση Wildlife ξεκινά τη χειμερινή έκκληση για τα πουλιά"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
-   "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-05T10:09:33+00:00",
-   "t": {
-    "pt": "De inundações a incêndios florestais, como o El Niño está provocando condições climáticas severas em todo o mundo",
-    "es": "Desde inundaciones hasta incendios forestales, cómo El Niño está provocando condiciones climáticas adversas en todo el mundo",
-    "it": "Dalle inondazioni agli incendi, ecco come El Niño sta causando maltempo in tutto il mondo",
-    "zh": "从洪水到野火，厄尔尼诺现象如何在世界各地造成恶劣天气",
-    "fr": "Des inondations aux incendies de forêt, comment El Niño provoque des phénomènes météorologiques extrêmes dans le monde",
-    "ar": "من الفيضانات إلى حرائق الغابات، كيف تقود ظاهرة النينيو الطقس القاسي في جميع أنحاء العالم؟",
-    "de": "Von Überschwemmungen bis hin zu Waldbränden: El Niño sorgt weltweit für Unwetter",
-    "el": "Από τις πλημμύρες μέχρι τις πυρκαγιές, πώς ο Ελ Νίνιο οδηγεί τα έντονα καιρικά φαινόμενα σε όλο τον κόσμο"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
-   "url": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
-   "date": "2026-12-05T10:00:23+00:00",
-   "t": {
-    "pt": "Chefes dos bombeiros na Inglaterra pedem financiamento para combater inundações em meio a um grande aumento nas chamadas",
-    "es": "Los jefes de bomberos de Inglaterra piden financiación para hacer frente a las inundaciones en medio de un gran aumento de las llamadas",
-    "it": "I capi dei vigili del fuoco in Inghilterra chiedono finanziamenti per affrontare le inondazioni in un forte aumento delle chiamate",
-    "zh": "英格兰消防队长呼吁提供资金应对洪水，救援人数大幅增加",
-    "fr": "Les chefs des pompiers d'Angleterre demandent des fonds pour lutter contre les inondations dans un contexte de forte augmentation des interventions",
-    "ar": "يدعو رؤساء الإطفاء في إنجلترا إلى توفير التمويل لمعالجة الفيضانات وسط ارتفاع كبير في وسائل الشرح",
-    "de": "Feuerwehrchefs in England fordern finanzielle Mittel zur Bekämpfung von Überschwemmungen, da die Zahl der Einsätze stark zunimmt",
-    "el": "Οι αρχηγοί της πυροσβεστικής στην Αγγλία ζητούν χρηματοδότηση για την αντιμετώπιση των πλημμυρών εν μέσω μεγάλης αύξησης των κλήσεων"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "‘A Powder Keg’: New Mexico Orders Urgent Nuclear Cleanup at Los Alamos",
-   "url": "https://www.nytimes.com/2026/12/04/climate/new-mexico-los-alamos-radioactive-waste-barrels.html",
-   "date": "2026-12-05T02:31:01+00:00",
-   "t": {
-    "pt": "‘Um barril de pólvora’: Novo México ordena limpeza nuclear urgente em Los Alamos",
-    "es": "‘Un polvorín’: Nuevo México ordena una limpieza nuclear urgente en Los Álamos",
-    "it": "“Una polveriera”: il New Mexico ordina un’urgente pulizia nucleare a Los Alamos",
-    "zh": "“火药桶”：新墨西哥州下令对洛斯阿拉莫斯进行紧急核清理",
-    "fr": "« Une poudrière » : le Nouveau-Mexique ordonne un nettoyage nucléaire urgent à Los Alamos",
-    "ar": "\"برميل بارود\": نيو مكسيكو تأمر بإجراء تنظيف نووي عاجل في لوس ألاموس",
-    "de": "„Ein Pulverfass“: New Mexico ordnet dringende nukleare Säuberung in Los Alamos an",
-    "el": "«A Powder Keg»: Το Νέο Μεξικό παραγγέλνει επείγοντα πυρηνικό καθαρισμό στο Λος Άλαμος"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "El Niño Drives Peru’s Anchovies Out of Reach",
-   "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
-   "date": "2026-12-05T01:27:50+00:00",
-   "t": {
-    "pt": "El Niño tira as anchovas do Peru do alcance",
-    "es": "El Niño deja las anchoas del Perú fuera de su alcance",
-    "it": "El Niño spinge le acciughe del Perù fuori portata",
-    "zh": "厄尔尼诺现象导致秘鲁凤尾鱼无法生产",
-    "fr": "El Niño rend les anchois du Pérou hors de portée",
-    "ar": "ظاهرة النينيو تبعد أسماك الأنشوجة في بيرو عن متناولها",
-    "de": "El Niño treibt Perus Sardellen außer Reichweite",
-    "el": "Ο Ελ Νίνιο διώχνει τους γαύρους του Περού εκτός πρόσβασης"
-   }
-  },
-  {
    "source": "NPR",
    "title": "A new law promises speedy construction — but will it harm endangered species?",
    "url": "https://www.npr.org/2026/12/04/nx-s1-6063953/a-new-law-promises-speedy-construction-but-will-it-harm-endangered-species",
@@ -178,22 +239,6 @@
     "ar": "يعد القانون الجديد بالبناء السريع، لكن هل سيضر بالأنواع المهددة بالانقراض؟",
     "de": "Ein neues Gesetz verspricht einen zügigen Bau – aber wird es gefährdeten Arten schaden?",
     "el": "Ένας νέος νόμος υπόσχεται γρήγορη κατασκευή — αλλά θα βλάψει τα απειλούμενα είδη;"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Burnham delays water industry bill after demanding route to public ownership",
-   "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
-   "date": "2026-12-04T19:37:56+00:00",
-   "t": {
-    "pt": "Burnham atrasa projeto de lei do setor de água após exigir caminho para propriedade pública",
-    "es": "Burnham retrasa el proyecto de ley de la industria del agua después de exigir una ruta hacia la propiedad pública",
-    "it": "Burnham ritarda il disegno di legge del settore idrico dopo aver chiesto il passaggio alla proprietà pubblica",
-    "zh": "伯纳姆在要求公有制后推迟了水业法案",
-    "fr": "Burnham retarde le projet de loi sur l’industrie de l’eau après avoir exigé la voie vers la propriété publique",
-    "ar": "برنهام يؤجل مشروع قانون صناعة المياه بعد المطالبة بالطريق إلى الملكية العامة",
-    "de": "Burnham verschiebt den Gesetzentwurf für die Wasserindustrie, nachdem er den Weg in öffentliches Eigentum gefordert hat",
-    "el": "Ο Μπέρνχαμ καθυστερεί τον λογαριασμό της βιομηχανίας ύδρευσης, αφού ζητά τη διαδρομή προς τη δημόσια ιδιοκτησία"
    }
   },
   {
