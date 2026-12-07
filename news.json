@@ -1,37 +1,89 @@
 {
- "updated": "2026-12-07T03:26:41.385902+00:00",
+ "updated": "2026-12-07T15:13:22.550008+00:00",
  "items": [
   {
    "source": "GUARDIAN",
-   "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
-   "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
-   "date": "2026-12-06T21:51:43+00:00",
-   "t": {
-    "pt": "Quase 5 milhões sob vigilância de tornado nos EUA em meio ao clima severo no sul",
-    "es": "Casi 5 millones de personas bajo vigilancia de tornado en EE. UU. en medio de condiciones climáticas severas en el sur",
-    "it": "Quasi 5 milioni sotto sorveglianza di tornado negli Stati Uniti a causa del maltempo nel sud",
-    "zh": "美国南部恶劣天气 近500万人受到龙卷风监视",
-    "fr": "Près de 5 millions de personnes sous surveillance tornade aux États-Unis en raison de conditions météorologiques extrêmes dans le sud",
-    "ar": "ما يقرب من 5 ملايين تحت مراقبة الإعصار في الولايات المتحدة وسط طقس شديد في الجنوب",
-    "de": "Fast 5 Millionen Menschen werden in den USA wegen Unwettern im Süden von Tornados beobachtet",
-    "el": "Σχεδόν 5 εκατομμύρια υπό παρακολούθηση ανεμοστρόβιλων στις ΗΠΑ εν μέσω έντονων καιρικών συνθηκών στο νότο"
-   }
+   "title": "Salmon-farming firms in Scotland accused of using legal ‘bullyboy tactics’",
+   "url": "https://www.theguardian.com/environment/2026/dec/07/salmon-fish-farming-multinationals-scotland-accused-using-legal-bullyboy-tactics",
+   "date": "2026-12-07T15:00:26+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+   "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-07T14:50:45+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming",
+   "url": "https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html",
+   "date": "2026-12-07T14:42:48+00:00",
+   "t": {}
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Norway FM: Israeli government created ‘permissive environment’ for Gaza war",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss",
+   "date": "2026-12-07T14:23:52+00:00",
+   "t": {}
   },
   {
    "source": "GUARDIAN",
-   "title": "Aerials show tornado destruction in Arkansas as severe weather hits southern US – video",
-   "url": "https://www.theguardian.com/us-news/video/2026/dec/06/aerial-footage-arkansas-tornado-storms-south",
-   "date": "2026-12-06T19:50:59+00:00",
-   "t": {
-    "pt": "Imagens aéreas mostram a destruição de tornados no Arkansas enquanto o clima severo atinge o sul dos EUA – vídeo",
-    "es": "Imágenes aéreas muestran la destrucción del tornado en Arkansas mientras el clima severo azota el sur de EE. UU. – video",
-    "it": "Le riprese aeree mostrano la distruzione dei tornado in Arkansas mentre il maltempo colpisce il sud degli Stati Uniti – video",
-    "zh": "航拍显示恶劣天气袭击美国南部阿肯色州遭受龙卷风破坏 - 视频",
-    "fr": "Des images aériennes montrent la destruction par une tornade dans l’Arkansas alors que des conditions météorologiques violentes frappent le sud des États-Unis – vidéo",
-    "ar": "تظهر الصور الجوية الدمار الذي خلفه الإعصار في أركنساس مع وصول الطقس القاسي إلى جنوب الولايات المتحدة – فيديو",
-    "de": "Luftaufnahmen zeigen Tornado-Zerstörung in Arkansas, als schweres Wetter den Süden der USA heimsucht – Video",
-    "el": "Κεραίες δείχνουν την καταστροφή από ανεμοστρόβιλο στο Αρκάνσας καθώς οι κακές καιρικές συνθήκες πλήττουν τις νότιες ΗΠΑ – βίντεο"
-   }
+   "title": "I'm expecting a baby this summer. Is that wrong, given the climate crisis? | Jess Harwood",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/07/expecting-a-baby-in-a-climate-crisis-jess-harwood",
+   "date": "2026-12-07T14:00:26+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Dow dumped record amount of likely cancer-causing toxin into air and Mississippi River",
+   "url": "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana",
+   "date": "2026-12-07T12:00:24+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "El Niño Is Here, and It’s Brutal",
+   "url": "https://www.nytimes.com/2026/12/07/podcasts/the-daily/el-nino-weather-peru-carlifornia.html",
+   "date": "2026-12-07T11:00:11+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Otters returning to Welsh rivers after 50 years",
+   "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-07T10:51:08+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Is There Life Beyond Earth?",
+   "url": "https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html",
+   "date": "2026-12-07T10:00:17+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Spring-like warmth sweeps across central and eastern US",
+   "url": "https://www.theguardian.com/environment/2026/dec/07/weather-tracker-spring-warmth-us-el-nino",
+   "date": "2026-12-07T09:04:34+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Otters make 'remarkable' return to rivers after 50 years",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-07T06:30:24+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Curlews have record year despite extreme weather",
+   "url": "https://www.bbc.co.uk/news/articles/crjeq1wnwnj0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-07T06:16:18+00:00",
+   "t": {}
   },
   {
    "source": "NYTIMES",
@@ -47,150 +99,6 @@
     "ar": "ظاهرة النينيو تضعف دفاعًا طبيعيًا رئيسيًا ضد ظاهرة الاحتباس الحراري",
     "de": "El Niño schwächt eine wichtige natürliche Abwehr gegen die Erwärmung",
     "el": "Το Ελ Νίνιο αποδυναμώνει μια βασική φυσική άμυνα κατά της υπερθέρμανσης"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "The picturesque California city under siege from the sea: ‘We’re constantly worried’",
-   "url": "https://www.theguardian.com/us-news/2026/dec/06/california-el-nino-storms-pacifica",
-   "date": "2026-12-06T16:00:01+00:00",
-   "t": {
-    "pt": "A pitoresca cidade da Califórnia sitiada pelo mar: ‘Estamos constantemente preocupados’",
-    "es": "La pintoresca ciudad de California asediada por el mar: “Estamos constantemente preocupados”",
-    "it": "La pittoresca città californiana assediata dal mare: “Siamo costantemente preoccupati”",
-    "zh": "风景如画的加州城市被大海围困：“我们一直很担心”",
-    "fr": "La pittoresque ville californienne assiégée par la mer : « Nous sommes constamment inquiets »",
-    "ar": "مدينة كاليفورنيا الخلابة المحاصرة من البحر: \"نحن قلقون باستمرار\"",
-    "de": "Die malerische kalifornische Stadt wird vom Meer belagert: „Wir machen uns ständig Sorgen“",
-    "el": "Η γραφική πόλη της Καλιφόρνια υπό πολιορκία από τη θάλασσα: «Ανησυχούμε συνεχώς»"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key",
-   "url": "https://www.theguardian.com/us-news/2026/dec/06/sacramento-river-salmon",
-   "date": "2026-12-06T15:00:57+00:00",
-   "t": {
-    "pt": "Estes cientistas não querem ver os EUA sem salmão. ‘Hotéis fluviais’ podem ser a chave",
-    "es": "Estos científicos no quieren ver a Estados Unidos sin salmón. Los 'hoteles fluviales' pueden ser la clave",
-    "it": "Questi scienziati non vogliono vedere gli Stati Uniti senza salmone. Gli “hotel sul fiume” potrebbero essere la chiave",
-    "zh": "这些科学家不想看到美国没有鲑鱼。 “河畔酒店”可能是关键",
-    "fr": "Ces scientifiques ne veulent pas voir les États-Unis sans saumon. Les « hôtels fluviaux » pourraient être la clé",
-    "ar": "هؤلاء العلماء لا يريدون رؤية الولايات المتحدة بدون سمك السلمون. قد تكون \"الفنادق النهرية\" هي المفتاح",
-    "de": "Diese Wissenschaftler wollen keine USA ohne Lachse sehen. „Flusshotels“ könnten der Schlüssel sein",
-    "el": "Αυτοί οι επιστήμονες δεν θέλουν να δουν τις ΗΠΑ χωρίς σολομό. Τα «ξενοδοχεία στο ποτάμι» μπορεί να είναι το κλειδί"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.",
-   "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
-   "date": "2026-12-06T14:39:40+00:00",
-   "t": {
-    "pt": "Trump renunciou às regras de poluição em uma fábrica no Texas. Está vomitando substâncias cancerígenas.",
-    "es": "Trump renunció a las normas de contaminación en una planta de Texas. Está arrojando carcinógenos.",
-    "it": "Trump ha rinunciato alle norme sull’inquinamento in uno stabilimento del Texas. Sta vomitando agenti cancerogeni.",
-    "zh": "特朗普放弃了德克萨斯州一家工厂的污染规定。它正在喷出致癌物质。",
-    "fr": "Trump a renoncé aux règles sur la pollution dans une usine du Texas. Cela crache des substances cancérigènes.",
-    "ar": "تنازل ترامب عن قواعد التلوث في مصنع في تكساس. إنها تقذف المواد المسرطنة.",
-    "de": "Trump hat die Umweltverschmutzungsvorschriften in einem Werk in Texas außer Kraft gesetzt. Es speit Karzinogene aus.",
-    "el": "Ο Τραμπ παραιτήθηκε από τους κανόνες ρύπανσης σε εργοστάσιο του Τέξας. Εκτοξεύει καρκινογόνες ουσίες."
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Five celestial events to look out for this winter",
-   "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-06T09:49:06+00:00",
-   "t": {
-    "pt": "Cinco eventos celestiais a serem observados neste inverno",
-    "es": "Cinco eventos celestes a tener en cuenta este invierno",
-    "it": "Cinque eventi celesti a cui prestare attenzione quest'inverno",
-    "zh": "今年冬天值得关注的五个天体事件",
-    "fr": "Cinq événements célestes à surveiller cet hiver",
-    "ar": "خمسة أحداث سماوية يجب الانتباه إليها هذا الشتاء",
-    "de": "Fünf himmlische Ereignisse, auf die Sie diesen Winter achten sollten",
-    "el": "Πέντε ουράνια γεγονότα που πρέπει να προσέξετε αυτόν τον χειμώνα"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Meet the goats soft-launching Scottish-grown cashmere",
-   "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-06T08:02:46+00:00",
-   "t": {
-    "pt": "Conheça as cabras que lançam caxemira cultivada na Escócia",
-    "es": "Conozca a las cabras que lanzan suavemente la cachemira cultivada en Escocia",
-    "it": "Incontra le capre che lanciano dolcemente il cashmere scozzese",
-    "zh": "认识一下山羊，苏格兰产羊绒的软启动",
-    "fr": "Rencontrez les chèvres qui lancent en douceur du cachemire cultivé en Écosse",
-    "ar": "تعرف على الكشمير الاسكتلندي الذي يطلقه الماعز بشكل ناعم",
-    "de": "Lernen Sie den Ziegen-Kaschmir aus schottischem Anbau kennen",
-    "el": "Γνωρίστε τα κατσίκια που εκτοξεύουν μαλακό κασμίρ Σκωτίας"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Rare butterfly's future 'can't be taken for granted'",
-   "url": "https://www.bbc.co.uk/news/articles/cvkg5lpgwnwxo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-06T06:30:24+00:00",
-   "t": {
-    "pt": "O futuro da borboleta rara “não pode ser dado como certo”",
-    "es": "El futuro de una rara mariposa \"no se puede dar por sentado\"",
-    "it": "Il futuro delle farfalle rare “non può essere dato per scontato”",
-    "zh": "稀有蝴蝶的未来“不能被视为理所当然”",
-    "fr": "L’avenir d’un papillon rare « ne peut être tenu pour acquis »",
-    "ar": "مستقبل الفراشة النادرة \"لا يمكن اعتباره أمرا مفروغا منه\"",
-    "de": "Die Zukunft eines seltenen Schmetterlings ist „nicht selbstverständlich“",
-    "el": "Το μέλλον της σπάνιας πεταλούδας «δεν μπορεί να θεωρηθεί δεδομένο»"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Cheetah cubs born as part of zoo breeding programme",
-   "url": "https://www.bbc.co.uk/news/videos/cmgred8qwng4o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-06T06:29:25+00:00",
-   "t": {
-    "pt": "Filhotes de chita nascem como parte de programa de reprodução de zoológico",
-    "es": "Nacen cachorros de guepardo como parte de un programa de cría en zoológico",
-    "it": "Cuccioli di ghepardo nati come parte del programma di allevamento dello zoo",
-    "zh": "动物园繁育计划的一部分猎豹幼崽诞生",
-    "fr": "Des bébés guépards sont nés dans le cadre d'un programme d'élevage dans un zoo",
-    "ar": "ولادة أشبال الفهد كجزء من برنامج تربية حديقة الحيوان",
-    "de": "Gepardenjunge im Rahmen eines Zoo-Zuchtprogramms geboren",
-    "el": "Μικρά τσιτάχ που γεννήθηκαν ως μέρος του προγράμματος αναπαραγωγής ζωολογικών κήπων"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Democrats Are Quietly Rewriting Their Climate Agenda",
-   "url": "https://www.nytimes.com/2026/12/01/climate/democrats-climate-agenda-congress-states.html",
-   "date": "2026-12-06T02:33:41+00:00",
-   "t": {
-    "pt": "Os democratas estão reescrevendo silenciosamente a sua agenda climática",
-    "es": "Los demócratas están reescribiendo silenciosamente su agenda climática",
-    "it": "I democratici stanno riscrivendo silenziosamente la loro agenda sul clima",
-    "zh": "民主党人正在悄悄改写他们的气候议程",
-    "fr": "Les démocrates réécrivent tranquillement leur programme climatique",
-    "ar": "الديمقراطيون يعيدون كتابة أجندتهم المناخية بهدوء",
-    "de": "Die Demokraten schreiben stillschweigend ihre Klimaagenda um",
-    "el": "Οι Δημοκρατικοί ξαναγράφουν ήσυχα την ατζέντα τους για το κλίμα"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook",
-   "url": "https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html",
-   "date": "2026-12-05T19:43:38+00:00",
-   "t": {
-    "pt": "A derrota na lei de energia força os grupos verdes a repensar seu manual",
-    "es": "La derrota del proyecto de ley de energía obliga a los grupos ecologistas a repensar su estrategia",
-    "it": "La sconfitta sulla bolletta energetica costringe i gruppi verdi a ripensare il loro programma",
-    "zh": "能源法案的失败迫使绿色团体重新思考他们的策略",
-    "fr": "La défaite du projet de loi sur l’énergie oblige les groupes verts à repenser leur stratégie",
-    "ar": "الهزيمة على مشروع قانون الطاقة تجبر المجموعات الخضراء على إعادة التفكير في قواعد اللعبة الخاصة بها",
-    "de": "Die Niederlage beim Energiegesetz zwingt grüne Gruppen, ihre Strategie zu überdenken",
-    "el": "Η ήττα στον λογαριασμό ενέργειας αναγκάζει τις Πράσινες Ομάδες να ξανασκεφτούν το βιβλίο τους"
    }
   },
   {
@@ -368,13 +276,6 @@
     "de": "Dem Repräsentantenhaus wird ein umfassender Gesetzentwurf zur Genehmigung einer Reform vorgelegt. Kritiker wollen es stoppen",
     "el": "Στη Βουλή κατατίθεται νομοσχέδιο μεταρρυθμίσεων σαρωτικών αδειών. Οι κριτικοί θέλουν να το σταματήσουν"
    }
-  },
-  {
-   "source": "DW",
-   "title": "Climate loss and damage fund exists, but the money doesn't",
-   "url": "https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-11-25T09:49:00+00:00",
-   "t": {}
   }
  ]
 }
