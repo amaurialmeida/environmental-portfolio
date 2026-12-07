@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-06T21:50:31.782106+00:00",
+ "updated": "2026-12-07T03:26:41.385902+00:00",
  "items": [
+  {
+   "source": "GUARDIAN",
+   "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
+   "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
+   "date": "2026-12-06T21:51:43+00:00",
+   "t": {
+    "pt": "Quase 5 milhões sob vigilância de tornado nos EUA em meio ao clima severo no sul",
+    "es": "Casi 5 millones de personas bajo vigilancia de tornado en EE. UU. en medio de condiciones climáticas severas en el sur",
+    "it": "Quasi 5 milioni sotto sorveglianza di tornado negli Stati Uniti a causa del maltempo nel sud",
+    "zh": "美国南部恶劣天气 近500万人受到龙卷风监视",
+    "fr": "Près de 5 millions de personnes sous surveillance tornade aux États-Unis en raison de conditions météorologiques extrêmes dans le sud",
+    "ar": "ما يقرب من 5 ملايين تحت مراقبة الإعصار في الولايات المتحدة وسط طقس شديد في الجنوب",
+    "de": "Fast 5 Millionen Menschen werden in den USA wegen Unwettern im Süden von Tornados beobachtet",
+    "el": "Σχεδόν 5 εκατομμύρια υπό παρακολούθηση ανεμοστρόβιλων στις ΗΠΑ εν μέσω έντονων καιρικών συνθηκών στο νότο"
+   }
+  },
   {
    "source": "GUARDIAN",
    "title": "Aerials show tornado destruction in Arkansas as severe weather hits southern US – video",
@@ -18,26 +34,10 @@
    }
   },
   {
-   "source": "AL JAZEERA",
-   "title": "Flash floods tear through villages in Indonesia’s Aceh",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
-   "date": "2026-12-06T18:48:24+00:00",
-   "t": {
-    "pt": "Inundações repentinas devastam aldeias em Aceh, na Indonésia",
-    "es": "Inundaciones repentinas arrasan aldeas en Aceh, Indonesia",
-    "it": "Inondazioni improvvise devastano i villaggi di Aceh, in Indonesia",
-    "zh": "突如其来的洪水席卷了印度尼西亚亚齐省的村庄",
-    "fr": "Des crues soudaines ravagent les villages d’Aceh en Indonésie",
-    "ar": "فيضانات مفاجئة تجتاح قرى في إقليم آتشيه بإندونيسيا",
-    "de": "Sturzfluten erschüttern Dörfer im indonesischen Aceh",
-    "el": "Πλημμύρες κατακλύζουν χωριά στο Ατσέχ της Ινδονησίας"
-   }
-  },
-  {
    "source": "NYTIMES",
    "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
    "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
-   "date": "2026-12-06T16:46:39+00:00",
+   "date": "2026-12-06T16:46:40+00:00",
    "t": {
     "pt": "El Niño está enfraquecendo uma defesa natural fundamental contra o aquecimento",
     "es": "El Niño está debilitando una defensa natural clave contra el calentamiento",
@@ -47,22 +47,6 @@
     "ar": "ظاهرة النينيو تضعف دفاعًا طبيعيًا رئيسيًا ضد ظاهرة الاحتباس الحراري",
     "de": "El Niño schwächt eine wichtige natürliche Abwehr gegen die Erwärmung",
     "el": "Το Ελ Νίνιο αποδυναμώνει μια βασική φυσική άμυνα κατά της υπερθέρμανσης"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
-   "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
-   "date": "2026-12-06T16:42:22+00:00",
-   "t": {
-    "pt": "Quase 5 milhões sob vigilância de tornado nos EUA em meio ao clima severo no sul",
-    "es": "Casi 5 millones de personas bajo vigilancia de tornado en EE. UU. en medio de condiciones climáticas severas en el sur",
-    "it": "Quasi 5 milioni sotto sorveglianza di tornado negli Stati Uniti a causa del maltempo nel sud",
-    "zh": "美国南部恶劣天气 近500万人受到龙卷风监视",
-    "fr": "Près de 5 millions de personnes sous surveillance tornade aux États-Unis en raison de conditions météorologiques extrêmes dans le sud",
-    "ar": "ما يقرب من 5 ملايين تحت مراقبة الإعصار في الولايات المتحدة وسط طقس شديد في الجنوب",
-    "de": "Fast 5 Millionen Menschen werden in den USA wegen Unwettern im Süden von Tornados beobachtet",
-    "el": "Σχεδόν 5 εκατομμύρια υπό παρακολούθηση ανεμοστρόβιλων στις ΗΠΑ εν μέσω έντονων καιρικών συνθηκών στο νότο"
    }
   },
   {
@@ -384,6 +368,13 @@
     "de": "Dem Repräsentantenhaus wird ein umfassender Gesetzentwurf zur Genehmigung einer Reform vorgelegt. Kritiker wollen es stoppen",
     "el": "Στη Βουλή κατατίθεται νομοσχέδιο μεταρρυθμίσεων σαρωτικών αδειών. Οι κριτικοί θέλουν να το σταματήσουν"
    }
+  },
+  {
+   "source": "DW",
+   "title": "Climate loss and damage fund exists, but the money doesn't",
+   "url": "https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-11-25T09:49:00+00:00",
+   "t": {}
   }
  ]
 }
