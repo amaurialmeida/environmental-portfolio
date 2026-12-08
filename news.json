@@ -1,18 +1,81 @@
 {
- "updated": "2026-12-07T15:13:22.550008+00:00",
+ "updated": "2026-12-08T04:22:07.164215+00:00",
  "items": [
+  {
+   "source": "AL JAZEERA",
+   "title": "Brazilian scientists discover world’s largest tropical marine forest",
+   "url": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss",
+   "date": "2026-12-08T04:00:16+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "How Birds With GPS and Audio Sensors Track Hidden Fishing Boats",
+   "url": "https://www.nytimes.com/2026/11/26/climate/seabirds-tracking-hidden-fishing-boats.html",
+   "date": "2026-12-08T03:14:12+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Government failing to protect homes in England from chronic flooding, green groups say",
+   "url": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
+   "date": "2026-12-08T00:01:44+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "AI told the BBC how to build and detonate a bomb",
+   "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-07T23:02:57+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "AI told the BBC how to build and detonate a bomb",
+   "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-07T22:59:23+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Nasa publishes first images of the Universe from new space telescope",
+   "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-07T21:42:06+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Deported academic Andreas Malm says French police’s claims against him are ‘slander and fabrication’",
+   "url": "https://www.theguardian.com/world/2026/dec/07/academic-andreas-malm-french-police-slander-fabrication",
+   "date": "2026-12-07T19:22:27+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "How Guy Fieri the wolf could revolutionize our understanding of animal elders",
+   "url": "https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research",
+   "date": "2026-12-07T19:00:38+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Why are data centres such a big deal in Scotland?",
+   "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-07T15:56:02+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.",
+   "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+   "date": "2026-12-07T15:50:50+00:00",
+   "t": {}
+  },
   {
    "source": "GUARDIAN",
    "title": "Salmon-farming firms in Scotland accused of using legal ‘bullyboy tactics’",
    "url": "https://www.theguardian.com/environment/2026/dec/07/salmon-fish-farming-multinationals-scotland-accused-using-legal-bullyboy-tactics",
    "date": "2026-12-07T15:00:26+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-   "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-07T14:50:45+00:00",
    "t": {}
   },
   {
@@ -23,27 +86,6 @@
    "t": {}
   },
   {
-   "source": "AL JAZEERA",
-   "title": "Norway FM: Israeli government created ‘permissive environment’ for Gaza war",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss",
-   "date": "2026-12-07T14:23:52+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "I'm expecting a baby this summer. Is that wrong, given the climate crisis? | Jess Harwood",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/07/expecting-a-baby-in-a-climate-crisis-jess-harwood",
-   "date": "2026-12-07T14:00:26+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Dow dumped record amount of likely cancer-causing toxin into air and Mississippi River",
-   "url": "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana",
-   "date": "2026-12-07T12:00:24+00:00",
-   "t": {}
-  },
-  {
    "source": "NYTIMES",
    "title": "El Niño Is Here, and It’s Brutal",
    "url": "https://www.nytimes.com/2026/12/07/podcasts/the-daily/el-nino-weather-peru-carlifornia.html",
@@ -51,55 +93,25 @@
    "t": {}
   },
   {
-   "source": "BBC",
-   "title": "Otters returning to Welsh rivers after 50 years",
-   "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-07T10:51:08+00:00",
+   "source": "NATURE",
+   "title": "The mathematician at the centre of the AI storm",
+   "url": "https://www.nature.com/articles/d41586-026-03730-8",
+   "date": "2026-12-07T00:00:00+00:00",
    "t": {}
   },
   {
-   "source": "NYTIMES",
-   "title": "Is There Life Beyond Earth?",
-   "url": "https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html",
-   "date": "2026-12-07T10:00:17+00:00",
+   "source": "NATURE",
+   "title": "The glacier detective that uncovered the cause of Nepal’s killer avalanche",
+   "url": "https://www.nature.com/articles/d41586-026-03736-2",
+   "date": "2026-12-07T00:00:00+00:00",
    "t": {}
   },
   {
-   "source": "GUARDIAN",
-   "title": "Spring-like warmth sweeps across central and eastern US",
-   "url": "https://www.theguardian.com/environment/2026/dec/07/weather-tracker-spring-warmth-us-el-nino",
-   "date": "2026-12-07T09:04:34+00:00",
+   "source": "NATURE",
+   "title": "This climate scientist provided cool guidance amid record heat",
+   "url": "https://www.nature.com/articles/d41586-026-03731-7",
+   "date": "2026-12-07T00:00:00+00:00",
    "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Otters make 'remarkable' return to rivers after 50 years",
-   "url": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-07T06:30:24+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Curlews have record year despite extreme weather",
-   "url": "https://www.bbc.co.uk/news/articles/crjeq1wnwnj0o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-07T06:16:18+00:00",
-   "t": {}
-  },
-  {
-   "source": "NYTIMES",
-   "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
-   "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
-   "date": "2026-12-06T16:46:40+00:00",
-   "t": {
-    "pt": "El Niño está enfraquecendo uma defesa natural fundamental contra o aquecimento",
-    "es": "El Niño está debilitando una defensa natural clave contra el calentamiento",
-    "it": "El Niño sta indebolendo una difesa naturale fondamentale contro il riscaldamento globale",
-    "zh": "厄尔尼诺现象正在削弱抵御气候变暖的重要自然防御机制",
-    "fr": "El Niño affaiblit une défense naturelle essentielle contre le réchauffement",
-    "ar": "ظاهرة النينيو تضعف دفاعًا طبيعيًا رئيسيًا ضد ظاهرة الاحتباس الحراري",
-    "de": "El Niño schwächt eine wichtige natürliche Abwehr gegen die Erwärmung",
-    "el": "Το Ελ Νίνιο αποδυναμώνει μια βασική φυσική άμυνα κατά της υπερθέρμανσης"
-   }
   },
   {
    "source": "NPR",
@@ -163,54 +175,6 @@
     "ar": "يُظهر الفيديو ما يمكن أن يكون ارتفاع النفط من SS United States",
     "de": "Das Video zeigt, was Öl sein könnte, das aus der SS der Vereinigten Staaten steigt",
     "el": "Το βίντεο δείχνει τι θα μπορούσε να είναι το πετρέλαιο που ανεβαίνει από τα SS Ηνωμένες Πολιτείες"
-   }
-  },
-  {
-   "source": "NATURE",
-   "title": "How rainforest swallows savannah",
-   "url": "https://www.nature.com/articles/d41586-026-03614-x",
-   "date": "2026-12-02T00:00:00+00:00",
-   "t": {
-    "pt": "Como a floresta tropical engole a savana",
-    "es": "Cómo la selva tropical se traga la sabana",
-    "it": "Come la foresta pluviale ingoia la savana",
-    "zh": "热带雨林如何吞噬大草原",
-    "fr": "Comment la forêt tropicale avale la savane",
-    "ar": "كيف تبتلع الغابات المطيرة السافانا",
-    "de": "Wie der Regenwald die Savanne verschluckt",
-    "el": "Πώς το τροπικό δάσος καταπίνει τη σαβάνα"
-   }
-  },
-  {
-   "source": "NATURE",
-   "title": "Microbes remain stable in a changing Arctic",
-   "url": "https://www.nature.com/articles/d41586-026-03685-w",
-   "date": "2026-12-02T00:00:00+00:00",
-   "t": {
-    "pt": "Os micróbios permanecem estáveis num Ártico em mudança",
-    "es": "Los microbios permanecen estables en un Ártico cambiante",
-    "it": "I microbi rimangono stabili in un Artico in cambiamento",
-    "zh": "微生物在不断变化的北极保持稳定",
-    "fr": "Les microbes restent stables dans un Arctique en mutation",
-    "ar": "تظل الميكروبات مستقرة في القطب الشمالي المتغير",
-    "de": "Mikroben bleiben in einer sich verändernden Arktis stabil",
-    "el": "Τα μικρόβια παραμένουν σταθερά σε μια μεταβαλλόμενη Αρκτική"
-   }
-  },
-  {
-   "source": "NATURE",
-   "title": "Prion strain evolution across a species barrier viewed at molecular scale",
-   "url": "https://www.nature.com/articles/s41586-026-11392-9",
-   "date": "2026-12-02T00:00:00+00:00",
-   "t": {
-    "pt": "Evolução da cepa de príon através de uma barreira de espécies vista em escala molecular",
-    "es": "Evolución de cepas de priones a través de una barrera de especies vista a escala molecular",
-    "it": "Evoluzione del ceppo di prioni attraverso una barriera di specie vista su scala molecolare",
-    "zh": "从分子尺度观察跨越物种屏障的朊病毒菌株进化",
-    "fr": "Evolution des souches de prions à travers une barrière d'espèces vue à l'échelle moléculaire",
-    "ar": "تطور سلالة البريون عبر حاجز الأنواع الذي يتم عرضه على المستوى الجزيئي",
-    "de": "Entwicklung von Prionenstämmen über eine Artenbarriere hinweg, betrachtet auf molekularer Ebene",
-    "el": "Εξέλιξη του στελέχους πριόν σε ένα φράγμα ειδών που παρατηρείται σε μοριακή κλίμακα"
    }
   },
   {
