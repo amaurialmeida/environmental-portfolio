@@ -1,11 +1,74 @@
 {
- "updated": "2026-12-08T04:22:07.164215+00:00",
+ "updated": "2026-12-08T16:41:00.304275+00:00",
  "items": [
   {
-   "source": "AL JAZEERA",
-   "title": "Brazilian scientists discover world’s largest tropical marine forest",
-   "url": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss",
-   "date": "2026-12-08T04:00:16+00:00",
+   "source": "BBC",
+   "title": "Huge clouds of river foam 'occurred naturally'",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T16:16:32+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "AI told the BBC how to build and detonate a bomb",
+   "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T15:35:55+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Herd of bison freed from swampy prison after heroic rescue mission in Poland",
+   "url": "https://www.theguardian.com/world/2026/dec/08/herd-nine-european-bison-freed-swamp-rescue-mission-poland",
+   "date": "2026-12-08T14:43:44+00:00",
+   "t": {}
+  },
+  {
+   "source": "DW",
+   "title": "Serbia: Muted presidential race after a political earthquake",
+   "url": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-08T14:36:00+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Grid operator issues power supply alert in Great Britain for second day in a row",
+   "url": "https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain",
+   "date": "2026-12-08T12:05:12+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "‘Fishing is an art’: as catches dwindle in Cape Verde, a centuries-old craft is under threat",
+   "url": "https://www.theguardian.com/environment/2026/dec/08/cape-verde-fogo-artisanal-fishing-climate-shark",
+   "date": "2026-12-08T12:00:38+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "'Serious concerns' over drone factory expansion plans",
+   "url": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T11:07:32+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Baby, it’s warm outside: El Niño brings weird weather to the US east coast",
+   "url": "https://www.theguardian.com/environment/2026/dec/08/el-nino-brings-warm-weather-us-east-coast",
+   "date": "2026-12-08T11:00:46+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Solar Savings May Vanish for Many Californians Amid New Tax Hit",
+   "url": "https://www.nytimes.com/2026/12/08/climate/california-solar-tax-deduction-ending.html",
+   "date": "2026-12-08T10:01:52+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Why are data centres such a big deal in Scotland?",
+   "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T06:08:56+00:00",
    "t": {}
   },
   {
@@ -16,52 +79,10 @@
    "t": {}
   },
   {
-   "source": "GUARDIAN",
-   "title": "Government failing to protect homes in England from chronic flooding, green groups say",
-   "url": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
-   "date": "2026-12-08T00:01:44+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "AI told the BBC how to build and detonate a bomb",
-   "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-07T23:02:57+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "AI told the BBC how to build and detonate a bomb",
-   "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-07T22:59:23+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Nasa publishes first images of the Universe from new space telescope",
-   "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-07T21:42:06+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Deported academic Andreas Malm says French police’s claims against him are ‘slander and fabrication’",
-   "url": "https://www.theguardian.com/world/2026/dec/07/academic-andreas-malm-french-police-slander-fabrication",
-   "date": "2026-12-07T19:22:27+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "How Guy Fieri the wolf could revolutionize our understanding of animal elders",
-   "url": "https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research",
-   "date": "2026-12-07T19:00:38+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Why are data centres such a big deal in Scotland?",
-   "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-07T15:56:02+00:00",
+   "source": "NATURE",
+   "title": "Accelerating extinction risk for reef-building corals",
+   "url": "https://www.nature.com/articles/d41586-026-03618-7",
+   "date": "2026-12-08T00:00:00+00:00",
    "t": {}
   },
   {
@@ -72,24 +93,10 @@
    "t": {}
   },
   {
-   "source": "GUARDIAN",
-   "title": "Salmon-farming firms in Scotland accused of using legal ‘bullyboy tactics’",
-   "url": "https://www.theguardian.com/environment/2026/dec/07/salmon-fish-farming-multinationals-scotland-accused-using-legal-bullyboy-tactics",
-   "date": "2026-12-07T15:00:26+00:00",
-   "t": {}
-  },
-  {
    "source": "NYTIMES",
    "title": "Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming",
    "url": "https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html",
    "date": "2026-12-07T14:42:48+00:00",
-   "t": {}
-  },
-  {
-   "source": "NYTIMES",
-   "title": "El Niño Is Here, and It’s Brutal",
-   "url": "https://www.nytimes.com/2026/12/07/podcasts/the-daily/el-nino-weather-peru-carlifornia.html",
-   "date": "2026-12-07T11:00:11+00:00",
    "t": {}
   },
   {
@@ -143,22 +150,6 @@
     "ar": "تم تعزيز تحول الطاقة في ألمانيا من خلال أول طريق سريع للكهرباء",
     "de": "Deutschlands Energiewende wird durch die erste Stromautobahn vorangetrieben",
     "el": "Η ενεργειακή μετάβαση της Γερμανίας ενισχύθηκε από τον πρώτο αυτοκινητόδρομο ηλεκτρικής ενέργειας"
-   }
-  },
-  {
-   "source": "NATURE",
-   "title": "‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?",
-   "url": "https://www.nature.com/articles/d41586-026-03759-9",
-   "date": "2026-12-04T00:00:00+00:00",
-   "t": {
-    "pt": "‘Gafanhotos acadêmicos’ estão fervilhando nas mesas de almoço das conferências. Mas eles estão ouvindo as palestras?",
-    "es": "Las “langostas académicas” pululan en las mesas de los almuerzos de las conferencias. ¿Pero están escuchando las conferencias?",
-    "it": "Le “locuste accademiche” brulicano sui tavoli dei pranzi delle conferenze. Ma stanno ascoltando le lezioni?",
-    "zh": "“学术蝗虫”正在涌入会议午餐桌。但他们有在听讲座吗？",
-    "fr": "Les « criquets universitaires » envahissent les tables des conférences. Mais écoutent-ils les conférences ?",
-    "ar": "\"الجراد الأكاديمي\" يحتشد على طاولات الغداء في المؤتمرات. لكن هل يستمعون إلى المحاضرات؟",
-    "de": "„Akademische Heuschrecken“ bevölkern die Mittagstische bei Konferenzen. Aber hören sie den Vorträgen zu?",
-    "el": "Οι «ακαδημαϊκές ακρίδες» είναι συσσωρευμένα τραπέζια μεσημεριανού γεύματος συνεδρίων. Αλλά ακούνε τις διαλέξεις;"
    }
   },
   {
