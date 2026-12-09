@@ -1,25 +1,88 @@
 {
- "updated": "2026-12-09T02:35:54.356373+00:00",
+ "updated": "2026-12-09T16:35:34.242565+00:00",
  "items": [
+  {
+   "source": "BBC",
+   "title": "Elephant grave offers rare glimpse into life of early humans",
+   "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09T16:15:16+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.",
+   "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+   "date": "2026-12-09T15:28:08+00:00",
+   "t": {}
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Defending the Amazon: Indigenous guardians fighting for world’s ‘lungs’",
+   "url": "https://www.aljazeera.com/features/2026/12/9/defending-the-amazon-indigenous-guardians-fighting-for-worlds-lungs?traffic_source=rss",
+   "date": "2026-12-09T13:40:11+00:00",
+   "t": {}
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Air pollution kills 3,300 a year in Bosnia as winter smog rivals New Delhi",
+   "url": "https://www.aljazeera.com/news/2026/12/9/air-pollution-kills-3300-a-year-in-bosnia-as-winter-smog-rivals-new-delhi?traffic_source=rss",
+   "date": "2026-12-09T13:02:49+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Tiny footprints lead to new nests of the elusive dormouse",
+   "url": "https://www.bbc.co.uk/news/articles/cmz742w13v29o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09T11:25:28+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
+   "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
+   "date": "2026-12-09T10:00:38+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "The row about ‘new homes v wildlife’ was bogus. Now I see it was about datacentres all along | George Monbiot",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/09/homes-wildlife-datacentres-planning-laws",
+   "date": "2026-12-09T07:00:02+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Scotland's climate risk outpacing preparedness, advisors warn",
+   "url": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09T06:04:41+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
+   "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
+   "date": "2026-12-09T06:00:02+00:00",
+   "t": {}
+  },
+  {
+   "source": "DW",
+   "title": "India news: Cyclone Kaani likely to intensify",
+   "url": "https://www.dw.com/en/india-news-cyclone-kaani-likely-to-intensify/live-80174536?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-09T05:52:00+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "UK climate adviser says she has ‘real worry’ ministers will weaken pledges",
+   "url": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges",
+   "date": "2026-12-09T05:00:04+00:00",
+   "t": {}
+  },
   {
    "source": "BBC",
    "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
    "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-09T01:21:51+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "A resurgence for the soap that grows on trees",
-   "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-09T00:00:08+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "A CSIRO report is being used to claim renewable energy will increase power bills. What does it really say? | Temperature Check",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/09/csiro-gencost-report-renewable-energy-power-bills-explained",
-   "date": "2026-12-08T23:00:51+00:00",
    "t": {}
   },
   {
@@ -44,13 +107,6 @@
    "t": {}
   },
   {
-   "source": "BBC",
-   "title": "Why are data centres such a big deal in Scotland?",
-   "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-08T18:33:33+00:00",
-   "t": {}
-  },
-  {
    "source": "NYTIMES",
    "title": "Is There Life Beyond Earth?",
    "url": "https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html",
@@ -58,45 +114,10 @@
    "t": {}
   },
   {
-   "source": "NYTIMES",
-   "title": "Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.",
-   "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
-   "date": "2026-12-08T17:35:48+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Huge clouds of river foam 'occurred naturally'",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-08T16:16:32+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Herd of bison freed from swampy prison after heroic rescue mission in Poland",
-   "url": "https://www.theguardian.com/world/2026/dec/08/herd-nine-european-bison-freed-swamp-rescue-mission-poland",
-   "date": "2026-12-08T14:43:44+00:00",
-   "t": {}
-  },
-  {
    "source": "DW",
    "title": "Serbia: Muted presidential race after a political earthquake",
    "url": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-08T14:36:00+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Grid operator issues power supply alert in Great Britain for second day in a row",
-   "url": "https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain",
-   "date": "2026-12-08T12:05:12+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "‘Fishing is an art’: as catches dwindle in Cape Verde, a centuries-old craft is under threat",
-   "url": "https://www.theguardian.com/environment/2026/dec/08/cape-verde-fogo-artisanal-fishing-climate-shark",
-   "date": "2026-12-08T12:00:38+00:00",
    "t": {}
   },
   {
@@ -173,54 +194,6 @@
     "ar": "يُظهر الفيديو ما يمكن أن يكون ارتفاع النفط من SS United States",
     "de": "Das Video zeigt, was Öl sein könnte, das aus der SS der Vereinigten Staaten steigt",
     "el": "Το βίντεο δείχνει τι θα μπορούσε να είναι το πετρέλαιο που ανεβαίνει από τα SS Ηνωμένες Πολιτείες"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Wars, climate crisis, energy insecurity fuel support for disruptive politics",
-   "url": "https://www.dw.com/en/wars-climate-crisis-energy-insecurity-fuel-support-for-disruptive-politics/a-80076740?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-11-29T05:15:00+00:00",
-   "t": {
-    "pt": "Guerras, crise climática e insegurança energética alimentam o apoio a políticas disruptivas",
-    "es": "Las guerras, la crisis climática y la inseguridad energética alimentan el apoyo a políticas disruptivas",
-    "it": "Guerre, crisi climatica e insicurezza energetica alimentano il sostegno a politiche dirompenti",
-    "zh": "战争、气候危机、能源不安全助长了对破坏性政治的支持",
-    "fr": "Les guerres, la crise climatique et l’insécurité énergétique alimentent le soutien à des politiques perturbatrices",
-    "ar": "الحروب وأزمة المناخ وانعدام أمن الطاقة تغذي الدعم للسياسات التخريبية",
-    "de": "Kriege, Klimakrise und Energieunsicherheit fördern die Unterstützung disruptiver Politik",
-    "el": "Οι πόλεμοι, η κλιματική κρίση, η ενεργειακή ανασφάλεια τροφοδοτούν την υποστήριξη για ανατρεπτικές πολιτικές"
-   }
-  },
-  {
-   "source": "NPR",
-   "title": "Video shows what could be oil rising from SS United States",
-   "url": "https://www.npr.org/2026/11/28/nx-s1-6054099/video-shows-what-could-be-oil-rising-from-ss-united-states",
-   "date": "2026-11-28T22:28:41+00:00",
-   "t": {
-    "pt": "Vídeo mostra o que poderia ser petróleo subindo do SS Estados Unidos",
-    "es": "Video muestra lo que podría ser petróleo saliendo de SS Estados Unidos",
-    "it": "Il video mostra quello che potrebbe essere il petrolio in aumento dalle SS degli Stati Uniti",
-    "zh": "视频显示石油可能从 SS United 升起",
-    "fr": "Une vidéo montre ce que pourrait être le pétrole provenant du SS États-Unis",
-    "ar": "يُظهر الفيديو ما يمكن أن يكون ارتفاع النفط من SS United States",
-    "de": "Das Video zeigt, was Öl sein könnte, das aus der SS der Vereinigten Staaten steigt",
-    "el": "Το βίντεο δείχνει τι θα μπορούσε να είναι το πετρέλαιο που ανεβαίνει από τα SS Ηνωμένες Πολιτείες"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "AI-generated lawsuits flood German courts",
-   "url": "https://www.dw.com/en/ai-generated-lawsuits-flood-german-courts/a-80076247?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-11-28T14:13:00+00:00",
-   "t": {
-    "pt": "Ações judiciais geradas por IA inundam os tribunais alemães",
-    "es": "Las demandas generadas por IA inundan los tribunales alemanes",
-    "it": "Le cause legali generate dall’intelligenza artificiale invadono i tribunali tedeschi",
-    "zh": "人工智能生成的诉讼涌入德国法院",
-    "fr": "Les procès générés par l’IA inondent les tribunaux allemands",
-    "ar": "الدعاوى القضائية التي أنشأها الذكاء الاصطناعي تغمر المحاكم الألمانية",
-    "de": "KI-generierte Klagen überschwemmen deutsche Gerichte",
-    "el": "Οι αγωγές που δημιουργούνται από την τεχνητή νοημοσύνη κατακλύζουν τα γερμανικά δικαστήρια"
    }
   }
  ]
