@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-09T16:35:34.242565+00:00",
+ "updated": "2026-12-10T06:53:05.589425+00:00",
  "items": [
+  {
+   "source": "GUARDIAN",
+   "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+   "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+   "date": "2026-12-10T06:00:20+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
+   "url": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
+   "date": "2026-12-10T06:00:19+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "‘Insane’: unusually close ‘twin’ tropical storms straddle equator, sending cyclone experts into a spin",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean",
+   "date": "2026-12-10T05:19:46+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "‘Doll’s heads are weirdly common’: the man who spent seven years touring Portugal’s coast picking up plastic",
+   "url": "https://www.theguardian.com/environment/2026/dec/10/walked-portugal-coastline-plastic-andreas-noe-trash-traveller",
+   "date": "2026-12-10T05:00:18+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Global Warming Surpassed a Grim Marker in November",
+   "url": "https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html",
+   "date": "2026-12-10T03:00:29+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
+   "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T00:31:09+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Why this super El Niño is raising new questions about our changing climate",
+   "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T00:27:23+00:00",
+   "t": {}
+  },
+  {
+   "source": "NPR",
+   "title": "Oil and gas companies are abandoning wells that leak chemicals into the air and water",
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6008142/oil-and-gas-companies-are-abandoning-wells-that-leak-chemicals-into-the-air-and-water",
+   "date": "2026-12-09T23:27:16+00:00",
+   "t": {}
+  },
+  {
+   "source": "NPR",
+   "title": "An illegal dump the size of Dodger Stadium is smothering the Mojave Desert",
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6068324/an-illegal-dump-the-size-of-dodger-stadium-is-smothering-the-mojave-desert",
+   "date": "2026-12-09T21:24:43+00:00",
+   "t": {}
+  },
   {
    "source": "BBC",
    "title": "Elephant grave offers rare glimpse into life of early humans",
@@ -16,20 +79,6 @@
    "t": {}
   },
   {
-   "source": "AL JAZEERA",
-   "title": "Defending the Amazon: Indigenous guardians fighting for world’s ‘lungs’",
-   "url": "https://www.aljazeera.com/features/2026/12/9/defending-the-amazon-indigenous-guardians-fighting-for-worlds-lungs?traffic_source=rss",
-   "date": "2026-12-09T13:40:11+00:00",
-   "t": {}
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Air pollution kills 3,300 a year in Bosnia as winter smog rivals New Delhi",
-   "url": "https://www.aljazeera.com/news/2026/12/9/air-pollution-kills-3300-a-year-in-bosnia-as-winter-smog-rivals-new-delhi?traffic_source=rss",
-   "date": "2026-12-09T13:02:49+00:00",
-   "t": {}
-  },
-  {
    "source": "BBC",
    "title": "Tiny footprints lead to new nests of the elusive dormouse",
    "url": "https://www.bbc.co.uk/news/articles/cmz742w13v29o?at_medium=RSS&at_campaign=rss",
@@ -37,52 +86,24 @@
    "t": {}
   },
   {
-   "source": "GUARDIAN",
-   "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
-   "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
-   "date": "2026-12-09T10:00:38+00:00",
+   "source": "NATURE",
+   "title": "Global warming will weaken ocean currents — could this make Europe colder?",
+   "url": "https://www.nature.com/articles/d41586-026-03617-8",
+   "date": "2026-12-09T00:00:00+00:00",
    "t": {}
   },
   {
-   "source": "GUARDIAN",
-   "title": "The row about ‘new homes v wildlife’ was bogus. Now I see it was about datacentres all along | George Monbiot",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/09/homes-wildlife-datacentres-planning-laws",
-   "date": "2026-12-09T07:00:02+00:00",
+   "source": "NATURE",
+   "title": "Perovskite/silicon tandem solar modules for automotive photovoltaics",
+   "url": "https://www.nature.com/articles/s41586-026-11296-8",
+   "date": "2026-12-09T00:00:00+00:00",
    "t": {}
   },
   {
-   "source": "BBC",
-   "title": "Scotland's climate risk outpacing preparedness, advisors warn",
-   "url": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-09T06:04:41+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
-   "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
-   "date": "2026-12-09T06:00:02+00:00",
-   "t": {}
-  },
-  {
-   "source": "DW",
-   "title": "India news: Cyclone Kaani likely to intensify",
-   "url": "https://www.dw.com/en/india-news-cyclone-kaani-likely-to-intensify/live-80174536?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-09T05:52:00+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "UK climate adviser says she has ‘real worry’ ministers will weaken pledges",
-   "url": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges",
-   "date": "2026-12-09T05:00:04+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
-   "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-09T01:21:51+00:00",
+   "source": "NATURE",
+   "title": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
+   "url": "https://www.nature.com/articles/s41586-026-11361-2",
+   "date": "2026-12-09T00:00:00+00:00",
    "t": {}
   },
   {
@@ -107,13 +128,6 @@
    "t": {}
   },
   {
-   "source": "NYTIMES",
-   "title": "Is There Life Beyond Earth?",
-   "url": "https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html",
-   "date": "2026-12-08T17:43:56+00:00",
-   "t": {}
-  },
-  {
    "source": "DW",
    "title": "Serbia: Muted presidential race after a political earthquake",
    "url": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-rdf",
@@ -125,27 +139,6 @@
    "title": "Fast-warming Arctic sets record for greenness in 2026",
    "url": "https://www.nature.com/articles/d41586-026-04018-7",
    "date": "2026-12-08T00:00:00+00:00",
-   "t": {}
-  },
-  {
-   "source": "NATURE",
-   "title": "Accelerating extinction risk for reef-building corals",
-   "url": "https://www.nature.com/articles/d41586-026-03618-7",
-   "date": "2026-12-08T00:00:00+00:00",
-   "t": {}
-  },
-  {
-   "source": "NATURE",
-   "title": "The mathematician at the centre of the AI storm",
-   "url": "https://www.nature.com/articles/d41586-026-03730-8",
-   "date": "2026-12-07T00:00:00+00:00",
-   "t": {}
-  },
-  {
-   "source": "NATURE",
-   "title": "The glacier detective that uncovered the cause of Nepal’s killer avalanche",
-   "url": "https://www.nature.com/articles/d41586-026-03736-2",
-   "date": "2026-12-07T00:00:00+00:00",
    "t": {}
   },
   {
@@ -181,20 +174,18 @@
    }
   },
   {
-   "source": "NPR",
-   "title": "Video shows what could be oil rising from SS United States",
-   "url": "https://www.npr.org/2026/12/03/nx-s1-6054099-e1/video-shows-what-could-be-oil-rising-from-ss-united-states",
-   "date": "2026-12-03T22:17:29+00:00",
-   "t": {
-    "pt": "Vídeo mostra o que poderia ser petróleo subindo do SS Estados Unidos",
-    "es": "Video muestra lo que podría ser petróleo saliendo de SS Estados Unidos",
-    "it": "Il video mostra quello che potrebbe essere il petrolio in aumento dalle SS degli Stati Uniti",
-    "zh": "视频显示石油可能从 SS United 升起",
-    "fr": "Une vidéo montre ce que pourrait être le pétrole provenant du SS États-Unis",
-    "ar": "يُظهر الفيديو ما يمكن أن يكون ارتفاع النفط من SS United States",
-    "de": "Das Video zeigt, was Öl sein könnte, das aus der SS der Vereinigten Staaten steigt",
-    "el": "Το βίντεο δείχνει τι θα μπορούσε να είναι το πετρέλαιο που ανεβαίνει από τα SS Ηνωμένες Πολιτείες"
-   }
+   "source": "DW",
+   "title": "Wars, climate crisis, energy insecurity fuel support for disruptive politics",
+   "url": "https://www.dw.com/en/wars-climate-crisis-energy-insecurity-fuel-support-for-disruptive-politics/a-80076740?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-11-29T05:15:00+00:00",
+   "t": {}
+  },
+  {
+   "source": "DW",
+   "title": "AI-generated lawsuits flood German courts",
+   "url": "https://www.dw.com/en/ai-generated-lawsuits-flood-german-courts/a-80076247?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-11-28T14:13:00+00:00",
+   "t": {}
   }
  ]
 }
