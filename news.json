@@ -1,145 +1,357 @@
 {
- "updated": "2026-12-10T06:53:05.589425+00:00",
+ "updated": "2026-12-11T00:05:28.321418+00:00",
  "items": [
   {
-   "source": "GUARDIAN",
-   "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-   "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-   "date": "2026-12-10T06:00:20+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
-   "url": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
-   "date": "2026-12-10T06:00:19+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "‘Insane’: unusually close ‘twin’ tropical storms straddle equator, sending cyclone experts into a spin",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean",
-   "date": "2026-12-10T05:19:46+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "‘Doll’s heads are weirdly common’: the man who spent seven years touring Portugal’s coast picking up plastic",
-   "url": "https://www.theguardian.com/environment/2026/dec/10/walked-portugal-coastline-plastic-andreas-noe-trash-traveller",
-   "date": "2026-12-10T05:00:18+00:00",
-   "t": {}
+   "source": "NYTIMES",
+   "title": "Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers",
+   "url": "https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html",
+   "date": "2026-12-10T22:22:20+00:00",
+   "t": {
+    "pt": "Texas toma medidas para permitir a liberação de águas residuais tratadas de fraturamento hidráulico nos rios",
+    "es": "Texas toma medidas para permitir la liberación de aguas residuales tratadas del fracking a los ríos",
+    "it": "Il Texas si muove per consentire il rilascio nei fiumi delle acque reflue trattate dal fracking",
+    "zh": "德克萨斯州允许将处理后的水力压裂废水排入河流",
+    "fr": "Le Texas décide d'autoriser le rejet des eaux usées de fracturation traitées dans les rivières",
+    "ar": "تتحرك ولاية تكساس للسماح بإطلاق مياه الصرف الصحي المعالجة بالتكسير في الأنهار",
+    "de": "Texas will die Einleitung von aufbereitetem Fracking-Abwasser in Flüsse zulassen",
+    "el": "Το Τέξας κινείται για να επιτρέψει την απελευθέρωση επεξεργασμένων λυμάτων Fracking σε ποτάμια"
+   }
   },
   {
    "source": "NYTIMES",
-   "title": "Global Warming Surpassed a Grim Marker in November",
-   "url": "https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html",
-   "date": "2026-12-10T03:00:29+00:00",
-   "t": {}
+   "title": "Twin Cyclones Are Spinning on Either Side of the Equator",
+   "url": "https://www.nytimes.com/2026/12/10/weather/twin-cyclones-bertrand-kaani.html",
+   "date": "2026-12-10T21:27:44+00:00",
+   "t": {
+    "pt": "Ciclones gêmeos estão girando em ambos os lados do Equador",
+    "es": "Ciclones gemelos giran a ambos lados del ecuador",
+    "it": "Cicloni gemelli ruotano su entrambi i lati dell'equatore",
+    "zh": "双旋风在赤道两侧旋转",
+    "fr": "Des cyclones jumeaux tournent de chaque côté de l’équateur",
+    "ar": "الأعاصير التوأم تدور على جانبي خط الاستواء",
+    "de": "Auf beiden Seiten des Äquators drehen sich Zwillingszyklone",
+    "el": "Δίδυμοι κυκλώνες περιστρέφονται σε κάθε πλευρά του Ισημερινού"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "What Earth Scientists Are Talking About This Week",
+   "url": "https://www.nytimes.com/2026/12/10/climate/agu-annual-meeting.html",
+   "date": "2026-12-10T21:16:13+00:00",
+   "t": {
+    "pt": "Sobre o que os cientistas da Terra estão falando esta semana",
+    "es": "De qué están hablando los científicos de la Tierra esta semana",
+    "it": "Di cosa parlano gli scienziati della Terra questa settimana",
+    "zh": "地球科学家本周谈论什么",
+    "fr": "De quoi parlent les scientifiques de la Terre cette semaine",
+    "ar": "ما يتحدث عنه علماء الأرض هذا الأسبوع",
+    "de": "Worüber Geowissenschaftler diese Woche sprechen",
+    "el": "Τι μιλούν οι επιστήμονες της Γης αυτή την εβδομάδα"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Top Executive of Utility Linked to the Eaton Fire Will Retire",
+   "url": "https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html",
+   "date": "2026-12-10T21:07:53+00:00",
+   "t": {
+    "pt": "Alto executivo de serviços públicos vinculados ao incêndio na Eaton se aposentará",
+    "es": "Se jubilará el alto ejecutivo de una empresa de servicios públicos vinculada al incendio de Eaton",
+    "it": "L'alto dirigente di un'azienda collegata a Eaton Fire andrà in pensione",
+    "zh": "与伊顿火灾有关的公用事业高管将退休",
+    "fr": "Le haut dirigeant d'un service public lié à l'incendie d'Eaton prendra sa retraite",
+    "ar": "سيتقاعد كبار المسؤولين التنفيذيين في المرافق المرتبطة بحريق إيتون",
+    "de": "Spitzenmanager des Versorgungsunternehmens, das mit dem Brand in Eaton in Verbindung steht, wird in den Ruhestand gehen",
+    "el": "Το κορυφαίο στέλεχος της Utility που συνδέεται με το Eaton Fire θα αποσυρθεί"
+   }
   },
   {
    "source": "BBC",
-   "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
-   "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-10T00:31:09+00:00",
-   "t": {}
+   "title": "BBC Inside Science",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T21:00:00+00:00",
+   "t": {
+    "pt": "BBC por dentro da ciência",
+    "es": "BBC dentro de la ciencia",
+    "it": "BBC Dentro la scienza",
+    "zh": "BBC 科学内幕",
+    "fr": "BBC à l'intérieur de la science",
+    "ar": "بي بي سي داخل العلوم",
+    "de": "BBC Inside Science",
+    "el": "BBC Inside Science"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
+   "url": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
+   "date": "2026-12-10T19:24:11+00:00",
+   "t": {
+    "pt": "Mosquitos são mais atraídos por pessoas ‘menos responsáveis’ em festivais, diz estudo",
+    "es": "Los mosquitos se sienten más atraídos por las personas \"menos responsables\" en los festivales, según un estudio",
+    "it": "Le zanzare sono più attratte dalle persone “meno responsabili” ai festival, dice lo studio",
+    "zh": "研究称节日期间蚊子更容易被“不负责任”的人吸引",
+    "fr": "Les moustiques sont plus attirés par les personnes « moins responsables » lors des festivals, selon une étude",
+    "ar": "تقول الدراسة إن البعوض ينجذب أكثر إلى الأشخاص \"الأقل مسؤولية\" في المهرجانات",
+    "de": "Laut Studie werden Mücken auf Festivals eher von „weniger verantwortungsbewussten“ Menschen angezogen",
+    "el": "Τα κουνούπια έλκονται περισσότερο από «λιγότερο υπεύθυνους» ανθρώπους στα φεστιβάλ, λέει η μελέτη"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
+   "url": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
+   "date": "2026-12-10T18:26:24+00:00",
+   "t": {
+    "pt": "Economias do Golfo sinalizam ‘business as usual’ apesar das nuvens de tempestade regionais",
+    "es": "Las economías del Golfo dan señales de que todo sigue igual a pesar de los nubarrones regionales",
+    "it": "Le economie del Golfo segnalano “business as usual” nonostante le nuvole temporalesche regionali",
+    "zh": "尽管地区乌云密布，海湾经济体仍发出“一切照旧”的信号",
+    "fr": "Les économies du Golfe signalent un « statu quo » malgré les nuages orageux régionaux",
+    "ar": "تشير اقتصادات الخليج إلى \"العمل كالمعتاد\" على الرغم من السحب العاصفة الإقليمية",
+    "de": "Die Golfwirtschaften signalisieren trotz regionaler Gewitterwolken „Business as Usual“.",
+    "el": "Οι οικονομίες του Κόλπου σηματοδοτούν «business as usual» παρά τα περιφερειακά σύννεφα καταιγίδας"
+   }
+  },
+  {
+   "source": "DW",
+   "title": "Record El Niño unleashes floods, drought and heat",
+   "url": "https://www.dw.com/en/record-el-niño-unleashes-floods-drought-and-heat/a-80191976?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-10T15:42:00+00:00",
+   "t": {
+    "pt": "El Niño recorde provoca inundações, secas e calor",
+    "es": "El Niño récord desata inundaciones, sequía y calor",
+    "it": "Record El Niño scatena inondazioni, siccità e caldo",
+    "zh": "创纪录的厄尔尼诺现象引发洪水、干旱和高温",
+    "fr": "Un El Niño record provoque des inondations, des sécheresses et des chaleurs",
+    "ar": "يؤدي تسجيل ظاهرة النينيو إلى إطلاق العنان للفيضانات والجفاف والحرارة",
+    "de": "Rekord-El Niño löst Überschwemmungen, Dürre und Hitze aus",
+    "el": "Το ρεκόρ Ελ Νίνιο εξαπολύει πλημμύρες, ξηρασία και ζέστη"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "This nut could survive anything. Why are its crops coming up empty in California?",
+   "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/09/pistachio-trees-struggling-california",
+   "date": "2026-12-10T15:00:31+00:00",
+   "t": {
+    "pt": "Este maluco poderia sobreviver a qualquer coisa. Por que as colheitas estão vazias na Califórnia?",
+    "es": "Este loco podría sobrevivir a cualquier cosa. ¿Por qué sus cultivos se quedan vacíos en California?",
+    "it": "Questo dado potrebbe sopravvivere a qualsiasi cosa. Perché i raccolti finiscono infruttuosi in California?",
+    "zh": "这种坚果可以在任何情况下生存。为什么加州的庄稼却空空如也？",
+    "fr": "Cette noix pourrait survivre à tout. Pourquoi ses récoltes reviennent-elles vides en Californie ?",
+    "ar": "هذا الجوز يمكن أن ينجو من أي شيء. لماذا تصبح محاصيلها فارغة في كاليفورنيا؟",
+    "de": "Diese Nuss könnte alles überleben. Warum bleiben die Ernten in Kalifornien leer?",
+    "el": "Αυτό το καρύδι μπορούσε να επιβιώσει σε οτιδήποτε. Γιατί οι καλλιέργειές του είναι άδειες στην Καλιφόρνια;"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Protests, bushfires and the Dolly Parton festival: Guardian Australia’s best photos of 2026",
+   "url": "https://www.theguardian.com/australia-news/gallery/2026/dec/11/protests-bushfires-and-the-dolly-parton-festival-guardian-australias-best-photos-of-2026",
+   "date": "2026-12-10T14:00:30+00:00",
+   "t": {
+    "pt": "Protestos, incêndios florestais e o festival Dolly Parton: as melhores fotos do Guardian Australia de 2026",
+    "es": "Protestas, incendios forestales y el festival Dolly Parton: las mejores fotografías de 2026 de Guardian Australia",
+    "it": "Proteste, incendi boschivi e il festival Dolly Parton: le migliori foto del 2026 di Guardian Australia",
+    "zh": "抗议、丛林大火和多莉帕顿节：澳大利亚卫报 2026 年最佳照片",
+    "fr": "Manifestations, feux de brousse et festival Dolly Parton : les meilleures photos de Guardian Australia en 2026",
+    "ar": "الاحتجاجات وحرائق الغابات ومهرجان دوللي بارتون: أفضل صور Guardian Australia لعام 2026",
+    "de": "Proteste, Buschfeuer und das Dolly Parton Festival: Die besten Fotos von Guardian Australia aus dem Jahr 2026",
+    "el": "Διαδηλώσεις, πυρκαγιές και το φεστιβάλ Dolly Parton: Οι καλύτερες φωτογραφίες του Guardian Australia για το 2026"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "UK suffers worst ever harvest after record heat and drought devastate crops",
+   "url": "https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops",
+   "date": "2026-12-10T13:53:57+00:00",
+   "t": {
+    "pt": "Reino Unido sofre a pior colheita de sempre depois de calor recorde e seca devastarem colheitas",
+    "es": "El Reino Unido sufre la peor cosecha de su historia después de que un calor récord y una sequía devastaran los cultivos",
+    "it": "Il Regno Unito registra il raccolto peggiore di sempre dopo che il caldo record e la siccità hanno devastato i raccolti",
+    "zh": "创纪录的高温和干旱摧毁了农作物，英国遭遇有史以来最糟糕的收成",
+    "fr": "Le Royaume-Uni connaît la pire récolte de son histoire après une chaleur record et une sécheresse qui ont dévasté les cultures",
+    "ar": "تعاني المملكة المتحدة من أسوأ محصول على الإطلاق بعد أن دمرت درجات الحرارة القياسية والجفاف المحاصيل",
+    "de": "Großbritannien erleidet die schlechteste Ernte aller Zeiten, nachdem Rekordhitze und Dürre die Ernte vernichtet haben",
+    "el": "Το Ηνωμένο Βασίλειο υφίσταται τη χειρότερη συγκομιδή όλων των εποχών μετά τη ζέστη-ρεκόρ και την ξηρασία που κατέστρεψαν τις καλλιέργειες"
+   }
   },
   {
    "source": "BBC",
-   "title": "Why this super El Niño is raising new questions about our changing climate",
-   "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-10T00:27:23+00:00",
-   "t": {}
+   "title": "Second terminal to reopen at Holyhead Port in the new year",
+   "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T12:09:06+00:00",
+   "t": {
+    "pt": "Segundo terminal a reabrir no Porto de Holyhead no ano novo",
+    "es": "Segunda terminal reabrirá en el puerto de Holyhead en el nuevo año",
+    "it": "Secondo terminal a riaprire al porto di Holyhead nel nuovo anno",
+    "zh": "霍利黑德港第二个航站楼将于新年重新开放",
+    "fr": "Deuxième terminal à rouvrir au port de Holyhead au cours de la nouvelle année",
+    "ar": "سيتم إعادة فتح المحطة الثانية في ميناء هوليهيد في العام الجديد",
+    "de": "Zweites Terminal, das im neuen Jahr im Hafen von Holyhead wiedereröffnet wird",
+    "el": "Δεύτερος τερματικός σταθμός που θα ανοίξει ξανά στο Holyhead Port το νέο έτος"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+   "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T11:22:42+00:00",
+   "t": {
+    "pt": "Por que os cientistas do Met Office estão 'verdadeiramente chocados' com a previsão recorde de calor para 2027",
+    "es": "Por qué los científicos de la Met Office están \"realmente conmocionados\" por el pronóstico de calor récord para 2027",
+    "it": "Perché gli scienziati del Met Office sono “veramente scioccati” dalle previsioni di calore record per il 2027",
+    "zh": "为什么英国气象局的科学家对 2027 年创纪录的高温预报感到“真正震惊”",
+    "fr": "Pourquoi les scientifiques du Met Office sont « vraiment choqués » par les prévisions de chaleur record pour 2027",
+    "ar": "لماذا \"صدم علماء مكتب الأرصاد الجوية حقًا\" من توقعات الحرارة القياسية لعام 2027",
+    "de": "Warum die Wissenschaftler des Met-Büros von der Rekordhitzeprognose für 2027 „wirklich schockiert“ waren",
+    "el": "Γιατί οι επιστήμονες του Met office «πραγματικά σοκαρίστηκαν» από την πρόβλεψη ρεκόρ θερμότητας για το 2027"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Tax rebates to help councils clear up illegal waste sites",
+   "url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T11:10:54+00:00",
+   "t": {
+    "pt": "Descontos fiscais para ajudar os conselhos a limpar locais de resíduos ilegais",
+    "es": "Devoluciones de impuestos para ayudar a los ayuntamientos a limpiar los vertederos de residuos ilegales",
+    "it": "Sgravi fiscali per aiutare i comuni a ripulire i siti di rifiuti illegali",
+    "zh": "退税帮助议会清理非法垃圾场",
+    "fr": "Des réductions d'impôts pour aider les municipalités à nettoyer les décharges illégales",
+    "ar": "خصومات ضريبية لمساعدة المجالس على إزالة مواقع النفايات غير القانونية",
+    "de": "Steuerrückerstattungen zur Unterstützung der Kommunen bei der Beseitigung illegaler Mülldeponien",
+    "el": "Φορολογικές εκπτώσεις για να βοηθήσουν τα συμβούλια να καθαρίσουν παράνομους χώρους απορριμμάτων"
+   }
   },
   {
    "source": "NPR",
    "title": "Oil and gas companies are abandoning wells that leak chemicals into the air and water",
    "url": "https://www.npr.org/2026/12/09/nx-s1-6008142/oil-and-gas-companies-are-abandoning-wells-that-leak-chemicals-into-the-air-and-water",
    "date": "2026-12-09T23:27:16+00:00",
-   "t": {}
+   "t": {
+    "pt": "As empresas de petróleo e gás estão abandonando poços que vazam produtos químicos no ar e na água",
+    "es": "Las empresas de petróleo y gas están abandonando los pozos que filtran sustancias químicas al aire y al agua.",
+    "it": "Le compagnie petrolifere e del gas stanno abbandonando i pozzi che perdono sostanze chimiche nell’aria e nell’acqua",
+    "zh": "石油和天然气公司正在放弃将化学物质泄漏到空气和水中的油井",
+    "fr": "Les sociétés pétrolières et gazières abandonnent les puits qui rejettent des produits chimiques dans l’air et dans l’eau",
+    "ar": "وتتخلى شركات النفط والغاز عن الآبار التي تتسبب في تسرب المواد الكيميائية إلى الهواء والماء",
+    "de": "Öl- und Gasunternehmen verlassen Bohrlöcher, durch die Chemikalien in die Luft und ins Wasser gelangen",
+    "el": "Οι εταιρείες πετρελαίου και φυσικού αερίου εγκαταλείπουν πηγάδια που διαρρέουν χημικά στον αέρα και το νερό"
+   }
   },
   {
    "source": "NPR",
    "title": "An illegal dump the size of Dodger Stadium is smothering the Mojave Desert",
    "url": "https://www.npr.org/2026/12/09/nx-s1-6068324/an-illegal-dump-the-size-of-dodger-stadium-is-smothering-the-mojave-desert",
    "date": "2026-12-09T21:24:43+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Elephant grave offers rare glimpse into life of early humans",
-   "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-09T16:15:16+00:00",
-   "t": {}
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.",
-   "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
-   "date": "2026-12-09T15:28:08+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Tiny footprints lead to new nests of the elusive dormouse",
-   "url": "https://www.bbc.co.uk/news/articles/cmz742w13v29o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-09T11:25:28+00:00",
-   "t": {}
+   "t": {
+    "pt": "Um lixão ilegal do tamanho do Dodger Stadium está sufocando o deserto de Mojave",
+    "es": "Un vertedero ilegal del tamaño del Dodger Stadium asfixia el desierto de Mojave",
+    "it": "Una discarica illegale delle dimensioni del Dodger Stadium sta soffocando il deserto del Mojave",
+    "zh": "道奇体育场大小的非法垃圾场正在窒息莫哈韦沙漠",
+    "fr": "Une décharge illégale de la taille du Dodger Stadium étouffe le désert de Mojave",
+    "ar": "مكب نفايات غير قانوني بحجم ملعب دودجر يخنق صحراء موهافي",
+    "de": "Eine illegale Mülldeponie von der Größe des Dodger-Stadions erstickt die Mojave-Wüste",
+    "el": "Μια παράνομη χωματερή στο μέγεθος του Dodger Stadium πνίγει την έρημο Mojave"
+   }
   },
   {
    "source": "NATURE",
    "title": "Global warming will weaken ocean currents — could this make Europe colder?",
    "url": "https://www.nature.com/articles/d41586-026-03617-8",
    "date": "2026-12-09T00:00:00+00:00",
-   "t": {}
+   "t": {
+    "pt": "O aquecimento global enfraquecerá as correntes oceânicas – poderá isto tornar a Europa mais fria?",
+    "es": "El calentamiento global debilitará las corrientes oceánicas: ¿podría esto hacer que Europa sea más fría?",
+    "it": "Il riscaldamento globale indebolirà le correnti oceaniche: questo potrebbe rendere l’Europa più fredda?",
+    "zh": "全球变暖将削弱洋流——这会让欧洲变得更冷吗？",
+    "fr": "Le réchauffement climatique affaiblira les courants océaniques : cela pourrait-il rendre l’Europe plus froide ?",
+    "ar": "سوف يؤدي الانحباس الحراري العالمي إلى إضعاف تيارات المحيطات - فهل يمكن أن يجعل هذا أوروبا أكثر برودة؟",
+    "de": "Die globale Erwärmung wird die Meeresströmungen schwächen – könnte dies Europa kälter machen?",
+    "el": "Η υπερθέρμανση του πλανήτη θα αποδυναμώσει τα ωκεάνια ρεύματα — θα μπορούσε αυτό να κάνει την Ευρώπη πιο κρύα;"
+   }
   },
   {
    "source": "NATURE",
    "title": "Perovskite/silicon tandem solar modules for automotive photovoltaics",
    "url": "https://www.nature.com/articles/s41586-026-11296-8",
    "date": "2026-12-09T00:00:00+00:00",
-   "t": {}
+   "t": {
+    "pt": "Módulos solares tandem de perovskita/silício para energia fotovoltaica automotiva",
+    "es": "Módulos solares en tándem de perovskita/silicio para energía fotovoltaica en automoción",
+    "it": "Moduli solari tandem in perovskite/silicio per il fotovoltaico automobilistico",
+    "zh": "用于汽车光伏的钙钛矿/硅串联太阳能模块",
+    "fr": "Modules solaires tandem pérovskite/silicium pour le photovoltaïque automobile",
+    "ar": "وحدات الطاقة الشمسية الترادفية من البيروفسكايت/السيليكون المستخدمة في الخلايا الكهروضوئية للسيارات",
+    "de": "Perowskit/Silizium-Tandem-Solarmodule für die Automobil-Photovoltaik",
+    "el": "Διαδοχικές ηλιακές μονάδες Perovskite/πυριτίου για φωτοβολταϊκά αυτοκίνητα"
+   }
   },
   {
    "source": "NATURE",
    "title": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
    "url": "https://www.nature.com/articles/s41586-026-11361-2",
    "date": "2026-12-09T00:00:00+00:00",
-   "t": {}
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Solar Savings May Vanish for Many Californians Amid New Tax Hit",
-   "url": "https://www.nytimes.com/2026/12/08/climate/california-solar-tax-deduction-ending.html",
-   "date": "2026-12-08T21:37:53+00:00",
-   "t": {}
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Sustainable Shopping Tips",
-   "url": "https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html",
-   "date": "2026-12-08T19:54:36+00:00",
-   "t": {}
+   "t": {
+    "pt": "O enfraquecimento da AMOC provavelmente não esfriará grandes partes da Europa em um clima mais quente",
+    "es": "Es poco probable que el debilitamiento de AMOC enfríe grandes partes de Europa en un clima cálido",
+    "it": "È improbabile che l’indebolimento dell’AMOC raffreddi gran parte dell’Europa in un clima in fase di riscaldamento",
+    "zh": "AMOC 的减弱不太可能在气候变暖的情况下为欧洲大部分地区降温",
+    "fr": "L’affaiblissement de l’AMOC ne devrait pas refroidir une grande partie de l’Europe dans un climat de réchauffement",
+    "ar": "من غير المرجح أن يؤدي ضعف الدورة AMOC إلى تبريد أجزاء كبيرة من أوروبا في مناخ دافئ",
+    "de": "Es ist unwahrscheinlich, dass eine Abschwächung der AMOC weite Teile Europas in einem sich erwärmenden Klima abkühlen wird",
+    "el": "Η αποδυνάμωση του AMOC είναι απίθανο να δροσίσει μεγάλα τμήματα της Ευρώπης σε ένα θερμαινόμενο κλίμα"
+   }
   },
   {
    "source": "NPR",
    "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
    "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
    "date": "2026-12-08T19:00:00+00:00",
-   "t": {}
+   "t": {
+    "pt": "Trump cortou o financiamento para um relatório climático do Ártico. Os cientistas produziram de qualquer maneira",
+    "es": "Trump recortó la financiación para un informe sobre el clima del Ártico. Los científicos lo produjeron de todos modos.",
+    "it": "Trump ha tagliato i finanziamenti per un rapporto sul clima nell’Artico. Gli scienziati lo hanno prodotto comunque",
+    "zh": "特朗普削减了北极气候报告的资金。无论如何，科学家们还是制造出了它",
+    "fr": "Trump a réduit le financement d'un rapport sur le climat dans l'Arctique. Les scientifiques l'ont quand même produit",
+    "ar": "خفض ترامب التمويل لتقرير المناخ في القطب الشمالي. لقد أنتجه العلماء على أي حال",
+    "de": "Trump hat die Finanzierung eines Arktis-Klimaberichts gekürzt. Wissenschaftler haben es trotzdem produziert",
+    "el": "Ο Τραμπ έκοψε τη χρηματοδότηση για μια έκθεση για το κλίμα στην Αρκτική. Οι επιστήμονες το παρήγαγαν ούτως ή άλλως"
+   }
   },
   {
    "source": "DW",
    "title": "Serbia: Muted presidential race after a political earthquake",
    "url": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-08T14:36:00+00:00",
-   "t": {}
+   "t": {
+    "pt": "Sérvia: corrida presidencial silenciosa após um terremoto político",
+    "es": "Serbia: carrera presidencial silenciosa tras un terremoto político",
+    "it": "Serbia: corsa presidenziale in sordina dopo un terremoto politico",
+    "zh": "塞尔维亚：政治地震后总统竞选陷入沉寂",
+    "fr": "Serbie : course présidentielle en sourdine après un séisme politique",
+    "ar": "صربيا: سباق رئاسي هادئ بعد زلزال سياسي",
+    "de": "Serbien: Gedämpfte Präsidentschaftswahl nach einem politischen Erdbeben",
+    "el": "Σερβία: Σιωπηλή προεδρική κούρσα μετά από πολιτικό σεισμό"
+   }
   },
   {
    "source": "NATURE",
    "title": "Fast-warming Arctic sets record for greenness in 2026",
    "url": "https://www.nature.com/articles/d41586-026-04018-7",
    "date": "2026-12-08T00:00:00+00:00",
-   "t": {}
+   "t": {
+    "pt": "Ártico em rápido aquecimento bate recorde de verde em 2026",
+    "es": "El Ártico que se calienta rápidamente establece un récord de verdor en 2026",
+    "it": "L’Artico in rapido riscaldamento stabilisce il record di verde nel 2026",
+    "zh": "快速变暖的北极将在 2026 年创下绿色记录",
+    "fr": "L’Arctique, qui se réchauffe rapidement, établit un record de verdure en 2026",
+    "ar": "القطب الشمالي سريع الاحترار يسجل رقما قياسيا للخضرة في عام 2026",
+    "de": "Die sich schnell erwärmende Arktis stellt im Jahr 2026 einen Rekord für Grün auf",
+    "el": "Η ταχεία θέρμανση της Αρκτικής σημειώνει ρεκόρ πρασίνου το 2026"
+   }
   },
   {
    "source": "NPR",
@@ -172,20 +384,6 @@
     "de": "Deutschlands Energiewende wird durch die erste Stromautobahn vorangetrieben",
     "el": "Η ενεργειακή μετάβαση της Γερμανίας ενισχύθηκε από τον πρώτο αυτοκινητόδρομο ηλεκτρικής ενέργειας"
    }
-  },
-  {
-   "source": "DW",
-   "title": "Wars, climate crisis, energy insecurity fuel support for disruptive politics",
-   "url": "https://www.dw.com/en/wars-climate-crisis-energy-insecurity-fuel-support-for-disruptive-politics/a-80076740?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-11-29T05:15:00+00:00",
-   "t": {}
-  },
-  {
-   "source": "DW",
-   "title": "AI-generated lawsuits flood German courts",
-   "url": "https://www.dw.com/en/ai-generated-lawsuits-flood-german-courts/a-80076247?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-11-28T14:13:00+00:00",
-   "t": {}
   }
  ]
 }
