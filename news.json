@@ -1,6 +1,134 @@
 {
- "updated": "2026-12-11T00:05:28.321418+00:00",
+ "updated": "2026-12-11T14:58:48.747547+00:00",
  "items": [
+  {
+   "source": "NYTIMES",
+   "title": "Top Executive of Utility Linked to the Eaton Fire Will Retire",
+   "url": "https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html",
+   "date": "2026-12-11T14:51:51+00:00",
+   "t": {
+    "pt": "Alto executivo de serviços públicos vinculados ao incêndio na Eaton se aposentará",
+    "es": "Se jubilará el alto ejecutivo de una empresa de servicios públicos vinculada al incendio de Eaton",
+    "it": "L'alto dirigente di un'azienda collegata a Eaton Fire andrà in pensione",
+    "zh": "与伊顿火灾有关的公用事业高管将退休",
+    "fr": "Le haut dirigeant d'un service public lié à l'incendie d'Eaton prendra sa retraite",
+    "ar": "سيتقاعد كبار المسؤولين التنفيذيين في المرافق المرتبطة بحريق إيتون",
+    "de": "Spitzenmanager des Versorgungsunternehmens, das mit dem Brand in Eaton in Verbindung steht, wird in den Ruhestand gehen",
+    "el": "Το κορυφαίο στέλεχος της Utility που συνδέεται με το Eaton Fire θα αποσυρθεί"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
+   "url": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
+   "date": "2026-12-11T14:39:39+00:00",
+   "t": {
+    "pt": "Caracóis transportadores escolhem ativamente o que coletar, sugere um novo estudo",
+    "es": "Los caracoles portadores eligen activamente qué recolectar, sugiere un nuevo estudio",
+    "it": "Le lumache trasportatrici scelgono attivamente cosa raccogliere, suggerisce un nuovo studio",
+    "zh": "一项新的研究表明，载体蜗牛会主动选择收集什么",
+    "fr": "Les escargots transporteurs choisissent activement ce qu’ils veulent collecter, suggère une nouvelle étude",
+    "ar": "تشير دراسة جديدة إلى أن القواقع الحاملة تختار بنشاط ما يجب جمعه",
+    "de": "Eine neue Studie legt nahe, dass Trägerschnecken aktiv auswählen, was sie sammeln möchten",
+    "el": "Τα σαλιγκάρια μεταφοράς επιλέγουν ενεργά τι να συλλέξουν, προτείνει μια νέα μελέτη"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+   "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+   "date": "2026-12-11T09:37:53+00:00",
+   "t": {
+    "pt": "Ciclone tropical no Oceano Índico faz história meteorológica",
+    "es": "Ciclón tropical en el Océano Índico hace historia meteorológica",
+    "it": "Il ciclone tropicale nell’Oceano Indiano fa la storia della meteorologia",
+    "zh": "印度洋热带气旋创造气象历史",
+    "fr": "Le cyclone tropical dans l’océan Indien entre dans l’histoire météorologique",
+    "ar": "الأعاصير المدارية في المحيط الهندي تصنع تاريخ الأرصاد الجوية",
+    "de": "Tropischer Wirbelsturm im Indischen Ozean schreibt meteorologische Geschichte",
+    "el": "Ο τροπικός κυκλώνας στον Ινδικό Ωκεανό γράφει μετεωρολογική ιστορία"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
+   "url": "https://www.bbc.co.uk/news/articles/c38x028kqwvno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-11T09:28:48+00:00",
+   "t": {
+    "pt": "Herói da margem do rio acha que arrancar plantas invasoras é “extremamente satisfatório”",
+    "es": "El héroe de Riverbank considera que arrancar plantas invasoras es \"extremadamente satisfactorio\"",
+    "it": "L'eroe della riva del fiume trova che estirpare le piante invasive è \"estremamente soddisfacente\"",
+    "zh": "河岸英雄发现拔除入侵植物“非常令人满意”",
+    "fr": "Un héros des berges trouve que l'arrachage des plantes envahissantes est « extrêmement satisfaisant »",
+    "ar": "بطل ضفة النهر يجد أن إزالة النباتات الغازية \"مرضية للغاية\"",
+    "de": "Flussufer-Held findet das Ausreißen invasiver Pflanzen „äußerst befriedigend“",
+    "el": "Ο ήρωας του Riverbank βρίσκει «εξαιρετικά ικανοποιητικό» το τράβηγμα χωροκατακτητικών φυτών"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
+   "url": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
+   "date": "2026-12-11T08:36:51+00:00",
+   "t": {
+    "pt": "Tigre fugitivo na Índia escapa da captura apesar de ser atingido por dardo tranquilizante",
+    "es": "Un tigre fugitivo en India evade su captura a pesar de haber sido alcanzado por un dardo tranquilizante",
+    "it": "Tigre fuggita in India sfugge alla cattura nonostante sia stata colpita da un dardo tranquillante",
+    "zh": "印度逃跑的老虎被镇静剂飞镖击中仍逃脱抓捕",
+    "fr": "Un tigre évadé en Inde échappe à sa capture malgré le fait qu'il ait été touché par une fléchette tranquillisante",
+    "ar": "نمر هارب في الهند يتهرب من القبض عليه على الرغم من إصابته بسهم مهدئ",
+    "de": "Entflohener Tiger in Indien entgeht der Gefangennahme, obwohl er von einem Betäubungspfeil getroffen wurde",
+    "el": "Η τίγρη που δραπέτευσε στην Ινδία αποφεύγει τη σύλληψη παρόλο που χτυπήθηκε από βέλος ηρεμιστικού"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Week in wildlife: a swooping squirrel, a bison rescue and the world’s oldest gopher tortoise",
+   "url": "https://www.theguardian.com/environment/gallery/2026/dec/11/week-in-wildlife-swooping-squirrel-bison-rescue-oldest-gopher-tortoise",
+   "date": "2026-12-11T08:00:08+00:00",
+   "t": {
+    "pt": "Semana na vida selvagem: um esquilo mergulhando, um resgate de bisão e a tartaruga gopher mais antiga do mundo",
+    "es": "Semana de vida silvestre: una ardilla en picada, un rescate de bisontes y la tortuga tuza más antigua del mundo",
+    "it": "Settimana nella fauna selvatica: uno scoiattolo in picchiata, il salvataggio di un bisonte e la tartaruga gopher più antica del mondo",
+    "zh": "野生动物周：俯冲的松鼠、救援野牛和世界上最古老的地鼠龟",
+    "fr": "Semaine consacrée à la faune sauvage : un écureuil en piqué, un sauvetage de bisons et la plus vieille tortue gopher du monde",
+    "ar": "أسبوع في الحياة البرية: سنجاب منقض، وثور بيسون منقذ، وسلحفاة غوفر الأقدم في العالم",
+    "de": "Woche in der Tierwelt: ein herabstürzendes Eichhörnchen, ein geretteter Bison und die älteste Gopher-Schildkröte der Welt",
+    "el": "Εβδομάδα στην άγρια ζωή: ένας σκίουρος, ένας βίσονας διάσωση και η γηραιότερη χελώνα γοφάρι στον κόσμο"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+   "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-11T06:02:24+00:00",
+   "t": {
+    "pt": "Cientistas tentam resolver o mistério dos esqueletos descobertos na Torre de Londres",
+    "es": "Los científicos intentan resolver el misterio de los esqueletos desenterrados en la Torre de Londres",
+    "it": "Gli scienziati cercano di risolvere il mistero degli scheletri rinvenuti nella Torre di Londra",
+    "zh": "科学家试图解开伦敦塔出土骨骼之谜",
+    "fr": "Des scientifiques tentent de résoudre le mystère des squelettes découverts à la Tour de Londres",
+    "ar": "يحاول العلماء حل لغز الهياكل العظمية المكتشفة في برج لندن",
+    "de": "Wissenschaftler versuchen, das Rätsel um die im Tower of London ausgegrabenen Skelette zu lösen",
+    "el": "Οι επιστήμονες προσπαθούν να λύσουν το μυστήριο των σκελετών που ανακαλύφθηκαν στον Πύργο του Λονδίνου"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Older people who heat homes with solid fuel see lung function decline faster, says study",
+   "url": "https://www.theguardian.com/environment/2026/dec/11/wood-burning-stoveolder-people-heat-solid-fuel-lung-function",
+   "date": "2026-12-11T06:00:49+00:00",
+   "t": {
+    "pt": "Idosos que aquecem casas com combustível sólido veem a função pulmonar diminuir mais rapidamente, diz estudo",
+    "es": "Las personas mayores que calientan sus casas con combustibles sólidos ven disminuir más rápidamente su función pulmonar, según un estudio",
+    "it": "Le persone anziane che riscaldano le case con combustibile solido vedono la funzione polmonare diminuire più velocemente, dice lo studio",
+    "zh": "研究称，使用固体燃料为房屋供暖的老年人肺功能下降得更快",
+    "fr": "Les personnes âgées qui chauffent leur maison avec un combustible solide voient leur fonction pulmonaire décliner plus rapidement, selon une étude",
+    "ar": "تقول الدراسة إن كبار السن الذين يقومون بتدفئة منازلهم بالوقود الصلب يشهدون انخفاض وظائف الرئة بشكل أسرع",
+    "de": "Ältere Menschen, die ihre Häuser mit festen Brennstoffen heizen, verzeichnen laut Studie einen schnelleren Rückgang der Lungenfunktion",
+    "el": "Οι ηλικιωμένοι που θερμαίνουν τα σπίτια τους με στερεά καύσιμα βλέπουν τη λειτουργία των πνευμόνων να μειώνεται πιο γρήγορα, λέει η μελέτη"
+   }
+  },
   {
    "source": "NYTIMES",
    "title": "Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers",
@@ -34,38 +162,6 @@
    }
   },
   {
-   "source": "NYTIMES",
-   "title": "What Earth Scientists Are Talking About This Week",
-   "url": "https://www.nytimes.com/2026/12/10/climate/agu-annual-meeting.html",
-   "date": "2026-12-10T21:16:13+00:00",
-   "t": {
-    "pt": "Sobre o que os cientistas da Terra estão falando esta semana",
-    "es": "De qué están hablando los científicos de la Tierra esta semana",
-    "it": "Di cosa parlano gli scienziati della Terra questa settimana",
-    "zh": "地球科学家本周谈论什么",
-    "fr": "De quoi parlent les scientifiques de la Terre cette semaine",
-    "ar": "ما يتحدث عنه علماء الأرض هذا الأسبوع",
-    "de": "Worüber Geowissenschaftler diese Woche sprechen",
-    "el": "Τι μιλούν οι επιστήμονες της Γης αυτή την εβδομάδα"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Top Executive of Utility Linked to the Eaton Fire Will Retire",
-   "url": "https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html",
-   "date": "2026-12-10T21:07:53+00:00",
-   "t": {
-    "pt": "Alto executivo de serviços públicos vinculados ao incêndio na Eaton se aposentará",
-    "es": "Se jubilará el alto ejecutivo de una empresa de servicios públicos vinculada al incendio de Eaton",
-    "it": "L'alto dirigente di un'azienda collegata a Eaton Fire andrà in pensione",
-    "zh": "与伊顿火灾有关的公用事业高管将退休",
-    "fr": "Le haut dirigeant d'un service public lié à l'incendie d'Eaton prendra sa retraite",
-    "ar": "سيتقاعد كبار المسؤولين التنفيذيين في المرافق المرتبطة بحريق إيتون",
-    "de": "Spitzenmanager des Versorgungsunternehmens, das mit dem Brand in Eaton in Verbindung steht, wird in den Ruhestand gehen",
-    "el": "Το κορυφαίο στέλεχος της Utility που συνδέεται με το Eaton Fire θα αποσυρθεί"
-   }
-  },
-  {
    "source": "BBC",
    "title": "BBC Inside Science",
    "url": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss",
@@ -82,102 +178,6 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
-   "url": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
-   "date": "2026-12-10T19:24:11+00:00",
-   "t": {
-    "pt": "Mosquitos são mais atraídos por pessoas ‘menos responsáveis’ em festivais, diz estudo",
-    "es": "Los mosquitos se sienten más atraídos por las personas \"menos responsables\" en los festivales, según un estudio",
-    "it": "Le zanzare sono più attratte dalle persone “meno responsabili” ai festival, dice lo studio",
-    "zh": "研究称节日期间蚊子更容易被“不负责任”的人吸引",
-    "fr": "Les moustiques sont plus attirés par les personnes « moins responsables » lors des festivals, selon une étude",
-    "ar": "تقول الدراسة إن البعوض ينجذب أكثر إلى الأشخاص \"الأقل مسؤولية\" في المهرجانات",
-    "de": "Laut Studie werden Mücken auf Festivals eher von „weniger verantwortungsbewussten“ Menschen angezogen",
-    "el": "Τα κουνούπια έλκονται περισσότερο από «λιγότερο υπεύθυνους» ανθρώπους στα φεστιβάλ, λέει η μελέτη"
-   }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
-   "url": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
-   "date": "2026-12-10T18:26:24+00:00",
-   "t": {
-    "pt": "Economias do Golfo sinalizam ‘business as usual’ apesar das nuvens de tempestade regionais",
-    "es": "Las economías del Golfo dan señales de que todo sigue igual a pesar de los nubarrones regionales",
-    "it": "Le economie del Golfo segnalano “business as usual” nonostante le nuvole temporalesche regionali",
-    "zh": "尽管地区乌云密布，海湾经济体仍发出“一切照旧”的信号",
-    "fr": "Les économies du Golfe signalent un « statu quo » malgré les nuages orageux régionaux",
-    "ar": "تشير اقتصادات الخليج إلى \"العمل كالمعتاد\" على الرغم من السحب العاصفة الإقليمية",
-    "de": "Die Golfwirtschaften signalisieren trotz regionaler Gewitterwolken „Business as Usual“.",
-    "el": "Οι οικονομίες του Κόλπου σηματοδοτούν «business as usual» παρά τα περιφερειακά σύννεφα καταιγίδας"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Record El Niño unleashes floods, drought and heat",
-   "url": "https://www.dw.com/en/record-el-niño-unleashes-floods-drought-and-heat/a-80191976?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-10T15:42:00+00:00",
-   "t": {
-    "pt": "El Niño recorde provoca inundações, secas e calor",
-    "es": "El Niño récord desata inundaciones, sequía y calor",
-    "it": "Record El Niño scatena inondazioni, siccità e caldo",
-    "zh": "创纪录的厄尔尼诺现象引发洪水、干旱和高温",
-    "fr": "Un El Niño record provoque des inondations, des sécheresses et des chaleurs",
-    "ar": "يؤدي تسجيل ظاهرة النينيو إلى إطلاق العنان للفيضانات والجفاف والحرارة",
-    "de": "Rekord-El Niño löst Überschwemmungen, Dürre und Hitze aus",
-    "el": "Το ρεκόρ Ελ Νίνιο εξαπολύει πλημμύρες, ξηρασία και ζέστη"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "This nut could survive anything. Why are its crops coming up empty in California?",
-   "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/09/pistachio-trees-struggling-california",
-   "date": "2026-12-10T15:00:31+00:00",
-   "t": {
-    "pt": "Este maluco poderia sobreviver a qualquer coisa. Por que as colheitas estão vazias na Califórnia?",
-    "es": "Este loco podría sobrevivir a cualquier cosa. ¿Por qué sus cultivos se quedan vacíos en California?",
-    "it": "Questo dado potrebbe sopravvivere a qualsiasi cosa. Perché i raccolti finiscono infruttuosi in California?",
-    "zh": "这种坚果可以在任何情况下生存。为什么加州的庄稼却空空如也？",
-    "fr": "Cette noix pourrait survivre à tout. Pourquoi ses récoltes reviennent-elles vides en Californie ?",
-    "ar": "هذا الجوز يمكن أن ينجو من أي شيء. لماذا تصبح محاصيلها فارغة في كاليفورنيا؟",
-    "de": "Diese Nuss könnte alles überleben. Warum bleiben die Ernten in Kalifornien leer?",
-    "el": "Αυτό το καρύδι μπορούσε να επιβιώσει σε οτιδήποτε. Γιατί οι καλλιέργειές του είναι άδειες στην Καλιφόρνια;"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Protests, bushfires and the Dolly Parton festival: Guardian Australia’s best photos of 2026",
-   "url": "https://www.theguardian.com/australia-news/gallery/2026/dec/11/protests-bushfires-and-the-dolly-parton-festival-guardian-australias-best-photos-of-2026",
-   "date": "2026-12-10T14:00:30+00:00",
-   "t": {
-    "pt": "Protestos, incêndios florestais e o festival Dolly Parton: as melhores fotos do Guardian Australia de 2026",
-    "es": "Protestas, incendios forestales y el festival Dolly Parton: las mejores fotografías de 2026 de Guardian Australia",
-    "it": "Proteste, incendi boschivi e il festival Dolly Parton: le migliori foto del 2026 di Guardian Australia",
-    "zh": "抗议、丛林大火和多莉帕顿节：澳大利亚卫报 2026 年最佳照片",
-    "fr": "Manifestations, feux de brousse et festival Dolly Parton : les meilleures photos de Guardian Australia en 2026",
-    "ar": "الاحتجاجات وحرائق الغابات ومهرجان دوللي بارتون: أفضل صور Guardian Australia لعام 2026",
-    "de": "Proteste, Buschfeuer und das Dolly Parton Festival: Die besten Fotos von Guardian Australia aus dem Jahr 2026",
-    "el": "Διαδηλώσεις, πυρκαγιές και το φεστιβάλ Dolly Parton: Οι καλύτερες φωτογραφίες του Guardian Australia για το 2026"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "UK suffers worst ever harvest after record heat and drought devastate crops",
-   "url": "https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops",
-   "date": "2026-12-10T13:53:57+00:00",
-   "t": {
-    "pt": "Reino Unido sofre a pior colheita de sempre depois de calor recorde e seca devastarem colheitas",
-    "es": "El Reino Unido sufre la peor cosecha de su historia después de que un calor récord y una sequía devastaran los cultivos",
-    "it": "Il Regno Unito registra il raccolto peggiore di sempre dopo che il caldo record e la siccità hanno devastato i raccolti",
-    "zh": "创纪录的高温和干旱摧毁了农作物，英国遭遇有史以来最糟糕的收成",
-    "fr": "Le Royaume-Uni connaît la pire récolte de son histoire après une chaleur record et une sécheresse qui ont dévasté les cultures",
-    "ar": "تعاني المملكة المتحدة من أسوأ محصول على الإطلاق بعد أن دمرت درجات الحرارة القياسية والجفاف المحاصيل",
-    "de": "Großbritannien erleidet die schlechteste Ernte aller Zeiten, nachdem Rekordhitze und Dürre die Ernte vernichtet haben",
-    "el": "Το Ηνωμένο Βασίλειο υφίσταται τη χειρότερη συγκομιδή όλων των εποχών μετά τη ζέστη-ρεκόρ και την ξηρασία που κατέστρεψαν τις καλλιέργειες"
-   }
-  },
-  {
    "source": "BBC",
    "title": "Second terminal to reopen at Holyhead Port in the new year",
    "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
@@ -191,38 +191,6 @@
     "ar": "سيتم إعادة فتح المحطة الثانية في ميناء هوليهيد في العام الجديد",
     "de": "Zweites Terminal, das im neuen Jahr im Hafen von Holyhead wiedereröffnet wird",
     "el": "Δεύτερος τερματικός σταθμός που θα ανοίξει ξανά στο Holyhead Port το νέο έτος"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
-   "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-10T11:22:42+00:00",
-   "t": {
-    "pt": "Por que os cientistas do Met Office estão 'verdadeiramente chocados' com a previsão recorde de calor para 2027",
-    "es": "Por qué los científicos de la Met Office están \"realmente conmocionados\" por el pronóstico de calor récord para 2027",
-    "it": "Perché gli scienziati del Met Office sono “veramente scioccati” dalle previsioni di calore record per il 2027",
-    "zh": "为什么英国气象局的科学家对 2027 年创纪录的高温预报感到“真正震惊”",
-    "fr": "Pourquoi les scientifiques du Met Office sont « vraiment choqués » par les prévisions de chaleur record pour 2027",
-    "ar": "لماذا \"صدم علماء مكتب الأرصاد الجوية حقًا\" من توقعات الحرارة القياسية لعام 2027",
-    "de": "Warum die Wissenschaftler des Met-Büros von der Rekordhitzeprognose für 2027 „wirklich schockiert“ waren",
-    "el": "Γιατί οι επιστήμονες του Met office «πραγματικά σοκαρίστηκαν» από την πρόβλεψη ρεκόρ θερμότητας για το 2027"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Tax rebates to help councils clear up illegal waste sites",
-   "url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-10T11:10:54+00:00",
-   "t": {
-    "pt": "Descontos fiscais para ajudar os conselhos a limpar locais de resíduos ilegais",
-    "es": "Devoluciones de impuestos para ayudar a los ayuntamientos a limpiar los vertederos de residuos ilegales",
-    "it": "Sgravi fiscali per aiutare i comuni a ripulire i siti di rifiuti illegali",
-    "zh": "退税帮助议会清理非法垃圾场",
-    "fr": "Des réductions d'impôts pour aider les municipalités à nettoyer les décharges illégales",
-    "ar": "خصومات ضريبية لمساعدة المجالس على إزالة مواقع النفايات غير القانونية",
-    "de": "Steuerrückerstattungen zur Unterstützung der Kommunen bei der Beseitigung illegaler Mülldeponien",
-    "el": "Φορολογικές εκπτώσεις για να βοηθήσουν τα συμβούλια να καθαρίσουν παράνομους χώρους απορριμμάτων"
    }
   },
   {
@@ -383,6 +351,38 @@
     "ar": "تم تعزيز تحول الطاقة في ألمانيا من خلال أول طريق سريع للكهرباء",
     "de": "Deutschlands Energiewende wird durch die erste Stromautobahn vorangetrieben",
     "el": "Η ενεργειακή μετάβαση της Γερμανίας ενισχύθηκε από τον πρώτο αυτοκινητόδρομο ηλεκτρικής ενέργειας"
+   }
+  },
+  {
+   "source": "DW",
+   "title": "Climate loss and damage fund exists, but the money doesn't",
+   "url": "https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-11-25T09:49:00+00:00",
+   "t": {
+    "pt": "O fundo para perdas e danos climáticos existe, mas o dinheiro não",
+    "es": "Existe un fondo para pérdidas y daños climáticos, pero el dinero no",
+    "it": "Il fondo per le perdite e i danni climatici esiste, ma i soldi no",
+    "zh": "气候损失和损害基金存在，但资金不存在",
+    "fr": "Un fonds pour les pertes et dommages climatiques existe, mais pas l’argent",
+    "ar": "صندوق الخسائر والأضرار المناخية موجود، لكن الأموال غير موجودة",
+    "de": "Der Fonds für Klimaverluste und -schäden existiert, das Geld jedoch nicht",
+    "el": "Ταμείο για την απώλεια και τη ζημιά του κλίματος υπάρχει, αλλά τα χρήματα δεν υπάρχουν"
+   }
+  },
+  {
+   "source": "DW",
+   "title": "Uganda minister at COP31: 'We need a just transition'",
+   "url": "https://www.dw.com/en/uganda-minister-at-cop31-we-need-a-just-transition/a-79997209?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-11-23T13:18:00+00:00",
+   "t": {
+    "pt": "Ministro do Uganda na COP31: 'Precisamos de uma transição justa'",
+    "es": "Ministro de Uganda en la COP31: \"Necesitamos una transición justa\"",
+    "it": "Il ministro dell'Uganda alla COP31: 'Abbiamo bisogno di una transizione giusta'",
+    "zh": "乌干达部长在 COP31 上：“我们需要公正的过渡”",
+    "fr": "Ministre ougandais à la COP31 : « Nous avons besoin d’une transition juste »",
+    "ar": "وزير أوغندي في COP31: \"نحن بحاجة إلى انتقال عادل\"",
+    "de": "Uganda-Minister auf COP31: „Wir brauchen einen gerechten Übergang“",
+    "el": "Υπουργός της Ουγκάντα στο COP31: «Χρειαζόμαστε μια δίκαιη μετάβαση»"
    }
   }
  ]
