@@ -1,6 +1,85 @@
 {
- "updated": "2026-12-11T14:58:48.747547+00:00",
+ "updated": "2026-12-12T07:42:25.489358+00:00",
  "items": [
+  {
+   "source": "BBC",
+   "title": "Rare bats get £260,000 home renovation to protect species",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T07:12:44+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say",
+   "url": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
+   "date": "2026-12-12T07:00:30+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+   "url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+   "date": "2026-12-12T06:00:33+00:00",
+   "t": {}
+  },
+  {
+   "source": "DW",
+   "title": "El Niño has hit hard from California to the Amazon — and it's not over",
+   "url": "https://www.dw.com/en/el-niño-has-hit-hard-from-california-to-the-amazon-and-it-s-not-over/a-80191976?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-12T05:37:00+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
+   "url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
+   "date": "2026-12-12T01:42:15+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
+   "url": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
+   "date": "2026-12-11T23:01:38+00:00",
+   "t": {
+    "pt": "Caracóis transportadores escolhem ativamente o que coletar, sugere um novo estudo",
+    "es": "Los caracoles portadores eligen activamente qué recolectar, sugiere un nuevo estudio",
+    "it": "Le lumache trasportatrici scelgono attivamente cosa raccogliere, suggerisce un nuovo studio",
+    "zh": "一项新的研究表明，载体蜗牛会主动选择收集什么",
+    "fr": "Les escargots transporteurs choisissent activement ce qu’ils veulent collecter, suggère une nouvelle étude",
+    "ar": "تشير دراسة جديدة إلى أن القواقع الحاملة تختار بنشاط ما يجب جمعه",
+    "de": "Eine neue Studie legt nahe, dass Trägerschnecken aktiv auswählen, was sie sammeln möchten",
+    "el": "Τα σαλιγκάρια μεταφοράς επιλέγουν ενεργά τι να συλλέξουν, προτείνει μια νέα μελέτη"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "El Niño brings rare sea creatures to the surface in California: ‘The ocean is reorganizing itself’",
+   "url": "https://www.theguardian.com/environment/2026/dec/11/el-nino-rare-creatures-surface-california",
+   "date": "2026-12-11T17:16:48+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
+   "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-11T17:06:23+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "States brace to pay bigger share of food aid as millions kicked off Snap program",
+   "url": "https://www.theguardian.com/environment/2026/dec/11/states-lose-snap-food-stamp-assistance",
+   "date": "2026-12-11T17:00:59+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Carnival Agrees to Pay $10.1 Million for Wastewater Violations",
+   "url": "https://www.nytimes.com/2026/12/11/travel/carnival-cruise-line-water-violations.html",
+   "date": "2026-12-11T15:55:49+00:00",
+   "t": {}
+  },
   {
    "source": "NYTIMES",
    "title": "Top Executive of Utility Linked to the Eaton Fire Will Retire",
@@ -15,38 +94,6 @@
     "ar": "سيتقاعد كبار المسؤولين التنفيذيين في المرافق المرتبطة بحريق إيتون",
     "de": "Spitzenmanager des Versorgungsunternehmens, das mit dem Brand in Eaton in Verbindung steht, wird in den Ruhestand gehen",
     "el": "Το κορυφαίο στέλεχος της Utility που συνδέεται με το Eaton Fire θα αποσυρθεί"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
-   "url": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
-   "date": "2026-12-11T14:39:39+00:00",
-   "t": {
-    "pt": "Caracóis transportadores escolhem ativamente o que coletar, sugere um novo estudo",
-    "es": "Los caracoles portadores eligen activamente qué recolectar, sugiere un nuevo estudio",
-    "it": "Le lumache trasportatrici scelgono attivamente cosa raccogliere, suggerisce un nuovo studio",
-    "zh": "一项新的研究表明，载体蜗牛会主动选择收集什么",
-    "fr": "Les escargots transporteurs choisissent activement ce qu’ils veulent collecter, suggère une nouvelle étude",
-    "ar": "تشير دراسة جديدة إلى أن القواقع الحاملة تختار بنشاط ما يجب جمعه",
-    "de": "Eine neue Studie legt nahe, dass Trägerschnecken aktiv auswählen, was sie sammeln möchten",
-    "el": "Τα σαλιγκάρια μεταφοράς επιλέγουν ενεργά τι να συλλέξουν, προτείνει μια νέα μελέτη"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Tropical cyclone in Indian Ocean makes meteorological history",
-   "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
-   "date": "2026-12-11T09:37:53+00:00",
-   "t": {
-    "pt": "Ciclone tropical no Oceano Índico faz história meteorológica",
-    "es": "Ciclón tropical en el Océano Índico hace historia meteorológica",
-    "it": "Il ciclone tropicale nell’Oceano Indiano fa la storia della meteorologia",
-    "zh": "印度洋热带气旋创造气象历史",
-    "fr": "Le cyclone tropical dans l’océan Indien entre dans l’histoire météorologique",
-    "ar": "الأعاصير المدارية في المحيط الهندي تصنع تاريخ الأرصاد الجوية",
-    "de": "Tropischer Wirbelsturm im Indischen Ozean schreibt meteorologische Geschichte",
-    "el": "Ο τροπικός κυκλώνας στον Ινδικό Ωκεανό γράφει μετεωρολογική ιστορία"
    }
   },
   {
@@ -66,38 +113,6 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
-   "url": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
-   "date": "2026-12-11T08:36:51+00:00",
-   "t": {
-    "pt": "Tigre fugitivo na Índia escapa da captura apesar de ser atingido por dardo tranquilizante",
-    "es": "Un tigre fugitivo en India evade su captura a pesar de haber sido alcanzado por un dardo tranquilizante",
-    "it": "Tigre fuggita in India sfugge alla cattura nonostante sia stata colpita da un dardo tranquillante",
-    "zh": "印度逃跑的老虎被镇静剂飞镖击中仍逃脱抓捕",
-    "fr": "Un tigre évadé en Inde échappe à sa capture malgré le fait qu'il ait été touché par une fléchette tranquillisante",
-    "ar": "نمر هارب في الهند يتهرب من القبض عليه على الرغم من إصابته بسهم مهدئ",
-    "de": "Entflohener Tiger in Indien entgeht der Gefangennahme, obwohl er von einem Betäubungspfeil getroffen wurde",
-    "el": "Η τίγρη που δραπέτευσε στην Ινδία αποφεύγει τη σύλληψη παρόλο που χτυπήθηκε από βέλος ηρεμιστικού"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Week in wildlife: a swooping squirrel, a bison rescue and the world’s oldest gopher tortoise",
-   "url": "https://www.theguardian.com/environment/gallery/2026/dec/11/week-in-wildlife-swooping-squirrel-bison-rescue-oldest-gopher-tortoise",
-   "date": "2026-12-11T08:00:08+00:00",
-   "t": {
-    "pt": "Semana na vida selvagem: um esquilo mergulhando, um resgate de bisão e a tartaruga gopher mais antiga do mundo",
-    "es": "Semana de vida silvestre: una ardilla en picada, un rescate de bisontes y la tortuga tuza más antigua del mundo",
-    "it": "Settimana nella fauna selvatica: uno scoiattolo in picchiata, il salvataggio di un bisonte e la tartaruga gopher più antica del mondo",
-    "zh": "野生动物周：俯冲的松鼠、救援野牛和世界上最古老的地鼠龟",
-    "fr": "Semaine consacrée à la faune sauvage : un écureuil en piqué, un sauvetage de bisons et la plus vieille tortue gopher du monde",
-    "ar": "أسبوع في الحياة البرية: سنجاب منقض، وثور بيسون منقذ، وسلحفاة غوفر الأقدم في العالم",
-    "de": "Woche in der Tierwelt: ein herabstürzendes Eichhörnchen, ein geretteter Bison und die älteste Gopher-Schildkröte der Welt",
-    "el": "Εβδομάδα στην άγρια ζωή: ένας σκίουρος, ένας βίσονας διάσωση και η γηραιότερη χελώνα γοφάρι στον κόσμο"
-   }
-  },
-  {
    "source": "BBC",
    "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
    "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
@@ -114,84 +129,11 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "Older people who heat homes with solid fuel see lung function decline faster, says study",
-   "url": "https://www.theguardian.com/environment/2026/dec/11/wood-burning-stoveolder-people-heat-solid-fuel-lung-function",
-   "date": "2026-12-11T06:00:49+00:00",
-   "t": {
-    "pt": "Idosos que aquecem casas com combustível sólido veem a função pulmonar diminuir mais rapidamente, diz estudo",
-    "es": "Las personas mayores que calientan sus casas con combustibles sólidos ven disminuir más rápidamente su función pulmonar, según un estudio",
-    "it": "Le persone anziane che riscaldano le case con combustibile solido vedono la funzione polmonare diminuire più velocemente, dice lo studio",
-    "zh": "研究称，使用固体燃料为房屋供暖的老年人肺功能下降得更快",
-    "fr": "Les personnes âgées qui chauffent leur maison avec un combustible solide voient leur fonction pulmonaire décliner plus rapidement, selon une étude",
-    "ar": "تقول الدراسة إن كبار السن الذين يقومون بتدفئة منازلهم بالوقود الصلب يشهدون انخفاض وظائف الرئة بشكل أسرع",
-    "de": "Ältere Menschen, die ihre Häuser mit festen Brennstoffen heizen, verzeichnen laut Studie einen schnelleren Rückgang der Lungenfunktion",
-    "el": "Οι ηλικιωμένοι που θερμαίνουν τα σπίτια τους με στερεά καύσιμα βλέπουν τη λειτουργία των πνευμόνων να μειώνεται πιο γρήγορα, λέει η μελέτη"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers",
-   "url": "https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html",
-   "date": "2026-12-10T22:22:20+00:00",
-   "t": {
-    "pt": "Texas toma medidas para permitir a liberação de águas residuais tratadas de fraturamento hidráulico nos rios",
-    "es": "Texas toma medidas para permitir la liberación de aguas residuales tratadas del fracking a los ríos",
-    "it": "Il Texas si muove per consentire il rilascio nei fiumi delle acque reflue trattate dal fracking",
-    "zh": "德克萨斯州允许将处理后的水力压裂废水排入河流",
-    "fr": "Le Texas décide d'autoriser le rejet des eaux usées de fracturation traitées dans les rivières",
-    "ar": "تتحرك ولاية تكساس للسماح بإطلاق مياه الصرف الصحي المعالجة بالتكسير في الأنهار",
-    "de": "Texas will die Einleitung von aufbereitetem Fracking-Abwasser in Flüsse zulassen",
-    "el": "Το Τέξας κινείται για να επιτρέψει την απελευθέρωση επεξεργασμένων λυμάτων Fracking σε ποτάμια"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Twin Cyclones Are Spinning on Either Side of the Equator",
-   "url": "https://www.nytimes.com/2026/12/10/weather/twin-cyclones-bertrand-kaani.html",
-   "date": "2026-12-10T21:27:44+00:00",
-   "t": {
-    "pt": "Ciclones gêmeos estão girando em ambos os lados do Equador",
-    "es": "Ciclones gemelos giran a ambos lados del ecuador",
-    "it": "Cicloni gemelli ruotano su entrambi i lati dell'equatore",
-    "zh": "双旋风在赤道两侧旋转",
-    "fr": "Des cyclones jumeaux tournent de chaque côté de l’équateur",
-    "ar": "الأعاصير التوأم تدور على جانبي خط الاستواء",
-    "de": "Auf beiden Seiten des Äquators drehen sich Zwillingszyklone",
-    "el": "Δίδυμοι κυκλώνες περιστρέφονται σε κάθε πλευρά του Ισημερινού"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "BBC Inside Science",
-   "url": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-10T21:00:00+00:00",
-   "t": {
-    "pt": "BBC por dentro da ciência",
-    "es": "BBC dentro de la ciencia",
-    "it": "BBC Dentro la scienza",
-    "zh": "BBC 科学内幕",
-    "fr": "BBC à l'intérieur de la science",
-    "ar": "بي بي سي داخل العلوم",
-    "de": "BBC Inside Science",
-    "el": "BBC Inside Science"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Second terminal to reopen at Holyhead Port in the new year",
-   "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-10T12:09:06+00:00",
-   "t": {
-    "pt": "Segundo terminal a reabrir no Porto de Holyhead no ano novo",
-    "es": "Segunda terminal reabrirá en el puerto de Holyhead en el nuevo año",
-    "it": "Secondo terminal a riaprire al porto di Holyhead nel nuovo anno",
-    "zh": "霍利黑德港第二个航站楼将于新年重新开放",
-    "fr": "Deuxième terminal à rouvrir au port de Holyhead au cours de la nouvelle année",
-    "ar": "سيتم إعادة فتح المحطة الثانية في ميناء هوليهيد في العام الجديد",
-    "de": "Zweites Terminal, das im neuen Jahr im Hafen von Holyhead wiedereröffnet wird",
-    "el": "Δεύτερος τερματικός σταθμός που θα ανοίξει ξανά στο Holyhead Port το νέο έτος"
-   }
+   "source": "NATURE",
+   "title": "Tracking microplastics in wild ecosystems",
+   "url": "https://www.nature.com/articles/d41586-026-03691-y",
+   "date": "2026-12-11T00:00:00+00:00",
+   "t": {}
   },
   {
    "source": "NPR",
@@ -306,22 +248,6 @@
    }
   },
   {
-   "source": "NATURE",
-   "title": "Fast-warming Arctic sets record for greenness in 2026",
-   "url": "https://www.nature.com/articles/d41586-026-04018-7",
-   "date": "2026-12-08T00:00:00+00:00",
-   "t": {
-    "pt": "Ártico em rápido aquecimento bate recorde de verde em 2026",
-    "es": "El Ártico que se calienta rápidamente establece un récord de verdor en 2026",
-    "it": "L’Artico in rapido riscaldamento stabilisce il record di verde nel 2026",
-    "zh": "快速变暖的北极将在 2026 年创下绿色记录",
-    "fr": "L’Arctique, qui se réchauffe rapidement, établit un record de verdure en 2026",
-    "ar": "القطب الشمالي سريع الاحترار يسجل رقما قياسيا للخضرة في عام 2026",
-    "de": "Die sich schnell erwärmende Arktis stellt im Jahr 2026 einen Rekord für Grün auf",
-    "el": "Η ταχεία θέρμανση της Αρκτικής σημειώνει ρεκόρ πρασίνου το 2026"
-   }
-  },
-  {
    "source": "NPR",
    "title": "A new law promises speedy construction — but will it harm endangered species?",
    "url": "https://www.npr.org/2026/12/04/nx-s1-6063953/a-new-law-promises-speedy-construction-but-will-it-harm-endangered-species",
@@ -367,22 +293,6 @@
     "ar": "صندوق الخسائر والأضرار المناخية موجود، لكن الأموال غير موجودة",
     "de": "Der Fonds für Klimaverluste und -schäden existiert, das Geld jedoch nicht",
     "el": "Ταμείο για την απώλεια και τη ζημιά του κλίματος υπάρχει, αλλά τα χρήματα δεν υπάρχουν"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Uganda minister at COP31: 'We need a just transition'",
-   "url": "https://www.dw.com/en/uganda-minister-at-cop31-we-need-a-just-transition/a-79997209?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-11-23T13:18:00+00:00",
-   "t": {
-    "pt": "Ministro do Uganda na COP31: 'Precisamos de uma transição justa'",
-    "es": "Ministro de Uganda en la COP31: \"Necesitamos una transición justa\"",
-    "it": "Il ministro dell'Uganda alla COP31: 'Abbiamo bisogno di una transizione giusta'",
-    "zh": "乌干达部长在 COP31 上：“我们需要公正的过渡”",
-    "fr": "Ministre ougandais à la COP31 : « Nous avons besoin d’une transition juste »",
-    "ar": "وزير أوغندي في COP31: \"نحن بحاجة إلى انتقال عادل\"",
-    "de": "Uganda-Minister auf COP31: „Wir brauchen einen gerechten Übergang“",
-    "el": "Υπουργός της Ουγκάντα στο COP31: «Χρειαζόμαστε μια δίκαιη μετάβαση»"
    }
   }
  ]
