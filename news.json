@@ -1,46 +1,155 @@
 {
- "updated": "2026-12-12T07:42:25.489358+00:00",
+ "updated": "2026-12-13T00:02:32.479965+00:00",
  "items": [
+  {
+   "source": "BBC",
+   "title": "Investigation after hundreds of fish found dead",
+   "url": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T15:02:22+00:00",
+   "t": {
+    "pt": "Investigação após centenas de peixes encontrados mortos",
+    "es": "Investigación tras el hallazgo de cientos de peces muertos",
+    "it": "Indagine dopo centinaia di pesci trovati morti",
+    "zh": "数百条鱼死亡后展开调查",
+    "fr": "Enquête après la découverte de centaines de poissons morts",
+    "ar": "التحقيق بعد العثور على مئات الأسماك ميتة",
+    "de": "Untersuchung, nachdem Hunderte Fische tot aufgefunden wurden",
+    "el": "Έρευνα μετά από εκατοντάδες ψάρια που βρέθηκαν νεκρά"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
+   "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
+   "date": "2026-12-12T15:00:37+00:00",
+   "t": {
+    "pt": "O Vale da Morte brilha quando um antigo lago reaparece após chuvas recordes",
+    "es": "El Valle de la Muerte brilla cuando un antiguo lago reaparece después de una lluvia récord",
+    "it": "La Valle della Morte risplende mentre un antico lago riappare dopo piogge record",
+    "zh": "创纪录的降雨后，古老的湖泊重新出现，死亡谷闪闪发光",
+    "fr": "La Vallée de la Mort brille alors qu'un ancien lac réapparaît après des précipitations record",
+    "ar": "يتلألأ وادي الموت عندما تعود بحيرة قديمة إلى الظهور بعد هطول أمطار قياسية",
+    "de": "Das Death Valley erstrahlt, als nach Rekordniederschlägen ein alter See wieder zum Vorschein kommt",
+    "el": "Η Κοιλάδα του Θανάτου λάμπει καθώς μια αρχαία λίμνη επανεμφανίζεται μετά από ρεκόρ βροχοπτώσεων"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Iran War Could Usher in a New Energy World Order",
+   "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+   "date": "2026-12-12T10:01:04+00:00",
+   "t": {
+    "pt": "A Guerra do Irã pode inaugurar uma Nova Ordem Mundial Energética",
+    "es": "La guerra con Irán podría marcar el comienzo de un nuevo orden mundial energético",
+    "it": "La guerra con l’Iran potrebbe inaugurare un nuovo ordine mondiale energetico",
+    "zh": "伊朗战争可能会迎来新的能源世界秩序",
+    "fr": "La guerre en Iran pourrait ouvrir la voie à un nouvel ordre énergétique mondial",
+    "ar": "حرب إيران قد تؤذن بنشوء نظام عالمي جديد للطاقة",
+    "de": "Der Iran-Krieg könnte eine neue Energie-Weltordnung einleiten",
+    "el": "Ο πόλεμος του Ιράν θα μπορούσε να οδηγήσει σε μια νέα ενεργειακή παγκόσμια τάξη"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
+   "url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
+   "date": "2026-12-12T09:00:31+00:00",
+   "t": {
+    "pt": "Mulheres ativistas climáticas confirmam aumento de abusos enquanto Thunberg denuncia misoginia",
+    "es": "Activistas climáticas confirman un aumento de los abusos mientras Thunberg denuncia la misoginia",
+    "it": "Le attiviste per il clima confermano l’aumento degli abusi mentre Thunberg denuncia la misoginia",
+    "zh": "通伯格谴责厌女症，女性气候活动人士证实虐待行为增加",
+    "fr": "Des militantes pour le climat confirment la hausse des abus alors que Thunberg dénonce la misogynie",
+    "ar": "تؤكد الناشطات في مجال المناخ ارتفاع معدلات سوء المعاملة بينما تدين ثونبرج كراهية النساء",
+    "de": "Klimaaktivistinnen bestätigen einen Anstieg der Misshandlungen, da Thunberg Frauenfeindlichkeit anprangert",
+    "el": "Γυναίκες ακτιβίστριες για το κλίμα επιβεβαιώνουν την αύξηση της κακοποίησης καθώς η Τούνμπεργκ καταγγέλλει τον μισογυνισμό"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "The Guardian charity telethon 2026: speak to our journalists and donate",
+   "url": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
+   "date": "2026-12-12T08:45:39+00:00",
+   "t": {
+    "pt": "Teleton beneficente The Guardian 2026: fale com nossos jornalistas e faça uma doação",
+    "es": "Teletón benéfico de The Guardian 2026: hable con nuestros periodistas y haga una donación",
+    "it": "Telethon di beneficenza The Guardian 2026: parla con i nostri giornalisti e fai una donazione",
+    "zh": "2026 年卫报慈善电视马拉松：与我们的记者交谈并捐款",
+    "fr": "Téléthon caritatif The Guardian 2026 : parlez à nos journalistes et faites un don",
+    "ar": "حملة The Guardian الخيرية 2026: تحدث إلى صحفيينا وتبرع",
+    "de": "Der Guardian-Wohltätigkeitstelethon 2026: Sprechen Sie mit unseren Journalisten und spenden Sie",
+    "el": "Ο φιλανθρωπικός τηλεμαραθώνιος Guardian 2026: μιλήστε στους δημοσιογράφους μας και κάντε δωρεές"
+   }
+  },
   {
    "source": "BBC",
    "title": "Rare bats get £260,000 home renovation to protect species",
    "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-12T07:12:44+00:00",
-   "t": {}
+   "t": {
+    "pt": "Morcegos raros recebem reforma de casa de £ 260.000 para proteger espécies",
+    "es": "Murciélagos raros obtienen £ 260.000 para renovar su casa para proteger las especies",
+    "it": "I pipistrelli rari ricevono 260.000 sterline per ristrutturare le case per proteggere le specie",
+    "zh": "稀有蝙蝠获得 26 万英镑的房屋翻新以保护物种",
+    "fr": "Des chauves-souris rares bénéficient d'une rénovation domiciliaire de 260 000 £ pour protéger les espèces",
+    "ar": "تحصل الخفافيش النادرة على تجديد منزل بقيمة 260 ألف جنيه إسترليني لحماية الأنواع",
+    "de": "Seltene Fledermäuse erhalten eine Hausrenovierung im Wert von 260.000 £, um Arten zu schützen",
+    "el": "Οι σπάνιες νυχτερίδες λαμβάνουν ανακαίνιση σπιτιού 260.000 λιρών για την προστασία των ειδών"
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say",
    "url": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
    "date": "2026-12-12T07:00:30+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
-   "url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
-   "date": "2026-12-12T06:00:33+00:00",
-   "t": {}
+   "t": {
+    "pt": "Uso de pesticidas que matam abelhas no Reino Unido está sendo aprovado “em segredo”, dizem ativistas",
+    "es": "El uso de pesticidas para matar abejas en el Reino Unido se aprueba “en secreto”, dicen activistas",
+    "it": "L’uso di pesticidi che uccidono le api nel Regno Unito viene approvato “in segreto”, dicono gli attivisti",
+    "zh": "活动人士称，英国“秘密”批准使用杀蜂剂",
+    "fr": "L’utilisation de pesticides tueurs d’abeilles au Royaume-Uni est approuvée « en secret », selon les militants",
+    "ar": "يقول الناشطون إن استخدام مبيدات قتل النحل في المملكة المتحدة تمت الموافقة عليه \"سرًا\".",
+    "de": "Der Einsatz bienenvernichtender Pestizide wird in Großbritannien „im Geheimen“ genehmigt, sagen Aktivisten",
+    "el": "Η χρήση φυτοφαρμάκων που σκοτώνουν τις μέλισσες στο Ηνωμένο Βασίλειο εγκρίνεται «μυστικά», λένε οι ακτιβιστές"
+   }
   },
   {
    "source": "DW",
    "title": "El Niño has hit hard from California to the Amazon — and it's not over",
    "url": "https://www.dw.com/en/el-niño-has-hit-hard-from-california-to-the-amazon-and-it-s-not-over/a-80191976?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-12T05:37:00+00:00",
-   "t": {}
+   "t": {
+    "pt": "El Niño atingiu duramente da Califórnia à Amazônia – e ainda não acabou",
+    "es": "El Niño ha golpeado duramente desde California hasta el Amazonas, y aún no ha terminado",
+    "it": "El Niño ha colpito duramente dalla California all’Amazzonia – e non è finita",
+    "zh": "厄尔尼诺现象对从加利福尼亚到亚马逊地区造成了严重打击——而且还没有结束",
+    "fr": "El Niño a frappé durement de la Californie à l'Amazonie – et ce n'est pas fini",
+    "ar": "لقد ضربت ظاهرة النينيو بقوة من كاليفورنيا إلى الأمازون، ولم ينته الأمر بعد",
+    "de": "El Niño hat von Kalifornien bis zum Amazonas hart zugeschlagen – und es ist noch nicht vorbei",
+    "el": "Το Ελ Νίνιο έχει χτυπήσει σκληρά από την Καλιφόρνια μέχρι τον Αμαζόνιο — και δεν έχει τελειώσει"
+   }
   },
   {
    "source": "NYTIMES",
    "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
    "url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
    "date": "2026-12-12T01:42:15+00:00",
-   "t": {}
+   "t": {
+    "pt": "Nova lei de licenciamento levará a mais linhas de energia e dutos",
+    "es": "La nueva ley de permisos conducirá a más líneas eléctricas y oleoductos",
+    "it": "La nuova legge sui permessi porterà a più linee elettriche e condutture",
+    "zh": "新的许可法将导致更多的电力线路和管道",
+    "fr": "Une nouvelle loi d'autorisation entraînera la création d'un plus grand nombre de lignes électriques et de pipelines",
+    "ar": "قانون التصاريح الجديد سيؤدي إلى المزيد من خطوط الكهرباء وخطوط الأنابيب",
+    "de": "Neues Genehmigungsgesetz wird zu mehr Stromleitungen und Pipelines führen",
+    "el": "Ο νέος νόμος περί αδειοδότησης θα οδηγήσει σε περισσότερες γραμμές και αγωγούς ηλεκτρικής ενέργειας"
+   }
   },
   {
    "source": "NYTIMES",
    "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
    "url": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
-   "date": "2026-12-11T23:01:38+00:00",
+   "date": "2026-12-11T23:01:39+00:00",
    "t": {
     "pt": "Caracóis transportadores escolhem ativamente o que coletar, sugere um novo estudo",
     "es": "Los caracoles portadores eligen activamente qué recolectar, sugiere un nuevo estudio",
@@ -53,47 +162,35 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "El Niño brings rare sea creatures to the surface in California: ‘The ocean is reorganizing itself’",
-   "url": "https://www.theguardian.com/environment/2026/dec/11/el-nino-rare-creatures-surface-california",
-   "date": "2026-12-11T17:16:48+00:00",
-   "t": {}
-  },
-  {
    "source": "BBC",
    "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
    "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-11T17:06:23+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "States brace to pay bigger share of food aid as millions kicked off Snap program",
-   "url": "https://www.theguardian.com/environment/2026/dec/11/states-lose-snap-food-stamp-assistance",
-   "date": "2026-12-11T17:00:59+00:00",
-   "t": {}
+   "t": {
+    "pt": "Haverá céu limpo no pico da chuva de meteoros Geminídeas?",
+    "es": "¿Habrá cielos despejados durante el pico de la lluvia de meteoritos Gemínidas?",
+    "it": "Ci saranno cieli sereni per il picco dello sciame meteorico delle Geminidi?",
+    "zh": "双子座流星雨高峰期会出现晴朗的天空吗？",
+    "fr": "Y aura-t-il un ciel dégagé pour le pic de la pluie de météores des Géminides ?",
+    "ar": "هل ستكون هناك سماء صافية في ذروة زخات شهب الجوزاء؟",
+    "de": "Wird es am Höhepunkt des Geminiden-Meteorschauers einen klaren Himmel geben?",
+    "el": "Θα υπάρχει καθαρός ουρανός για την κορύφωση της βροχής μετεωριτών των Διδύμων;"
+   }
   },
   {
    "source": "NYTIMES",
    "title": "Carnival Agrees to Pay $10.1 Million for Wastewater Violations",
    "url": "https://www.nytimes.com/2026/12/11/travel/carnival-cruise-line-water-violations.html",
    "date": "2026-12-11T15:55:49+00:00",
-   "t": {}
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Top Executive of Utility Linked to the Eaton Fire Will Retire",
-   "url": "https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html",
-   "date": "2026-12-11T14:51:51+00:00",
    "t": {
-    "pt": "Alto executivo de serviços públicos vinculados ao incêndio na Eaton se aposentará",
-    "es": "Se jubilará el alto ejecutivo de una empresa de servicios públicos vinculada al incendio de Eaton",
-    "it": "L'alto dirigente di un'azienda collegata a Eaton Fire andrà in pensione",
-    "zh": "与伊顿火灾有关的公用事业高管将退休",
-    "fr": "Le haut dirigeant d'un service public lié à l'incendie d'Eaton prendra sa retraite",
-    "ar": "سيتقاعد كبار المسؤولين التنفيذيين في المرافق المرتبطة بحريق إيتون",
-    "de": "Spitzenmanager des Versorgungsunternehmens, das mit dem Brand in Eaton in Verbindung steht, wird in den Ruhestand gehen",
-    "el": "Το κορυφαίο στέλεχος της Utility που συνδέεται με το Eaton Fire θα αποσυρθεί"
+    "pt": "Carnival concorda em pagar US$ 10,1 milhões por violações de águas residuais",
+    "es": "Carnival acuerda pagar 10,1 millones de dólares por infracciones en materia de aguas residuales",
+    "it": "Carnival accetta di pagare 10,1 milioni di dollari per violazioni relative alle acque reflue",
+    "zh": "嘉年华同意为废水违规行为支付 1010 万美元",
+    "fr": "Carnival accepte de payer 10,1 millions de dollars pour les violations des eaux usées",
+    "ar": "كرنفال يوافق على دفع 10.1 مليون دولار مقابل مخالفات الصرف الصحي",
+    "de": "Carnival willigt ein, 10,1 Millionen US-Dollar für Verstöße gegen das Abwassersystem zu zahlen",
+    "el": "Η Carnival συμφωνεί να πληρώσει 10,1 εκατομμύρια δολάρια για παραβιάσεις λυμάτων"
    }
   },
   {
@@ -113,27 +210,20 @@
    }
   },
   {
-   "source": "BBC",
-   "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
-   "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-11T06:02:24+00:00",
-   "t": {
-    "pt": "Cientistas tentam resolver o mistério dos esqueletos descobertos na Torre de Londres",
-    "es": "Los científicos intentan resolver el misterio de los esqueletos desenterrados en la Torre de Londres",
-    "it": "Gli scienziati cercano di risolvere il mistero degli scheletri rinvenuti nella Torre di Londra",
-    "zh": "科学家试图解开伦敦塔出土骨骼之谜",
-    "fr": "Des scientifiques tentent de résoudre le mystère des squelettes découverts à la Tour de Londres",
-    "ar": "يحاول العلماء حل لغز الهياكل العظمية المكتشفة في برج لندن",
-    "de": "Wissenschaftler versuchen, das Rätsel um die im Tower of London ausgegrabenen Skelette zu lösen",
-    "el": "Οι επιστήμονες προσπαθούν να λύσουν το μυστήριο των σκελετών που ανακαλύφθηκαν στον Πύργο του Λονδίνου"
-   }
-  },
-  {
    "source": "NATURE",
    "title": "Tracking microplastics in wild ecosystems",
    "url": "https://www.nature.com/articles/d41586-026-03691-y",
    "date": "2026-12-11T00:00:00+00:00",
-   "t": {}
+   "t": {
+    "pt": "Rastreamento de microplásticos em ecossistemas selvagens",
+    "es": "Seguimiento de microplásticos en ecosistemas salvajes",
+    "it": "Tracciamento delle microplastiche negli ecosistemi selvatici",
+    "zh": "追踪野生生态系统中的微塑料",
+    "fr": "Suivi des microplastiques dans les écosystèmes sauvages",
+    "ar": "تتبع المواد البلاستيكية الدقيقة في النظم البيئية البرية",
+    "de": "Mikroplastik in wilden Ökosystemen verfolgen",
+    "el": "Παρακολούθηση μικροπλαστικών σε άγρια οικοσυστήματα"
+   }
   },
   {
    "source": "NPR",
