@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-13T00:02:32.479965+00:00",
+ "updated": "2026-12-13T13:22:19.037560+00:00",
  "items": [
+  {
+   "source": "BBC",
+   "title": "Rare species of spider found in Wales for the first time",
+   "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T12:50:20+00:00",
+   "t": {
+    "pt": "Espécie rara de aranha encontrada pela primeira vez no País de Gales",
+    "es": "Especies raras de araña encontradas en Gales por primera vez",
+    "it": "Rara specie di ragno trovata per la prima volta in Galles",
+    "zh": "威尔士首次发现稀有蜘蛛品种",
+    "fr": "Une espèce rare d'araignée découverte pour la première fois au Pays de Galles",
+    "ar": "العثور على أنواع نادرة من العناكب في ويلز لأول مرة",
+    "de": "Seltene Spinnenart zum ersten Mal in Wales gefunden",
+    "el": "Σπάνιο είδος αράχνης βρέθηκε για πρώτη φορά στην Ουαλία"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Photos: Drought and war leave Darfur struggling for survival",
+   "url": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
+   "date": "2026-12-13T09:22:37+00:00",
+   "t": {
+    "pt": "Fotos: Seca e guerra deixam Darfur lutando pela sobrevivência",
+    "es": "Fotos: La sequía y la guerra dejan a Darfur luchando por sobrevivir",
+    "it": "Foto: La siccità e la guerra lasciano il Darfur in difficoltà per la sopravvivenza",
+    "zh": "照片：干旱和战争使达尔富尔为生存而苦苦挣扎",
+    "fr": "Photos : La sécheresse et la guerre obligent le Darfour à lutter pour sa survie",
+    "ar": "الصور: الجفاف والحرب يتركان دارفور تكافح من أجل البقاء",
+    "de": "Fotos: Dürre und Krieg lassen Darfur ums Überleben kämpfen",
+    "el": "Φωτογραφίες: Η ξηρασία και ο πόλεμος αφήνουν το Νταρφούρ να παλεύει για επιβίωση"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "How conflict is changing bird migration in Nigeria as ‘Africa’s feathered locusts’ strip crops",
+   "url": "https://www.theguardian.com/environment/2026/dec/13/conflict-bird-migration-nigeria-farmers-farms-crops-food-insecurity",
+   "date": "2026-12-13T06:00:01+00:00",
+   "t": {
+    "pt": "Como o conflito está a mudar a migração de aves na Nigéria à medida que os “gafanhotos emplumados de África” destroem as colheitas",
+    "es": "Cómo el conflicto está cambiando la migración de aves en Nigeria a medida que las “langostas emplumadas de África” destruyen los cultivos",
+    "it": "Come il conflitto sta cambiando la migrazione degli uccelli in Nigeria mentre le “locuste piumate africane” spopolano",
+    "zh": "冲突如何改变尼日利亚的鸟类迁徙，“非洲的羽毛蝗虫”带状作物",
+    "fr": "Comment le conflit modifie la migration des oiseaux au Nigeria alors que les « criquets à plumes d’Afrique » sont cultivés en bandes",
+    "ar": "كيف يغير الصراع هجرة الطيور في نيجيريا حيث يقوم \"الجراد ذو الريش الأفريقي\" بتجريد المحاصيل",
+    "de": "Wie Konflikte den Vogelzug in Nigeria verändern, da „Afrikas gefiederte Heuschrecken“ Streifenfrüchte anbauen",
+    "el": "Πώς η σύγκρουση αλλάζει τη μετανάστευση των πτηνών στη Νιγηρία καθώς οι «φτερωτές ακρίδες της Αφρικής» απογυμνώνονται"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Escaped tiger recaptured alive in India after a week on loose",
+   "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T02:25:54+00:00",
+   "t": {
+    "pt": "Tigre fugitivo é recapturado vivo na Índia após uma semana solto",
+    "es": "Tigre fugitivo es recapturado vivo en India después de una semana suelto",
+    "it": "Tigre in fuga, ripresa viva in India dopo una settimana di libertà",
+    "zh": "逃跑一周的老虎在印度被活捉",
+    "fr": "Un tigre évadé retrouvé vivant en Inde après une semaine en liberté",
+    "ar": "تم القبض على النمر الهارب حياً في الهند بعد أسبوع من الهروب",
+    "de": "Entflohener Tiger nach einer Woche auf freiem Fuß in Indien lebend wieder eingefangen",
+    "el": "Τίγρη που δραπέτευσε συνελήφθη ζωντανή στην Ινδία μετά από μια εβδομάδα ελεύθερος"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
+   "date": "2026-12-13T01:13:28+00:00",
+   "t": {
+    "pt": "Ondas de calor consecutivas em toda a Austrália alertam sobre condições “perigosas e com risco de vida”",
+    "es": "Olas de calor consecutivas en toda Australia generan advertencias de condiciones \"peligrosas y potencialmente mortales\"",
+    "it": "Le ondate di caldo consecutive in tutta l’Australia lanciano allarmi di condizioni “pericolose e pericolose per la vita”.",
+    "zh": "澳大利亚连续两场热浪引发“危险和危及生命”的警告",
+    "fr": "Des vagues de chaleur consécutives dans toute l’Australie suscitent des avertissements concernant des conditions « dangereuses et potentiellement mortelles »",
+    "ar": "موجات الحر المتتالية التي تجتاح أستراليا تثير تحذيرات من ظروف \"خطيرة ومهددة للحياة\".",
+    "de": "Aufeinanderfolgende Hitzewellen in ganz Australien führen zu Warnungen vor „gefährlichen und lebensbedrohlichen“ Zuständen",
+    "el": "Οι καύσωνες σε όλη την Αυστραλία προκαλούν προειδοποιήσεις για «επικίνδυνες και απειλητικές για τη ζωή» συνθήκες"
+   }
+  },
   {
    "source": "BBC",
    "title": "Investigation after hundreds of fish found dead",
@@ -66,22 +146,6 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "The Guardian charity telethon 2026: speak to our journalists and donate",
-   "url": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
-   "date": "2026-12-12T08:45:39+00:00",
-   "t": {
-    "pt": "Teleton beneficente The Guardian 2026: fale com nossos jornalistas e faça uma doação",
-    "es": "Teletón benéfico de The Guardian 2026: hable con nuestros periodistas y haga una donación",
-    "it": "Telethon di beneficenza The Guardian 2026: parla con i nostri giornalisti e fai una donazione",
-    "zh": "2026 年卫报慈善电视马拉松：与我们的记者交谈并捐款",
-    "fr": "Téléthon caritatif The Guardian 2026 : parlez à nos journalistes et faites un don",
-    "ar": "حملة The Guardian الخيرية 2026: تحدث إلى صحفيينا وتبرع",
-    "de": "Der Guardian-Wohltätigkeitstelethon 2026: Sprechen Sie mit unseren Journalisten und spenden Sie",
-    "el": "Ο φιλανθρωπικός τηλεμαραθώνιος Guardian 2026: μιλήστε στους δημοσιογράφους μας και κάντε δωρεές"
-   }
-  },
-  {
    "source": "BBC",
    "title": "Rare bats get £260,000 home renovation to protect species",
    "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
@@ -95,38 +159,6 @@
     "ar": "تحصل الخفافيش النادرة على تجديد منزل بقيمة 260 ألف جنيه إسترليني لحماية الأنواع",
     "de": "Seltene Fledermäuse erhalten eine Hausrenovierung im Wert von 260.000 £, um Arten zu schützen",
     "el": "Οι σπάνιες νυχτερίδες λαμβάνουν ανακαίνιση σπιτιού 260.000 λιρών για την προστασία των ειδών"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say",
-   "url": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
-   "date": "2026-12-12T07:00:30+00:00",
-   "t": {
-    "pt": "Uso de pesticidas que matam abelhas no Reino Unido está sendo aprovado “em segredo”, dizem ativistas",
-    "es": "El uso de pesticidas para matar abejas en el Reino Unido se aprueba “en secreto”, dicen activistas",
-    "it": "L’uso di pesticidi che uccidono le api nel Regno Unito viene approvato “in segreto”, dicono gli attivisti",
-    "zh": "活动人士称，英国“秘密”批准使用杀蜂剂",
-    "fr": "L’utilisation de pesticides tueurs d’abeilles au Royaume-Uni est approuvée « en secret », selon les militants",
-    "ar": "يقول الناشطون إن استخدام مبيدات قتل النحل في المملكة المتحدة تمت الموافقة عليه \"سرًا\".",
-    "de": "Der Einsatz bienenvernichtender Pestizide wird in Großbritannien „im Geheimen“ genehmigt, sagen Aktivisten",
-    "el": "Η χρήση φυτοφαρμάκων που σκοτώνουν τις μέλισσες στο Ηνωμένο Βασίλειο εγκρίνεται «μυστικά», λένε οι ακτιβιστές"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "El Niño has hit hard from California to the Amazon — and it's not over",
-   "url": "https://www.dw.com/en/el-niño-has-hit-hard-from-california-to-the-amazon-and-it-s-not-over/a-80191976?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-12T05:37:00+00:00",
-   "t": {
-    "pt": "El Niño atingiu duramente da Califórnia à Amazônia – e ainda não acabou",
-    "es": "El Niño ha golpeado duramente desde California hasta el Amazonas, y aún no ha terminado",
-    "it": "El Niño ha colpito duramente dalla California all’Amazzonia – e non è finita",
-    "zh": "厄尔尼诺现象对从加利福尼亚到亚马逊地区造成了严重打击——而且还没有结束",
-    "fr": "El Niño a frappé durement de la Californie à l'Amazonie – et ce n'est pas fini",
-    "ar": "لقد ضربت ظاهرة النينيو بقوة من كاليفورنيا إلى الأمازون، ولم ينته الأمر بعد",
-    "de": "El Niño hat von Kalifornien bis zum Amazonas hart zugeschlagen – und es ist noch nicht vorbei",
-    "el": "Το Ελ Νίνιο έχει χτυπήσει σκληρά από την Καλιφόρνια μέχρι τον Αμαζόνιο — και δεν έχει τελειώσει"
    }
   },
   {
@@ -162,22 +194,6 @@
    }
   },
   {
-   "source": "BBC",
-   "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
-   "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-11T17:06:23+00:00",
-   "t": {
-    "pt": "Haverá céu limpo no pico da chuva de meteoros Geminídeas?",
-    "es": "¿Habrá cielos despejados durante el pico de la lluvia de meteoritos Gemínidas?",
-    "it": "Ci saranno cieli sereni per il picco dello sciame meteorico delle Geminidi?",
-    "zh": "双子座流星雨高峰期会出现晴朗的天空吗？",
-    "fr": "Y aura-t-il un ciel dégagé pour le pic de la pluie de météores des Géminides ?",
-    "ar": "هل ستكون هناك سماء صافية في ذروة زخات شهب الجوزاء؟",
-    "de": "Wird es am Höhepunkt des Geminiden-Meteorschauers einen klaren Himmel geben?",
-    "el": "Θα υπάρχει καθαρός ουρανός για την κορύφωση της βροχής μετεωριτών των Διδύμων;"
-   }
-  },
-  {
    "source": "NYTIMES",
    "title": "Carnival Agrees to Pay $10.1 Million for Wastewater Violations",
    "url": "https://www.nytimes.com/2026/12/11/travel/carnival-cruise-line-water-violations.html",
@@ -191,22 +207,6 @@
     "ar": "كرنفال يوافق على دفع 10.1 مليون دولار مقابل مخالفات الصرف الصحي",
     "de": "Carnival willigt ein, 10,1 Millionen US-Dollar für Verstöße gegen das Abwassersystem zu zahlen",
     "el": "Η Carnival συμφωνεί να πληρώσει 10,1 εκατομμύρια δολάρια για παραβιάσεις λυμάτων"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
-   "url": "https://www.bbc.co.uk/news/articles/c38x028kqwvno?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-11T09:28:48+00:00",
-   "t": {
-    "pt": "Herói da margem do rio acha que arrancar plantas invasoras é “extremamente satisfatório”",
-    "es": "El héroe de Riverbank considera que arrancar plantas invasoras es \"extremadamente satisfactorio\"",
-    "it": "L'eroe della riva del fiume trova che estirpare le piante invasive è \"estremamente soddisfacente\"",
-    "zh": "河岸英雄发现拔除入侵植物“非常令人满意”",
-    "fr": "Un héros des berges trouve que l'arrachage des plantes envahissantes est « extrêmement satisfaisant »",
-    "ar": "بطل ضفة النهر يجد أن إزالة النباتات الغازية \"مرضية للغاية\"",
-    "de": "Flussufer-Held findet das Ausreißen invasiver Pflanzen „äußerst befriedigend“",
-    "el": "Ο ήρωας του Riverbank βρίσκει «εξαιρετικά ικανοποιητικό» το τράβηγμα χωροκατακτητικών φυτών"
    }
   },
   {
