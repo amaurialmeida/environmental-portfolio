@@ -1,53 +1,96 @@
 {
- "updated": "2026-12-14T05:01:53.198243+00:00",
+ "updated": "2026-12-14T22:31:54.673493+00:00",
  "items": [
   {
+   "source": "DW",
+   "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+   "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-14T21:34:00+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Trump Administration Halts Disaster Aid to Minnesota",
+   "url": "https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html",
+   "date": "2026-12-14T21:17:59+00:00",
+   "t": {}
+  },
+  {
    "source": "GUARDIAN",
-   "title": "‘An insult’: traditional owners not told about plan to rename K’gari to ‘Fraser Island (K’gari)’",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/14/kgari-fraser-island-name-change-traditional-owners-queensland-tourism-ntwnfb",
-   "date": "2026-12-14T04:27:28+00:00",
-   "t": {
-    "pt": "‘Um insulto’: proprietários tradicionais não foram informados sobre o plano de renomear K’gari para ‘Ilha Fraser (K’gari)’",
-    "es": "“Un insulto”: a los propietarios tradicionales no se les informó sobre el plan de cambiar el nombre de K’gari a “Isla Fraser (K’gari)”",
-    "it": "“Un insulto”: ai proprietari tradizionali non è stato detto del progetto di rinominare K’gari in “Fraser Island (K’gari)”",
-    "zh": "“一种侮辱”：传统业主没有被告知将 K’gari 重命名为“弗雷泽岛 (K’gari)”的计划",
-    "fr": "« Une insulte » : les propriétaires traditionnels ne sont pas informés du projet de renommer K’gari en « Île Fraser (K’gari) »",
-    "ar": "\"إهانة\": لم يتم إخبار المالكين التقليديين عن خطة إعادة تسمية K'gari إلى \"جزيرة فريزر (K'gari)\"",
-    "de": "„Eine Beleidigung“: Traditionelle Eigentümer werden nicht über den Plan informiert, K’gari in „Fraser Island (K’gari)“ umzubenennen.",
-    "el": "«Μια προσβολή»: οι παραδοσιακοί ιδιοκτήτες δεν ενημερώθηκαν για το σχέδιο μετονομασίας του K'gari σε «Fraser Island (K'gari)»"
-   }
+   "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+   "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+   "date": "2026-12-14T20:52:48+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "New environment minister appointed to tackle climate change challenge",
+   "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T19:30:30+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "‘I know what it means to wake up without water’: UN conference shines light on effect of scarcity",
+   "url": "https://www.theguardian.com/environment/2026/dec/14/un-water-conference-scarcity-access",
+   "date": "2026-12-14T19:20:29+00:00",
+   "t": {}
   },
   {
    "source": "AL JAZEERA",
-   "title": "Earthquake in northwest China kills at least 39",
-   "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
-   "date": "2026-12-14T03:02:15+00:00",
-   "t": {
-    "pt": "Terremoto no noroeste da China mata pelo menos 39",
-    "es": "Terremoto en el noroeste de China mata al menos a 39 personas",
-    "it": "Terremoto nel nord-ovest della Cina uccide almeno 39 persone",
-    "zh": "中国西北部地震已造成至少39人死亡",
-    "fr": "Un séisme dans le nord-ouest de la Chine fait au moins 39 morts",
-    "ar": "زلزال يضرب شمال غرب الصين يقتل 39 شخصا على الأقل",
-    "de": "Bei einem Erdbeben im Nordwesten Chinas sind mindestens 39 Menschen ums Leben gekommen",
-    "el": "Τουλάχιστον 39 νεκροί από τον σεισμό στη βορειοδυτική Κίνα"
-   }
+   "title": "Antarctic Ice Marathon marks its 21st run",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/antarctic-ice-marathon-marks-its-21st-run?traffic_source=rss",
+   "date": "2026-12-14T19:12:23+00:00",
+   "t": {}
   },
   {
-   "source": "AL JAZEERA",
-   "title": "Elephant deaths raise alarm over Kenya’s shrinking wildlife habitats",
-   "url": "https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss",
-   "date": "2026-12-14T01:38:28+00:00",
-   "t": {
-    "pt": "Mortes de elefantes levantam alarme sobre a diminuição dos habitats da vida selvagem no Quénia",
-    "es": "La muerte de elefantes genera alarma por la reducción de los hábitats de vida silvestre en Kenia",
-    "it": "La morte di elefanti mette in allarme per la riduzione degli habitat naturali del Kenya",
-    "zh": "大象死亡引发了对肯尼亚野生动物栖息地不断缩小的警惕",
-    "fr": "La mort d’éléphants suscite l’inquiétude face à la diminution des habitats fauniques au Kenya",
-    "ar": "تثير نفوق الأفيال ناقوس الخطر بشأن تقلص موائل الحياة البرية في كينيا",
-    "de": "Der Tod von Elefanten gibt Anlass zu Besorgnis über Kenias schrumpfende Lebensräume für Wildtiere",
-    "el": "Οι θάνατοι ελεφάντων προκαλούν συναγερμό για τη συρρίκνωση των ενδιαιτημάτων άγριας ζωής στην Κένυα"
-   }
+   "source": "NPR",
+   "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+   "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+   "date": "2026-12-14T19:04:49+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
+   "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
+   "date": "2026-12-14T15:49:50+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "SpaceX plan to buy Texas state park faces key hearing amid wildlife fears",
+   "url": "https://www.theguardian.com/us-news/2026/dec/14/spacex-texas-state-park-hearing-birds",
+   "date": "2026-12-14T15:47:29+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Testing finds microplastics in every water sample from Chesapeake Bay",
+   "url": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
+   "date": "2026-12-14T13:00:52+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Geminid meteor shower peaks in one of the most active displays of the year",
+   "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T08:12:34+00:00",
+   "t": {}
+  },
+  {
+   "source": "DW",
+   "title": "Deadly earthquake jolts northwest China",
+   "url": "https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-14T06:01:00+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Landslip leaves 3ft cracks on fast-eroding coast",
+   "url": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T05:59:52+00:00",
+   "t": {}
   },
   {
    "source": "BBC",
@@ -64,6 +107,13 @@
     "de": "Was ein 100 Millionen Pfund teures Raketenteil, das in Stevenage verstaubt, über Europas Weltraumdilemma verrät",
     "el": "Τι αποκαλύπτει ένα εξάρτημα πυραύλου 100 εκατομμυρίων λιρών που μαζεύει σκόνη στο Stevenage για το διαστημικό δίλημμα της Ευρώπης"
    }
+  },
+  {
+   "source": "NATURE",
+   "title": "Eat, shoot or leave: how should we handle invasive species?",
+   "url": "https://www.nature.com/articles/d41586-026-04037-4",
+   "date": "2026-12-14T00:00:00+00:00",
+   "t": {}
   },
   {
    "source": "NYTIMES",
@@ -95,134 +145,6 @@
     "ar": "تتحرك ولاية تكساس للسماح بإطلاق مياه الصرف الصحي المعالجة بالتكسير في الأنهار",
     "de": "Texas will die Einleitung von aufbereitetem Fracking-Abwasser in Flüsse zulassen",
     "el": "Το Τέξας κινείται για να επιτρέψει την απελευθέρωση επεξεργασμένων λυμάτων Fracking σε ποτάμια"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Geminid meteor shower to peak overnight in one of the most active displays of the year",
-   "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-13T13:57:23+00:00",
-   "t": {
-    "pt": "Chuva de meteoros Geminidas atingirá seu pico durante a noite em uma das exibições mais ativas do ano",
-    "es": "La lluvia de meteoritos Gemínidas alcanzará su punto máximo durante la noche en una de las exhibiciones más activas del año",
-    "it": "Lo sciame meteorico delle Geminidi raggiungerà il picco durante la notte in uno degli spettacoli più attivi dell'anno",
-    "zh": "双子座流星雨将在一夜之间达到顶峰，成为今年最活跃的流星雨之一",
-    "fr": "La pluie de météores des Géminides culminera pendant la nuit dans l'une des manifestations les plus actives de l'année",
-    "ar": "يصل زخات شهب الجوزاء إلى ذروتها خلال الليل في واحدة من أكثر العروض نشاطًا هذا العام",
-    "de": "Der Geminiden-Meteorschauer erreicht über Nacht seinen Höhepunkt in einer der aktivsten Erscheinungen des Jahres",
-    "el": "Η βροχή μετεωριτών Geminid θα κορυφωθεί κατά τη διάρκεια της νύχτας σε μια από τις πιο ενεργές εμφανίσεις του έτους"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Rare species of spider found in Wales for the first time",
-   "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-13T12:50:20+00:00",
-   "t": {
-    "pt": "Espécie rara de aranha encontrada pela primeira vez no País de Gales",
-    "es": "Especies raras de araña encontradas en Gales por primera vez",
-    "it": "Rara specie di ragno trovata per la prima volta in Galles",
-    "zh": "威尔士首次发现稀有蜘蛛品种",
-    "fr": "Une espèce rare d'araignée découverte pour la première fois au Pays de Galles",
-    "ar": "العثور على أنواع نادرة من العناكب في ويلز لأول مرة",
-    "de": "Seltene Spinnenart zum ersten Mal in Wales gefunden",
-    "el": "Σπάνιο είδος αράχνης βρέθηκε για πρώτη φορά στην Ουαλία"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "How conflict is changing bird migration in Nigeria as ‘Africa’s feathered locusts’ strip crops",
-   "url": "https://www.theguardian.com/environment/2026/dec/13/conflict-bird-migration-nigeria-farmers-farms-crops-food-insecurity",
-   "date": "2026-12-13T06:00:01+00:00",
-   "t": {
-    "pt": "Como o conflito está a mudar a migração de aves na Nigéria à medida que os “gafanhotos emplumados de África” destroem as colheitas",
-    "es": "Cómo el conflicto está cambiando la migración de aves en Nigeria a medida que las “langostas emplumadas de África” destruyen los cultivos",
-    "it": "Come il conflitto sta cambiando la migrazione degli uccelli in Nigeria mentre le “locuste piumate africane” spopolano",
-    "zh": "冲突如何改变尼日利亚的鸟类迁徙，“非洲的羽毛蝗虫”带状作物",
-    "fr": "Comment le conflit modifie la migration des oiseaux au Nigeria alors que les « criquets à plumes d’Afrique » sont cultivés en bandes",
-    "ar": "كيف يغير الصراع هجرة الطيور في نيجيريا حيث يقوم \"الجراد ذو الريش الأفريقي\" بتجريد المحاصيل",
-    "de": "Wie Konflikte den Vogelzug in Nigeria verändern, da „Afrikas gefiederte Heuschrecken“ Streifenfrüchte anbauen",
-    "el": "Πώς η σύγκρουση αλλάζει τη μετανάστευση των πτηνών στη Νιγηρία καθώς οι «φτερωτές ακρίδες της Αφρικής» απογυμνώνονται"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Escaped tiger recaptured alive in India after a week on loose",
-   "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-13T02:25:54+00:00",
-   "t": {
-    "pt": "Tigre fugitivo é recapturado vivo na Índia após uma semana solto",
-    "es": "Tigre fugitivo es recapturado vivo en India después de una semana suelto",
-    "it": "Tigre in fuga, ripresa viva in India dopo una settimana di libertà",
-    "zh": "逃跑一周的老虎在印度被活捉",
-    "fr": "Un tigre évadé retrouvé vivant en Inde après une semaine en liberté",
-    "ar": "تم القبض على النمر الهارب حياً في الهند بعد أسبوع من الهروب",
-    "de": "Entflohener Tiger nach einer Woche auf freiem Fuß in Indien lebend wieder eingefangen",
-    "el": "Τίγρη που δραπέτευσε συνελήφθη ζωντανή στην Ινδία μετά από μια εβδομάδα ελεύθερος"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
-   "date": "2026-12-13T01:13:28+00:00",
-   "t": {
-    "pt": "Ondas de calor consecutivas em toda a Austrália alertam sobre condições “perigosas e com risco de vida”",
-    "es": "Olas de calor consecutivas en toda Australia generan advertencias de condiciones \"peligrosas y potencialmente mortales\"",
-    "it": "Le ondate di caldo consecutive in tutta l’Australia lanciano allarmi di condizioni “pericolose e pericolose per la vita”.",
-    "zh": "澳大利亚连续两场热浪引发“危险和危及生命”的警告",
-    "fr": "Des vagues de chaleur consécutives dans toute l’Australie suscitent des avertissements concernant des conditions « dangereuses et potentiellement mortelles »",
-    "ar": "موجات الحر المتتالية التي تجتاح أستراليا تثير تحذيرات من ظروف \"خطيرة ومهددة للحياة\".",
-    "de": "Aufeinanderfolgende Hitzewellen in ganz Australien führen zu Warnungen vor „gefährlichen und lebensbedrohlichen“ Zuständen",
-    "el": "Οι καύσωνες σε όλη την Αυστραλία προκαλούν προειδοποιήσεις για «επικίνδυνες και απειλητικές για τη ζωή» συνθήκες"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
-   "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
-   "date": "2026-12-12T15:00:37+00:00",
-   "t": {
-    "pt": "O Vale da Morte brilha quando um antigo lago reaparece após chuvas recordes",
-    "es": "El Valle de la Muerte brilla cuando un antiguo lago reaparece después de una lluvia récord",
-    "it": "La Valle della Morte risplende mentre un antico lago riappare dopo piogge record",
-    "zh": "创纪录的降雨后，古老的湖泊重新出现，死亡谷闪闪发光",
-    "fr": "La Vallée de la Mort brille alors qu'un ancien lac réapparaît après des précipitations record",
-    "ar": "يتلألأ وادي الموت عندما تعود بحيرة قديمة إلى الظهور بعد هطول أمطار قياسية",
-    "de": "Das Death Valley erstrahlt, als nach Rekordniederschlägen ein alter See wieder zum Vorschein kommt",
-    "el": "Η Κοιλάδα του Θανάτου λάμπει καθώς μια αρχαία λίμνη επανεμφανίζεται μετά από ρεκόρ βροχοπτώσεων"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Iran War Could Usher in a New Energy World Order",
-   "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-   "date": "2026-12-12T10:01:04+00:00",
-   "t": {
-    "pt": "A Guerra do Irã pode inaugurar uma Nova Ordem Mundial Energética",
-    "es": "La guerra con Irán podría marcar el comienzo de un nuevo orden mundial energético",
-    "it": "La guerra con l’Iran potrebbe inaugurare un nuovo ordine mondiale energetico",
-    "zh": "伊朗战争可能会迎来新的能源世界秩序",
-    "fr": "La guerre en Iran pourrait ouvrir la voie à un nouvel ordre énergétique mondial",
-    "ar": "حرب إيران قد تؤذن بنشوء نظام عالمي جديد للطاقة",
-    "de": "Der Iran-Krieg könnte eine neue Energie-Weltordnung einleiten",
-    "el": "Ο πόλεμος του Ιράν θα μπορούσε να οδηγήσει σε μια νέα ενεργειακή παγκόσμια τάξη"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
-   "url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
-   "date": "2026-12-12T01:42:15+00:00",
-   "t": {
-    "pt": "Nova lei de licenciamento levará a mais linhas de energia e dutos",
-    "es": "La nueva ley de permisos conducirá a más líneas eléctricas y oleoductos",
-    "it": "La nuova legge sui permessi porterà a più linee elettriche e condutture",
-    "zh": "新的许可法将导致更多的电力线路和管道",
-    "fr": "Une nouvelle loi d'autorisation entraînera la création d'un plus grand nombre de lignes électriques et de pipelines",
-    "ar": "قانون التصاريح الجديد سيؤدي إلى المزيد من خطوط الكهرباء وخطوط الأنابيب",
-    "de": "Neues Genehmigungsgesetz wird zu mehr Stromleitungen und Pipelines führen",
-    "el": "Ο νέος νόμος περί αδειοδότησης θα οδηγήσει σε περισσότερες γραμμές και αγωγούς ηλεκτρικής ενέργειας"
    }
   },
   {
@@ -306,22 +228,6 @@
    }
   },
   {
-   "source": "NATURE",
-   "title": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
-   "url": "https://www.nature.com/articles/s41586-026-11361-2",
-   "date": "2026-12-09T00:00:00+00:00",
-   "t": {
-    "pt": "O enfraquecimento da AMOC provavelmente não esfriará grandes partes da Europa em um clima mais quente",
-    "es": "Es poco probable que el debilitamiento de AMOC enfríe grandes partes de Europa en un clima cálido",
-    "it": "È improbabile che l’indebolimento dell’AMOC raffreddi gran parte dell’Europa in un clima in fase di riscaldamento",
-    "zh": "AMOC 的减弱不太可能在气候变暖的情况下为欧洲大部分地区降温",
-    "fr": "L’affaiblissement de l’AMOC ne devrait pas refroidir une grande partie de l’Europe dans un climat de réchauffement",
-    "ar": "من غير المرجح أن يؤدي ضعف الدورة AMOC إلى تبريد أجزاء كبيرة من أوروبا في مناخ دافئ",
-    "de": "Es ist unwahrscheinlich, dass eine Abschwächung der AMOC weite Teile Europas in einem sich erwärmenden Klima abkühlen wird",
-    "el": "Η αποδυνάμωση του AMOC είναι απίθανο να δροσίσει μεγάλα τμήματα της Ευρώπης σε ένα θερμαινόμενο κλίμα"
-   }
-  },
-  {
    "source": "NPR",
    "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
    "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
@@ -351,38 +257,6 @@
     "ar": "صربيا: سباق رئاسي هادئ بعد زلزال سياسي",
     "de": "Serbien: Gedämpfte Präsidentschaftswahl nach einem politischen Erdbeben",
     "el": "Σερβία: Σιωπηλή προεδρική κούρσα μετά από πολιτικό σεισμό"
-   }
-  },
-  {
-   "source": "NPR",
-   "title": "A new law promises speedy construction — but will it harm endangered species?",
-   "url": "https://www.npr.org/2026/12/04/nx-s1-6063953/a-new-law-promises-speedy-construction-but-will-it-harm-endangered-species",
-   "date": "2026-12-04T23:36:42+00:00",
-   "t": {
-    "pt": "Uma nova lei promete construção rápida – mas prejudicará espécies ameaçadas?",
-    "es": "Una nueva ley promete una construcción rápida, pero ¿perjudicará a las especies en peligro de extinción?",
-    "it": "Una nuova legge promette una costruzione rapida, ma danneggerà le specie in via di estinzione?",
-    "zh": "一项新法律承诺迅速制定——但它会伤害濒临灭绝的物种吗？",
-    "fr": "Une nouvelle loi promet une construction rapide – mais nuira-t-elle aux espèces menacées ?",
-    "ar": "يعد القانون الجديد بالبناء السريع، لكن هل سيضر بالأنواع المهددة بالانقراض؟",
-    "de": "Ein neues Gesetz verspricht einen zügigen Bau – aber wird es gefährdeten Arten schaden?",
-    "el": "Ένας νέος νόμος υπόσχεται γρήγορη κατασκευή — αλλά θα βλάψει τα απειλούμενα είδη;"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Germany's energy transition boosted by first electricity highway",
-   "url": "https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-04T12:43:00+00:00",
-   "t": {
-    "pt": "Transição energética da Alemanha impulsionada pela primeira rodovia elétrica",
-    "es": "La transición energética de Alemania impulsada por la primera autopista eléctrica",
-    "it": "La transizione energetica della Germania potenziata dalla prima autostrada elettrica",
-    "zh": "首条电力高速公路推动德国能源转型",
-    "fr": "La transition énergétique de l'Allemagne stimulée par la première autoroute électrique",
-    "ar": "تم تعزيز تحول الطاقة في ألمانيا من خلال أول طريق سريع للكهرباء",
-    "de": "Deutschlands Energiewende wird durch die erste Stromautobahn vorangetrieben",
-    "el": "Η ενεργειακή μετάβαση της Γερμανίας ενισχύθηκε από τον πρώτο αυτοκινητόδρομο ηλεκτρικής ενέργειας"
    }
   }
  ]
