@@ -1,46 +1,109 @@
 {
- "updated": "2026-12-14T22:31:54.673493+00:00",
+ "updated": "2026-12-15T16:47:14.060762+00:00",
  "items": [
   {
+   "source": "BBC",
+   "title": "Ursid meteor shower to light up the night sky this week",
+   "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-15T16:26:57+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Trump insists both Zelenskyy and Putin must ‘work out’ end to Ukraine war after fellow G20 leaders rebuke Russian president – live",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+   "date": "2026-12-15T16:23:34+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "The EPA is shuttering its web archive – a critical tool in fighting the climate crisis and pollution",
+   "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
+   "date": "2026-12-15T16:00:01+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Guardian telethon helps push charity appeal donations beyond £250,000",
+   "url": "https://www.theguardian.com/society/2026/dec/15/guardian-telethon-charity-appeal-donations",
+   "date": "2026-12-15T15:01:38+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
+   "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-15T14:10:23+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Salmon takes a battering as Australia’s top chefs release sustainable seafood cookbook",
+   "url": "https://www.theguardian.com/environment/2026/dec/16/australias-top-chefs-release-anti-salmon-seafood-cookbook-goodfish",
+   "date": "2026-12-15T14:00:02+00:00",
+   "t": {}
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Brazil Indigenous chief and ‘Guardian of the Amazon’ dies",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/brazil-indigenous-chief-and-guardian-of-the-amazon-dies?traffic_source=rss",
+   "date": "2026-12-15T13:59:00+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-15T13:46:54+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "The Toll of E.P.A. Rollbacks in One Texas Town",
+   "url": "https://www.nytimes.com/2026/12/15/podcasts/the-daily/pollution-epa-rollbacks-texas-environment.html",
+   "date": "2026-12-15T11:00:10+00:00",
+   "t": {}
+  },
+  {
    "source": "DW",
-   "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
-   "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-14T21:34:00+00:00",
+   "title": "Greener skies: How the aviation industry can reduce its climate impact",
+   "url": "https://www.dw.com/en/greener-skies-how-the-aviation-industry-can-reduce-its-climate-impact/a-79876959?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-15T10:51:00+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "How Pop Culture Turned El Niño into America’s Favorite Punchline",
+   "url": "https://www.nytimes.com/2026/12/15/weather/snl-el-nino-chris-farley.html",
+   "date": "2026-12-15T10:00:28+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "First area opens in nature reserve expansion project",
+   "url": "https://www.bbc.co.uk/news/articles/c8vg2yey0dvko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-15T06:11:26+00:00",
    "t": {}
   },
   {
    "source": "NYTIMES",
    "title": "Trump Administration Halts Disaster Aid to Minnesota",
    "url": "https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html",
-   "date": "2026-12-14T21:17:59+00:00",
+   "date": "2026-12-15T02:55:10+00:00",
    "t": {}
   },
   {
-   "source": "GUARDIAN",
-   "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
-   "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
-   "date": "2026-12-14T20:52:48+00:00",
+   "source": "NYTIMES",
+   "title": "New Species of Shrew Discovered in Colorado",
+   "url": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html",
+   "date": "2026-12-15T02:46:27+00:00",
    "t": {}
   },
   {
-   "source": "BBC",
-   "title": "New environment minister appointed to tackle climate change challenge",
-   "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-14T19:30:30+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "‘I know what it means to wake up without water’: UN conference shines light on effect of scarcity",
-   "url": "https://www.theguardian.com/environment/2026/dec/14/un-water-conference-scarcity-access",
-   "date": "2026-12-14T19:20:29+00:00",
-   "t": {}
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Antarctic Ice Marathon marks its 21st run",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/antarctic-ice-marathon-marks-its-21st-run?traffic_source=rss",
-   "date": "2026-12-14T19:12:23+00:00",
+   "source": "DW",
+   "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+   "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-14T21:34:00+00:00",
    "t": {}
   },
   {
@@ -51,101 +114,11 @@
    "t": {}
   },
   {
-   "source": "NYTIMES",
-   "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
-   "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
-   "date": "2026-12-14T15:49:50+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "SpaceX plan to buy Texas state park faces key hearing amid wildlife fears",
-   "url": "https://www.theguardian.com/us-news/2026/dec/14/spacex-texas-state-park-hearing-birds",
-   "date": "2026-12-14T15:47:29+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Testing finds microplastics in every water sample from Chesapeake Bay",
-   "url": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
-   "date": "2026-12-14T13:00:52+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Geminid meteor shower peaks in one of the most active displays of the year",
-   "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-14T08:12:34+00:00",
-   "t": {}
-  },
-  {
-   "source": "DW",
-   "title": "Deadly earthquake jolts northwest China",
-   "url": "https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-14T06:01:00+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Landslip leaves 3ft cracks on fast-eroding coast",
-   "url": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-14T05:59:52+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
-   "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-14T01:09:17+00:00",
-   "t": {
-    "pt": "O que uma peça de foguete de £ 100 milhões acumulando poeira em Stevenage revela sobre o dilema espacial da Europa",
-    "es": "Lo que una pieza de cohete de 100 millones de libras acumulando polvo en Stevenage revela sobre el dilema espacial de Europa",
-    "it": "Cosa rivela il pezzo di un razzo da 100 milioni di sterline che prende polvere a Stevenage sul dilemma spaziale dell’Europa",
-    "zh": "一枚价值1亿英镑的火箭部件在斯蒂夫尼奇落满灰尘，揭示了欧洲的太空困境",
-    "fr": "Ce qu'une pièce de fusée de 100 millions de livres sterling qui prend la poussière à Stevenage révèle le dilemme spatial de l'Europe",
-    "ar": "ما الذي يكشفه جزء صاروخ بقيمة 100 مليون جنيه استرليني يجمع الغبار في ستيفنيج عن معضلة الفضاء في أوروبا؟",
-    "de": "Was ein 100 Millionen Pfund teures Raketenteil, das in Stevenage verstaubt, über Europas Weltraumdilemma verrät",
-    "el": "Τι αποκαλύπτει ένα εξάρτημα πυραύλου 100 εκατομμυρίων λιρών που μαζεύει σκόνη στο Stevenage για το διαστημικό δίλημμα της Ευρώπης"
-   }
-  },
-  {
    "source": "NATURE",
    "title": "Eat, shoot or leave: how should we handle invasive species?",
    "url": "https://www.nature.com/articles/d41586-026-04037-4",
    "date": "2026-12-14T00:00:00+00:00",
    "t": {}
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change",
-   "url": "https://www.nytimes.com/2026/12/10/world/europe/london-palm-trees-parks-climate-change.html",
-   "date": "2026-12-13T17:44:15+00:00",
-   "t": {
-    "pt": "Palms by the Palace: Royal Gardeners refazem os parques de Londres para combater as mudanças climáticas",
-    "es": "Palms by the Palace: los jardineros reales rehacen los parques de Londres para el cambio climático",
-    "it": "Palme vicino al palazzo: i giardinieri reali rimodellano i parchi di Londra per il cambiamento climatico",
-    "zh": "宫殿旁的棕榈树：皇家园丁为应对气候变化改造伦敦公园",
-    "fr": "Palmiers près du palais : les jardiniers royaux refont les parcs de Londres pour le changement climatique",
-    "ar": "النخيل بجوار القصر: البستانيون الملكيون يعيدون تشكيل حدائق لندن من أجل تغير المناخ",
-    "de": "Palmen am Palast: Royal Gardeners gestalten Londons Parks für den Klimawandel neu",
-    "el": "Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers",
-   "url": "https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html",
-   "date": "2026-12-13T14:56:18+00:00",
-   "t": {
-    "pt": "Texas toma medidas para permitir a liberação de águas residuais tratadas de fraturamento hidráulico nos rios",
-    "es": "Texas toma medidas para permitir la liberación de aguas residuales tratadas del fracking a los ríos",
-    "it": "Il Texas si muove per consentire il rilascio nei fiumi delle acque reflue trattate dal fracking",
-    "zh": "德克萨斯州允许将处理后的水力压裂废水排入河流",
-    "fr": "Le Texas décide d'autoriser le rejet des eaux usées de fracturation traitées dans les rivières",
-    "ar": "تتحرك ولاية تكساس للسماح بإطلاق مياه الصرف الصحي المعالجة بالتكسير في الأنهار",
-    "de": "Texas will die Einleitung von aufbereitetem Fracking-Abwasser in Flüsse zulassen",
-    "el": "Το Τέξας κινείται για να επιτρέψει την απελευθέρωση επεξεργασμένων λυμάτων Fracking σε ποτάμια"
-   }
   },
   {
    "source": "NATURE",
