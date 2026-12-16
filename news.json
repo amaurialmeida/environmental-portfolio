@@ -1,21 +1,89 @@
 {
- "updated": "2026-12-16T08:01:57.927693+00:00",
+ "updated": "2026-12-16T18:56:33.891361+00:00",
  "items": [
   {
+   "source": "NYTIMES",
+   "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+   "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+   "date": "2026-12-16T17:32:12+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo",
+   "url": "https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-trump.html",
+   "date": "2026-12-16T17:23:42+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Charting a comeback for one of Scotland's rarest birds",
+   "url": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T16:45:38+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "New Species of Shrew Discovered in Colorado",
+   "url": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html",
+   "date": "2026-12-16T16:39:17+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Galaxy discovery casts light on how stars form",
+   "url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T16:10:04+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Man Who Saved a Rare Seabird From Extinction Has Died",
+   "url": "https://www.nytimes.com/2026/12/14/science/david-wingate-dead.html",
+   "date": "2026-12-16T15:29:51+00:00",
+   "t": {}
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Gaza families struggle to survive winter as rain floods displacement tents",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
+   "date": "2026-12-16T15:29:24+00:00",
+   "t": {}
+  },
+  {
    "source": "GUARDIAN",
-   "title": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
-   "url": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
-   "date": "2026-12-16T07:00:31+00:00",
-   "t": {
-    "pt": "Deputados ‘profundamente perturbados’ O Reino Unido não tem planos para interrupções no fornecimento de alimentos",
-    "es": "Los parlamentarios están \"profundamente perturbados\" porque el Reino Unido no tiene un plan para interrumpir el suministro de alimentos",
-    "it": "I parlamentari sono “profondamente preoccupati” per il fatto che il Regno Unito non abbia alcun piano per l’interruzione dell’approvvigionamento alimentare",
-    "zh": "英国没有计划中断食品供应，议员们“深感不安”",
-    "fr": "Les députés sont « profondément perturbés » par le fait que le Royaume-Uni n’a aucun plan en cas de rupture d’approvisionnement alimentaire",
-    "ar": "النواب \"منزعجون للغاية\" من عدم وجود خطة لدى المملكة المتحدة لتعطيل الإمدادات الغذائية",
-    "de": "Die Abgeordneten sind „zutiefst beunruhigt“. Das Vereinigte Königreich hat keinen Plan für Unterbrechungen der Lebensmittelversorgung",
-    "el": "Οι βουλευτές «βαθιά διαταραγμένοι» Το Ηνωμένο Βασίλειο δεν έχει σχέδιο για διακοπές του εφοδιασμού τροφίμων"
-   }
+   "title": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires",
+   "url": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
+   "date": "2026-12-16T14:42:15+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
+   "date": "2026-12-16T14:00:41+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+   "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+   "date": "2026-12-16T11:01:36+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Tuna sourced from fishery accused of forced labour should have ecolabel suspended, say campaigners",
+   "url": "https://www.theguardian.com/environment/2026/dec/16/msc-tuna-fishers-forced-labour-suspend-certification-unions-urge",
+   "date": "2026-12-16T11:00:36+00:00",
+   "t": {}
+  },
+  {
+   "source": "DW",
+   "title": "Thyssenkrupp imports Amazon tin to Germany amid mining pollution probe",
+   "url": "https://www.dw.com/en/thyssenkrupp-imports-amazon-tin-to-germany-amid-mining-pollution-probe/a-80231242?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-16T08:44:00+00:00",
+   "t": {}
   },
   {
    "source": "BBC",
@@ -34,100 +102,25 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
-   "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
-   "date": "2026-12-16T05:00:30+00:00",
-   "t": {
-    "pt": "Porque é que as áreas protegidas da Europa correm cada vez mais risco de incêndios florestais",
-    "es": "Por qué las áreas protegidas de Europa corren cada vez más riesgo de sufrir incendios forestales",
-    "it": "Perché le aree protette europee sono sempre più a rischio di incendi",
-    "zh": "为什么欧洲保护区面临的野火风险越来越大",
-    "fr": "Pourquoi les zones protégées d’Europe sont de plus en plus exposées aux incendies de forêt",
-    "ar": "لماذا تتعرض المناطق المحمية في أوروبا بشكل متزايد لخطر حرائق الغابات؟",
-    "de": "Warum Europas Schutzgebiete zunehmend von Waldbränden bedroht sind",
-    "el": "Γιατί οι προστατευόμενες περιοχές της Ευρώπης κινδυνεύουν όλο και περισσότερο από πυρκαγιές"
-   }
+   "source": "NATURE",
+   "title": "Heat and carbon stored in the ocean could take a shortcut towards the surface",
+   "url": "https://www.nature.com/articles/d41586-026-03856-9",
+   "date": "2026-12-16T00:00:00+00:00",
+   "t": {}
   },
   {
-   "source": "GUARDIAN",
-   "title": "Zebrafish study is warning about men’s fertility in climate crisis, say scientists",
-   "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
-   "date": "2026-12-16T05:00:29+00:00",
-   "t": {
-    "pt": "O estudo do peixe-zebra alerta sobre a fertilidade dos homens na crise climática, dizem os cientistas",
-    "es": "El estudio del pez cebra advierte sobre la fertilidad de los hombres en la crisis climática, dicen los científicos",
-    "it": "Lo studio del pesce zebra mette in guardia sulla fertilità maschile nella crisi climatica, affermano gli scienziati",
-    "zh": "科学家表示，斑马鱼研究对气候危机中男性的生育能力发出警告",
-    "fr": "Une étude sur le poisson zèbre met en garde contre la fertilité des hommes en période de crise climatique, selon des scientifiques",
-    "ar": "يقول العلماء إن دراسة الزرد تحذر من خصوبة الرجال في أزمة المناخ",
-    "de": "Zebrafisch-Studie warnt vor der Fruchtbarkeit von Männern in der Klimakrise, sagen Wissenschaftler",
-    "el": "Η μελέτη Zebrafish προειδοποιεί για τη γονιμότητα των ανδρών στην κλιματική κρίση, λένε οι επιστήμονες"
-   }
+   "source": "NATURE",
+   "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes",
+   "url": "https://www.nature.com/articles/s41586-026-11430-6",
+   "date": "2026-12-16T00:00:00+00:00",
+   "t": {}
   },
   {
-   "source": "NYTIMES",
-   "title": "Canada Declares a Bird Extinct, Over 60 Years After Its Last Sighting",
-   "url": "https://www.nytimes.com/2026/12/15/climate/eskimo-curlew-bird-extinct-canada.html",
-   "date": "2026-12-16T01:19:58+00:00",
-   "t": {
-    "pt": "Canadá declara extinto um pássaro, mais de 60 anos após seu último avistamento",
-    "es": "Canadá declara un ave extinta, más de 60 años después de su último avistamiento",
-    "it": "Il Canada dichiara estinto un uccello, oltre 60 anni dopo il suo ultimo avvistamento",
-    "zh": "距上次目击鸟类 60 多年，加拿大宣布一种鸟类灭绝",
-    "fr": "Le Canada déclare un oiseau disparu, plus de 60 ans après sa dernière observation",
-    "ar": "كندا تعلن انقراض طائر، بعد مرور أكثر من 60 عامًا على آخر ظهور له",
-    "de": "Kanada erklärt einen Vogel für ausgestorben, über 60 Jahre nach seiner letzten Sichtung",
-    "el": "Ο Καναδάς κηρύσσει ένα πουλί εξαφανισμένο, πάνω από 60 χρόνια μετά την τελευταία του θεώρηση"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
-   "date": "2026-12-15T22:06:06+00:00",
-   "t": {
-    "pt": "Os filhos de Lisa brincavam na terra perto de uma proposta de mina em NSW. Ela está ‘maravilhada’ de alívio porque o projeto foi rejeitado",
-    "es": "Los hijos de Lisa jugaban en la tierra cerca de una mina propuesta en Nueva Gales del Sur. Está \"impresionada\" por el alivio de que el proyecto haya sido rechazado.",
-    "it": "I figli di Lisa giocavano nella terra vicino a una proposta miniera del NSW. È “sbalordita” dal sollievo che il progetto sia stato rifiutato",
-    "zh": "丽莎的孩子们在新南威尔士州拟建矿场附近的泥土中玩耍。项目被拒绝，她如释重负",
-    "fr": "Les enfants de Lisa jouaient dans la terre près d’une mine proposée en Nouvelle-Galles du Sud. Elle est « époustouflée » par le soulagement que le projet ait été rejeté",
-    "ar": "كان أطفال ليزا يلعبون في التراب بالقرب من منجم مقترح في نيو ساوث ويلز. لقد \"شعرت بالذهول\" بسبب ارتياحها لرفض المشروع",
-    "de": "Lisas Kinder spielten im Dreck in der Nähe einer geplanten Mine in New South Wales. Sie ist „überwältigt“ vor Erleichterung, dass das Projekt abgelehnt wurde",
-    "el": "Τα παιδιά της Λίζα έπαιξαν στο χώμα κοντά σε ένα προτεινόμενο ορυχείο της ΝΝΟ. Είναι «έκπληκτη» με ανακούφιση που το έργο απορρίφθηκε"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "When Disaster Aid Suddenly Stops",
-   "url": "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html",
-   "date": "2026-12-15T21:45:47+00:00",
-   "t": {
-    "pt": "Quando a ajuda em desastres para repentinamente",
-    "es": "Cuando la ayuda en casos de desastre cesa repentinamente",
-    "it": "Quando gli aiuti in caso di catastrofe si fermano improvvisamente",
-    "zh": "当灾难援助突然停止时",
-    "fr": "Quand l’aide en cas de catastrophe s’arrête soudainement",
-    "ar": "عندما تتوقف المساعدات في حالات الكوارث فجأة",
-    "de": "Wenn die Katastrophenhilfe plötzlich aufhört",
-    "el": "Όταν η βοήθεια για καταστροφές σταματά ξαφνικά"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "How Pop Culture Turned El Niño into America’s Favorite Punchline",
-   "url": "https://www.nytimes.com/2026/12/15/weather/snl-el-nino-chris-farley.html",
-   "date": "2026-12-15T19:58:18+00:00",
-   "t": {
-    "pt": "Como a cultura pop transformou o El Niño na piada favorita da América",
-    "es": "Cómo la cultura pop convirtió a El Niño en el chiste favorito de Estados Unidos",
-    "it": "Come la cultura pop ha trasformato El Niño nella battuta finale preferita degli americani",
-    "zh": "流行文化如何将厄尔尼诺现象变成美国人最喜欢的笑点",
-    "fr": "Comment la culture pop a fait d’El Niño la punchline préférée des États-Unis",
-    "ar": "كيف حولت ثقافة البوب ظاهرة النينيو إلى النغمة المفضلة في أمريكا؟",
-    "de": "Wie die Popkultur El Niño zu Amerikas beliebtester Pointe machte",
-    "el": "Πώς η ποπ κουλτούρα μετέτρεψε το El Niño στο αγαπημένο Punchline της Αμερικής"
-   }
+   "source": "NATURE",
+   "title": "Neglected carbon leakage across global metal recycling supply chains",
+   "url": "https://www.nature.com/articles/s41586-026-11371-0",
+   "date": "2026-12-16T00:00:00+00:00",
+   "t": {}
   },
   {
    "source": "BBC",
@@ -143,54 +136,6 @@
     "ar": "أوروبا تصوت لصالح تطوير برنامج مستقل لرواد الفضاء",
     "de": "Europa stimmt für die Entwicklung eines unabhängigen Astronautenprogramms",
     "el": "Η Ευρώπη ψηφίζει για την ανάπτυξη ανεξάρτητου προγράμματος αστροναυτών"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Ursid meteor shower to light up the night sky this week",
-   "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T16:26:57+00:00",
-   "t": {
-    "pt": "Chuva de meteoros Ursídeos iluminará o céu noturno esta semana",
-    "es": "Lluvia de meteoritos Úrsidas iluminará el cielo nocturno esta semana",
-    "it": "Questa settimana la pioggia di meteoriti Ursidi illuminerà il cielo notturno",
-    "zh": "小熊座流星雨本周将照亮夜空",
-    "fr": "Une pluie de météores ursides illuminera le ciel nocturne cette semaine",
-    "ar": "زخات شهب Ursid ستضيء سماء الليل هذا الأسبوع",
-    "de": "Ursiden-Meteorschauer erhellen diese Woche den Nachthimmel",
-    "el": "Βροχή μετεωριτών Ursid για να φωτίσει τον νυχτερινό ουρανό αυτή την εβδομάδα"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
-   "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T14:10:23+00:00",
-   "t": {
-    "pt": "O plano Net Zero mostra a “escala do desafio” para o País de Gales, diz o primeiro-ministro",
-    "es": "El plan neto cero muestra la \"magnitud del desafío\" para Gales, dice el primer ministro",
-    "it": "Il piano Net Zero mostra “la portata della sfida” per il Galles, afferma il primo ministro",
-    "zh": "首席部长表示，净零计划显示了威尔士的“挑战规模”",
-    "fr": "Le plan Net Zero montre « l’ampleur du défi » pour le Pays de Galles, déclare le premier ministre",
-    "ar": "يقول الوزير الأول إن خطة صافي الصفر تظهر \"حجم التحدي\" الذي تواجهه ويلز",
-    "de": "Der Netto-Null-Plan zeigt „das Ausmaß der Herausforderung“ für Wales, sagt der erste Minister",
-    "el": "Το καθαρό μηδενικό σχέδιο δείχνει την «κλίμακα της πρόκλησης» για την Ουαλία, λέει ο πρώτος υπουργός"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "The Toll of E.P.A. Rollbacks in One Texas Town",
-   "url": "https://www.nytimes.com/2026/12/15/podcasts/the-daily/pollution-epa-rollbacks-texas-environment.html",
-   "date": "2026-12-15T11:00:10+00:00",
-   "t": {
-    "pt": "O pedágio da E.P.A. Reversões em uma cidade do Texas",
-    "es": "El peaje de la E.P.A. Retrocesos en una ciudad de Texas",
-    "it": "Il bilancio dell’E.P.A. Rollback in One Texas Town",
-    "zh": "环保署的代价德克萨斯州一个小镇的回滚",
-    "fr": "Le bilan de l'E.P.A. Recul dans une ville du Texas",
-    "ar": "حصيلة وكالة حماية البيئة (EPA) التراجع في مدينة واحدة في تكساس",
-    "de": "Die Maut der E.P.A. Rollbacks in einer Stadt in Texas",
-    "el": "Τα Διόδια της Ε.Π.Α. Ανατροπές σε μια πόλη του Τέξας"
    }
   },
   {
@@ -242,22 +187,6 @@
    }
   },
   {
-   "source": "NATURE",
-   "title": "Tracking microplastics in wild ecosystems",
-   "url": "https://www.nature.com/articles/d41586-026-03691-y",
-   "date": "2026-12-11T00:00:00+00:00",
-   "t": {
-    "pt": "Rastreamento de microplásticos em ecossistemas selvagens",
-    "es": "Seguimiento de microplásticos en ecosistemas salvajes",
-    "it": "Tracciamento delle microplastiche negli ecosistemi selvatici",
-    "zh": "追踪野生生态系统中的微塑料",
-    "fr": "Suivi des microplastiques dans les écosystèmes sauvages",
-    "ar": "تتبع المواد البلاستيكية الدقيقة في النظم البيئية البرية",
-    "de": "Mikroplastik in wilden Ökosystemen verfolgen",
-    "el": "Παρακολούθηση μικροπλαστικών σε άγρια οικοσυστήματα"
-   }
-  },
-  {
    "source": "NPR",
    "title": "Oil and gas companies are abandoning wells that leak chemicals into the air and water",
    "url": "https://www.npr.org/2026/12/09/nx-s1-6008142/oil-and-gas-companies-are-abandoning-wells-that-leak-chemicals-into-the-air-and-water",
@@ -290,38 +219,6 @@
    }
   },
   {
-   "source": "NATURE",
-   "title": "Global warming will weaken ocean currents — could this make Europe colder?",
-   "url": "https://www.nature.com/articles/d41586-026-03617-8",
-   "date": "2026-12-09T00:00:00+00:00",
-   "t": {
-    "pt": "O aquecimento global enfraquecerá as correntes oceânicas – poderá isto tornar a Europa mais fria?",
-    "es": "El calentamiento global debilitará las corrientes oceánicas: ¿podría esto hacer que Europa sea más fría?",
-    "it": "Il riscaldamento globale indebolirà le correnti oceaniche: questo potrebbe rendere l’Europa più fredda?",
-    "zh": "全球变暖将削弱洋流——这会让欧洲变得更冷吗？",
-    "fr": "Le réchauffement climatique affaiblira les courants océaniques : cela pourrait-il rendre l’Europe plus froide ?",
-    "ar": "سوف يؤدي الانحباس الحراري العالمي إلى إضعاف تيارات المحيطات - فهل يمكن أن يجعل هذا أوروبا أكثر برودة؟",
-    "de": "Die globale Erwärmung wird die Meeresströmungen schwächen – könnte dies Europa kälter machen?",
-    "el": "Η υπερθέρμανση του πλανήτη θα αποδυναμώσει τα ωκεάνια ρεύματα — θα μπορούσε αυτό να κάνει την Ευρώπη πιο κρύα;"
-   }
-  },
-  {
-   "source": "NATURE",
-   "title": "Perovskite/silicon tandem solar modules for automotive photovoltaics",
-   "url": "https://www.nature.com/articles/s41586-026-11296-8",
-   "date": "2026-12-09T00:00:00+00:00",
-   "t": {
-    "pt": "Módulos solares tandem de perovskita/silício para energia fotovoltaica automotiva",
-    "es": "Módulos solares en tándem de perovskita/silicio para energía fotovoltaica en automoción",
-    "it": "Moduli solari tandem in perovskite/silicio per il fotovoltaico automobilistico",
-    "zh": "用于汽车光伏的钙钛矿/硅串联太阳能模块",
-    "fr": "Modules solaires tandem pérovskite/silicium pour le photovoltaïque automobile",
-    "ar": "وحدات الطاقة الشمسية الترادفية من البيروفسكايت/السيليكون المستخدمة في الخلايا الكهروضوئية للسيارات",
-    "de": "Perowskit/Silizium-Tandem-Solarmodule für die Automobil-Photovoltaik",
-    "el": "Διαδοχικές ηλιακές μονάδες Perovskite/πυριτίου για φωτοβολταϊκά αυτοκίνητα"
-   }
-  },
-  {
    "source": "NPR",
    "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
    "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
@@ -351,38 +248,6 @@
     "ar": "صربيا: سباق رئاسي هادئ بعد زلزال سياسي",
     "de": "Serbien: Gedämpfte Präsidentschaftswahl nach einem politischen Erdbeben",
     "el": "Σερβία: Σιωπηλή προεδρική κούρσα μετά από πολιτικό σεισμό"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Germany's energy transition boosted by first electricity highway",
-   "url": "https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-04T12:43:00+00:00",
-   "t": {
-    "pt": "Transição energética da Alemanha impulsionada pela primeira rodovia elétrica",
-    "es": "La transición energética de Alemania impulsada por la primera autopista eléctrica",
-    "it": "La transizione energetica della Germania potenziata dalla prima autostrada elettrica",
-    "zh": "首条电力高速公路推动德国能源转型",
-    "fr": "La transition énergétique de l'Allemagne stimulée par la première autoroute électrique",
-    "ar": "تم تعزيز تحول الطاقة في ألمانيا من خلال أول طريق سريع للكهرباء",
-    "de": "Deutschlands Energiewende wird durch die erste Stromautobahn vorangetrieben",
-    "el": "Η ενεργειακή μετάβαση της Γερμανίας ενισχύθηκε από τον πρώτο αυτοκινητόδρομο ηλεκτρικής ενέργειας"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Climate loss and damage fund exists, but the money doesn't",
-   "url": "https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-11-25T09:49:00+00:00",
-   "t": {
-    "pt": "O fundo para perdas e danos climáticos existe, mas o dinheiro não",
-    "es": "Existe un fondo para pérdidas y daños climáticos, pero el dinero no",
-    "it": "Il fondo per le perdite e i danni climatici esiste, ma i soldi no",
-    "zh": "气候损失和损害基金存在，但资金不存在",
-    "fr": "Un fonds pour les pertes et dommages climatiques existe, mais pas l’argent",
-    "ar": "صندوق الخسائر والأضرار المناخية موجود، لكن الأموال غير موجودة",
-    "de": "Der Fonds für Klimaverluste und -schäden existiert, das Geld jedoch nicht",
-    "el": "Ταμείο για την απώλεια και τη ζημιά του κλίματος υπάρχει, αλλά τα χρήματα δεν υπάρχουν"
    }
   }
  ]
