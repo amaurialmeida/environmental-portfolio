@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-17T14:22:13.763864+00:00",
+ "updated": "2026-12-17T19:44:12.786864+00:00",
  "items": [
+  {
+   "source": "GUARDIAN",
+   "title": "Illinois accuses Bayer of fraud over sales of insecticide-coated seeds",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/illinois-bayer-insecticide-seeds-neonicotinoid-lawsuit",
+   "date": "2026-12-17T19:24:22+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Ben Jennings on Andy Burnham’s 10-year plan – cartoon",
+   "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/17/ben-jennings-andy-burnham-10-year-plan-cartoon",
+   "date": "2026-12-17T18:01:21+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Congress Sends Trump a Bipartisan Public Lands Bill",
+   "url": "https://www.nytimes.com/2026/12/17/climate/america-beautiful-public-lands-bill.html",
+   "date": "2026-12-17T17:24:42+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "BBC Inside Science",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct978r?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T17:00:00+00:00",
+   "t": {}
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
+   "date": "2026-12-17T16:42:17+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Five countries first to receive cash from UN loss and damage climate fund",
+   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T16:38:34+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+   "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+   "date": "2026-12-17T15:46:57+00:00",
+   "t": {
+    "pt": "Gases tóxicos e vazamentos de diesel: sob Trump, os poluidores ficam impunes",
+    "es": "Gases tóxicos y fugas de diésel: bajo Trump, los contaminadores quedan impunes",
+    "it": "Gas tossici e perdite di gasolio: sotto Trump gli inquinatori resteranno impuniti",
+    "zh": "有毒气体和柴油泄漏：在特朗普的领导下，污染者却逍遥法外",
+    "fr": "Gaz toxiques et fuites de diesel : sous Trump, les pollueurs restent impunis",
+    "ar": "الغازات السامة وتسريبات الديزل: في عهد ترامب، يفلت الملوثون من العقاب",
+    "de": "Giftige Gase und Diesellecks: Unter Trump bleiben Umweltverschmutzer ungestraft",
+    "el": "Τοξικά αέρια και διαρροές ντίζελ: Επί Τραμπ, οι ρυπαίνοντες μένουν ατιμώρητοι"
+   }
+  },
+  {
+   "source": "DW",
+   "title": "Peruvians target German energy giant in new climate lawsuit",
+   "url": "https://www.dw.com/en/peruvians-target-german-energy-giant-in-new-climate-lawsuit/a-80255430?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-17T15:14:00+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "U.S. Forces Among Nearly 2 Million Exposed to ‘Forever Chemicals’ in Japan, Study Says",
+   "url": "https://www.nytimes.com/2026/12/17/climate/okinawa-pfas-forever-chemicals-us-military.html",
+   "date": "2026-12-17T14:55:23+00:00",
+   "t": {
+    "pt": "Forças dos EUA entre quase 2 milhões expostas a ‘produtos químicos para sempre’ no Japão, afirma estudo",
+    "es": "Las fuerzas estadounidenses se encuentran entre los casi 2 millones de personas expuestas a “sustancias químicas permanentes” en Japón, según un estudio",
+    "it": "Le forze armate statunitensi sono tra i quasi 2 milioni esposti a “sostanze chimiche per sempre” in Giappone, dice uno studio",
+    "zh": "研究称，驻日美军中有近 200 万人接触过“永久化学品”",
+    "fr": "Les forces américaines parmi près de 2 millions de personnes exposées à des « produits chimiques éternels » au Japon, selon une étude",
+    "ar": "تقول الدراسة إن القوات الأمريكية من بين ما يقرب من مليوني جندي تعرضوا لـ \"المواد الكيميائية إلى الأبد\" في اليابان",
+    "de": "US-Streitkräfte gehören zu fast 2 Millionen Menschen, die in Japan „für immer Chemikalien“ ausgesetzt sind, heißt es in einer Studie",
+    "el": "Οι δυνάμεις των ΗΠΑ ανάμεσα σε σχεδόν 2 εκατομμύρια εκτεθειμένα σε «Forever Chemicals» στην Ιαπωνία, λέει η μελέτη"
+   }
+  },
   {
    "source": "GUARDIAN",
    "title": "Australia’s best news agency photography for 2026 – in pictures",
@@ -19,35 +100,10 @@
   },
   {
    "source": "GUARDIAN",
-   "title": "US Forest Service buys vast Lake Tahoe plot in ‘landmark conservation’ deal",
+   "title": "US Forest Service buys vast Lake Tahoe plot in ‘landmark’ conservation deal",
    "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
    "date": "2026-12-17T14:00:41+00:00",
-   "t": {
-    "pt": "Serviço Florestal dos EUA compra vasto terreno no Lago Tahoe em acordo de ‘conservação de marco’",
-    "es": "El Servicio Forestal de EE. UU. compra una gran parcela en el lago Tahoe en un acuerdo de \"conservación histórica\"",
-    "it": "Il servizio forestale degli Stati Uniti acquista un vasto appezzamento del lago Tahoe nell’ambito di un accordo di “conservazione di un punto di riferimento”.",
-    "zh": "美国林业局以“地标保护”协议购买太浩湖大片土地",
-    "fr": "Le Service forestier américain achète une vaste parcelle du lac Tahoe dans le cadre d’un accord de « conservation historique »",
-    "ar": "تشتري خدمة الغابات الأمريكية قطعة أرض واسعة في بحيرة تاهو في صفقة \"الحفاظ على المعالم التاريخية\".",
-    "de": "Der US Forest Service kauft ein riesiges Grundstück am Lake Tahoe im Rahmen eines „Landmark Conservation“-Deals",
-    "el": "Η Δασική Υπηρεσία των ΗΠΑ αγοράζει ένα τεράστιο οικόπεδο στη λίμνη Tahoe στο πλαίσιο συμφωνίας «διατήρησης ορόσημο»."
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
-   "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-   "date": "2026-12-17T13:59:09+00:00",
-   "t": {
-    "pt": "Gases tóxicos e vazamentos de diesel: sob Trump, os poluidores ficam impunes",
-    "es": "Gases tóxicos y fugas de diésel: bajo Trump, los contaminadores quedan impunes",
-    "it": "Gas tossici e perdite di gasolio: sotto Trump gli inquinatori resteranno impuniti",
-    "zh": "有毒气体和柴油泄漏：在特朗普的领导下，污染者却逍遥法外",
-    "fr": "Gaz toxiques et fuites de diesel : sous Trump, les pollueurs restent impunis",
-    "ar": "الغازات السامة وتسريبات الديزل: في عهد ترامب، يفلت الملوثون من العقاب",
-    "de": "Giftige Gase und Diesellecks: Unter Trump bleiben Umweltverschmutzer ungestraft",
-    "el": "Τοξικά αέρια και διαρροές ντίζελ: Επί Τραμπ, οι ρυπαίνοντες μένουν ατιμώρητοι"
-   }
+   "t": {}
   },
   {
    "source": "AL JAZEERA",
@@ -66,22 +122,6 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "Ratcliffe-on-Soar: the UK’s last coal plant – in pictures",
-   "url": "https://www.theguardian.com/uk-news/gallery/2026/dec/17/ratcliffe-on-soar-uk-last-coal-plant-in-pictures",
-   "date": "2026-12-17T12:46:32+00:00",
-   "t": {
-    "pt": "Ratcliffe-on-Soar: a última usina a carvão do Reino Unido – em fotos",
-    "es": "Ratcliffe-on-Soar: la última central de carbón del Reino Unido – en imágenes",
-    "it": "Ratcliffe-on-Soar: l’ultima centrale a carbone del Regno Unito – in immagini",
-    "zh": "Ratcliffe-on-Soar：英国最后一座燃煤电厂 - 图片中",
-    "fr": "Ratcliffe-on-Soar : la dernière centrale à charbon du Royaume-Uni – en images",
-    "ar": "راتكليف أون سور: آخر مصنع للفحم في المملكة المتحدة – بالصور",
-    "de": "Ratcliffe-on-Soar: das letzte Kohlekraftwerk Großbritanniens – in Bildern",
-    "el": "Ratcliffe-on-Soar: το τελευταίο εργοστάσιο άνθρακα του Ηνωμένου Βασιλείου – σε φωτογραφίες"
-   }
-  },
-  {
    "source": "BBC",
    "title": "Delight at first peat bog beaver release",
    "url": "https://www.bbc.co.uk/news/articles/cx7v22r4g0mdo?at_medium=RSS&at_campaign=rss",
@@ -95,22 +135,6 @@
     "ar": "استمتع بأول إطلاق لقندس مستنقع الخث",
     "de": "Erfreuen Sie sich an der ersten Freilassung des Torfmoorbibers",
     "el": "Απόλαυση με την πρώτη απελευθέρωση του κάστορα τύρφης"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "U.S. Forces Among Nearly 2 Million Exposed to ‘Forever Chemicals’ in Japan, Study Says",
-   "url": "https://www.nytimes.com/2026/12/17/climate/okinawa-pfas-forever-chemicals-us-military.html",
-   "date": "2026-12-17T12:31:04+00:00",
-   "t": {
-    "pt": "Forças dos EUA entre quase 2 milhões expostas a ‘produtos químicos para sempre’ no Japão, afirma estudo",
-    "es": "Las fuerzas estadounidenses se encuentran entre los casi 2 millones de personas expuestas a “sustancias químicas permanentes” en Japón, según un estudio",
-    "it": "Le forze armate statunitensi sono tra i quasi 2 milioni esposti a “sostanze chimiche per sempre” in Giappone, dice uno studio",
-    "zh": "研究称，驻日美军中有近 200 万人接触过“永久化学品”",
-    "fr": "Les forces américaines parmi près de 2 millions de personnes exposées à des « produits chimiques éternels » au Japon, selon une étude",
-    "ar": "تقول الدراسة إن القوات الأمريكية من بين ما يقرب من مليوني جندي تعرضوا لـ \"المواد الكيميائية إلى الأبد\" في اليابان",
-    "de": "US-Streitkräfte gehören zu fast 2 Millionen Menschen, die in Japan „für immer Chemikalien“ ausgesetzt sind, heißt es in einer Studie",
-    "el": "Οι δυνάμεις των ΗΠΑ ανάμεσα σε σχεδόν 2 εκατομμύρια εκτεθειμένα σε «Forever Chemicals» στην Ιαπωνία, λέει η μελέτη"
    }
   },
   {
@@ -143,70 +167,6 @@
     "ar": "الشمبانزي الذي تم إنقاذه من المختبر هو أول من يحصل على جهاز تنظيم ضربات القلب",
     "de": "Ein aus einem Labor geretteter Schimpanse erhält als erster einen Herzschrittmacher",
     "el": "Ο χιμπατζής που διασώθηκε από ένα εργαστήριο είναι ο πρώτος που λαμβάνει βηματοδότη"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "2026 will be UK's hottest year on record",
-   "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-17T07:12:25+00:00",
-   "t": {
-    "pt": "2026 será o ano mais quente já registrado no Reino Unido",
-    "es": "2026 será el año más caluroso registrado en el Reino Unido",
-    "it": "Il 2026 sarà l’anno più caldo mai registrato nel Regno Unito",
-    "zh": "2026 年将是英国有记录以来最热的一年",
-    "fr": "2026 sera l'année la plus chaude jamais enregistrée au Royaume-Uni",
-    "ar": "سيكون عام 2026 هو العام الأكثر سخونة في المملكة المتحدة على الإطلاق",
-    "de": "2026 wird Großbritanniens wärmstes Jahr seit Beginn der Aufzeichnungen sein",
-    "el": "Το 2026 θα είναι η πιο καυτή χρονιά στο Ηνωμένο Βασίλειο"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "‘Mini-fracked’ gas could power Yorkshire datacentre despite fracking ban",
-   "url": "https://www.theguardian.com/environment/2026/dec/17/west-newton-yorkshire-datacentre-bitcoin-fracking-ban",
-   "date": "2026-12-17T06:00:06+00:00",
-   "t": {
-    "pt": "O gás ‘mini-fracking’ poderia abastecer o datacenter de Yorkshire, apesar da proibição do fracking",
-    "es": "El gas 'mini-fracking' podría alimentar el centro de datos de Yorkshire a pesar de la prohibición del fracking",
-    "it": "Il gas “mini-fracking” potrebbe alimentare il data center dello Yorkshire nonostante il divieto di fracking",
-    "zh": "尽管水力压裂禁令，“迷你水力压裂”天然气仍可为约克郡数据中心供电",
-    "fr": "Le gaz « mini-fracturation » pourrait alimenter le centre de données du Yorkshire malgré l’interdiction de la fracturation hydraulique",
-    "ar": "يمكن للغاز \"التكسير الهيدروليكي المصغر\" أن يزود مركز بيانات يوركشاير بالطاقة على الرغم من حظر التكسير الهيدروليكي",
-    "de": "„Mini-Fracked“-Gas könnte trotz Fracking-Verbots Rechenzentrum in Yorkshire mit Strom versorgen",
-    "el": "Το αέριο «mini-fracked» θα μπορούσε να τροφοδοτήσει το κέντρο δεδομένων του Yorkshire παρά την απαγόρευση του fracking"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Iran War Pushed Global Coal Use to a Record High",
-   "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
-   "date": "2026-12-17T06:00:06+00:00",
-   "t": {
-    "pt": "A Guerra do Irã levou o uso global de carvão a um nível recorde",
-    "es": "La guerra de Irán impulsó el uso mundial del carbón a un nivel récord",
-    "it": "La guerra in Iran ha spinto il consumo globale di carbone a un livello record",
-    "zh": "伊朗战争将全球煤炭使用量推至历史新高",
-    "fr": "La guerre en Iran a poussé la consommation mondiale de charbon à un niveau record",
-    "ar": "دفعت حرب إيران الاستخدام العالمي للفحم إلى مستوى قياسي",
-    "de": "Der Iran-Krieg hat den weltweiten Kohleverbrauch auf ein Rekordhoch getrieben",
-    "el": "Ο πόλεμος του Ιράν ώθησε την παγκόσμια χρήση άνθρακα σε υψηλό επίπεδο"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "2026 expected to be UK's warmest year on record, Met Office says",
-   "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-17T00:51:09+00:00",
-   "t": {
-    "pt": "2026 deverá ser o ano mais quente já registrado no Reino Unido, diz Met Office",
-    "es": "Se espera que 2026 sea el año más cálido registrado en el Reino Unido, dice Met Office",
-    "it": "Si prevede che il 2026 sarà l’anno più caldo mai registrato nel Regno Unito, afferma il Met Office",
-    "zh": "英国气象局称 2026 年预计将成为英国有记录以来最热的一年",
-    "fr": "2026 devrait être l'année la plus chaude jamais enregistrée au Royaume-Uni, selon le Met Office",
-    "ar": "من المتوقع أن يكون عام 2026 هو العام الأكثر دفئًا في المملكة المتحدة على الإطلاق، حسبما يقول مكتب الأرصاد الجوية",
-    "de": "Laut Met Office wird 2026 voraussichtlich das wärmste Jahr in Großbritannien seit Beginn der Aufzeichnungen",
-    "el": "Το 2026 αναμένεται να είναι η θερμότερη χρονιά στο Ηνωμένο Βασίλειο, σύμφωνα με το Met Office"
    }
   },
   {
@@ -290,22 +250,6 @@
    }
   },
   {
-   "source": "DW",
-   "title": "Greener skies: How the aviation industry can reduce its climate impact",
-   "url": "https://www.dw.com/en/greener-skies-how-the-aviation-industry-can-reduce-its-climate-impact/a-79876959?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-15T10:51:00+00:00",
-   "t": {
-    "pt": "Céus mais verdes: como a indústria da aviação pode reduzir o seu impacto climático",
-    "es": "Cielos más verdes: cómo la industria de la aviación puede reducir su impacto climático",
-    "it": "Cieli più verdi: come l’industria aeronautica può ridurre il proprio impatto climatico",
-    "zh": "更绿的天空：航空业如何减少对气候的影响",
-    "fr": "Un ciel plus vert : comment l'industrie aéronautique peut réduire son impact climatique",
-    "ar": "سماء أكثر خضرة: كيف يمكن لصناعة الطيران أن تقلل من تأثيرها على المناخ",
-    "de": "Grünerer Himmel: Wie die Luftfahrtindustrie ihre Klimaauswirkungen reduzieren kann",
-    "el": "Πιο πράσινος ουρανός: Πώς η αεροπορική βιομηχανία μπορεί να μειώσει τον αντίκτυπό της στο κλίμα"
-   }
-  },
-  {
    "source": "NPR",
    "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
    "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
@@ -351,22 +295,6 @@
     "ar": "مكب نفايات غير قانوني بحجم ملعب دودجر يخنق صحراء موهافي",
     "de": "Eine illegale Mülldeponie von der Größe des Dodger-Stadions erstickt die Mojave-Wüste",
     "el": "Μια παράνομη χωματερή στο μέγεθος του Dodger Stadium πνίγει την έρημο Mojave"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Serbia: Muted presidential race after a political earthquake",
-   "url": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-08T14:36:00+00:00",
-   "t": {
-    "pt": "Sérvia: corrida presidencial silenciosa após um terremoto político",
-    "es": "Serbia: carrera presidencial silenciosa tras un terremoto político",
-    "it": "Serbia: corsa presidenziale in sordina dopo un terremoto politico",
-    "zh": "塞尔维亚：政治地震后总统竞选陷入沉寂",
-    "fr": "Serbie : course présidentielle en sourdine après un séisme politique",
-    "ar": "صربيا: سباق رئاسي هادئ بعد زلزال سياسي",
-    "de": "Serbien: Gedämpfte Präsidentschaftswahl nach einem politischen Erdbeben",
-    "el": "Σερβία: Σιωπηλή προεδρική κούρσα μετά από πολιτικό σεισμό"
    }
   },
   {
