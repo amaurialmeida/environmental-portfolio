@@ -1,89 +1,213 @@
 {
- "updated": "2026-12-16T18:56:33.891361+00:00",
+ "updated": "2026-12-17T00:55:20.555538+00:00",
  "items": [
   {
-   "source": "NYTIMES",
-   "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
-   "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-   "date": "2026-12-16T17:32:12+00:00",
-   "t": {}
+   "source": "BBC",
+   "title": "2026 will be warmest year ever for UK, Met Office says",
+   "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T00:51:09+00:00",
+   "t": {
+    "pt": "2026 será o ano mais quente de todos os tempos para o Reino Unido, diz Met Office",
+    "es": "2026 será el año más cálido jamás registrado en el Reino Unido, según Met Office",
+    "it": "Il 2026 sarà l’anno più caldo di sempre per il Regno Unito, afferma il Met Office",
+    "zh": "英国气象局表示，2026 年将是英国有史以来最温暖的一年",
+    "fr": "2026 sera l'année la plus chaude jamais vue au Royaume-Uni, selon le Met Office",
+    "ar": "يقول مكتب الأرصاد الجوية إن عام 2026 سيكون العام الأكثر دفئًا على الإطلاق بالنسبة للمملكة المتحدة",
+    "de": "Laut Met Office wird 2026 das wärmste Jahr aller Zeiten für Großbritannien",
+    "el": "Το 2026 θα είναι η θερμότερη χρονιά ποτέ για το Ηνωμένο Βασίλειο, σύμφωνα με το Met Office"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
+   "date": "2026-12-17T00:01:58+00:00",
+   "t": {
+    "pt": "2026 provavelmente foi o ano mais quente já registrado no Reino Unido, diz Met Office",
+    "es": "Es probable que 2026 haya sido el año más caluroso registrado en el Reino Unido, dice Met Office",
+    "it": "Il 2026 probabilmente è stato l’anno più caldo mai registrato nel Regno Unito, afferma il Met Office",
+    "zh": "英国气象局表示，2026 年可能是英国有记录以来最热的一年",
+    "fr": "2026 aura probablement été l’année la plus chaude jamais enregistrée au Royaume-Uni, selon le Met Office",
+    "ar": "يقول مكتب الأرصاد الجوية إن عام 2026 من المحتمل أن يكون العام الأكثر سخونة في المملكة المتحدة على الإطلاق",
+    "de": "Laut Met Office dürfte 2026 das heißeste Jahr seit Beginn der Aufzeichnungen in Großbritannien gewesen sein",
+    "el": "Το 2026 πιθανότατα να ήταν η πιο καυτή χρονιά στο Ηνωμένο Βασίλειο, σύμφωνα με το Met Office"
+   }
+  },
+  {
+   "source": "NPR",
+   "title": "A fight over drinking water boils up in Massachusetts",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6059410/a-fight-over-drinking-water-boils-up-in-massachusetts",
+   "date": "2026-12-16T23:17:46+00:00",
+   "t": {
+    "pt": "Uma briga por água potável ferve em Massachusetts",
+    "es": "Estalla una pelea por el agua potable en Massachusetts",
+    "it": "Nel Massachusetts scoppia una battaglia per l’acqua potabile",
+    "zh": "马萨诸塞州爆发饮用水争夺战",
+    "fr": "Une lutte pour l’eau potable fait rage dans le Massachusetts",
+    "ar": "صراع على مياه الشرب يشتعل في ولاية ماساتشوستس",
+    "de": "In Massachusetts tobt ein Streit um Trinkwasser",
+    "el": "Καβγάς για το πόσιμο νερό βράζει στη Μασαχουσέτη"
+   }
   },
   {
    "source": "NYTIMES",
    "title": "Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo",
    "url": "https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-trump.html",
-   "date": "2026-12-16T17:23:42+00:00",
-   "t": {}
+   "date": "2026-12-16T21:01:58+00:00",
+   "t": {
+    "pt": "Administração Trump aposta bilhões na startup de energia geotérmica Fervo",
+    "es": "La administración Trump apuesta miles de millones en la puesta en marcha de energía geotérmica Fervo",
+    "it": "L’amministrazione Trump scommette miliardi sulla Fervo per la start-up dell’energia geotermica",
+    "zh": "特朗普政府向地热能源初创公司 Fervo 投入数十亿美元",
+    "fr": "L’administration Trump parie des milliards sur la start-up d’énergie géothermique Fervo",
+    "ar": "إدارة ترامب تراهن بالمليارات على شركة الطاقة الحرارية الأرضية الناشئة",
+    "de": "Die Trump-Administration setzt Milliarden auf das Geothermie-Start-up Fervo",
+    "el": "Η κυβέρνηση Τραμπ στοιχηματίζει δισεκατομμύρια στην start-up Fervo γεωθερμικής ενέργειας"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+   "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+   "date": "2026-12-16T17:32:12+00:00",
+   "t": {
+    "pt": "Gases tóxicos e vazamentos de diesel: sob Trump, os poluidores ficam impunes",
+    "es": "Gases tóxicos y fugas de diésel: bajo Trump, los contaminadores quedan impunes",
+    "it": "Gas tossici e perdite di gasolio: sotto Trump gli inquinatori resteranno impuniti",
+    "zh": "有毒气体和柴油泄漏：在特朗普的领导下，污染者却逍遥法外",
+    "fr": "Gaz toxiques et fuites de diesel : sous Trump, les pollueurs restent impunis",
+    "ar": "الغازات السامة وتسريبات الديزل: في عهد ترامب، يفلت الملوثون من العقاب",
+    "de": "Giftige Gase und Diesellecks: Unter Trump bleiben Umweltverschmutzer ungestraft",
+    "el": "Τοξικά αέρια και διαρροές ντίζελ: Επί Τραμπ, οι ρυπαίνοντες μένουν ατιμώρητοι"
+   }
   },
   {
    "source": "BBC",
    "title": "Charting a comeback for one of Scotland's rarest birds",
    "url": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-16T16:45:38+00:00",
-   "t": {}
+   "t": {
+    "pt": "Traçando o retorno de uma das aves mais raras da Escócia",
+    "es": "Trazando el regreso de una de las aves más raras de Escocia",
+    "it": "Tracciare un ritorno per uno degli uccelli più rari della Scozia",
+    "zh": "为苏格兰最稀有的鸟类之一制定卷土重来的计划",
+    "fr": "Organiser un retour pour l'un des oiseaux les plus rares d'Écosse",
+    "ar": "التخطيط لعودة أحد أندر الطيور في اسكتلندا",
+    "de": "Ein Comeback für einen der seltensten Vögel Schottlands",
+    "el": "Σχεδιάζοντας μια επιστροφή για ένα από τα πιο σπάνια πουλιά της Σκωτίας"
+   }
   },
   {
    "source": "NYTIMES",
    "title": "New Species of Shrew Discovered in Colorado",
    "url": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html",
    "date": "2026-12-16T16:39:17+00:00",
-   "t": {}
+   "t": {
+    "pt": "Nova espécie de musaranho descoberta no Colorado",
+    "es": "Nueva especie de musaraña descubierta en Colorado",
+    "it": "Nuova specie di toporagno scoperta in Colorado",
+    "zh": "科罗拉多州发现新种鼩鼱",
+    "fr": "De nouvelles espèces de musaraignes découvertes au Colorado",
+    "ar": "اكتشاف أنواع جديدة من الزبابة في كولورادو",
+    "de": "Neue Spitzmausarten in Colorado entdeckt",
+    "el": "Ανακαλύφθηκε νέο είδος καυγάς στο Κολοράντο"
+   }
   },
   {
    "source": "BBC",
    "title": "Galaxy discovery casts light on how stars form",
    "url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-16T16:10:04+00:00",
-   "t": {}
+   "t": {
+    "pt": "Descoberta de galáxia lança luz sobre como as estrelas se formam",
+    "es": "El descubrimiento de galaxias arroja luz sobre cómo se forman las estrellas",
+    "it": "La scoperta delle galassie getta luce su come si formano le stelle",
+    "zh": "星系的发现揭示了恒星如何形成",
+    "fr": "La découverte d'une galaxie met en lumière la formation des étoiles",
+    "ar": "اكتشاف المجرة يلقي الضوء على كيفية تشكل النجوم",
+    "de": "Die Entdeckung einer Galaxie gibt Aufschluss über die Entstehung von Sternen",
+    "el": "Η ανακάλυψη του γαλαξία ρίχνει φως στο πώς σχηματίζονται τα αστέρια"
+   }
   },
   {
    "source": "NYTIMES",
    "title": "Man Who Saved a Rare Seabird From Extinction Has Died",
    "url": "https://www.nytimes.com/2026/12/14/science/david-wingate-dead.html",
    "date": "2026-12-16T15:29:51+00:00",
-   "t": {}
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Gaza families struggle to survive winter as rain floods displacement tents",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
-   "date": "2026-12-16T15:29:24+00:00",
-   "t": {}
+   "t": {
+    "pt": "Homem que salvou uma ave marinha rara da extinção morreu",
+    "es": "Muere el hombre que salvó de la extinción a una rara ave marina",
+    "it": "È morto l'uomo che salvò un raro uccello marino dall'estinzione",
+    "zh": "拯救稀有海鸟免于灭绝的人去世了",
+    "fr": "L'homme qui a sauvé un oiseau de mer rare de l'extinction est décédé",
+    "ar": "توفي الرجل الذي أنقذ طائرًا بحريًا نادرًا من الانقراض",
+    "de": "Mann, der einen seltenen Seevogel vor dem Aussterben rettete, ist gestorben",
+    "el": "Πέθανε ο άνθρωπος που έσωσε ένα σπάνιο θαλασσοπούλι από την εξαφάνιση"
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires",
    "url": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
    "date": "2026-12-16T14:42:15+00:00",
-   "t": {}
+   "t": {
+    "pt": "Altos níveis de ‘produtos químicos para sempre’ encontrados após os incêndios florestais de 2025 em Los Angeles",
+    "es": "Se encuentran altos niveles de “sustancias químicas eternas” tras los incendios forestales de Los Ángeles en 2025",
+    "it": "Livelli elevati di “sostanze chimiche per sempre” riscontrati in seguito agli incendi di Los Angeles del 2025",
+    "zh": "2025 年洛杉矶山火后发现高含量的“永久化学物质”",
+    "fr": "Des niveaux élevés de « produits chimiques éternels » découverts à la suite des incendies de forêt de Los Angeles en 2025",
+    "ar": "تم العثور على مستويات عالية من \"المواد الكيميائية الأبدية\" في أعقاب حرائق الغابات في لوس أنجلوس عام 2025",
+    "de": "Nach den Waldbränden in Los Angeles im Jahr 2025 wurden hohe Mengen an „Ewig-Chemikalien“ gefunden",
+    "el": "Υψηλά επίπεδα «για πάντα χημικά» βρέθηκαν μετά τις πυρκαγιές του 2025 στο Λος Άντζελες"
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
    "url": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
    "date": "2026-12-16T14:00:41+00:00",
-   "t": {}
+   "t": {
+    "pt": "Níveis elevados de metal encontrados em exames de sangue de residentes perto da mina de ouro de NSW, gerando pedidos de investigação",
+    "es": "Se encontraron niveles elevados de metal en análisis de sangre de residentes cerca de una mina de oro de Nueva Gales del Sur, lo que generó pedidos de investigación",
+    "it": "Livelli elevati di metalli rilevati negli esami del sangue dei residenti vicino alla miniera d'oro del NSW, hanno suscitato richieste di indagini",
+    "zh": "新州金矿附近居民血液检测发现金属含量升高，引发调查呼吁",
+    "fr": "Des niveaux de métaux élevés trouvés dans des tests sanguins de résidents près de la mine d'or de NSW, déclenchant des appels à une enquête",
+    "ar": "تم العثور على مستويات معدنية مرتفعة في اختبارات الدم للسكان بالقرب من منجم الذهب في نيو ساوث ويلز، مما أثار دعوات لإجراء تحقيق",
+    "de": "Bei Blutuntersuchungen von Anwohnern in der Nähe der Goldmine in New South Wales wurden erhöhte Metallwerte festgestellt, was den Ruf nach einer Untersuchung auslöste",
+    "el": "Αυξημένα επίπεδα μετάλλων που βρέθηκαν σε εξετάσεις αίματος κατοίκων κοντά στο χρυσωρυχείο της NSW, πυροδοτώντας εκκλήσεις για έρευνα"
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
    "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
    "date": "2026-12-16T11:01:36+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Tuna sourced from fishery accused of forced labour should have ecolabel suspended, say campaigners",
-   "url": "https://www.theguardian.com/environment/2026/dec/16/msc-tuna-fishers-forced-labour-suspend-certification-unions-urge",
-   "date": "2026-12-16T11:00:36+00:00",
-   "t": {}
+   "t": {
+    "pt": "Novos datacenters movidos a gás nos EUA poderiam adicionar emissões equivalentes à quantidade anual da Alemanha, conclui estudo",
+    "es": "Los nuevos centros de datos estadounidenses alimentados con gas podrían añadir emisiones equivalentes a la cantidad anual de Alemania, según un estudio",
+    "it": "Secondo lo studio, i nuovi data center statunitensi alimentati a gas potrebbero aggiungere emissioni equivalenti alla quantità annuale della Germania",
+    "zh": "研究发现，美国新的天然气数据中心的排放量可能相当于德国的年排放量",
+    "fr": "De nouveaux centres de données américains alimentés au gaz pourraient ajouter des émissions équivalentes au montant annuel de l’Allemagne, selon une étude",
+    "ar": "توصلت الدراسة إلى أن مراكز البيانات الأمريكية الجديدة التي تعمل بالغاز يمكن أن تضيف انبعاثات تعادل الكمية السنوية في ألمانيا",
+    "de": "Laut einer Studie könnten neue gasbetriebene US-Rechenzentren die jährlichen Emissionen Deutschlands in gleicher Höhe erhöhen",
+    "el": "Νέα αμερικανικά κέντρα δεδομένων που κινούνται με φυσικό αέριο θα μπορούσαν να προσθέσουν ισοδύναμες εκπομπές στην ετήσια ποσότητα της Γερμανίας, διαπιστώνει μελέτη"
+   }
   },
   {
    "source": "DW",
    "title": "Thyssenkrupp imports Amazon tin to Germany amid mining pollution probe",
    "url": "https://www.dw.com/en/thyssenkrupp-imports-amazon-tin-to-germany-amid-mining-pollution-probe/a-80231242?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-16T08:44:00+00:00",
-   "t": {}
+   "t": {
+    "pt": "Thyssenkrupp importa estanho da Amazônia para a Alemanha em meio a investigação de poluição na mineração",
+    "es": "Thyssenkrupp importa estaño amazónico a Alemania en medio de una investigación sobre contaminación minera",
+    "it": "Thyssenkrupp importa stagno di Amazon in Germania nel contesto di un'indagine sull'inquinamento minerario",
+    "zh": "蒂森克虏伯在采矿污染调查中向德国进口亚马逊锡",
+    "fr": "Thyssenkrupp importe de l'étain d'Amazon en Allemagne dans le cadre d'une enquête sur la pollution minière",
+    "ar": "تستورد شركة Thyssenkrupp قصدير الأمازون إلى ألمانيا وسط التحقيق في تلوث التعدين",
+    "de": "Thyssenkrupp importiert Amazonas-Zinn nach Deutschland im Rahmen einer Untersuchung zur Umweltverschmutzung im Bergbau",
+    "el": "Η Thyssenkrupp εισάγει κασσίτερο του Αμαζονίου στη Γερμανία εν μέσω έρευνας για τη ρύπανση των ορυχείων"
+   }
   },
   {
    "source": "BBC",
@@ -106,36 +230,47 @@
    "title": "Heat and carbon stored in the ocean could take a shortcut towards the surface",
    "url": "https://www.nature.com/articles/d41586-026-03856-9",
    "date": "2026-12-16T00:00:00+00:00",
-   "t": {}
+   "t": {
+    "pt": "Calor e carbono armazenados no oceano podem pegar um atalho em direção à superfície",
+    "es": "El calor y el carbono almacenados en el océano podrían tomar un atajo hacia la superficie",
+    "it": "Il calore e il carbonio immagazzinati nell’oceano potrebbero prendere una scorciatoia verso la superficie",
+    "zh": "海洋中储存的热量和碳可以走捷径到达地表",
+    "fr": "La chaleur et le carbone stockés dans l’océan pourraient emprunter un raccourci vers la surface",
+    "ar": "يمكن للحرارة والكربون المخزنين في المحيط أن يأخذا طريقًا مختصرًا نحو السطح",
+    "de": "Im Ozean gespeicherte Wärme und Kohlenstoff könnten eine Abkürzung zur Oberfläche nehmen",
+    "el": "Η θερμότητα και ο άνθρακας που αποθηκεύονται στον ωκεανό θα μπορούσαν να οδηγήσουν σε συντόμευση προς την επιφάνεια"
+   }
   },
   {
    "source": "NATURE",
    "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes",
    "url": "https://www.nature.com/articles/s41586-026-11430-6",
    "date": "2026-12-16T00:00:00+00:00",
-   "t": {}
+   "t": {
+    "pt": "Determinantes ecológicos de doença e imunidade em síndromes mielodisplásicas",
+    "es": "Determinantes ecológicos de la enfermedad y la inmunidad en los síndromes mielodisplásicos.",
+    "it": "Determinanti ecologici della malattia e dell'immunità nelle sindromi mielodisplastiche",
+    "zh": "骨髓增生异常综合征疾病和免疫的生态决定因素",
+    "fr": "Déterminants écologiques de la maladie et de l'immunité dans les syndromes myélodysplasiques",
+    "ar": "المحددات البيئية للمرض والمناعة في متلازمات خلل التنسج النقوي",
+    "de": "Ökologische Determinanten von Krankheit und Immunität bei myelodysplastischen Syndromen",
+    "el": "Οικολογικοί καθοριστικοί παράγοντες της νόσου και της ανοσίας σε μυελοδυσπλαστικά σύνδρομα"
+   }
   },
   {
    "source": "NATURE",
    "title": "Neglected carbon leakage across global metal recycling supply chains",
    "url": "https://www.nature.com/articles/s41586-026-11371-0",
    "date": "2026-12-16T00:00:00+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Europe votes to develop independent astronaut programme",
-   "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T16:49:01+00:00",
    "t": {
-    "pt": "Europa vota para desenvolver programa de astronautas independentes",
-    "es": "Europa vota a favor de desarrollar un programa de astronautas independientes",
-    "it": "L’Europa vota per sviluppare un programma astronautico indipendente",
-    "zh": "欧洲投票制定独立宇航员计划",
-    "fr": "L'Europe vote pour développer un programme d'astronautes indépendants",
-    "ar": "أوروبا تصوت لصالح تطوير برنامج مستقل لرواد الفضاء",
-    "de": "Europa stimmt für die Entwicklung eines unabhängigen Astronautenprogramms",
-    "el": "Η Ευρώπη ψηφίζει για την ανάπτυξη ανεξάρτητου προγράμματος αστροναυτών"
+    "pt": "Vazamento de carbono negligenciado nas cadeias globais de fornecimento de reciclagem de metais",
+    "es": "Fuga de carbono desatendida en las cadenas de suministro mundiales de reciclaje de metales",
+    "it": "Rilocalizzazione delle emissioni di carbonio trascurata nelle catene di approvvigionamento globali del riciclo dei metalli",
+    "zh": "全球金属回收供应链中被忽视的碳泄漏",
+    "fr": "Fuite de carbone négligée dans les chaînes d’approvisionnement mondiales de recyclage des métaux",
+    "ar": "تسرب الكربون المهمل عبر سلاسل التوريد العالمية لإعادة تدوير المعادن",
+    "de": "Vernachlässigte CO2-Verlagerung in den globalen Lieferketten für Metallrecycling",
+    "el": "Παραμελημένη διαρροή άνθρακα στις παγκόσμιες αλυσίδες εφοδιασμού ανακύκλωσης μετάλλων"
    }
   },
   {
@@ -219,22 +354,6 @@
    }
   },
   {
-   "source": "NPR",
-   "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
-   "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
-   "date": "2026-12-08T19:00:00+00:00",
-   "t": {
-    "pt": "Trump cortou o financiamento para um relatório climático do Ártico. Os cientistas produziram de qualquer maneira",
-    "es": "Trump recortó la financiación para un informe sobre el clima del Ártico. Los científicos lo produjeron de todos modos.",
-    "it": "Trump ha tagliato i finanziamenti per un rapporto sul clima nell’Artico. Gli scienziati lo hanno prodotto comunque",
-    "zh": "特朗普削减了北极气候报告的资金。无论如何，科学家们还是制造出了它",
-    "fr": "Trump a réduit le financement d'un rapport sur le climat dans l'Arctique. Les scientifiques l'ont quand même produit",
-    "ar": "خفض ترامب التمويل لتقرير المناخ في القطب الشمالي. لقد أنتجه العلماء على أي حال",
-    "de": "Trump hat die Finanzierung eines Arktis-Klimaberichts gekürzt. Wissenschaftler haben es trotzdem produziert",
-    "el": "Ο Τραμπ έκοψε τη χρηματοδότηση για μια έκθεση για το κλίμα στην Αρκτική. Οι επιστήμονες το παρήγαγαν ούτως ή άλλως"
-   }
-  },
-  {
    "source": "DW",
    "title": "Serbia: Muted presidential race after a political earthquake",
    "url": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-rdf",
@@ -248,6 +367,22 @@
     "ar": "صربيا: سباق رئاسي هادئ بعد زلزال سياسي",
     "de": "Serbien: Gedämpfte Präsidentschaftswahl nach einem politischen Erdbeben",
     "el": "Σερβία: Σιωπηλή προεδρική κούρσα μετά από πολιτικό σεισμό"
+   }
+  },
+  {
+   "source": "DW",
+   "title": "Germany's energy transition boosted by first electricity highway",
+   "url": "https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-04T12:43:00+00:00",
+   "t": {
+    "pt": "Transição energética da Alemanha impulsionada pela primeira rodovia elétrica",
+    "es": "La transición energética de Alemania impulsada por la primera autopista eléctrica",
+    "it": "La transizione energetica della Germania potenziata dalla prima autostrada elettrica",
+    "zh": "首条电力高速公路推动德国能源转型",
+    "fr": "La transition énergétique de l'Allemagne stimulée par la première autoroute électrique",
+    "ar": "تم تعزيز تحول الطاقة في ألمانيا من خلال أول طريق سريع للكهرباء",
+    "de": "Deutschlands Energiewende wird durch die erste Stromautobahn vorangetrieben",
+    "el": "Η ενεργειακή μετάβαση της Γερμανίας ενισχύθηκε από τον πρώτο αυτοκινητόδρομο ηλεκτρικής ενέργειας"
    }
   }
  ]
