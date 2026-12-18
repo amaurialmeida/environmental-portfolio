@@ -1,27 +1,32 @@
 {
- "updated": "2026-12-18T11:20:36.077548+00:00",
+ "updated": "2026-12-18T17:42:14.312093+00:00",
  "items": [
   {
+   "source": "BBC",
+   "title": "At least 21 killed by mudslide in Peruvian Andes",
+   "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T17:01:26+00:00",
+   "t": {}
+  },
+  {
+   "source": "NPR",
+   "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+   "date": "2026-12-18T15:52:14+00:00",
+   "t": {}
+  },
+  {
    "source": "NYTIMES",
-   "title": "Takeaways From The Times’s Investigation of Colossal Biosciences",
-   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html",
-   "date": "2026-12-18T10:03:12+00:00",
-   "t": {
-    "pt": "Conclusões da investigação do The Times sobre biociências colossais",
-    "es": "Conclusiones de la investigación del Times sobre biociencias colosales",
-    "it": "Punti salienti dall’indagine del Times sulle bioscienze colossali",
-    "zh": "《泰晤士报》对大型生物科学公司的调查的要点",
-    "fr": "Points à retenir de l’enquête du Times sur les biosciences colossales",
-    "ar": "الوجبات السريعة من تحقيقات التايمز في العلوم البيولوجية الهائلة",
-    "de": "Erkenntnisse aus der Untersuchung kolossaler Biowissenschaften durch die Times",
-    "el": "Αποσπάσματα από την έρευνα των κολοσσιαίων βιοεπιστημών των Times"
-   }
+   "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+   "date": "2026-12-18T15:35:20+00:00",
+   "t": {}
   },
   {
    "source": "NYTIMES",
    "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
    "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
-   "date": "2026-12-18T10:01:04+00:00",
+   "date": "2026-12-18T15:35:06+00:00",
    "t": {
     "pt": "Por dentro do esforço da Colossal Biosciences para reviver espécies extintas",
     "es": "Dentro del impulso de Colossal Biosciences para revivir especies extintas",
@@ -34,19 +39,47 @@
    }
   },
   {
+   "source": "BBC",
+   "title": "Eight people die as floods hit Tanzania's main city",
+   "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T12:34:50+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Volunteer 'goat checkers' wanted in city park",
+   "url": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T11:27:07+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Ursid meteor shower to light up the night sky this week",
+   "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T11:23:49+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+   "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+   "date": "2026-12-18T11:17:06+00:00",
+   "t": {}
+  },
+  {
    "source": "NYTIMES",
-   "title": "Colossal Biosciences Said Recreated Extinct Dire Wolves. Here’s What Really Happened.",
-   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-   "date": "2026-12-18T10:00:16+00:00",
+   "title": "Takeaways From The Times’s Investigation of Colossal Biosciences",
+   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html",
+   "date": "2026-12-18T10:03:13+00:00",
    "t": {
-    "pt": "Colossal Biosciences disse recriados lobos terríveis extintos. Aqui está o que realmente aconteceu.",
-    "es": "Colossal Biosciences Said recreó lobos terribles extintos. Esto es lo que realmente sucedió.",
-    "it": "Colossal Biosciences ha detto che ha ricreato i lupi crudeli estinti. Ecco cosa è realmente successo.",
-    "zh": "巨型生物科学公司称重新创造了灭绝的恐狼。这就是真正发生的事情。",
-    "fr": "Colossal Biosciences a déclaré avoir recréé des loups terribles éteints. Voici ce qui s’est réellement passé.",
-    "ar": "قالت العلوم البيولوجية الهائلة إنها أعادت خلق الذئاب الرهيبة المنقرضة. إليك ما حدث بالفعل.",
-    "de": "Colossal Biosciences behauptete, ausgestorbene Schreckenswölfe nachgebildet zu haben. Hier ist, was wirklich passiert ist.",
-    "el": "Οι Colossal Biosciences Said Recreated Extinct Dire Wolves. Εδώ είναι τι πραγματικά συνέβη."
+    "pt": "Conclusões da investigação do The Times sobre biociências colossais",
+    "es": "Conclusiones de la investigación del Times sobre biociencias colosales",
+    "it": "Punti salienti dall’indagine del Times sulle bioscienze colossali",
+    "zh": "《泰晤士报》对大型生物科学公司的调查的要点",
+    "fr": "Points à retenir de l’enquête du Times sur les biosciences colossales",
+    "ar": "الوجبات السريعة من تحقيقات التايمز في العلوم البيولوجية الهائلة",
+    "de": "Erkenntnisse aus der Untersuchung kolossaler Biowissenschaften durch die Times",
+    "el": "Αποσπάσματα από την έρευνα των κολοσσιαίων βιοεπιστημών των Times"
    }
   },
   {
@@ -82,54 +115,6 @@
    }
   },
   {
-   "source": "BBC",
-   "title": "Heath's restoration to 'cut fire and flood risk'",
-   "url": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-18T06:15:31+00:00",
-   "t": {
-    "pt": "A restauração de Heath para 'reduzir o risco de incêndio e inundação'",
-    "es": "La restauración de Heath para \"reducir el riesgo de incendios e inundaciones\"",
-    "it": "Il ripristino della Heath per “ridurre il rischio di incendi e inondazioni”",
-    "zh": "希思的修复“减少火灾和洪水风险”",
-    "fr": "La restauration de Heath pour « réduire les risques d'incendie et d'inondation »",
-    "ar": "استعادة هيث \"لخفض مخاطر الحرائق والفيضانات\"",
-    "de": "Heaths Sanierung soll „Brand- und Überschwemmungsrisiko verringern“",
-    "el": "Η αποκατάσταση του Χιθ για να «περιορίσει τον κίνδυνο πυρκαγιάς και πλημμύρας»"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Volunteers claim secrecy is slowing nurdle clean up",
-   "url": "https://www.bbc.co.uk/news/articles/cqdj18kpj8rmo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-18T06:10:03+00:00",
-   "t": {
-    "pt": "Voluntários afirmam que o sigilo está retardando a limpeza de Nurdle",
-    "es": "Los voluntarios afirman que el secreto está ralentizando la limpieza de nurdle",
-    "it": "I volontari sostengono che la segretezza sta rallentando la pulizia dei granuli",
-    "zh": "志愿者声称保密措施减缓了垃圾清理工作",
-    "fr": "Des bénévoles affirment que le secret ralentit le nettoyage des nudles",
-    "ar": "يدعي المتطوعون أن السرية تؤدي إلى إبطاء عملية التنظيف",
-    "de": "Freiwillige behaupten, dass die Geheimhaltung die Säuberung der Nudeln verlangsamt",
-    "el": "Εθελοντές ισχυρίζονται ότι το απόρρητο επιβραδύνει τον καθαρισμό με τα νήματα"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
-   "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-18T06:03:26+00:00",
-   "t": {
-    "pt": "A primeira proibição de lenços umedecidos de plástico no Reino Unido começa no País de Gales, mas a aplicação é limitada",
-    "es": "La primera prohibición de toallitas húmedas de plástico en el Reino Unido comienza en Gales, pero su aplicación es limitada",
-    "it": "Il primo divieto del Regno Unito sulle salviettine umidificate in plastica inizia in Galles, ma l'applicazione è limitata",
-    "zh": "英国首个塑料湿巾禁令在威尔士开始实施，但执行力度有限",
-    "fr": "La première interdiction des lingettes humides en plastique au Royaume-Uni commence au Pays de Galles, mais son application est limitée",
-    "ar": "يبدأ أول حظر للمناديل المبللة البلاستيكية في المملكة المتحدة في ويلز، لكن التنفيذ محدود",
-    "de": "Das erste Verbot von Feuchttüchern aus Kunststoff in Großbritannien beginnt in Wales, die Durchsetzung ist jedoch begrenzt",
-    "el": "Η πρώτη απαγόρευση των πλαστικών υγρών μαντηλιών στο Ηνωμένο Βασίλειο ξεκινά στην Ουαλία, αλλά η επιβολή είναι περιορισμένη"
-   }
-  },
-  {
    "source": "GUARDIAN",
    "title": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
    "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
@@ -143,22 +128,6 @@
     "ar": "تمهد هدية الأرض التي قدمها الملياردير بقيمة 40 مليون جنيه استرليني الطريق لمحمية واسعة لإعادة الحياة البرية في اسكتلندا",
     "de": "Die Schenkung von Land im Wert von 40 Millionen Pfund durch den Milliardär ebnet den Weg für ein riesiges Reservat zur Wiederverwilderung in Schottland",
     "el": "Το δώρο της γης των 40 εκατομμυρίων λιρών του δισεκατομμυριούχου ανοίγει τον δρόμο για ένα τεράστιο απόθεμα επαναφοράς στη Σκωτία"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa",
-   "date": "2026-12-18T05:48:48+00:00",
-   "t": {
-    "pt": "Crescem os temores de extinção de aves ameaçadas de extinção após local de lançamento de foguete aprovado na área de conservação da África do Sul",
-    "es": "Los temores de extinción de aves en peligro de extinción aumentan después de que se aprobara un sitio de lanzamiento de cohetes en el área de conservación de Sudáfrica",
-    "it": "I timori di estinzione per gli uccelli in via di estinzione crescono dopo che il sito di lancio di un razzo è stato approvato nell'area protetta del Sud Africa",
-    "zh": "南澳保护区批准火箭发射场后，对濒危鸟类灭绝的担忧加剧",
-    "fr": "Les craintes d'extinction d'oiseaux en voie de disparition augmentent après l'approbation d'un site de lancement de fusée dans la zone de conservation d'Afrique du Sud",
-    "ar": "تتزايد المخاوف من انقراض الطيور المهددة بالانقراض بعد الموافقة على موقع إطلاق الصواريخ في منطقة محمية بجنوب أفريقيا",
-    "de": "Die Angst vor dem Aussterben gefährdeter Vögel nimmt zu, nachdem Raketenstartplatz im südafrikanischen Naturschutzgebiet genehmigt wurde",
-    "el": "Οι φόβοι εξαφάνισης για τα πτηνά που απειλούνται με εξαφάνιση αυξάνονται μετά την έγκριση του χώρου εκτόξευσης πυραύλων σε περιοχή διατήρησης SA"
    }
   },
   {
@@ -178,36 +147,11 @@
    }
   },
   {
-   "source": "BBC",
-   "title": "BBC Inside Science",
-   "url": "https://www.bbc.co.uk/sounds/play/w3ct978r?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-17T21:00:00+00:00",
-   "t": {
-    "pt": "BBC por dentro da ciência",
-    "es": "BBC dentro de la ciencia",
-    "it": "BBC Dentro la scienza",
-    "zh": "BBC 科学内幕",
-    "fr": "BBC à l'intérieur de la science",
-    "ar": "بي بي سي داخل العلوم",
-    "de": "BBC Inside Science",
-    "el": "BBC Inside Science"
-   }
-  },
-  {
    "source": "DW",
-   "title": "Peruvians target German energy giant in new climate lawsuit",
-   "url": "https://www.dw.com/en/peruvians-target-german-energy-giant-in-new-climate-lawsuit/a-80255430?maca=en-rss-en-all-1573-rdf",
+   "title": "Can Peruvians force a German energy giant to pay for climate risks?",
+   "url": "https://www.dw.com/en/can-peruvians-force-a-german-energy-giant-to-pay-for-climate-risks/a-80255430?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-17T15:14:00+00:00",
-   "t": {
-    "pt": "Peruanos visam gigante energética alemã em novo processo climático",
-    "es": "Los peruanos apuntan al gigante energético alemán en una nueva demanda climática",
-    "it": "I peruviani prendono di mira il colosso energetico tedesco in una nuova causa sul clima",
-    "zh": "秘鲁人在新的气候诉讼中瞄准德国能源巨头",
-    "fr": "Les Péruviens ciblent le géant allemand de l’énergie dans un nouveau procès climatique",
-    "ar": "البيروفيون يستهدفون شركة الطاقة الألمانية العملاقة في دعوى مناخية جديدة",
-    "de": "Peruaner nehmen deutschen Energieriesen in neuer Klimaklage ins Visier",
-    "el": "Οι Περουβιανοί στοχοποιούν τον γερμανικό ενεργειακό γίγαντα σε νέα αγωγή για το κλίμα"
-   }
+   "t": {}
   },
   {
    "source": "NATURE",
@@ -274,22 +218,6 @@
    }
   },
   {
-   "source": "NATURE",
-   "title": "Neglected carbon leakage across global metal recycling supply chains",
-   "url": "https://www.nature.com/articles/s41586-026-11371-0",
-   "date": "2026-12-16T00:00:00+00:00",
-   "t": {
-    "pt": "Vazamento de carbono negligenciado nas cadeias globais de fornecimento de reciclagem de metais",
-    "es": "Fuga de carbono desatendida en las cadenas de suministro mundiales de reciclaje de metales",
-    "it": "Rilocalizzazione delle emissioni di carbonio trascurata nelle catene di approvvigionamento globali del riciclo dei metalli",
-    "zh": "全球金属回收供应链中被忽视的碳泄漏",
-    "fr": "Fuite de carbone négligée dans les chaînes d’approvisionnement mondiales de recyclage des métaux",
-    "ar": "تسرب الكربون المهمل عبر سلاسل التوريد العالمية لإعادة تدوير المعادن",
-    "de": "Vernachlässigte CO2-Verlagerung in den globalen Lieferketten für Metallrecycling",
-    "el": "Παραμελημένη διαρροή άνθρακα στις παγκόσμιες αλυσίδες εφοδιασμού ανακύκλωσης μετάλλων"
-   }
-  },
-  {
    "source": "NPR",
    "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
    "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
@@ -319,22 +247,6 @@
     "ar": "وتتخلى شركات النفط والغاز عن الآبار التي تتسبب في تسرب المواد الكيميائية إلى الهواء والماء",
     "de": "Öl- und Gasunternehmen verlassen Bohrlöcher, durch die Chemikalien in die Luft und ins Wasser gelangen",
     "el": "Οι εταιρείες πετρελαίου και φυσικού αερίου εγκαταλείπουν πηγάδια που διαρρέουν χημικά στον αέρα και το νερό"
-   }
-  },
-  {
-   "source": "NPR",
-   "title": "An illegal dump the size of Dodger Stadium is smothering the Mojave Desert",
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6068324/an-illegal-dump-the-size-of-dodger-stadium-is-smothering-the-mojave-desert",
-   "date": "2026-12-09T21:24:43+00:00",
-   "t": {
-    "pt": "Um lixão ilegal do tamanho do Dodger Stadium está sufocando o deserto de Mojave",
-    "es": "Un vertedero ilegal del tamaño del Dodger Stadium asfixia el desierto de Mojave",
-    "it": "Una discarica illegale delle dimensioni del Dodger Stadium sta soffocando il deserto del Mojave",
-    "zh": "道奇体育场大小的非法垃圾场正在窒息莫哈韦沙漠",
-    "fr": "Une décharge illégale de la taille du Dodger Stadium étouffe le désert de Mojave",
-    "ar": "مكب نفايات غير قانوني بحجم ملعب دودجر يخنق صحراء موهافي",
-    "de": "Eine illegale Mülldeponie von der Größe des Dodger-Stadions erstickt die Mojave-Wüste",
-    "el": "Μια παράνομη χωματερή στο μέγεθος του Dodger Stadium πνίγει την έρημο Mojave"
    }
   },
   {
