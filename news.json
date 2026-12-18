@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-18T17:42:14.312093+00:00",
+ "updated": "2026-12-18T21:56:43.067778+00:00",
  "items": [
+  {
+   "source": "NYTIMES",
+   "title": "E.P.A. Weakens Limits on Pollution From Trucks",
+   "url": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
+   "date": "2026-12-18T19:30:42+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "date": "2026-12-18T19:23:13+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "How are forests responding to global heating? Tree ring data has encouraging results",
+   "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
+   "date": "2026-12-18T19:00:15+00:00",
+   "t": {}
+  },
   {
    "source": "BBC",
    "title": "At least 21 killed by mudslide in Peruvian Andes",
@@ -96,54 +117,6 @@
     "ar": "أسبوع في الحياة البرية: جاكوار مسنن، وزرزور ملائكي، وبهلوان قرد",
     "de": "Woche in der Tierwelt: ein zähnefletschender Jaguar, engelhafte Stare und ein Affen-Akrobat",
     "el": "Εβδομάδα στην άγρια ζωή: ένα οδοντωτό τζάγκουαρ, αγγελικά ψαρόνια και ένας ακροβάτης μαϊμού"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Food insecurity is a serious and existential threat – but our governments are failing us",
-   "url": "https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us",
-   "date": "2026-12-18T07:00:02+00:00",
-   "t": {
-    "pt": "A insegurança alimentar é uma ameaça grave e existencial – mas os nossos governos estão a falhar connosco",
-    "es": "La inseguridad alimentaria es una amenaza grave y existencial, pero nuestros gobiernos nos están fallando",
-    "it": "L’insicurezza alimentare è una minaccia seria ed esistenziale, ma i nostri governi ci stanno deludendo",
-    "zh": "粮食不安全是一个严重的生存威胁——但我们的政府让我们失望了",
-    "fr": "L’insécurité alimentaire est une menace grave et existentielle – mais nos gouvernements nous laissent tomber",
-    "ar": "إن انعدام الأمن الغذائي يشكل تهديداً خطيراً ووجودياً، ولكن حكوماتنا تخذلنا",
-    "de": "Ernährungsunsicherheit ist eine ernsthafte und existenzielle Bedrohung – aber unsere Regierungen lassen uns im Stich",
-    "el": "Η επισιτιστική ανασφάλεια είναι μια σοβαρή και υπαρξιακή απειλή – αλλά οι κυβερνήσεις μας μας απογοητεύουν"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
-   "date": "2026-12-18T06:00:03+00:00",
-   "t": {
-    "pt": "A doação de terras de £ 40 milhões do bilionário abre caminho para uma vasta reserva natural na Escócia",
-    "es": "La donación de tierras de 40 millones de libras del multimillonario allana el camino para una gran reserva de reconstrucción en Escocia",
-    "it": "La donazione di 40 milioni di sterline da parte del miliardario apre la strada alla vasta riserva di rewilding in Scozia",
-    "zh": "亿万富翁捐赠4000万英镑土地为苏格兰巨大的野生动物保护区铺平道路",
-    "fr": "Le don de terres d’un milliardaire de 40 millions de livres sterling ouvre la voie à une vaste réserve de réensauvagement en Écosse",
-    "ar": "تمهد هدية الأرض التي قدمها الملياردير بقيمة 40 مليون جنيه استرليني الطريق لمحمية واسعة لإعادة الحياة البرية في اسكتلندا",
-    "de": "Die Schenkung von Land im Wert von 40 Millionen Pfund durch den Milliardär ebnet den Weg für ein riesiges Reservat zur Wiederverwilderung in Schottland",
-    "el": "Το δώρο της γης των 40 εκατομμυρίων λιρών του δισεκατομμυριούχου ανοίγει τον δρόμο για ένα τεράστιο απόθεμα επαναφοράς στη Σκωτία"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "America’s Loss Is the World’s Climate Gain",
-   "url": "https://www.nytimes.com/video/opinion/100000011344061/americas-loss-is-the-worlds-climate-gain.html",
-   "date": "2026-12-17T22:57:03+00:00",
-   "t": {
-    "pt": "A perda da América é o ganho climático do mundo",
-    "es": "La pérdida de Estados Unidos es la ganancia climática del mundo",
-    "it": "La perdita dell’America è il guadagno climatico del mondo",
-    "zh": "美国的损失是世界气候的收益",
-    "fr": "La perte de l’Amérique est le gain climatique du monde",
-    "ar": "خسارة أميركا هي مكسب المناخ العالمي",
-    "de": "Amerikas Verlust ist der Klimagewinn der Welt",
-    "el": "Η απώλεια της Αμερικής είναι το κέρδος του κόσμου για το κλίμα"
    }
   },
   {
