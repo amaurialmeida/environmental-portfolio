@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-19T12:03:35.680785+00:00",
+ "updated": "2026-12-19T16:59:28.642513+00:00",
  "items": [
+  {
+   "source": "NYTIMES",
+   "title": "America’s Loss Is the World’s Climate Gain",
+   "url": "https://www.nytimes.com/video/opinion/100000011344061/americas-loss-is-the-worlds-climate-gain.html",
+   "date": "2026-12-19T14:20:59+00:00",
+   "t": {
+    "pt": "A perda da América é o ganho climático do mundo",
+    "es": "La pérdida de Estados Unidos es la ganancia climática del mundo",
+    "it": "La perdita dell’America è il guadagno climatico del mondo",
+    "zh": "美国的损失是世界气候的收益",
+    "fr": "La perte de l’Amérique est le gain climatique du monde",
+    "ar": "خسارة أميركا هي مكسب المناخ العالمي",
+    "de": "Amerikas Verlust ist der Klimagewinn der Welt",
+    "el": "Η απώλεια της Αμερικής είναι το κέρδος του κόσμου για το κλίμα"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+   "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T13:01:23+00:00",
+   "t": {
+    "pt": "Sydney sediará o Earthshot Prize ambiental de William em 2027",
+    "es": "Sydney acogerá el premio ambiental Earthshot de William en 2027",
+    "it": "Sydney ospiterà l'Earthshot Prize di William per l'ambiente nel 2027",
+    "zh": "悉尼将于 2027 年主办威廉环境地球挑战奖",
+    "fr": "Sydney accueillera le prix environnemental Earthshot de William en 2027",
+    "ar": "سيدني تستضيف جائزة ويليام إيرث شوت البيئية في عام 2027",
+    "de": "Sydney ist 2027 Gastgeber des Williams Environmental Earthshot Prize",
+    "el": "Το Σίδνεϊ θα φιλοξενήσει το περιβαλλοντικό βραβείο Earthshot του William το 2027"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+   "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+   "date": "2026-12-19T13:00:05+00:00",
+   "t": {
+    "pt": "Um El Niño recorde está aqui e está perturbando os mercados globais",
+    "es": "Un fenómeno récord de El Niño está aquí y está alterando los mercados globales",
+    "it": "È arrivato un record di El Niño e sta sconvolgendo i mercati globali",
+    "zh": "创纪录的厄尔尼诺现象来袭，正在扰乱全球市场",
+    "fr": "Un El Niño record est là et il perturbe les marchés mondiaux",
+    "ar": "لقد وصلت ظاهرة النينيو إلى مستويات قياسية، وهي تعطل الأسواق العالمية",
+    "de": "Ein Rekord-El Niño ist da und stört die globalen Märkte",
+    "el": "Ένα ρεκόρ Ελ Νίνιο είναι εδώ και αναστατώνει τις παγκόσμιες αγορές"
+   }
+  },
   {
    "source": "BBC",
    "title": "Designs sought for new public art trail",
@@ -98,22 +146,6 @@
    }
   },
   {
-   "source": "NYTIMES",
-   "title": "E.P.A. Weakens Limits on Pollution From Trucks",
-   "url": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
-   "date": "2026-12-19T02:17:18+00:00",
-   "t": {
-    "pt": "E.P.A. Enfraquece os limites da poluição causada por caminhões",
-    "es": "E.P.A. Debilita los límites a la contaminación procedente de camiones",
-    "it": "E.P.A. Indebolisce i limiti sull’inquinamento causato dai camion",
-    "zh": "环保局削弱对卡车污染的限制",
-    "fr": "E.P.A. Affaiblit les limites de pollution provenant des camions",
-    "ar": "وكالة حماية البيئة (EPA) يضعف حدود التلوث الناجم عن الشاحنات",
-    "de": "E.P.A. Lockert die Grenzwerte für die Verschmutzung durch Lkw",
-    "el": "Ε.Π.Α. Αποδυναμώνει τα όρια της ρύπανσης από φορτηγά"
-   }
-  },
-  {
    "source": "BBC",
    "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
    "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
@@ -146,22 +178,6 @@
    }
   },
   {
-   "source": "NYTIMES",
-   "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
-   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-   "date": "2026-12-18T22:19:43+00:00",
-   "t": {
-    "pt": "A Colossal Biosciences disse que recriou lobos terríveis extintos. Aqui está o que realmente aconteceu.",
-    "es": "Colossal Biosciences dijo que recreó lobos terribles extintos. Esto es lo que realmente sucedió.",
-    "it": "Colossal Biosciences ha detto che ha ricreato i lupi crudeli estinti. Ecco cosa è realmente successo.",
-    "zh": "Colossal Biosciences 称其重新创造了已灭绝的恐狼。这就是真正发生的事情。",
-    "fr": "Colossal Biosciences a déclaré qu'il avait recréé des loups terribles éteints. Voici ce qui s’est réellement passé.",
-    "ar": "قالت العلوم البيولوجية الهائلة إنها أعادت خلق الذئاب الرهيبة المنقرضة. إليك ما حدث بالفعل.",
-    "de": "Colossal Biosciences sagte, es habe ausgestorbene Schattenwölfe nachgebildet. Hier ist, was wirklich passiert ist.",
-    "el": "Η Colossal Biosciences είπε ότι αναδημιουργούσε εξαφανισμένους τρομερούς λύκους. Εδώ είναι τι πραγματικά συνέβη."
-   }
-  },
-  {
    "source": "GUARDIAN",
    "title": "How are forests responding to global heating? Tree ring data has encouraging results",
    "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
@@ -175,22 +191,6 @@
     "ar": "كيف تستجيب الغابات للاحترار العالمي؟ بيانات حلقات الشجرة لها نتائج مشجعة",
     "de": "Wie reagieren Wälder auf die globale Erwärmung? Baumringdaten liefern ermutigende Ergebnisse",
     "el": "Πώς ανταποκρίνονται τα δάση στην παγκόσμια θέρμανση; Τα δεδομένα των δακτυλίων δέντρων έχουν ενθαρρυντικά αποτελέσματα"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "At least 21 killed by mudslide in Peruvian Andes",
-   "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-18T17:01:26+00:00",
-   "t": {
-    "pt": "Pelo menos 21 mortos em deslizamento de terra nos Andes peruanos",
-    "es": "Al menos 21 muertos por deslave en los Andes peruanos",
-    "it": "Almeno 21 morti per una frana di fango nelle Ande peruviane",
-    "zh": "秘鲁安第斯山脉泥石流造成至少21人死亡",
-    "fr": "Au moins 21 morts dans une coulée de boue dans les Andes péruviennes",
-    "ar": "مقتل 21 شخصا على الأقل جراء انهيارات طينية في جبال الأنديز في بيرو",
-    "de": "Mindestens 21 Tote durch Schlammlawine in den peruanischen Anden",
-    "el": "Τουλάχιστον 21 νεκροί από κατολίσθηση λάσπης στις περουβιανές Άνδεις"
    }
   },
   {
