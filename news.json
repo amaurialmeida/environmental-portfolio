@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-19T06:13:51.114422+00:00",
+ "updated": "2026-12-19T12:03:35.680785+00:00",
  "items": [
+  {
+   "source": "BBC",
+   "title": "Designs sought for new public art trail",
+   "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T11:22:34+00:00",
+   "t": {
+    "pt": "Projetos procurados para nova trilha de arte pública",
+    "es": "Se buscan diseños para nuevo sendero de arte público",
+    "it": "Progetti ricercati per un nuovo percorso artistico pubblico",
+    "zh": "寻求新公共艺术路线的设计",
+    "fr": "Conceptions recherchées pour un nouveau sentier d’art public",
+    "ar": "التصاميم المطلوبة لمسار فني عام جديد",
+    "de": "Entwürfe für neuen öffentlichen Kunstpfad gesucht",
+    "el": "Σχέδια που αναζητούνται για νέα δημόσια διαδρομή τέχνης"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Powerful floods leave 11 dead and more missing in Ecuador",
+   "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
+   "date": "2026-12-19T10:17:20+00:00",
+   "t": {
+    "pt": "Fortes enchentes deixam 11 mortos e mais desaparecidos no Equador",
+    "es": "Potentes inundaciones dejan 11 muertos y más desaparecidos en Ecuador",
+    "it": "Forti inondazioni provocano 11 morti e altri dispersi in Ecuador",
+    "zh": "厄瓜多尔发生特大洪水，造成11人死亡、多人失踪",
+    "fr": "De puissantes inondations font 11 morts et d'autres disparus en Équateur",
+    "ar": "فيضانات قوية خلفت 11 قتيلا وأكثر في عداد المفقودين في الإكوادور",
+    "de": "Schwere Überschwemmungen fordern in Ecuador elf Tote und weitere Vermisste",
+    "el": "Ισχυρές πλημμύρες άφησαν 11 νεκρούς και άλλους αγνοούμενους στον Εκουαδόρ"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "The U.S. Banned Trichloroethylene, a Toxic Chemical. It’s Still on the Market.",
+   "url": "https://www.nytimes.com/2026/12/19/climate/trichloroethylene-chemical-ban-products.html",
+   "date": "2026-12-19T10:01:03+00:00",
+   "t": {
+    "pt": "Os EUA proibiram o tricloroetileno, um produto químico tóxico. Ainda está no mercado.",
+    "es": "Estados Unidos prohibió el tricloroetileno, una sustancia química tóxica. Todavía está en el mercado.",
+    "it": "Gli Stati Uniti hanno vietato il tricloroetilene, una sostanza chimica tossica. È ancora sul mercato.",
+    "zh": "美国禁止有毒化学品三氯乙烯。它仍在市场上。",
+    "fr": "Les États-Unis ont interdit le trichloroéthylène, un produit chimique toxique. Il est toujours sur le marché.",
+    "ar": "الولايات المتحدة تحظر استخدام ثلاثي كلورو إيثيلين، وهو مادة كيميائية سامة. لا يزال في السوق.",
+    "de": "Die USA haben Trichlorethylen, eine giftige Chemikalie, verboten. Es ist immer noch auf dem Markt.",
+    "el": "Οι ΗΠΑ απαγόρευσαν το τριχλωροαιθυλένιο, μια τοξική χημική ουσία. Είναι ακόμα στην αγορά."
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "The growing appeal of a handmade Christmas",
+   "url": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T07:15:33+00:00",
+   "t": {
+    "pt": "O apelo crescente de um Natal feito à mão",
+    "es": "El creciente atractivo de una Navidad hecha a mano",
+    "it": "Il fascino crescente di un Natale fatto a mano",
+    "zh": "手工圣诞节的吸引力越来越大",
+    "fr": "L’attrait croissant d’un Noël fait main",
+    "ar": "الجاذبية المتزايدة لعيد الميلاد المصنوع يدويًا",
+    "de": "Der wachsende Reiz eines handgemachten Weihnachtsfestes",
+    "el": "Η αυξανόμενη απήχηση των χειροποίητων Χριστουγέννων"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "date": "2026-12-19T06:49:56+00:00",
+   "t": {
+    "pt": "Deslizamento de terra mata 21 pessoas no Peru e El Niño causa estragos na América Latina",
+    "es": "Deslizamiento de tierra mata a 21 personas en Perú mientras El Niño causa estragos en América Latina",
+    "it": "Una frana uccide 21 persone in Perù mentre El Niño provoca il caos in America Latina",
+    "zh": "厄尔尼诺现象在拉丁美洲造成严重破坏，秘鲁山体滑坡已造成21人死亡",
+    "fr": "Un glissement de terrain fait 21 morts au Pérou alors qu'El Niño fait des ravages en Amérique latine",
+    "ar": "انهيار أرضي يقتل 21 شخصًا في بيرو بينما تسبب ظاهرة النينيو دمارًا في أمريكا اللاتينية",
+    "de": "Erdrutsch tötet 21 in Peru, während El Niño in Lateinamerika verheerende Schäden anrichtet",
+    "el": "Κατολίσθηση σκότωσε 21 στο Περού καθώς το Ελ Νίνιο προκαλεί όλεθρο στη Λατινική Αμερική"
+   }
+  },
   {
    "source": "NYTIMES",
    "title": "Iran War Could Usher in a New Energy World Order",
@@ -15,22 +95,6 @@
     "ar": "حرب إيران قد تؤذن بنشوء نظام عالمي جديد للطاقة",
     "de": "Der Iran-Krieg könnte eine neue Energie-Weltordnung einleiten",
     "el": "Ο πόλεμος του Ιράν θα μπορούσε να οδηγήσει σε μια νέα ενεργειακή παγκόσμια τάξη"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-   "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-   "date": "2026-12-19T05:08:46+00:00",
-   "t": {
-    "pt": "Deslizamento de terra mata 21 pessoas no Peru e El Niño causa estragos na América Latina",
-    "es": "Deslizamiento de tierra mata a 21 personas en Perú mientras El Niño causa estragos en América Latina",
-    "it": "Una frana uccide 21 persone in Perù mentre El Niño provoca il caos in America Latina",
-    "zh": "厄尔尼诺现象在拉丁美洲造成严重破坏，秘鲁山体滑坡已造成21人死亡",
-    "fr": "Un glissement de terrain fait 21 morts au Pérou alors qu'El Niño fait des ravages en Amérique latine",
-    "ar": "انهيار أرضي يقتل 21 شخصًا في بيرو بينما تسبب ظاهرة النينيو دمارًا في أمريكا اللاتينية",
-    "de": "Erdrutsch tötet 21 in Peru, während El Niño in Lateinamerika verheerende Schäden anrichtet",
-    "el": "Κατολίσθηση σκότωσε 21 στο Περού καθώς το Ελ Νίνιο προκαλεί όλεθρο στη Λατινική Αμερική"
    }
   },
   {
@@ -63,22 +127,6 @@
     "ar": "كيف انهارت طفرة السياحة \"الحافية القدمين\" في تولوم",
     "de": "Wie der Boom des „Barfuß-Luxus“-Tourismus in Tulum pleite ging",
     "el": "Πώς κατέρρευσε η τουριστική έκρηξη «ξυπόλητων-πολυτελών» του Τουλούμ"
-   }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-   "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
-   "date": "2026-12-19T00:43:17+00:00",
-   "t": {
-    "pt": "Bombeiros chilenos e trabalhadores florestais recebem longas penas de prisão por incêndio criminoso fatal",
-    "es": "Bomberos y trabajadores forestales de Chile reciben largas condenas de cárcel por incendio provocado fatal",
-    "it": "I vigili del fuoco e i lavoratori forestali del Cile ricevono lunghe pene detentive per incendio doloso mortale",
-    "zh": "智利消防员和林业工人因致命纵火被判长期监禁",
-    "fr": "Chili : des pompiers et des travailleurs forestiers écopent de longues peines de prison pour incendie criminel mortel",
-    "ar": "رجال الإطفاء وعمال الغابات في تشيلي يحكم عليهم بالسجن لفترات طويلة بتهمة الحرق العمد المميت",
-    "de": "Chilenische Feuerwehrleute und Forstarbeiter werden wegen tödlicher Brandstiftung zu langen Haftstrafen verurteilt",
-    "el": "Οι πυροσβέστες της Χιλής και οι εργαζόμενοι στα δασοκομεία καταδικάζονται σε μακροχρόνιες ποινές φυλάκισης για θανατηφόρο εμπρησμό"
    }
   },
   {
@@ -159,54 +207,6 @@
     "ar": "هل البنزين الأرخص في الطريق؟ يصوت الكونجرس على جعل E15 قانونيًا على مدار العام",
     "de": "Ist billigeres Benzin unterwegs? Der Kongress stimmt dafür, E15 das ganze Jahr über legal zu machen",
     "el": "Υπάρχει φθηνότερη βενζίνη στο δρόμο; Το Κογκρέσο ψηφίζει για τη νομιμοποίηση της Ε15 καθ' όλη τη διάρκεια του έτους"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
-   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
-   "date": "2026-12-18T15:35:06+00:00",
-   "t": {
-    "pt": "Por dentro do esforço da Colossal Biosciences para reviver espécies extintas",
-    "es": "Dentro del impulso de Colossal Biosciences para revivir especies extintas",
-    "it": "All’interno della spinta di Colossal Biosciences per far rivivere le specie estinte",
-    "zh": "巨大生物科学公司推动灭绝物种复兴的内幕",
-    "fr": "Dans les efforts de Colossal Biosciences pour faire revivre les espèces disparues",
-    "ar": "داخل الجهود الهائلة التي تبذلها العلوم البيولوجية لإحياء الأنواع المنقرضة",
-    "de": "Einblicke in die Bemühungen von Colossal Biosciences, ausgestorbene Arten wiederzubeleben",
-    "el": "Inside Push to Revive Extinct Species της Colossal Biosciences"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Eight people die as floods hit Tanzania's main city",
-   "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-18T12:34:50+00:00",
-   "t": {
-    "pt": "Oito pessoas morrem em inundações que atingem a principal cidade da Tanzânia",
-    "es": "Ocho personas mueren en las inundaciones que azotan la principal ciudad de Tanzania",
-    "it": "Otto persone muoiono a causa delle inondazioni che colpiscono la principale città della Tanzania",
-    "zh": "洪水袭击坦桑尼亚主要城市 八人死亡",
-    "fr": "Huit personnes meurent dans les inondations qui frappent la principale ville de Tanzanie",
-    "ar": "لقي ثمانية أشخاص حتفهم عندما ضربت الفيضانات المدينة الرئيسية في تنزانيا",
-    "de": "Acht Menschen sterben, als Überschwemmungen die Hauptstadt Tansanias heimsuchen",
-    "el": "Οκτώ άνθρωποι σκοτώνονται καθώς πλημμύρες έπληξαν την κύρια πόλη της Τανζανίας"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Volunteer 'goat checkers' wanted in city park",
-   "url": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-18T11:27:07+00:00",
-   "t": {
-    "pt": "'Damas de cabras' voluntários são procurados em parque da cidade",
-    "es": "Se buscan 'controladores de cabras' voluntarios en un parque de la ciudad",
-    "it": "Cercasi volontari \"dama capra\" nel parco cittadino",
-    "zh": "城市公园招募“山羊跳棋志愿者”",
-    "fr": "Des « contrôleurs de chèvres » bénévoles recherchés dans un parc municipal",
-    "ar": "مطلوب متطوع \"لعبة الداما الماعز\" في حديقة المدينة",
-    "de": "Freiwillige „Ziegenkontrolleure“ im Stadtpark gesucht",
-    "el": "Ζητείται εθελοντής «κατσικίσιο πούλι» στο πάρκο της πόλης"
    }
   },
   {
