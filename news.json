@@ -1,47 +1,133 @@
 {
- "updated": "2026-12-18T21:56:43.067778+00:00",
+ "updated": "2026-12-19T01:15:45.012319+00:00",
  "items": [
+  {
+   "source": "AL JAZEERA",
+   "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+   "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+   "date": "2026-12-19T00:43:17+00:00",
+   "t": {
+    "pt": "Bombeiros chilenos e trabalhadores florestais recebem longas penas de prisão por incêndio criminoso fatal",
+    "es": "Bomberos y trabajadores forestales de Chile reciben largas condenas de cárcel por incendio provocado fatal",
+    "it": "I vigili del fuoco e i lavoratori forestali del Cile ricevono lunghe pene detentive per incendio doloso mortale",
+    "zh": "智利消防员和林业工人因致命纵火被判长期监禁",
+    "fr": "Chili : des pompiers et des travailleurs forestiers écopent de longues peines de prison pour incendie criminel mortel",
+    "ar": "رجال الإطفاء وعمال الغابات في تشيلي يحكم عليهم بالسجن لفترات طويلة بتهمة الحرق العمد المميت",
+    "de": "Chilenische Feuerwehrleute und Forstarbeiter werden wegen tödlicher Brandstiftung zu langen Haftstrafen verurteilt",
+    "el": "Οι πυροσβέστες της Χιλής και οι εργαζόμενοι στα δασοκομεία καταδικάζονται σε μακροχρόνιες ποινές φυλάκισης για θανατηφόρο εμπρησμό"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Scientists discover first new land mammal in the US for 88 years",
+   "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+   "date": "2026-12-18T22:38:28+00:00",
+   "t": {
+    "pt": "Cientistas descobrem o primeiro novo mamífero terrestre nos EUA em 88 anos",
+    "es": "Los científicos descubren el primer nuevo mamífero terrestre en EE. UU. en 88 años",
+    "it": "Gli scienziati scoprono il primo nuovo mammifero terrestre negli Stati Uniti dopo 88 anni",
+    "zh": "科学家在美国发现 88 年来首个新陆地哺乳动物",
+    "fr": "Des scientifiques découvrent le premier nouveau mammifère terrestre aux États-Unis depuis 88 ans",
+    "ar": "اكتشف العلماء أول حيوان ثديي بري جديد في الولايات المتحدة منذ 88 عامًا",
+    "de": "Wissenschaftler entdecken das erste neue Landsäugetier in den USA seit 88 Jahren",
+    "el": "Οι επιστήμονες ανακάλυψαν το πρώτο νέο χερσαίο θηλαστικό στις ΗΠΑ εδώ και 88 χρόνια"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+   "date": "2026-12-18T22:19:43+00:00",
+   "t": {
+    "pt": "A Colossal Biosciences disse que recriou lobos terríveis extintos. Aqui está o que realmente aconteceu.",
+    "es": "Colossal Biosciences dijo que recreó lobos terribles extintos. Esto es lo que realmente sucedió.",
+    "it": "Colossal Biosciences ha detto che ha ricreato i lupi crudeli estinti. Ecco cosa è realmente successo.",
+    "zh": "Colossal Biosciences 称其重新创造了已灭绝的恐狼。这就是真正发生的事情。",
+    "fr": "Colossal Biosciences a déclaré qu'il avait recréé des loups terribles éteints. Voici ce qui s’est réellement passé.",
+    "ar": "قالت العلوم البيولوجية الهائلة إنها أعادت خلق الذئاب الرهيبة المنقرضة. إليك ما حدث بالفعل.",
+    "de": "Colossal Biosciences sagte, es habe ausgestorbene Schattenwölfe nachgebildet. Hier ist, was wirklich passiert ist.",
+    "el": "Η Colossal Biosciences είπε ότι αναδημιουργούσε εξαφανισμένους τρομερούς λύκους. Εδώ είναι τι πραγματικά συνέβη."
+   }
+  },
   {
    "source": "NYTIMES",
    "title": "E.P.A. Weakens Limits on Pollution From Trucks",
    "url": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
    "date": "2026-12-18T19:30:42+00:00",
-   "t": {}
+   "t": {
+    "pt": "E.P.A. Enfraquece os limites da poluição causada por caminhões",
+    "es": "E.P.A. Debilita los límites a la contaminación procedente de camiones",
+    "it": "E.P.A. Indebolisce i limiti sull’inquinamento causato dai camion",
+    "zh": "环保局削弱对卡车污染的限制",
+    "fr": "E.P.A. Affaiblit les limites de pollution provenant des camions",
+    "ar": "وكالة حماية البيئة (EPA) يضعف حدود التلوث الناجم عن الشاحنات",
+    "de": "E.P.A. Lockert die Grenzwerte für die Verschmutzung durch Lkw",
+    "el": "Ε.Π.Α. Αποδυναμώνει τα όρια της ρύπανσης από φορτηγά"
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
    "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
    "date": "2026-12-18T19:23:13+00:00",
-   "t": {}
+   "t": {
+    "pt": "Deslizamento de terra mata 21 pessoas no Peru e El Niño causa estragos na América Latina",
+    "es": "Deslizamiento de tierra mata a 21 personas en Perú mientras El Niño causa estragos en América Latina",
+    "it": "Una frana uccide 21 persone in Perù mentre El Niño provoca il caos in America Latina",
+    "zh": "厄尔尼诺现象在拉丁美洲造成严重破坏，秘鲁山体滑坡已造成21人死亡",
+    "fr": "Un glissement de terrain fait 21 morts au Pérou alors qu'El Niño fait des ravages en Amérique latine",
+    "ar": "انهيار أرضي يقتل 21 شخصًا في بيرو بينما تسبب ظاهرة النينيو دمارًا في أمريكا اللاتينية",
+    "de": "Erdrutsch tötet 21 in Peru, während El Niño in Lateinamerika verheerende Schäden anrichtet",
+    "el": "Κατολίσθηση σκότωσε 21 στο Περού καθώς το Ελ Νίνιο προκαλεί όλεθρο στη Λατινική Αμερική"
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "How are forests responding to global heating? Tree ring data has encouraging results",
    "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
    "date": "2026-12-18T19:00:15+00:00",
-   "t": {}
+   "t": {
+    "pt": "Como estão as florestas a responder ao aquecimento global? Os dados dos anéis das árvores têm resultados encorajadores",
+    "es": "¿Cómo están respondiendo los bosques al calentamiento global? Los datos sobre los anillos de los árboles tienen resultados alentadores",
+    "it": "Come stanno rispondendo le foreste al riscaldamento globale? I dati sugli anelli degli alberi hanno risultati incoraggianti",
+    "zh": "森林如何应对全球变暖？树木年轮数据取得令人鼓舞的结果",
+    "fr": "Comment les forêts réagissent-elles au réchauffement climatique ? Les données sur les cernes des arbres donnent des résultats encourageants",
+    "ar": "كيف تستجيب الغابات للاحترار العالمي؟ بيانات حلقات الشجرة لها نتائج مشجعة",
+    "de": "Wie reagieren Wälder auf die globale Erwärmung? Baumringdaten liefern ermutigende Ergebnisse",
+    "el": "Πώς ανταποκρίνονται τα δάση στην παγκόσμια θέρμανση; Τα δεδομένα των δακτυλίων δέντρων έχουν ενθαρρυντικά αποτελέσματα"
+   }
   },
   {
    "source": "BBC",
    "title": "At least 21 killed by mudslide in Peruvian Andes",
    "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-18T17:01:26+00:00",
-   "t": {}
+   "t": {
+    "pt": "Pelo menos 21 mortos em deslizamento de terra nos Andes peruanos",
+    "es": "Al menos 21 muertos por deslave en los Andes peruanos",
+    "it": "Almeno 21 morti per una frana di fango nelle Ande peruviane",
+    "zh": "秘鲁安第斯山脉泥石流造成至少21人死亡",
+    "fr": "Au moins 21 morts dans une coulée de boue dans les Andes péruviennes",
+    "ar": "مقتل 21 شخصا على الأقل جراء انهيارات طينية في جبال الأنديز في بيرو",
+    "de": "Mindestens 21 Tote durch Schlammlawine in den peruanischen Anden",
+    "el": "Τουλάχιστον 21 νεκροί από κατολίσθηση λάσπης στις περουβιανές Άνδεις"
+   }
   },
   {
    "source": "NPR",
    "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
    "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
    "date": "2026-12-18T15:52:14+00:00",
-   "t": {}
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
-   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-   "date": "2026-12-18T15:35:20+00:00",
-   "t": {}
+   "t": {
+    "pt": "A gasolina mais barata está a caminho? Congresso vota para tornar o E15 legal durante todo o ano",
+    "es": "¿Está en camino gasolina más barata? El Congreso vota para que el E15 sea legal durante todo el año",
+    "it": "La benzina più economica è in arrivo? Il Congresso vota per rendere legale l’E15 tutto l’anno",
+    "zh": "汽油价格会更便宜吗？国会投票使 E15 全年合法",
+    "fr": "L’essence moins chère est-elle en route ? Le Congrès vote pour rendre l'E15 légal toute l'année",
+    "ar": "هل البنزين الأرخص في الطريق؟ يصوت الكونجرس على جعل E15 قانونيًا على مدار العام",
+    "de": "Ist billigeres Benzin unterwegs? Der Kongress stimmt dafür, E15 das ganze Jahr über legal zu machen",
+    "el": "Υπάρχει φθηνότερη βενζίνη στο δρόμο; Το Κογκρέσο ψηφίζει για τη νομιμοποίηση της Ε15 καθ' όλη τη διάρκεια του έτους"
+   }
   },
   {
    "source": "NYTIMES",
@@ -64,28 +150,64 @@
    "title": "Eight people die as floods hit Tanzania's main city",
    "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-18T12:34:50+00:00",
-   "t": {}
+   "t": {
+    "pt": "Oito pessoas morrem em inundações que atingem a principal cidade da Tanzânia",
+    "es": "Ocho personas mueren en las inundaciones que azotan la principal ciudad de Tanzania",
+    "it": "Otto persone muoiono a causa delle inondazioni che colpiscono la principale città della Tanzania",
+    "zh": "洪水袭击坦桑尼亚主要城市 八人死亡",
+    "fr": "Huit personnes meurent dans les inondations qui frappent la principale ville de Tanzanie",
+    "ar": "لقي ثمانية أشخاص حتفهم عندما ضربت الفيضانات المدينة الرئيسية في تنزانيا",
+    "de": "Acht Menschen sterben, als Überschwemmungen die Hauptstadt Tansanias heimsuchen",
+    "el": "Οκτώ άνθρωποι σκοτώνονται καθώς πλημμύρες έπληξαν την κύρια πόλη της Τανζανίας"
+   }
   },
   {
    "source": "BBC",
    "title": "Volunteer 'goat checkers' wanted in city park",
    "url": "https://www.bbc.co.uk/news/articles/cje399959w01o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-18T11:27:07+00:00",
-   "t": {}
+   "t": {
+    "pt": "'Damas de cabras' voluntários são procurados em parque da cidade",
+    "es": "Se buscan 'controladores de cabras' voluntarios en un parque de la ciudad",
+    "it": "Cercasi volontari \"dama capra\" nel parco cittadino",
+    "zh": "城市公园招募“山羊跳棋志愿者”",
+    "fr": "Des « contrôleurs de chèvres » bénévoles recherchés dans un parc municipal",
+    "ar": "مطلوب متطوع \"لعبة الداما الماعز\" في حديقة المدينة",
+    "de": "Freiwillige „Ziegenkontrolleure“ im Stadtpark gesucht",
+    "el": "Ζητείται εθελοντής «κατσικίσιο πούλι» στο πάρκο της πόλης"
+   }
   },
   {
    "source": "BBC",
    "title": "Ursid meteor shower to light up the night sky this week",
    "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-18T11:23:49+00:00",
-   "t": {}
+   "t": {
+    "pt": "Chuva de meteoros Ursídeos iluminará o céu noturno esta semana",
+    "es": "Lluvia de meteoritos Úrsidas iluminará el cielo nocturno esta semana",
+    "it": "Questa settimana la pioggia di meteoriti Ursidi illuminerà il cielo notturno",
+    "zh": "小熊座流星雨本周将照亮夜空",
+    "fr": "Une pluie de météores ursides illuminera le ciel nocturne cette semaine",
+    "ar": "زخات شهب Ursid ستضيء سماء الليل هذا الأسبوع",
+    "de": "Ursiden-Meteorschauer erhellen diese Woche den Nachthimmel",
+    "el": "Βροχή μετεωριτών Ursid για να φωτίσει τον νυχτερινό ουρανό αυτή την εβδομάδα"
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
    "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
    "date": "2026-12-18T11:17:06+00:00",
-   "t": {}
+   "t": {
+    "pt": "Chuvas recordes na Flórida e nevascas na China após terremoto causarem caos",
+    "es": "Lluvias récord en Florida y nevadas en China tras terremoto causan caos",
+    "it": "Le precipitazioni record in Florida e le nevicate in Cina dopo il terremoto provocano il caos",
+    "zh": "地震后佛罗里达州创纪录降雨量和中国降雪造成混乱",
+    "fr": "Des précipitations record en Floride et des chutes de neige en Chine après le tremblement de terre provoquent le chaos",
+    "ar": "هطول أمطار قياسي في فلوريدا وتساقط الثلوج في الصين بعد الزلزال يسبب الفوضى",
+    "de": "Rekordniederschläge in Florida und Schneefall in China nach Erdbeben sorgen für Chaos",
+    "el": "Ρεκόρ βροχοπτώσεων στη Φλόριντα και χιονόπτωσης στην Κίνα μετά τον σεισμό προκαλούν χάος"
+   }
   },
   {
    "source": "NYTIMES",
@@ -104,27 +226,20 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "Week in wildlife: a toothy jaguar, angelic starlings and a monkey acrobat",
-   "url": "https://www.theguardian.com/environment/gallery/2026/dec/18/week-in-wildlife-a-toothy-jaguar-angelic-starlings-and-a-monkey-acrobat",
-   "date": "2026-12-18T08:00:03+00:00",
-   "t": {
-    "pt": "Semana na vida selvagem: uma onça cheia de dentes, estorninhos angelicais e um macaco acrobata",
-    "es": "Semana en vida salvaje: un jaguar con dientes, estorninos angelicales y un mono acróbata",
-    "it": "Settimana nella fauna selvatica: un giaguaro con i denti, storni angelici e una scimmia acrobata",
-    "zh": "野生动物周：露齿的美洲虎、天使般的椋鸟和猴子杂技演员",
-    "fr": "Semaine dans la faune sauvage : un jaguar à pleines dents, des étourneaux angéliques et un singe acrobate",
-    "ar": "أسبوع في الحياة البرية: جاكوار مسنن، وزرزور ملائكي، وبهلوان قرد",
-    "de": "Woche in der Tierwelt: ein zähnefletschender Jaguar, engelhafte Stare und ein Affen-Akrobat",
-    "el": "Εβδομάδα στην άγρια ζωή: ένα οδοντωτό τζάγκουαρ, αγγελικά ψαρόνια και ένας ακροβάτης μαϊμού"
-   }
-  },
-  {
    "source": "DW",
    "title": "Can Peruvians force a German energy giant to pay for climate risks?",
    "url": "https://www.dw.com/en/can-peruvians-force-a-german-energy-giant-to-pay-for-climate-risks/a-80255430?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-17T15:14:00+00:00",
-   "t": {}
+   "t": {
+    "pt": "Poderão os peruanos forçar um gigante energético alemão a pagar pelos riscos climáticos?",
+    "es": "¿Pueden los peruanos obligar a un gigante energético alemán a pagar por los riesgos climáticos?",
+    "it": "Possono i peruviani costringere un gigante energetico tedesco a pagare per i rischi climatici?",
+    "zh": "秘鲁人能否迫使德国能源巨头为气候风险买单？",
+    "fr": "Les Péruviens peuvent-ils forcer un géant énergétique allemand à payer pour les risques climatiques ?",
+    "ar": "هل يستطيع البيروفيون إجبار شركة الطاقة الألمانية العملاقة على تحمل تكاليف المخاطر المناخية؟",
+    "de": "Können Peruaner einen deutschen Energieriesen zwingen, für Klimarisiken aufzukommen?",
+    "el": "Μπορούν οι Περουβιανοί να αναγκάσουν έναν γερμανικό ενεργειακό γίγαντα να πληρώσει για τους κλιματικούς κινδύνους;"
+   }
   },
   {
    "source": "NATURE",
