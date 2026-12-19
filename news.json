@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-19T20:14:41.425224+00:00",
+ "updated": "2026-12-19T23:01:43.695638+00:00",
  "items": [
+  {
+   "source": "DW",
+   "title": "Chile suspends Anglo American copper mine after pollution spill",
+   "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-19T21:30:00+00:00",
+   "t": {
+    "pt": "Chile suspende mina de cobre da Anglo American após vazamento de poluição",
+    "es": "Chile suspende mina de cobre de Anglo American tras derrame contaminante",
+    "it": "Il Cile sospende la miniera di rame angloamericana dopo la fuoriuscita di inquinamento",
+    "zh": "污染泄漏后智利暂停英美资源集团铜矿",
+    "fr": "Le Chili suspend la mine de cuivre Anglo American après un déversement de pollution",
+    "ar": "تشيلي تعلق منجم النحاس الأنجلو أمريكان بعد تسرب التلوث",
+    "de": "Chile sperrt anglo-amerikanisches Kupferbergwerk nach Umweltverschmutzung",
+    "el": "Η Χιλή ανέστειλε το αγγλοαμερικανικό ορυχείο χαλκού μετά από διαρροή ρύπανσης"
+   }
+  },
   {
    "source": "BBC",
    "title": "Wales' longest drought in 20 years comes to an end",
@@ -351,22 +367,6 @@
     "ar": "صندوق الخسائر والأضرار المناخية موجود، لكن الأموال غير موجودة",
     "de": "Der Fonds für Klimaverluste und -schäden existiert, das Geld jedoch nicht",
     "el": "Ταμείο για την απώλεια και τη ζημιά του κλίματος υπάρχει, αλλά τα χρήματα δεν υπάρχουν"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Uganda minister at COP31: 'We need a just transition'",
-   "url": "https://www.dw.com/en/uganda-minister-at-cop31-we-need-a-just-transition/a-79997209?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-11-23T13:18:00+00:00",
-   "t": {
-    "pt": "Ministro do Uganda na COP31: 'Precisamos de uma transição justa'",
-    "es": "Ministro de Uganda en la COP31: \"Necesitamos una transición justa\"",
-    "it": "Il ministro dell'Uganda alla COP31: 'Abbiamo bisogno di una transizione giusta'",
-    "zh": "乌干达部长在 COP31 上：“我们需要公正的过渡”",
-    "fr": "Ministre ougandais à la COP31 : « Nous avons besoin d’une transition juste »",
-    "ar": "وزير أوغندي في COP31: \"نحن بحاجة إلى انتقال عادل\"",
-    "de": "Uganda-Minister auf COP31: „Wir brauchen einen gerechten Übergang“",
-    "el": "Υπουργός της Ουγκάντα ​​στο COP31: «Χρειαζόμαστε μια δίκαιη μετάβαση»"
    }
   }
  ]
