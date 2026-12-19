@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-19T16:59:28.642513+00:00",
+ "updated": "2026-12-19T20:14:41.425224+00:00",
  "items": [
+  {
+   "source": "BBC",
+   "title": "Wales' longest drought in 20 years comes to an end",
+   "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T19:17:14+00:00",
+   "t": {
+    "pt": "A seca mais longa do País de Gales em 20 anos chega ao fim",
+    "es": "La sequía más larga de Gales en 20 años llega a su fin",
+    "it": "La siccità più lunga degli ultimi 20 anni nel Galles è giunta al termine",
+    "zh": "威尔士20年来最长的干旱即将结束",
+    "fr": "La plus longue sécheresse au Pays de Galles depuis 20 ans touche à sa fin",
+    "ar": "أطول فترة جفاف تشهدها ويلز منذ 20 عامًا تنتهي",
+    "de": "Die längste Dürre in Wales seit 20 Jahren geht zu Ende",
+    "el": "Η μεγαλύτερη ξηρασία της Ουαλίας τα τελευταία 20 χρόνια φτάνει στο τέλος της"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
+   "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+   "date": "2026-12-19T19:00:45+00:00",
+   "t": {
+    "pt": "Os antigos pinheiros da Tasmânia revelam 2.000 anos de temperaturas de verão – e um aumento dramático recente",
+    "es": "Los pinos centenarios de Tasmania revelan 2.000 años de temperaturas de verano y un espectacular aumento reciente",
+    "it": "Gli antichi pini della Tasmania rivelano 2.000 anni di temperature estive – e un drammatico aumento recente",
+    "zh": "塔斯马尼亚的古老松树揭示了 2000 年来的夏季气温 - 以及最近的急剧上升",
+    "fr": "Les pins centenaires de Tasmanie révèlent des températures estivales de 2 000 ans – et une hausse récente spectaculaire",
+    "ar": "تكشف أشجار الصنوبر القديمة في تسمانيا عن 2000 عام من درجات الحرارة في الصيف - وارتفاعًا كبيرًا مؤخرًا",
+    "de": "Tasmaniens alte Kiefern zeugen von 2.000 Jahren Sommertemperaturen – und einem dramatischen Anstieg in letzter Zeit",
+    "el": "Τα αρχαία πεύκα της Τασμανίας αποκαλύπτουν 2.000 χρόνια καλοκαιρινών θερμοκρασιών - και μια δραματική πρόσφατη άνοδο"
+   }
+  },
   {
    "source": "NYTIMES",
    "title": "America’s Loss Is the World’s Climate Gain",
@@ -63,22 +95,6 @@
     "ar": "التصاميم المطلوبة لمسار فني عام جديد",
     "de": "Entwürfe für neuen öffentlichen Kunstpfad gesucht",
     "el": "Σχέδια που αναζητούνται για νέα δημόσια διαδρομή τέχνης"
-   }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Powerful floods leave 11 dead and more missing in Ecuador",
-   "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
-   "date": "2026-12-19T10:17:20+00:00",
-   "t": {
-    "pt": "Fortes enchentes deixam 11 mortos e mais desaparecidos no Equador",
-    "es": "Potentes inundaciones dejan 11 muertos y más desaparecidos en Ecuador",
-    "it": "Forti inondazioni provocano 11 morti e altri dispersi in Ecuador",
-    "zh": "厄瓜多尔发生特大洪水，造成11人死亡、多人失踪",
-    "fr": "De puissantes inondations font 11 morts et d'autres disparus en Équateur",
-    "ar": "فيضانات قوية خلفت 11 قتيلا وأكثر في عداد المفقودين في الإكوادور",
-    "de": "Schwere Überschwemmungen fordern in Ecuador elf Tote und weitere Vermisste",
-    "el": "Ισχυρές πλημμύρες άφησαν 11 νεκρούς και άλλους αγνοούμενους στον Εκουαδόρ"
    }
   },
   {
@@ -146,22 +162,6 @@
    }
   },
   {
-   "source": "BBC",
-   "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-   "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-19T01:58:10+00:00",
-   "t": {
-    "pt": "Como o boom do turismo de “luxo descalço” em Tulum fracassou",
-    "es": "Cómo fracasó el auge del turismo de lujo descalzo en Tulum",
-    "it": "Come il boom del turismo di lusso a piedi nudi di Tulum è fallito",
-    "zh": "图卢姆的“赤脚奢华”旅游热潮是如何破灭的",
-    "fr": "Comment le boom du tourisme « pieds nus de luxe » à Tulum a fait faillite",
-    "ar": "كيف انهارت طفرة السياحة \"الحافية القدمين\" في تولوم",
-    "de": "Wie der Boom des „Barfuß-Luxus“-Tourismus in Tulum pleite ging",
-    "el": "Πώς κατέρρευσε η τουριστική έκρηξη «ξυπόλητων-πολυτελών» του Τουλούμ"
-   }
-  },
-  {
    "source": "GUARDIAN",
    "title": "Scientists discover first new land mammal in the US for 88 years",
    "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
@@ -207,22 +207,6 @@
     "ar": "هل البنزين الأرخص في الطريق؟ يصوت الكونجرس على جعل E15 قانونيًا على مدار العام",
     "de": "Ist billigeres Benzin unterwegs? Der Kongress stimmt dafür, E15 das ganze Jahr über legal zu machen",
     "el": "Υπάρχει φθηνότερη βενζίνη στο δρόμο; Το Κογκρέσο ψηφίζει για τη νομιμοποίηση της Ε15 καθ' όλη τη διάρκεια του έτους"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-   "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-   "date": "2026-12-18T11:17:06+00:00",
-   "t": {
-    "pt": "Chuvas recordes na Flórida e nevascas na China após terremoto causarem caos",
-    "es": "Lluvias récord en Florida y nevadas en China tras terremoto causan caos",
-    "it": "Le precipitazioni record in Florida e le nevicate in Cina dopo il terremoto provocano il caos",
-    "zh": "地震后佛罗里达州创纪录降雨量和中国降雪造成混乱",
-    "fr": "Des précipitations record en Floride et des chutes de neige en Chine après le tremblement de terre provoquent le chaos",
-    "ar": "هطول أمطار قياسي في فلوريدا وتساقط الثلوج في الصين بعد الزلزال يسبب الفوضى",
-    "de": "Rekordniederschläge in Florida und Schneefall in China nach Erdbeben sorgen für Chaos",
-    "el": "Ρεκόρ βροχοπτώσεων στη Φλόριντα και χιονόπτωσης στην Κίνα μετά τον σεισμό προκαλούν χάος"
    }
   },
   {
