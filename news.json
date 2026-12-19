@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-19T01:15:45.012319+00:00",
+ "updated": "2026-12-19T06:13:51.114422+00:00",
  "items": [
+  {
+   "source": "NYTIMES",
+   "title": "Iran War Could Usher in a New Energy World Order",
+   "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+   "date": "2026-12-19T05:13:49+00:00",
+   "t": {
+    "pt": "A Guerra do Irã pode inaugurar uma Nova Ordem Mundial Energética",
+    "es": "La guerra con Irán podría marcar el comienzo de un nuevo orden mundial energético",
+    "it": "La guerra con l’Iran potrebbe inaugurare un nuovo ordine mondiale energetico",
+    "zh": "伊朗战争可能会迎来新的能源世界秩序",
+    "fr": "La guerre en Iran pourrait ouvrir la voie à un nouvel ordre énergétique mondial",
+    "ar": "حرب إيران قد تؤذن بنشوء نظام عالمي جديد للطاقة",
+    "de": "Der Iran-Krieg könnte eine neue Energie-Weltordnung einleiten",
+    "el": "Ο πόλεμος του Ιράν θα μπορούσε να οδηγήσει σε μια νέα ενεργειακή παγκόσμια τάξη"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "date": "2026-12-19T05:08:46+00:00",
+   "t": {
+    "pt": "Deslizamento de terra mata 21 pessoas no Peru e El Niño causa estragos na América Latina",
+    "es": "Deslizamiento de tierra mata a 21 personas en Perú mientras El Niño causa estragos en América Latina",
+    "it": "Una frana uccide 21 persone in Perù mentre El Niño provoca il caos in America Latina",
+    "zh": "厄尔尼诺现象在拉丁美洲造成严重破坏，秘鲁山体滑坡已造成21人死亡",
+    "fr": "Un glissement de terrain fait 21 morts au Pérou alors qu'El Niño fait des ravages en Amérique latine",
+    "ar": "انهيار أرضي يقتل 21 شخصًا في بيرو بينما تسبب ظاهرة النينيو دمارًا في أمريكا اللاتينية",
+    "de": "Erdrutsch tötet 21 in Peru, während El Niño in Lateinamerika verheerende Schäden anrichtet",
+    "el": "Κατολίσθηση σκότωσε 21 στο Περού καθώς το Ελ Νίνιο προκαλεί όλεθρο στη Λατινική Αμερική"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "E.P.A. Weakens Limits on Pollution From Trucks",
+   "url": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
+   "date": "2026-12-19T02:17:18+00:00",
+   "t": {
+    "pt": "E.P.A. Enfraquece os limites da poluição causada por caminhões",
+    "es": "E.P.A. Debilita los límites a la contaminación procedente de camiones",
+    "it": "E.P.A. Indebolisce i limiti sull’inquinamento causato dai camion",
+    "zh": "环保局削弱对卡车污染的限制",
+    "fr": "E.P.A. Affaiblit les limites de pollution provenant des camions",
+    "ar": "وكالة حماية البيئة (EPA) يضعف حدود التلوث الناجم عن الشاحنات",
+    "de": "E.P.A. Lockert die Grenzwerte für die Verschmutzung durch Lkw",
+    "el": "Ε.Π.Α. Αποδυναμώνει τα όρια της ρύπανσης από φορτηγά"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+   "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T01:58:10+00:00",
+   "t": {
+    "pt": "Como o boom do turismo de “luxo descalço” em Tulum fracassou",
+    "es": "Cómo fracasó el auge del turismo de lujo descalzo en Tulum",
+    "it": "Come il boom del turismo di lusso a piedi nudi di Tulum è fallito",
+    "zh": "图卢姆的“赤脚奢华”旅游热潮是如何破灭的",
+    "fr": "Comment le boom du tourisme « pieds nus de luxe » à Tulum a fait faillite",
+    "ar": "كيف انهارت طفرة السياحة \"الحافية القدمين\" في تولوم",
+    "de": "Wie der Boom des „Barfuß-Luxus“-Tourismus in Tulum pleite ging",
+    "el": "Πώς κατέρρευσε η τουριστική έκρηξη «ξυπόλητων-πολυτελών» του Τουλούμ"
+   }
+  },
   {
    "source": "AL JAZEERA",
    "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
@@ -47,38 +111,6 @@
     "ar": "قالت العلوم البيولوجية الهائلة إنها أعادت خلق الذئاب الرهيبة المنقرضة. إليك ما حدث بالفعل.",
     "de": "Colossal Biosciences sagte, es habe ausgestorbene Schattenwölfe nachgebildet. Hier ist, was wirklich passiert ist.",
     "el": "Η Colossal Biosciences είπε ότι αναδημιουργούσε εξαφανισμένους τρομερούς λύκους. Εδώ είναι τι πραγματικά συνέβη."
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "E.P.A. Weakens Limits on Pollution From Trucks",
-   "url": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
-   "date": "2026-12-18T19:30:42+00:00",
-   "t": {
-    "pt": "E.P.A. Enfraquece os limites da poluição causada por caminhões",
-    "es": "E.P.A. Debilita los límites a la contaminación procedente de camiones",
-    "it": "E.P.A. Indebolisce i limiti sull’inquinamento causato dai camion",
-    "zh": "环保局削弱对卡车污染的限制",
-    "fr": "E.P.A. Affaiblit les limites de pollution provenant des camions",
-    "ar": "وكالة حماية البيئة (EPA) يضعف حدود التلوث الناجم عن الشاحنات",
-    "de": "E.P.A. Lockert die Grenzwerte für die Verschmutzung durch Lkw",
-    "el": "Ε.Π.Α. Αποδυναμώνει τα όρια της ρύπανσης από φορτηγά"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-   "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-   "date": "2026-12-18T19:23:13+00:00",
-   "t": {
-    "pt": "Deslizamento de terra mata 21 pessoas no Peru e El Niño causa estragos na América Latina",
-    "es": "Deslizamiento de tierra mata a 21 personas en Perú mientras El Niño causa estragos en América Latina",
-    "it": "Una frana uccide 21 persone in Perù mentre El Niño provoca il caos in America Latina",
-    "zh": "厄尔尼诺现象在拉丁美洲造成严重破坏，秘鲁山体滑坡已造成21人死亡",
-    "fr": "Un glissement de terrain fait 21 morts au Pérou alors qu'El Niño fait des ravages en Amérique latine",
-    "ar": "انهيار أرضي يقتل 21 شخصًا في بيرو بينما تسبب ظاهرة النينيو دمارًا في أمريكا اللاتينية",
-    "de": "Erdrutsch tötet 21 in Peru, während El Niño in Lateinamerika verheerende Schäden anrichtet",
-    "el": "Κατολίσθηση σκότωσε 21 στο Περού καθώς το Ελ Νίνιο προκαλεί όλεθρο στη Λατινική Αμερική"
    }
   },
   {
@@ -178,22 +210,6 @@
    }
   },
   {
-   "source": "BBC",
-   "title": "Ursid meteor shower to light up the night sky this week",
-   "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-18T11:23:49+00:00",
-   "t": {
-    "pt": "Chuva de meteoros Ursídeos iluminará o céu noturno esta semana",
-    "es": "Lluvia de meteoritos Úrsidas iluminará el cielo nocturno esta semana",
-    "it": "Questa settimana la pioggia di meteoriti Ursidi illuminerà il cielo notturno",
-    "zh": "小熊座流星雨本周将照亮夜空",
-    "fr": "Une pluie de météores ursides illuminera le ciel nocturne cette semaine",
-    "ar": "زخات شهب Ursid ستضيء سماء الليل هذا الأسبوع",
-    "de": "Ursiden-Meteorschauer erhellen diese Woche den Nachthimmel",
-    "el": "Βροχή μετεωριτών Ursid για να φωτίσει τον νυχτερινό ουρανό αυτή την εβδομάδα"
-   }
-  },
-  {
    "source": "GUARDIAN",
    "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
    "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
@@ -207,22 +223,6 @@
     "ar": "هطول أمطار قياسي في فلوريدا وتساقط الثلوج في الصين بعد الزلزال يسبب الفوضى",
     "de": "Rekordniederschläge in Florida und Schneefall in China nach Erdbeben sorgen für Chaos",
     "el": "Ρεκόρ βροχοπτώσεων στη Φλόριντα και χιονόπτωσης στην Κίνα μετά τον σεισμό προκαλούν χάος"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Takeaways From The Times’s Investigation of Colossal Biosciences",
-   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html",
-   "date": "2026-12-18T10:03:13+00:00",
-   "t": {
-    "pt": "Conclusões da investigação do The Times sobre biociências colossais",
-    "es": "Conclusiones de la investigación del Times sobre biociencias colosales",
-    "it": "Punti salienti dall’indagine del Times sulle bioscienze colossali",
-    "zh": "《泰晤士报》对大型生物科学公司的调查的要点",
-    "fr": "Points à retenir de l’enquête du Times sur les biosciences colossales",
-    "ar": "الوجبات السريعة من تحقيقات التايمز في العلوم البيولوجية الهائلة",
-    "de": "Erkenntnisse aus der Untersuchung kolossaler Biowissenschaften durch die Times",
-    "el": "Αποσπάσματα από την έρευνα των κολοσσιαίων βιοεπιστημών των Times"
    }
   },
   {
