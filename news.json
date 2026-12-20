@@ -1,26 +1,181 @@
 {
- "updated": "2026-12-20T08:03:56.481248+00:00",
+ "updated": "2026-12-20T14:29:55.371432+00:00",
  "items": [
+  {
+   "source": "GUARDIAN",
+   "title": "The world’s most colossal trees have survived it all. Now they face an unprecedented foe",
+   "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/20/giant-sequoia-tree-megafires",
+   "date": "2026-12-20T12:00:11+00:00",
+   "t": {
+    "pt": "As árvores mais colossais do mundo sobreviveram a tudo. Agora eles enfrentam um inimigo sem precedentes",
+    "es": "Los árboles más colosales del mundo han sobrevivido a todo. Ahora se enfrentan a un enemigo sin precedentes.",
+    "it": "Gli alberi più colossali del mondo sono sopravvissuti a tutto. Ora devono affrontare un nemico senza precedenti",
+    "zh": "世界上最大的树木安然度过了这一切。现在他们面临着前所未有的敌人",
+    "fr": "Les arbres les plus colossaux du monde ont survécu à tout cela. Maintenant, ils font face à un ennemi sans précédent",
+    "ar": "لقد نجت الأشجار الأكثر ضخامة في العالم من كل شيء. والآن يواجهون عدوًا غير مسبوق",
+    "de": "Die größten Bäume der Welt haben das alles überlebt. Jetzt stehen sie einem beispiellosen Feind gegenüber",
+    "el": "Τα πιο κολοσσιαία δέντρα του κόσμου τα έχουν επιβιώσει όλα. Τώρα αντιμετωπίζουν έναν άνευ προηγουμένου εχθρό"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "New Zealand eye drought-breaking victory in second Test against Australia",
+   "url": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+   "date": "2026-12-20T10:59:25+00:00",
+   "t": {
+    "pt": "Vitória da Nova Zelândia para quebrar a seca no segundo teste contra a Austrália",
+    "es": "Nueva Zelanda espera una victoria que rompa la sequía en la segunda prueba contra Australia",
+    "it": "La Nuova Zelanda osserva la vittoria contro la siccità nel secondo test contro l'Australia",
+    "zh": "新西兰在对阵澳大利亚的第二次测试中取得突破干旱的胜利",
+    "fr": "La Nouvelle-Zélande vise une victoire contre la sécheresse lors du deuxième test contre l'Australie",
+    "ar": "نيوزيلندا تتطلع إلى تحقيق النصر في مواجهة الجفاف في الاختبار الثاني ضد أستراليا",
+    "de": "Neuseeland erwartet im zweiten Test gegen Australien einen bahnbrechenden Sieg",
+    "el": "Νίκη της ξηρασίας της Νέας Ζηλανδίας στο δεύτερο τεστ εναντίον της Αυστραλίας"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
+   "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
+   "date": "2026-12-20T10:05:09+00:00",
+   "t": {
+    "pt": "Enorme tempestade ameaçando viagens de Natal na Costa Leste dos EUA: O que saber",
+    "es": "Enorme tormenta amenaza los viajes navideños en la costa este de EE. UU.: lo que hay que saber",
+    "it": "Enorme tempesta che minaccia i viaggi di Natale sulla costa orientale degli Stati Uniti: cosa sapere",
+    "zh": "巨大风暴威胁美国东海岸的圣诞旅行：需要了解什么",
+    "fr": "Une énorme tempête menace les voyages de Noël sur la côte est des États-Unis : ce qu'il faut savoir",
+    "ar": "عاصفة ضخمة تهدد السفر في عيد الميلاد على الساحل الشرقي للولايات المتحدة: ما يجب معرفته",
+    "de": "Riesiger Sturm bedroht Weihnachtsreisen an der Ostküste der USA: Was Sie wissen sollten",
+    "el": "Τεράστια καταιγίδα απειλεί τα χριστουγεννιάτικα ταξίδια στην ανατολική ακτή των ΗΠΑ: Τι πρέπει να γνωρίζετε"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Under Trump, Efforts to Dispose of Military Explosives Have Stalled",
+   "url": "https://www.nytimes.com/2026/12/20/climate/military-explosives-open-detonation-trump.html",
+   "date": "2026-12-20T10:01:05+00:00",
+   "t": {
+    "pt": "Sob Trump, os esforços para eliminar explosivos militares estagnaram",
+    "es": "Bajo Trump, los esfuerzos para eliminar los explosivos militares se han estancado",
+    "it": "Sotto Trump, gli sforzi per smaltire gli esplosivi militari si sono arrestati",
+    "zh": "在特朗普的领导下，处理军用爆炸物的努力陷入停滞",
+    "fr": "Sous Trump, les efforts visant à éliminer les explosifs militaires sont au point mort",
+    "ar": "في عهد ترامب، تعثرت الجهود المبذولة للتخلص من المتفجرات العسكرية",
+    "de": "Unter Trump sind die Bemühungen zur Beseitigung militärischer Sprengstoffe ins Stocken geraten",
+    "el": "Επί Τραμπ, οι προσπάθειες απόρριψης στρατιωτικών εκρηκτικών έχουν σταματήσει"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+   "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "date": "2026-12-20T10:00:38+00:00",
+   "t": {
+    "pt": "Venezuela deu a Trump o controle sobre o petróleo que ele há muito cobiçava",
+    "es": "Venezuela le dio a Trump el control sobre el petróleo que tanto ha codiciado",
+    "it": "Il Venezuela ha dato a Trump il controllo sul petrolio che desiderava da tempo",
+    "zh": "委内瑞拉让特朗普获得了他梦寐以求的石油控制权",
+    "fr": "Le Venezuela a donné à Trump le contrôle du pétrole qu’il convoitait depuis longtemps",
+    "ar": "منحت فنزويلا ترامب السيطرة على النفط الذي كان يطمع فيه منذ فترة طويلة",
+    "de": "Venezuela gab Trump die Kontrolle über das Öl, die er sich schon lange gewünscht hatte",
+    "el": "Η Βενεζουέλα έδωσε στον Τραμπ τον έλεγχο του πετρελαίου που επιθυμούσε από καιρό"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+   "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+   "date": "2026-12-20T10:00:16+00:00",
+   "t": {
+    "pt": "Como o orgulho e a política contribuíram para a catástrofe das inundações no Nepal",
+    "es": "Cómo el orgullo y la política contribuyeron a la catástrofe de las inundaciones en Nepal",
+    "it": "Come l’orgoglio e la politica hanno contribuito alla catastrofe delle inondazioni in Nepal",
+    "zh": "骄傲和政治如何导致尼泊尔洪水灾难",
+    "fr": "Comment la fierté et la politique ont contribué à la catastrophe des inondations au Népal",
+    "ar": "كيف ساهم الفخر والسياسة في كارثة الفيضانات في نيبال",
+    "de": "Wie Stolz und Politik zur Flutkatastrophe in Nepal beitrugen",
+    "el": "Πώς η υπερηφάνεια και η πολιτική συνέβαλαν στην καταστροφή των πλημμυρών του Νεπάλ"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+   "url": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T09:23:15+00:00",
+   "t": {
+    "pt": "'Pássaro açougueiro' raro e mortal causa agitação na reserva natural",
+    "es": "Un raro y mortal 'pájaro carnicero' causa revuelo en una reserva natural",
+    "it": "Il raro e mortale \"uccello macellaio\" suscita scalpore nella riserva naturale",
+    "zh": "罕见且致命的“屠夫鸟”在自然保护区引起轰动",
+    "fr": "Un « oiseau boucher » rare et mortel fait sensation dans une réserve naturelle",
+    "ar": "\"طائر الجزار\" النادر والمميت يثير ضجة في المحمية الطبيعية",
+    "de": "Seltener und tödlicher „Metzgervogel“ sorgt im Naturschutzgebiet für Aufruhr",
+    "el": "Το σπάνιο και θανατηφόρο «χασάπηκο πουλί» προκαλεί σάλο στο φυσικό καταφύγιο"
+   }
+  },
   {
    "source": "BBC",
    "title": "Ancient woodland purchase expands nature reserve",
    "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-20T07:05:49+00:00",
-   "t": {}
+   "t": {
+    "pt": "Compra de floresta antiga expande reserva natural",
+    "es": "La compra de bosques antiguos amplía la reserva natural",
+    "it": "L'acquisto di antichi boschi amplia la riserva naturale",
+    "zh": "购买古代林地扩大自然保护区",
+    "fr": "L'achat d'anciennes forêts agrandit la réserve naturelle",
+    "ar": "شراء الغابات القديمة يوسع المحمية الطبيعية",
+    "de": "Durch den Kauf alter Wälder wird das Naturschutzgebiet erweitert",
+    "el": "Η αγορά αρχαίων δασών επεκτείνει το φυσικό καταφύγιο"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+   "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+   "date": "2026-12-20T07:00:02+00:00",
+   "t": {
+    "pt": "O custo de limpeza do depósito de lixo nuclear de Sellafield aumenta £ 40 bilhões em um ano",
+    "es": "El coste de limpieza del vertedero de residuos nucleares de Sellafield aumenta £40.000 millones en un año",
+    "it": "I costi di bonifica della discarica di rifiuti nucleari di Sellafield aumentano di 40 miliardi di sterline in un anno",
+    "zh": "塞拉菲尔德核废料场清理成本一年内飙升 400 亿英镑",
+    "fr": "Le coût du nettoyage de la décharge nucléaire de Sellafield grimpe de 40 milliards de livres sterling en un an",
+    "ar": "تكلفة تنظيف مكب النفايات النووية في سيلافيلد تقفز إلى 40 مليار جنيه استرليني في عام واحد",
+    "de": "Die Kosten für die Sanierung der Atommülldeponie in Sellafield steigen in einem Jahr um 40 Milliarden Pfund",
+    "el": "Το κόστος καθαρισμού της χωματερής πυρηνικών αποβλήτων του Sellafield εκτινάσσεται κατά 40 δισεκατομμύρια £ σε ένα χρόνο"
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
    "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
    "date": "2026-12-20T06:00:59+00:00",
-   "t": {}
+   "t": {
+    "pt": "Povo Ogiek do Quénia acusa cientistas de “roubo” devido a estudo sobre automedicação de elefantes",
+    "es": "El pueblo Ogiek de Kenia acusa a los científicos de “robo” por un estudio sobre la automedicación de elefantes",
+    "it": "Gli Ogiek del Kenya accusano gli scienziati di “rapina” per aver studiato l’automedicazione degli elefanti",
+    "zh": "肯尼亚奥吉克人指责科学家对大象自我治疗的研究进行“抢劫”",
+    "fr": "Le peuple Ogiek du Kenya accuse les scientifiques de « vol » suite à une étude sur l’automédication des éléphants",
+    "ar": "يتهم شعب الأوجيك في كينيا العلماء بـ \"السرقة\" أثناء إجراء دراسات على الأفيال التي تعالج نفسها بنفسها",
+    "de": "Das kenianische Ogiek-Volk wirft Wissenschaftlern „Raub“ im Rahmen einer Studie über sich selbst behandelnde Elefanten vor",
+    "el": "Οι κάτοικοι Ogiek της Κένυας κατηγορούν επιστήμονες για «ληστεία» λόγω μελέτης σε ελέφαντες που αυτοθεραπεύονται"
+   }
   },
   {
-   "source": "AL JAZEERA",
-   "title": "5.7 magnitude earthquake hits eastern Turkiye",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
-   "date": "2026-12-20T03:32:09+00:00",
-   "t": {}
+   "source": "GUARDIAN",
+   "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+   "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+   "date": "2026-12-20T03:07:36+00:00",
+   "t": {
+    "pt": "O príncipe William visitará a Austrália pela primeira vez em 13 anos, quando Sydney for nomeada anfitriã do prêmio Earthshot",
+    "es": "El príncipe William visitará Australia por primera vez en 13 años cuando Sydney sea nombrada anfitriona del premio Earthshot",
+    "it": "Il principe William visiterà l'Australia per la prima volta in 13 anni quando Sydney è stata nominata ospite del premio Earthshot",
+    "zh": "悉尼被任命为“地球行动”奖主办国，威廉王子将 13 年来首次访问澳大利亚",
+    "fr": "Le prince William s'apprête à se rendre en Australie pour la première fois en 13 ans alors que Sydney est nommée hôte du prix Earthshot",
+    "ar": "من المقرر أن يزور الأمير ويليام أستراليا لأول مرة منذ 13 عامًا حيث تم اختيار سيدني كمضيف لجائزة Earthshot",
+    "de": "Prinz William wird zum ersten Mal seit 13 Jahren Australien besuchen, da Sydney zum Gastgeber des Earthshot-Preises ernannt wurde",
+    "el": "Ο πρίγκιπας Γουίλιαμ θα επισκεφθεί την Αυστραλία για πρώτη φορά μετά από 13 χρόνια, καθώς το Σίδνεϊ ανακηρύχθηκε οικοδεσπότης του βραβείου Earthshot"
+   }
   },
   {
    "source": "BBC",
@@ -84,100 +239,6 @@
     "ar": "خسارة أميركا هي مكسب المناخ العالمي",
     "de": "Amerikas Verlust ist der Klimagewinn der Welt",
     "el": "Η απώλεια της Αμερικής είναι το κέρδος του κόσμου για το κλίμα"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-   "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-19T13:01:23+00:00",
-   "t": {
-    "pt": "Sydney sediará o Earthshot Prize ambiental de William em 2027",
-    "es": "Sydney acogerá el premio ambiental Earthshot de William en 2027",
-    "it": "Sydney ospiterà l'Earthshot Prize di William per l'ambiente nel 2027",
-    "zh": "悉尼将于 2027 年主办威廉环境地球挑战奖",
-    "fr": "Sydney accueillera le prix environnemental Earthshot de William en 2027",
-    "ar": "سيدني تستضيف جائزة ويليام إيرث شوت البيئية في عام 2027",
-    "de": "Sydney ist 2027 Gastgeber des Williams Environmental Earthshot Prize",
-    "el": "Το Σίδνεϊ θα φιλοξενήσει το περιβαλλοντικό βραβείο Earthshot του William το 2027"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
-   "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
-   "date": "2026-12-19T13:00:05+00:00",
-   "t": {
-    "pt": "Um El Niño recorde está aqui e está perturbando os mercados globais",
-    "es": "Un fenómeno récord de El Niño está aquí y está alterando los mercados globales",
-    "it": "È arrivato un record di El Niño e sta sconvolgendo i mercati globali",
-    "zh": "创纪录的厄尔尼诺现象来袭，正在扰乱全球市场",
-    "fr": "Un El Niño record est là et il perturbe les marchés mondiaux",
-    "ar": "لقد وصلت ظاهرة النينيو إلى مستويات قياسية، وهي تعطل الأسواق العالمية",
-    "de": "Ein Rekord-El Niño ist da und stört die globalen Märkte",
-    "el": "Ένα ρεκόρ Ελ Νίνιο είναι εδώ και αναστατώνει τις παγκόσμιες αγορές"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "The U.S. Banned Trichloroethylene, a Toxic Chemical. It’s Still on the Market.",
-   "url": "https://www.nytimes.com/2026/12/19/climate/trichloroethylene-chemical-ban-products.html",
-   "date": "2026-12-19T10:01:03+00:00",
-   "t": {
-    "pt": "Os EUA proibiram o tricloroetileno, um produto químico tóxico. Ainda está no mercado.",
-    "es": "Estados Unidos prohibió el tricloroetileno, una sustancia química tóxica. Todavía está en el mercado.",
-    "it": "Gli Stati Uniti hanno vietato il tricloroetilene, una sostanza chimica tossica. È ancora sul mercato.",
-    "zh": "美国禁止有毒化学品三氯乙烯。它仍在市场上。",
-    "fr": "Les États-Unis ont interdit le trichloroéthylène, un produit chimique toxique. Il est toujours sur le marché.",
-    "ar": "الولايات المتحدة تحظر استخدام ثلاثي كلورو إيثيلين، وهو مادة كيميائية سامة. لا يزال في السوق.",
-    "de": "Die USA haben Trichlorethylen, eine giftige Chemikalie, verboten. Es ist immer noch auf dem Markt.",
-    "el": "Οι ΗΠΑ απαγόρευσαν το τριχλωροαιθυλένιο, μια τοξική χημική ουσία. Είναι ακόμα στην αγορά."
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-   "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-   "date": "2026-12-19T06:49:56+00:00",
-   "t": {
-    "pt": "Deslizamento de terra mata 21 pessoas no Peru e El Niño causa estragos na América Latina",
-    "es": "Deslizamiento de tierra mata a 21 personas en Perú mientras El Niño causa estragos en América Latina",
-    "it": "Una frana uccide 21 persone in Perù mentre El Niño provoca il caos in America Latina",
-    "zh": "厄尔尼诺现象在拉丁美洲造成严重破坏，秘鲁山体滑坡已造成21人死亡",
-    "fr": "Un glissement de terrain fait 21 morts au Pérou alors qu'El Niño fait des ravages en Amérique latine",
-    "ar": "انهيار أرضي يقتل 21 شخصًا في بيرو بينما تسبب ظاهرة النينيو دمارًا في أمريكا اللاتينية",
-    "de": "Erdrutsch tötet 21 in Peru, während El Niño in Lateinamerika verheerende Schäden anrichtet",
-    "el": "Κατολίσθηση σκότωσε 21 στο Περού καθώς το Ελ Νίνιο προκαλεί όλεθρο στη Λατινική Αμερική"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Tell-tail signs: urban fox monitoring app aims to map their comings and goings",
-   "url": "https://www.theguardian.com/environment/2026/dec/19/urban-fox-monitoring-app-map",
-   "date": "2026-12-19T06:00:30+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Country diary: As a vicar, mid-December is the calm before the Christmas storm | Rev Simon Lockett",
-   "url": "https://www.theguardian.com/environment/2026/dec/19/country-diary-as-a-vicar-mid-december-is-the-calm-before-the-christmas-storm",
-   "date": "2026-12-19T05:30:27+00:00",
-   "t": {}
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Iran War Could Usher in a New Energy World Order",
-   "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-   "date": "2026-12-19T05:13:49+00:00",
-   "t": {
-    "pt": "A Guerra do Irã pode inaugurar uma Nova Ordem Mundial Energética",
-    "es": "La guerra con Irán podría marcar el comienzo de un nuevo orden mundial energético",
-    "it": "La guerra con l’Iran potrebbe inaugurare un nuovo ordine mondiale energetico",
-    "zh": "伊朗战争可能会迎来新的能源世界秩序",
-    "fr": "La guerre en Iran pourrait ouvrir la voie à un nouvel ordre énergétique mondial",
-    "ar": "حرب إيران قد تؤذن بنشوء نظام عالمي جديد للطاقة",
-    "de": "Der Iran-Krieg könnte eine neue Energie-Weltordnung einleiten",
-    "el": "Ο πόλεμος του Ιράν θα μπορούσε να οδηγήσει σε μια νέα ενεργειακή παγκόσμια τάξη"
    }
   },
   {
@@ -322,22 +383,6 @@
     "ar": "تم تعزيز تحول الطاقة في ألمانيا من خلال أول طريق سريع للكهرباء",
     "de": "Deutschlands Energiewende wird durch die erste Stromautobahn vorangetrieben",
     "el": "Η ενεργειακή μετάβαση της Γερμανίας ενισχύθηκε από τον πρώτο αυτοκινητόδρομο ηλεκτρικής ενέργειας"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Climate loss and damage fund exists, but the money doesn't",
-   "url": "https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-11-25T09:49:00+00:00",
-   "t": {
-    "pt": "O fundo para perdas e danos climáticos existe, mas o dinheiro não",
-    "es": "Existe un fondo para pérdidas y daños climáticos, pero el dinero no",
-    "it": "Il fondo per le perdite e i danni climatici esiste, ma i soldi no",
-    "zh": "气候损失和损害基金存在，但资金不存在",
-    "fr": "Un fonds pour les pertes et dommages climatiques existe, mais pas l’argent",
-    "ar": "صندوق الخسائر والأضرار المناخية موجود، لكن الأموال غير موجودة",
-    "de": "Der Fonds für Klimaverluste und -schäden existiert, das Geld jedoch nicht",
-    "el": "Ταμείο για την απώλεια και τη ζημιά του κλίματος υπάρχει, αλλά τα χρήματα δεν υπάρχουν"
    }
   }
  ]
