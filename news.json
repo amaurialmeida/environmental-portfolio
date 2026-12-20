@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-20T19:18:43.796986+00:00",
+ "updated": "2026-12-20T23:29:49.376725+00:00",
  "items": [
+  {
+   "source": "NYTIMES",
+   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+   "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "date": "2026-12-20T20:59:44+00:00",
+   "t": {
+    "pt": "Venezuela deu a Trump o controle sobre o petróleo que ele há muito cobiçava",
+    "es": "Venezuela le dio a Trump el control sobre el petróleo que tanto ha codiciado",
+    "it": "Il Venezuela ha dato a Trump il controllo sul petrolio che desiderava da tempo",
+    "zh": "委内瑞拉让特朗普获得了他梦寐以求的石油控制权",
+    "fr": "Le Venezuela a donné à Trump le contrôle du pétrole qu’il convoitait depuis longtemps",
+    "ar": "منحت فنزويلا ترامب السيطرة على النفط الذي كان يطمع فيه منذ فترة طويلة",
+    "de": "Venezuela gab Trump die Kontrolle über das Öl, die er sich schon lange gewünscht hatte",
+    "el": "Η Βενεζουέλα έδωσε στον Τραμπ τον έλεγχο του πετρελαίου που επιθυμούσε από καιρό"
+   }
+  },
   {
    "source": "NYTIMES",
    "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
@@ -63,22 +79,6 @@
     "ar": "في عهد ترامب، تعثرت الجهود المبذولة للتخلص من المتفجرات العسكرية",
     "de": "Unter Trump sind die Bemühungen zur Beseitigung militärischer Sprengstoffe ins Stocken geraten",
     "el": "Επί Τραμπ, οι προσπάθειες απόρριψης στρατιωτικών εκρηκτικών έχουν σταματήσει"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-   "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-   "date": "2026-12-20T10:00:39+00:00",
-   "t": {
-    "pt": "Venezuela deu a Trump o controle sobre o petróleo que ele há muito cobiçava",
-    "es": "Venezuela le dio a Trump el control sobre el petróleo que tanto ha codiciado",
-    "it": "Il Venezuela ha dato a Trump il controllo sul petrolio che desiderava da tempo",
-    "zh": "委内瑞拉让特朗普获得了他梦寐以求的石油控制权",
-    "fr": "Le Venezuela a donné à Trump le contrôle du pétrole qu’il convoitait depuis longtemps",
-    "ar": "منحت فنزويلا ترامب السيطرة على النفط الذي كان يطمع فيه منذ فترة طويلة",
-    "de": "Venezuela gab Trump die Kontrolle über das Öl, die er sich schon lange gewünscht hatte",
-    "el": "Η Βενεζουέλα έδωσε στον Τραμπ τον έλεγχο του πετρελαίου που επιθυμούσε από καιρό"
    }
   },
   {
