@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-19T23:01:43.695638+00:00",
+ "updated": "2026-12-20T01:53:58.591704+00:00",
  "items": [
+  {
+   "source": "BBC",
+   "title": "Discovering birdsong's secret language during my painful year",
+   "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T00:17:49+00:00",
+   "t": {
+    "pt": "Descobrindo a linguagem secreta do canto dos pássaros durante meu ano doloroso",
+    "es": "Descubriendo el lenguaje secreto del canto de los pájaros durante mi año doloroso",
+    "it": "Alla scoperta del linguaggio segreto del canto degli uccelli durante il mio doloroso anno",
+    "zh": "在我痛苦的一年里发现鸟鸣的秘密语言",
+    "fr": "Découvrir le langage secret du chant des oiseaux au cours de ma douloureuse année",
+    "ar": "اكتشاف لغة العصافير السرية خلال عامي المؤلم",
+    "de": "Während meines schmerzhaften Jahres habe ich die geheime Sprache des Vogelgesangs entdeckt",
+    "el": "Ανακαλύπτω τη μυστική γλώσσα του τραγουδιού των πουλιών κατά τη διάρκεια της οδυνηρής μου χρονιάς"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+   "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+   "date": "2026-12-19T23:43:01+00:00",
+   "t": {
+    "pt": "Até onde é preciso voltar no tempo para encontrar uma Austrália tão quente quanto 2026? Árvores antigas oferecem pistas",
+    "es": "¿Qué tan atrás en el tiempo hay que retroceder para encontrar una Australia tan calurosa como 2026? Los árboles centenarios ofrecen pistas",
+    "it": "Quanto indietro nel tempo bisogna andare per trovare un'Australia calda come il 2026? Gli alberi secolari offrono indizi",
+    "zh": "你要追溯到多久以前才能找到 2026 年那样炎热的澳大利亚？古树提供线索",
+    "fr": "Jusqu’où faut-il remonter dans le temps pour trouver une Australie aussi chaude qu’en 2026 ? Les arbres centenaires offrent des indices",
+    "ar": "إلى أي مدى يتعين عليك العودة بالزمن للعثور على أستراليا ساخنة مثل عام 2026؟ الأشجار القديمة تقدم أدلة",
+    "de": "Wie weit muss man in der Zeit zurückgehen, um ein so heißes Australien wie 2026 zu finden? Alte Bäume geben Hinweise",
+    "el": "Πόσο πίσω στο χρόνο πρέπει να πάτε για να βρείτε μια Αυστραλία τόσο καυτή όσο το 2026; Τα αρχαία δέντρα προσφέρουν ενδείξεις"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
+   "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+   "date": "2026-12-19T23:39:51+00:00",
+   "t": {
+    "pt": "Príncipe William nomeia Sydney como anfitriã do prêmio Earthshot 2027, com a região ‘subindo para enfrentar’ os desafios enfrentados pelo planeta",
+    "es": "El príncipe William nombra a Sídney sede del premio Earthshot 2027 y la región está “a la altura de los desafíos” que enfrenta el planeta",
+    "it": "Il principe William nomina Sydney come ospite del premio Earthshot 2027 con la regione che “è in grado di affrontare” le sfide che il pianeta deve affrontare",
+    "zh": "威廉王子指定悉尼为 2027 年 Earthshot 奖举办地，该地区“奋起应对”地球面临的挑战",
+    "fr": "Le prince William nomme Sydney hôte du prix Earthshot 2027, la région étant « prête à relever » les défis auxquels la planète est confrontée",
+    "ar": "الأمير ويليام يختار سيدني كمضيف لجائزة إيرث شوت لعام 2027 مع المنطقة \"التي ترتقي لمواجهة\" التحديات التي تواجه الكوكب",
+    "de": "Prinz William ernennt Sydney zum Gastgeber des Earthshot-Preises 2027, da die Region „sich bereit erklärt, sich den Herausforderungen unseres Planeten zu stellen“.",
+    "el": "Ο πρίγκιπας Γουίλιαμ ορίζει το Σίδνεϊ ως οικοδεσπότη του βραβείου Earthshot 2027 με την περιοχή να «αναδύεται για να ανταποκριθεί» στις προκλήσεις που αντιμετωπίζει ο πλανήτης"
+   }
+  },
   {
    "source": "DW",
    "title": "Chile suspends Anglo American copper mine after pollution spill",
@@ -31,22 +79,6 @@
     "ar": "أطول فترة جفاف تشهدها ويلز منذ 20 عامًا تنتهي",
     "de": "Die längste Dürre in Wales seit 20 Jahren geht zu Ende",
     "el": "Η μεγαλύτερη ξηρασία της Ουαλίας τα τελευταία 20 χρόνια φτάνει στο τέλος της"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
-   "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-   "date": "2026-12-19T19:00:45+00:00",
-   "t": {
-    "pt": "Os antigos pinheiros da Tasmânia revelam 2.000 anos de temperaturas de verão – e um aumento dramático recente",
-    "es": "Los pinos centenarios de Tasmania revelan 2.000 años de temperaturas de verano y un espectacular aumento reciente",
-    "it": "Gli antichi pini della Tasmania rivelano 2.000 anni di temperature estive – e un drammatico aumento recente",
-    "zh": "塔斯马尼亚的古老松树揭示了 2000 年来的夏季气温 - 以及最近的急剧上升",
-    "fr": "Les pins centenaires de Tasmanie révèlent des températures estivales de 2 000 ans – et une hausse récente spectaculaire",
-    "ar": "تكشف أشجار الصنوبر القديمة في تسمانيا عن 2000 عام من درجات الحرارة في الصيف - وارتفاعًا كبيرًا مؤخرًا",
-    "de": "Tasmaniens alte Kiefern zeugen von 2.000 Jahren Sommertemperaturen – und einem dramatischen Anstieg in letzter Zeit",
-    "el": "Τα αρχαία πεύκα της Τασμανίας αποκαλύπτουν 2.000 χρόνια καλοκαιρινών θερμοκρασιών - και μια δραματική πρόσφατη άνοδο"
    }
   },
   {
@@ -130,22 +162,6 @@
    }
   },
   {
-   "source": "BBC",
-   "title": "The growing appeal of a handmade Christmas",
-   "url": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-19T07:15:33+00:00",
-   "t": {
-    "pt": "O apelo crescente de um Natal feito à mão",
-    "es": "El creciente atractivo de una Navidad hecha a mano",
-    "it": "Il fascino crescente di un Natale fatto a mano",
-    "zh": "手工圣诞节的吸引力越来越大",
-    "fr": "L’attrait croissant d’un Noël fait main",
-    "ar": "الجاذبية المتزايدة لعيد الميلاد المصنوع يدويًا",
-    "de": "Der wachsende Reiz eines handgemachten Weihnachtsfestes",
-    "el": "Η αυξανόμενη απήχηση των χειροποίητων Χριστουγέννων"
-   }
-  },
-  {
    "source": "GUARDIAN",
    "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
    "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
@@ -191,22 +207,6 @@
     "ar": "اكتشف العلماء أول حيوان ثديي بري جديد في الولايات المتحدة منذ 88 عامًا",
     "de": "Wissenschaftler entdecken das erste neue Landsäugetier in den USA seit 88 Jahren",
     "el": "Οι επιστήμονες ανακάλυψαν το πρώτο νέο χερσαίο θηλαστικό στις ΗΠΑ εδώ και 88 χρόνια"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "How are forests responding to global heating? Tree ring data has encouraging results",
-   "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
-   "date": "2026-12-18T19:00:15+00:00",
-   "t": {
-    "pt": "Como estão as florestas a responder ao aquecimento global? Os dados dos anéis das árvores têm resultados encorajadores",
-    "es": "¿Cómo están respondiendo los bosques al calentamiento global? Los datos sobre los anillos de los árboles tienen resultados alentadores",
-    "it": "Come stanno rispondendo le foreste al riscaldamento globale? I dati sugli anelli degli alberi hanno risultati incoraggianti",
-    "zh": "森林如何应对全球变暖？树木年轮数据取得令人鼓舞的结果",
-    "fr": "Comment les forêts réagissent-elles au réchauffement climatique ? Les données sur les cernes des arbres donnent des résultats encourageants",
-    "ar": "كيف تستجيب الغابات للاحترار العالمي؟ بيانات حلقات الشجرة لها نتائج مشجعة",
-    "de": "Wie reagieren Wälder auf die globale Erwärmung? Baumringdaten liefern ermutigende Ergebnisse",
-    "el": "Πώς ανταποκρίνονται τα δάση στην παγκόσμια θέρμανση; Τα δεδομένα των δακτυλίων δέντρων έχουν ενθαρρυντικά αποτελέσματα"
    }
   },
   {
