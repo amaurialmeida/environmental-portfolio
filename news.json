@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-20T14:29:55.371432+00:00",
+ "updated": "2026-12-20T19:18:43.796986+00:00",
  "items": [
+  {
+   "source": "NYTIMES",
+   "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+   "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+   "date": "2026-12-20T18:41:30+00:00",
+   "t": {
+    "pt": "Como o orgulho e a política contribuíram para a catástrofe das inundações no Nepal",
+    "es": "Cómo el orgullo y la política contribuyeron a la catástrofe de las inundaciones en Nepal",
+    "it": "Come l’orgoglio e la politica hanno contribuito alla catastrofe delle inondazioni in Nepal",
+    "zh": "骄傲和政治如何导致尼泊尔洪水灾难",
+    "fr": "Comment la fierté et la politique ont contribué à la catastrophe des inondations au Népal",
+    "ar": "كيف ساهم الفخر والسياسة في كارثة الفيضانات في نيبال",
+    "de": "Wie Stolz und Politik zur Flutkatastrophe in Nepal beitrugen",
+    "el": "Πώς η υπερηφάνεια και η πολιτική συνέβαλαν στην καταστροφή των πλημμυρών του Νεπάλ"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Storm to cause 'problems with Christmas travel' in the US",
+   "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T18:20:30+00:00",
+   "t": {
+    "pt": "Tempestade causará ‘problemas com viagens de Natal’ nos EUA",
+    "es": "Tormenta causará \"problemas con los viajes navideños\" en EE.UU.",
+    "it": "La tempesta causerà “problemi con i viaggi di Natale” negli Stati Uniti",
+    "zh": "风暴将在美国造成“圣诞旅行问题”",
+    "fr": "La tempête va causer des « problèmes avec les voyages de Noël » aux États-Unis",
+    "ar": "العاصفة تسبب \"مشاكل في السفر في عيد الميلاد\" في الولايات المتحدة",
+    "de": "Sturm verursacht „Probleme mit Weihnachtsreisen“ in den USA",
+    "el": "Η καταιγίδα θα προκαλέσει «προβλήματα με τα χριστουγεννιάτικα ταξίδια» στις ΗΠΑ"
+   }
+  },
   {
    "source": "GUARDIAN",
    "title": "The world’s most colossal trees have survived it all. Now they face an unprecedented foe",
@@ -15,38 +47,6 @@
     "ar": "لقد نجت الأشجار الأكثر ضخامة في العالم من كل شيء. والآن يواجهون عدوًا غير مسبوق",
     "de": "Die größten Bäume der Welt haben das alles überlebt. Jetzt stehen sie einem beispiellosen Feind gegenüber",
     "el": "Τα πιο κολοσσιαία δέντρα του κόσμου τα έχουν επιβιώσει όλα. Τώρα αντιμετωπίζουν έναν άνευ προηγουμένου εχθρό"
-   }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "New Zealand eye drought-breaking victory in second Test against Australia",
-   "url": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
-   "date": "2026-12-20T10:59:25+00:00",
-   "t": {
-    "pt": "Vitória da Nova Zelândia para quebrar a seca no segundo teste contra a Austrália",
-    "es": "Nueva Zelanda espera una victoria que rompa la sequía en la segunda prueba contra Australia",
-    "it": "La Nuova Zelanda osserva la vittoria contro la siccità nel secondo test contro l'Australia",
-    "zh": "新西兰在对阵澳大利亚的第二次测试中取得突破干旱的胜利",
-    "fr": "La Nouvelle-Zélande vise une victoire contre la sécheresse lors du deuxième test contre l'Australie",
-    "ar": "نيوزيلندا تتطلع إلى تحقيق النصر في مواجهة الجفاف في الاختبار الثاني ضد أستراليا",
-    "de": "Neuseeland erwartet im zweiten Test gegen Australien einen bahnbrechenden Sieg",
-    "el": "Νίκη της ξηρασίας της Νέας Ζηλανδίας στο δεύτερο τεστ εναντίον της Αυστραλίας"
-   }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
-   "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
-   "date": "2026-12-20T10:05:09+00:00",
-   "t": {
-    "pt": "Enorme tempestade ameaçando viagens de Natal na Costa Leste dos EUA: O que saber",
-    "es": "Enorme tormenta amenaza los viajes navideños en la costa este de EE. UU.: lo que hay que saber",
-    "it": "Enorme tempesta che minaccia i viaggi di Natale sulla costa orientale degli Stati Uniti: cosa sapere",
-    "zh": "巨大风暴威胁美国东海岸的圣诞旅行：需要了解什么",
-    "fr": "Une énorme tempête menace les voyages de Noël sur la côte est des États-Unis : ce qu'il faut savoir",
-    "ar": "عاصفة ضخمة تهدد السفر في عيد الميلاد على الساحل الشرقي للولايات المتحدة: ما يجب معرفته",
-    "de": "Riesiger Sturm bedroht Weihnachtsreisen an der Ostküste der USA: Was Sie wissen sollten",
-    "el": "Τεράστια καταιγίδα απειλεί τα χριστουγεννιάτικα ταξίδια στην ανατολική ακτή των ΗΠΑ: Τι πρέπει να γνωρίζετε"
    }
   },
   {
@@ -69,7 +69,7 @@
    "source": "NYTIMES",
    "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
    "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-   "date": "2026-12-20T10:00:38+00:00",
+   "date": "2026-12-20T10:00:39+00:00",
    "t": {
     "pt": "Venezuela deu a Trump o controle sobre o petróleo que ele há muito cobiçava",
     "es": "Venezuela le dio a Trump el control sobre el petróleo que tanto ha codiciado",
@@ -79,22 +79,6 @@
     "ar": "منحت فنزويلا ترامب السيطرة على النفط الذي كان يطمع فيه منذ فترة طويلة",
     "de": "Venezuela gab Trump die Kontrolle über das Öl, die er sich schon lange gewünscht hatte",
     "el": "Η Βενεζουέλα έδωσε στον Τραμπ τον έλεγχο του πετρελαίου που επιθυμούσε από καιρό"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
-   "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
-   "date": "2026-12-20T10:00:16+00:00",
-   "t": {
-    "pt": "Como o orgulho e a política contribuíram para a catástrofe das inundações no Nepal",
-    "es": "Cómo el orgullo y la política contribuyeron a la catástrofe de las inundaciones en Nepal",
-    "it": "Come l’orgoglio e la politica hanno contribuito alla catastrofe delle inondazioni in Nepal",
-    "zh": "骄傲和政治如何导致尼泊尔洪水灾难",
-    "fr": "Comment la fierté et la politique ont contribué à la catastrophe des inondations au Népal",
-    "ar": "كيف ساهم الفخر والسياسة في كارثة الفيضانات في نيبال",
-    "de": "Wie Stolz und Politik zur Flutkatastrophe in Nepal beitrugen",
-    "el": "Πώς η υπερηφάνεια και η πολιτική συνέβαλαν στην καταστροφή των πλημμυρών του Νεπάλ"
    }
   },
   {
@@ -207,22 +191,6 @@
     "ar": "تشيلي تعلق منجم النحاس الأنجلو أمريكان بعد تسرب التلوث",
     "de": "Chile sperrt anglo-amerikanisches Kupferbergwerk nach Umweltverschmutzung",
     "el": "Η Χιλή ανέστειλε το αγγλοαμερικανικό ορυχείο χαλκού μετά από διαρροή ρύπανσης"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Wales' longest drought in 20 years comes to an end",
-   "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-19T19:17:14+00:00",
-   "t": {
-    "pt": "A seca mais longa do País de Gales em 20 anos chega ao fim",
-    "es": "La sequía más larga de Gales en 20 años llega a su fin",
-    "it": "La siccità più lunga degli ultimi 20 anni nel Galles è giunta al termine",
-    "zh": "威尔士20年来最长的干旱即将结束",
-    "fr": "La plus longue sécheresse au Pays de Galles depuis 20 ans touche à sa fin",
-    "ar": "أطول فترة جفاف تشهدها ويلز منذ 20 عامًا تنتهي",
-    "de": "Die längste Dürre in Wales seit 20 Jahren geht zu Ende",
-    "el": "Η μεγαλύτερη ξηρασία της Ουαλίας τα τελευταία 20 χρόνια φτάνει στο τέλος της"
    }
   },
   {
@@ -383,6 +351,22 @@
     "ar": "تم تعزيز تحول الطاقة في ألمانيا من خلال أول طريق سريع للكهرباء",
     "de": "Deutschlands Energiewende wird durch die erste Stromautobahn vorangetrieben",
     "el": "Η ενεργειακή μετάβαση της Γερμανίας ενισχύθηκε από τον πρώτο αυτοκινητόδρομο ηλεκτρικής ενέργειας"
+   }
+  },
+  {
+   "source": "DW",
+   "title": "Climate loss and damage fund exists, but the money doesn't",
+   "url": "https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-11-25T09:49:00+00:00",
+   "t": {
+    "pt": "O fundo para perdas e danos climáticos existe, mas o dinheiro não",
+    "es": "Existe un fondo para pérdidas y daños climáticos, pero el dinero no",
+    "it": "Il fondo per le perdite e i danni climatici esiste, ma i soldi no",
+    "zh": "气候损失和损害基金存在，但资金不存在",
+    "fr": "Un fonds pour les pertes et dommages climatiques existe, mais pas l’argent",
+    "ar": "صندوق الخسائر والأضرار المناخية موجود، لكن الأموال غير موجودة",
+    "de": "Der Fonds für Klimaverluste und -schäden existiert, das Geld jedoch nicht",
+    "el": "Ταμείο για την απώλεια και τη ζημιά του κλίματος υπάρχει, αλλά τα χρήματα δεν υπάρχουν"
    }
   }
  ]
