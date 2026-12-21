@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-20T23:29:49.376725+00:00",
+ "updated": "2026-12-21T05:32:06.465831+00:00",
  "items": [
+  {
+   "source": "GUARDIAN",
+   "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+   "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+   "date": "2026-12-21T04:51:16+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "If Scaring People on Climate Change Didn’t Work, What Will?",
+   "url": "https://www.nytimes.com/video/opinion/100000011344058/if-scaring-people-on-climate-change-didnt-work-what-will.html",
+   "date": "2026-12-21T03:02:40+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "America’s Loss Is the World’s Climate Gain",
+   "url": "https://www.nytimes.com/video/opinion/100000011344061/americas-loss-is-the-worlds-climate-gain.html",
+   "date": "2026-12-21T03:02:24+00:00",
+   "t": {
+    "pt": "A perda da América é o ganho climático do mundo",
+    "es": "La pérdida de Estados Unidos es la ganancia climática del mundo",
+    "it": "La perdita dell’America è il guadagno climatico del mondo",
+    "zh": "美国的损失是世界气候的收益",
+    "fr": "La perte de l’Amérique est le gain climatique du monde",
+    "ar": "خسارة أميركا هي مكسب المناخ العالمي",
+    "de": "Amerikas Verlust ist der Klimagewinn der Welt",
+    "el": "Η απώλεια της Αμερικής είναι το κέρδος του κόσμου για το κλίμα"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+   "date": "2026-12-21T02:46:13+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "US braces for storm that could bring Christmas travel disruption",
+   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T02:09:25+00:00",
+   "t": {}
+  },
   {
    "source": "NYTIMES",
    "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
@@ -15,22 +59,6 @@
     "ar": "منحت فنزويلا ترامب السيطرة على النفط الذي كان يطمع فيه منذ فترة طويلة",
     "de": "Venezuela gab Trump die Kontrolle über das Öl, die er sich schon lange gewünscht hatte",
     "el": "Η Βενεζουέλα έδωσε στον Τραμπ τον έλεγχο του πετρελαίου που επιθυμούσε από καιρό"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
-   "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
-   "date": "2026-12-20T18:41:30+00:00",
-   "t": {
-    "pt": "Como o orgulho e a política contribuíram para a catástrofe das inundações no Nepal",
-    "es": "Cómo el orgullo y la política contribuyeron a la catástrofe de las inundaciones en Nepal",
-    "it": "Come l’orgoglio e la politica hanno contribuito alla catastrofe delle inondazioni in Nepal",
-    "zh": "骄傲和政治如何导致尼泊尔洪水灾难",
-    "fr": "Comment la fierté et la politique ont contribué à la catastrophe des inondations au Népal",
-    "ar": "كيف ساهم الفخر والسياسة في كارثة الفيضانات في نيبال",
-    "de": "Wie Stolz und Politik zur Flutkatastrophe in Nepal beitrugen",
-    "el": "Πώς η υπερηφάνεια και η πολιτική συνέβαλαν στην καταστροφή των πλημμυρών του Νεπάλ"
    }
   },
   {
@@ -63,22 +91,6 @@
     "ar": "لقد نجت الأشجار الأكثر ضخامة في العالم من كل شيء. والآن يواجهون عدوًا غير مسبوق",
     "de": "Die größten Bäume der Welt haben das alles überlebt. Jetzt stehen sie einem beispiellosen Feind gegenüber",
     "el": "Τα πιο κολοσσιαία δέντρα του κόσμου τα έχουν επιβιώσει όλα. Τώρα αντιμετωπίζουν έναν άνευ προηγουμένου εχθρό"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Under Trump, Efforts to Dispose of Military Explosives Have Stalled",
-   "url": "https://www.nytimes.com/2026/12/20/climate/military-explosives-open-detonation-trump.html",
-   "date": "2026-12-20T10:01:05+00:00",
-   "t": {
-    "pt": "Sob Trump, os esforços para eliminar explosivos militares estagnaram",
-    "es": "Bajo Trump, los esfuerzos para eliminar los explosivos militares se han estancado",
-    "it": "Sotto Trump, gli sforzi per smaltire gli esplosivi militari si sono arrestati",
-    "zh": "在特朗普的领导下，处理军用爆炸物的努力陷入停滞",
-    "fr": "Sous Trump, les efforts visant à éliminer les explosifs militaires sont au point mort",
-    "ar": "في عهد ترامب، تعثرت الجهود المبذولة للتخلص من المتفجرات العسكرية",
-    "de": "Unter Trump sind die Bemühungen zur Beseitigung militärischer Sprengstoffe ins Stocken geraten",
-    "el": "Επί Τραμπ, οι προσπάθειες απόρριψης στρατιωτικών εκρηκτικών έχουν σταματήσει"
    }
   },
   {
@@ -146,38 +158,6 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
-   "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-   "date": "2026-12-20T03:07:36+00:00",
-   "t": {
-    "pt": "O príncipe William visitará a Austrália pela primeira vez em 13 anos, quando Sydney for nomeada anfitriã do prêmio Earthshot",
-    "es": "El príncipe William visitará Australia por primera vez en 13 años cuando Sydney sea nombrada anfitriona del premio Earthshot",
-    "it": "Il principe William visiterà l'Australia per la prima volta in 13 anni quando Sydney è stata nominata ospite del premio Earthshot",
-    "zh": "悉尼被任命为“地球行动”奖主办国，威廉王子将 13 年来首次访问澳大利亚",
-    "fr": "Le prince William s'apprête à se rendre en Australie pour la première fois en 13 ans alors que Sydney est nommée hôte du prix Earthshot",
-    "ar": "من المقرر أن يزور الأمير ويليام أستراليا لأول مرة منذ 13 عامًا حيث تم اختيار سيدني كمضيف لجائزة Earthshot",
-    "de": "Prinz William wird zum ersten Mal seit 13 Jahren Australien besuchen, da Sydney zum Gastgeber des Earthshot-Preises ernannt wurde",
-    "el": "Ο πρίγκιπας Γουίλιαμ θα επισκεφθεί την Αυστραλία για πρώτη φορά μετά από 13 χρόνια, καθώς το Σίδνεϊ ανακηρύχθηκε οικοδεσπότης του βραβείου Earthshot"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Discovering birdsong's secret language during my painful year",
-   "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-20T00:17:49+00:00",
-   "t": {
-    "pt": "Descobrindo a linguagem secreta do canto dos pássaros durante meu ano doloroso",
-    "es": "Descubriendo el lenguaje secreto del canto de los pájaros durante mi año doloroso",
-    "it": "Alla scoperta del linguaggio segreto del canto degli uccelli durante il mio doloroso anno",
-    "zh": "在我痛苦的一年里发现鸟鸣的秘密语言",
-    "fr": "Découvrir le langage secret du chant des oiseaux au cours de ma douloureuse année",
-    "ar": "اكتشاف لغة العصافير السرية خلال عامي المؤلم",
-    "de": "Während meines schmerzhaften Jahres habe ich die geheime Sprache des Vogelgesangs entdeckt",
-    "el": "Ανακαλύπτω τη μυστική γλώσσα του τραγουδιού των πουλιών κατά τη διάρκεια της οδυνηρής μου χρονιάς"
-   }
-  },
-  {
    "source": "DW",
    "title": "Chile suspends Anglo American copper mine after pollution spill",
    "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
@@ -191,22 +171,6 @@
     "ar": "تشيلي تعلق منجم النحاس الأنجلو أمريكان بعد تسرب التلوث",
     "de": "Chile sperrt anglo-amerikanisches Kupferbergwerk nach Umweltverschmutzung",
     "el": "Η Χιλή ανέστειλε το αγγλοαμερικανικό ορυχείο χαλκού μετά από διαρροή ρύπανσης"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "America’s Loss Is the World’s Climate Gain",
-   "url": "https://www.nytimes.com/video/opinion/100000011344061/americas-loss-is-the-worlds-climate-gain.html",
-   "date": "2026-12-19T14:20:59+00:00",
-   "t": {
-    "pt": "A perda da América é o ganho climático do mundo",
-    "es": "La pérdida de Estados Unidos es la ganancia climática del mundo",
-    "it": "La perdita dell’America è il guadagno climatico del mondo",
-    "zh": "美国的损失是世界气候的收益",
-    "fr": "La perte de l’Amérique est le gain climatique du monde",
-    "ar": "خسارة أميركا هي مكسب المناخ العالمي",
-    "de": "Amerikas Verlust ist der Klimagewinn der Welt",
-    "el": "Η απώλεια της Αμερικής είναι το κέρδος του κόσμου για το κλίμα"
    }
   },
   {
