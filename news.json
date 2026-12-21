@@ -1,11 +1,67 @@
 {
- "updated": "2026-12-21T05:32:06.465831+00:00",
+ "updated": "2026-12-21T15:07:28.118211+00:00",
  "items": [
   {
+   "source": "BBC",
+   "title": "How to spot the peak of the Ursid meteor shower this week",
+   "url": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T15:00:51+00:00",
+   "t": {}
+  },
+  {
    "source": "GUARDIAN",
-   "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-   "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-   "date": "2026-12-21T04:51:16+00:00",
+   "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+   "date": "2026-12-21T14:00:39+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Scientists make recyclable plastic from carbon dioxide in double advance",
+   "url": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
+   "date": "2026-12-21T13:00:36+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+   "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T12:47:35+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "US braces for storm that could bring Christmas travel disruption",
+   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T12:46:25+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "He was a climate change warrior in the Senate. Then he championed Trump’s permitting law",
+   "url": "https://www.theguardian.com/environment/2026/dec/21/sheldon-whitehouse-senate-baaja-climate",
+   "date": "2026-12-21T12:00:35+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Darwin’s ‘tree of life’ sketch evolves into a garden at Cambridge college",
+   "url": "https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college",
+   "date": "2026-12-21T11:00:34+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Sunrise vigil remembers trees felled by developers",
+   "url": "https://www.bbc.co.uk/news/articles/cmx28822q3zpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T10:10:25+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
+   "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
+   "date": "2026-12-21T10:00:38+00:00",
    "t": {}
   },
   {
@@ -37,141 +93,6 @@
    "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
    "date": "2026-12-21T02:46:13+00:00",
    "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "US braces for storm that could bring Christmas travel disruption",
-   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-21T02:09:25+00:00",
-   "t": {}
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-   "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-   "date": "2026-12-20T20:59:44+00:00",
-   "t": {
-    "pt": "Venezuela deu a Trump o controle sobre o petróleo que ele há muito cobiçava",
-    "es": "Venezuela le dio a Trump el control sobre el petróleo que tanto ha codiciado",
-    "it": "Il Venezuela ha dato a Trump il controllo sul petrolio che desiderava da tempo",
-    "zh": "委内瑞拉让特朗普获得了他梦寐以求的石油控制权",
-    "fr": "Le Venezuela a donné à Trump le contrôle du pétrole qu’il convoitait depuis longtemps",
-    "ar": "منحت فنزويلا ترامب السيطرة على النفط الذي كان يطمع فيه منذ فترة طويلة",
-    "de": "Venezuela gab Trump die Kontrolle über das Öl, die er sich schon lange gewünscht hatte",
-    "el": "Η Βενεζουέλα έδωσε στον Τραμπ τον έλεγχο του πετρελαίου που επιθυμούσε από καιρό"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Storm to cause 'problems with Christmas travel' in the US",
-   "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-20T18:20:30+00:00",
-   "t": {
-    "pt": "Tempestade causará ‘problemas com viagens de Natal’ nos EUA",
-    "es": "Tormenta causará \"problemas con los viajes navideños\" en EE.UU.",
-    "it": "La tempesta causerà “problemi con i viaggi di Natale” negli Stati Uniti",
-    "zh": "风暴将在美国造成“圣诞旅行问题”",
-    "fr": "La tempête va causer des « problèmes avec les voyages de Noël » aux États-Unis",
-    "ar": "العاصفة تسبب \"مشاكل في السفر في عيد الميلاد\" في الولايات المتحدة",
-    "de": "Sturm verursacht „Probleme mit Weihnachtsreisen“ in den USA",
-    "el": "Η καταιγίδα θα προκαλέσει «προβλήματα με τα χριστουγεννιάτικα ταξίδια» στις ΗΠΑ"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "The world’s most colossal trees have survived it all. Now they face an unprecedented foe",
-   "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/20/giant-sequoia-tree-megafires",
-   "date": "2026-12-20T12:00:11+00:00",
-   "t": {
-    "pt": "As árvores mais colossais do mundo sobreviveram a tudo. Agora eles enfrentam um inimigo sem precedentes",
-    "es": "Los árboles más colosales del mundo han sobrevivido a todo. Ahora se enfrentan a un enemigo sin precedentes.",
-    "it": "Gli alberi più colossali del mondo sono sopravvissuti a tutto. Ora devono affrontare un nemico senza precedenti",
-    "zh": "世界上最大的树木安然度过了这一切。现在他们面临着前所未有的敌人",
-    "fr": "Les arbres les plus colossaux du monde ont survécu à tout cela. Maintenant, ils font face à un ennemi sans précédent",
-    "ar": "لقد نجت الأشجار الأكثر ضخامة في العالم من كل شيء. والآن يواجهون عدوًا غير مسبوق",
-    "de": "Die größten Bäume der Welt haben das alles überlebt. Jetzt stehen sie einem beispiellosen Feind gegenüber",
-    "el": "Τα πιο κολοσσιαία δέντρα του κόσμου τα έχουν επιβιώσει όλα. Τώρα αντιμετωπίζουν έναν άνευ προηγουμένου εχθρό"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
-   "url": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-20T09:23:15+00:00",
-   "t": {
-    "pt": "'Pássaro açougueiro' raro e mortal causa agitação na reserva natural",
-    "es": "Un raro y mortal 'pájaro carnicero' causa revuelo en una reserva natural",
-    "it": "Il raro e mortale \"uccello macellaio\" suscita scalpore nella riserva naturale",
-    "zh": "罕见且致命的“屠夫鸟”在自然保护区引起轰动",
-    "fr": "Un « oiseau boucher » rare et mortel fait sensation dans une réserve naturelle",
-    "ar": "\"طائر الجزار\" النادر والمميت يثير ضجة في المحمية الطبيعية",
-    "de": "Seltener und tödlicher „Metzgervogel“ sorgt im Naturschutzgebiet für Aufruhr",
-    "el": "Το σπάνιο και θανατηφόρο «χασάπηκο πουλί» προκαλεί σάλο στο φυσικό καταφύγιο"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Ancient woodland purchase expands nature reserve",
-   "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-20T07:05:49+00:00",
-   "t": {
-    "pt": "Compra de floresta antiga expande reserva natural",
-    "es": "La compra de bosques antiguos amplía la reserva natural",
-    "it": "L'acquisto di antichi boschi amplia la riserva naturale",
-    "zh": "购买古代林地扩大自然保护区",
-    "fr": "L'achat d'anciennes forêts agrandit la réserve naturelle",
-    "ar": "شراء الغابات القديمة يوسع المحمية الطبيعية",
-    "de": "Durch den Kauf alter Wälder wird das Naturschutzgebiet erweitert",
-    "el": "Η αγορά αρχαίων δασών επεκτείνει το φυσικό καταφύγιο"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
-   "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
-   "date": "2026-12-20T07:00:02+00:00",
-   "t": {
-    "pt": "O custo de limpeza do depósito de lixo nuclear de Sellafield aumenta £ 40 bilhões em um ano",
-    "es": "El coste de limpieza del vertedero de residuos nucleares de Sellafield aumenta £40.000 millones en un año",
-    "it": "I costi di bonifica della discarica di rifiuti nucleari di Sellafield aumentano di 40 miliardi di sterline in un anno",
-    "zh": "塞拉菲尔德核废料场清理成本一年内飙升 400 亿英镑",
-    "fr": "Le coût du nettoyage de la décharge nucléaire de Sellafield grimpe de 40 milliards de livres sterling en un an",
-    "ar": "تكلفة تنظيف مكب النفايات النووية في سيلافيلد تقفز إلى 40 مليار جنيه استرليني في عام واحد",
-    "de": "Die Kosten für die Sanierung der Atommülldeponie in Sellafield steigen in einem Jahr um 40 Milliarden Pfund",
-    "el": "Το κόστος καθαρισμού της χωματερής πυρηνικών αποβλήτων του Sellafield εκτινάσσεται κατά 40 δισεκατομμύρια £ σε ένα χρόνο"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-   "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
-   "date": "2026-12-20T06:00:59+00:00",
-   "t": {
-    "pt": "Povo Ogiek do Quénia acusa cientistas de “roubo” devido a estudo sobre automedicação de elefantes",
-    "es": "El pueblo Ogiek de Kenia acusa a los científicos de “robo” por un estudio sobre la automedicación de elefantes",
-    "it": "Gli Ogiek del Kenya accusano gli scienziati di “rapina” per aver studiato l’automedicazione degli elefanti",
-    "zh": "肯尼亚奥吉克人指责科学家对大象自我治疗的研究进行“抢劫”",
-    "fr": "Le peuple Ogiek du Kenya accuse les scientifiques de « vol » suite à une étude sur l’automédication des éléphants",
-    "ar": "يتهم شعب الأوجيك في كينيا العلماء بـ \"السرقة\" أثناء إجراء دراسات على الأفيال التي تعالج نفسها بنفسها",
-    "de": "Das kenianische Ogiek-Volk wirft Wissenschaftlern „Raub“ im Rahmen einer Studie über sich selbst behandelnde Elefanten vor",
-    "el": "Οι κάτοικοι Ogiek της Κένυας κατηγορούν επιστήμονες για «ληστεία» λόγω μελέτης σε ελέφαντες που αυτοθεραπεύονται"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Chile suspends Anglo American copper mine after pollution spill",
-   "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-19T21:30:00+00:00",
-   "t": {
-    "pt": "Chile suspende mina de cobre da Anglo American após vazamento de poluição",
-    "es": "Chile suspende mina de cobre de Anglo American tras derrame contaminante",
-    "it": "Il Cile sospende la miniera di rame angloamericana dopo la fuoriuscita di inquinamento",
-    "zh": "污染泄漏后智利暂停英美资源集团铜矿",
-    "fr": "Le Chili suspend la mine de cuivre Anglo American après un déversement de pollution",
-    "ar": "تشيلي تعلق منجم النحاس الأنجلو أمريكان بعد تسرب التلوث",
-    "de": "Chile sperrt anglo-amerikanisches Kupferbergwerk nach Umweltverschmutzung",
-    "el": "Η Χιλή ανέστειλε το αγγλοαμερικανικό ορυχείο χαλκού μετά από διαρροή ρύπανσης"
-   }
   },
   {
    "source": "NPR",
@@ -332,6 +253,13 @@
     "de": "Der Fonds für Klimaverluste und -schäden existiert, das Geld jedoch nicht",
     "el": "Ταμείο για την απώλεια και τη ζημιά του κλίματος υπάρχει, αλλά τα χρήματα δεν υπάρχουν"
    }
+  },
+  {
+   "source": "DW",
+   "title": "Uganda minister at COP31: 'We need a just transition'",
+   "url": "https://www.dw.com/en/uganda-minister-at-cop31-we-need-a-just-transition/a-79997209?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-11-23T13:18:00+00:00",
+   "t": {}
   }
  ]
 }
