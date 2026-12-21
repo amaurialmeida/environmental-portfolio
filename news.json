@@ -1,60 +1,67 @@
 {
- "updated": "2026-12-21T15:07:28.118211+00:00",
+ "updated": "2026-12-21T22:37:40.321662+00:00",
  "items": [
+  {
+   "source": "BBC",
+   "title": "SpaceX successfully catches booster after Starship rocket launch",
+   "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T22:13:31+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "One Way to Get a Climate Grant Back: Call It Something Else",
+   "url": "https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html",
+   "date": "2026-12-21T20:18:02+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T19:12:03+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "The Guardian view on the climate crisis: vulnerable communities need our help | Editorial",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-the-climate-crisis-vulnerable-communities-need-our-help",
+   "date": "2026-12-21T18:30:41+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Winter storm threatens holiday travel in US",
+   "url": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T18:03:26+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Storms stir up oil from 1953 shipwreck in northern California, coating seabirds",
+   "url": "https://www.theguardian.com/environment/2026/dec/21/storms-northern-california-shipwreck-oil-seabirds",
+   "date": "2026-12-21T17:08:38+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+   "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+   "date": "2026-12-21T16:32:03+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Highlands Rewilding warns scientific staff they could lose jobs amid fears firm could close",
+   "url": "https://www.theguardian.com/environment/2026/dec/21/highlands-rewilding-scientific-staff-jobs-fears-scotland",
+   "date": "2026-12-21T16:00:39+00:00",
+   "t": {}
+  },
   {
    "source": "BBC",
    "title": "How to spot the peak of the Ursid meteor shower this week",
    "url": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-21T15:00:51+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-   "date": "2026-12-21T14:00:39+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Scientists make recyclable plastic from carbon dioxide in double advance",
-   "url": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
-   "date": "2026-12-21T13:00:36+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-   "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-21T12:47:35+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "US braces for storm that could bring Christmas travel disruption",
-   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-21T12:46:25+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "He was a climate change warrior in the Senate. Then he championed Trump’s permitting law",
-   "url": "https://www.theguardian.com/environment/2026/dec/21/sheldon-whitehouse-senate-baaja-climate",
-   "date": "2026-12-21T12:00:35+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Darwin’s ‘tree of life’ sketch evolves into a garden at Cambridge college",
-   "url": "https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college",
-   "date": "2026-12-21T11:00:34+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Sunrise vigil remembers trees felled by developers",
-   "url": "https://www.bbc.co.uk/news/articles/cmx28822q3zpo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-21T10:10:25+00:00",
    "t": {}
   },
   {
@@ -86,13 +93,6 @@
     "de": "Amerikas Verlust ist der Klimagewinn der Welt",
     "el": "Η απώλεια της Αμερικής είναι το κέρδος του κόσμου για το κλίμα"
    }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
-   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-   "date": "2026-12-21T02:46:13+00:00",
-   "t": {}
   },
   {
    "source": "NPR",
