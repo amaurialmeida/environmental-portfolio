@@ -1,27 +1,18 @@
 {
- "updated": "2026-12-22T11:30:34.321231+00:00",
+ "updated": "2026-12-22T19:17:42.321484+00:00",
  "items": [
   {
-   "source": "BBC",
-   "title": "'Extraordinary response' as charity raises £13m to save historic estate",
-   "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-22T11:04:36+00:00",
-   "t": {
-    "pt": "'Resposta extraordinária' enquanto instituição de caridade arrecada £ 13 milhões para salvar propriedades históricas",
-    "es": "'Respuesta extraordinaria' mientras la organización benéfica recauda £ 13 millones para salvar una propiedad histórica",
-    "it": "\"Risposta straordinaria\" in quanto l'organizzazione benefica raccoglie 13 milioni di sterline per salvare un patrimonio storico",
-    "zh": "慈善机构筹集 1300 万英镑拯救历史遗产，反应“非凡”",
-    "fr": "« Réponse extraordinaire » alors qu'une association caritative lève 13 millions de livres sterling pour sauver un domaine historique",
-    "ar": "\"استجابة استثنائية\" حيث تجمع الأعمال الخيرية 13 مليون جنيه إسترليني لإنقاذ العقارات التاريخية",
-    "de": "„Außergewöhnliche Reaktion“, da Wohltätigkeitsorganisation 13 Millionen Pfund sammelt, um historisches Anwesen zu retten",
-    "el": "«Εξαιρετική ανταπόκριση» καθώς φιλανθρωπική οργάνωση συγκεντρώνει 13 εκατομμύρια λίρες για να σώσει ιστορική περιουσία"
-   }
+   "source": "NYTIMES",
+   "title": "Small Solar Hits a Big Roadblock",
+   "url": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
+   "date": "2026-12-22T18:46:37+00:00",
+   "t": {}
   },
   {
    "source": "NYTIMES",
    "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
    "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-   "date": "2026-12-22T10:57:52+00:00",
+   "date": "2026-12-22T18:31:08+00:00",
    "t": {
     "pt": "Em um rugido de rocha e lama devido à enchente no Nepal, ela ficou órfã",
     "es": "En un rugido de roca y barro por la inundación de Nepal, ella quedó huérfana",
@@ -35,51 +26,73 @@
   },
   {
    "source": "BBC",
-   "title": "How to watch the Ursid meteor shower",
-   "url": "https://www.bbc.co.uk/news/videos/c32l5y4l7kn2o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-22T10:47:39+00:00",
-   "t": {
-    "pt": "Como assistir à chuva de meteoros Ursid",
-    "es": "Cómo ver la lluvia de meteoritos Úrsidas",
-    "it": "Come guardare la pioggia di meteoriti Ursidi",
-    "zh": "如何观看小熊座流星雨",
-    "fr": "Comment observer la pluie de météores Ursides",
-    "ar": "كيفية مشاهدة دش النيزك Ursid",
-    "de": "So beobachten Sie den Ursiden-Meteorschauer",
-    "el": "Πώς να παρακολουθήσετε τη βροχή των μετεωριτών των Ουρσίδων"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-22T10:46:00+00:00",
-   "t": {
-    "pt": "Centenas de milhares perdem energia nos EUA enquanto a tempestade de inverno ameaça as viagens de Natal",
-    "es": "Cientos de miles de personas se quedan sin electricidad en EE. UU. mientras la tormenta invernal amenaza los viajes navideños",
-    "it": "Centinaia di migliaia di persone perdono elettricità negli Stati Uniti mentre la tempesta invernale minaccia i viaggi di Natale",
-    "zh": "由于冬季风暴威胁圣诞节旅行，美国数十万人断电",
-    "fr": "Des centaines de milliers de personnes sont privées d'électricité aux États-Unis alors que la tempête hivernale menace les voyages de Noël",
-    "ar": "مئات الآلاف يفقدون الطاقة في الولايات المتحدة بسبب عاصفة شتوية تهدد السفر في عيد الميلاد",
-    "de": "Hunderttausende verlieren in den USA den Strom, da ein Wintersturm Weihnachtsreisen gefährdet",
-    "el": "Εκατοντάδες χιλιάδες χάνουν ρεύμα στις ΗΠΑ καθώς η χειμερινή καταιγίδα απειλεί τα χριστουγεννιάτικα ταξίδια"
-   }
+   "title": "At least 23 killed in second deadly mudslide in Peru",
+   "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T18:26:43+00:00",
+   "t": {}
   },
   {
    "source": "GUARDIAN",
-   "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island and bushwalkers rescued",
+   "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+   "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+   "date": "2026-12-22T18:00:09+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Vulnerable sea turtle species at risk from microplastics in their eggs",
+   "url": "https://www.theguardian.com/environment/2026/dec/22/sea-turtles-olive-ridley-at-risk-microplastics-eggs",
+   "date": "2026-12-22T16:53:01+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
    "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-   "date": "2026-12-22T10:19:12+00:00",
-   "t": {
-    "pt": "Alerta de emergência de incêndio florestal perto de Ballarat enquanto o fogo aumenta novamente na Ilha Flinders e caminhantes são resgatados",
-    "es": "Advertencia de emergencia por incendio forestal cerca de Ballarat mientras el fuego vuelve a estallar en la isla Flinders y se rescata a los excursionistas",
-    "it": "Allarme di emergenza per incendi boschivi vicino a Ballarat mentre il fuoco divampa di nuovo sull'isola di Flinders e gli escursionisti vengono salvati",
-    "zh": "弗林德斯岛再次发生火灾，巴拉瑞特附近发出紧急丛林火灾警告，丛林徒步者获救",
-    "fr": "Avertissement d'urgence en matière de feu de brousse près de Ballarat alors que le feu éclate à nouveau sur l'île Flinders et que les randonneurs sont secourus",
-    "ar": "تحذير طارئ من حرائق الغابات بالقرب من بالارات مع اشتعال النيران مرة أخرى في جزيرة فلندرز وإنقاذ سكان الغابات",
-    "de": "Dringende Buschfeuerwarnung in der Nähe von Ballarat, da auf Flinders Island erneut Feuer ausbricht und Buschwanderer gerettet werden",
-    "el": "Προειδοποίηση έκτακτης ανάγκης για δασικές πυρκαγιές κοντά στο Μπαλαράτ καθώς η φωτιά ξαναφουντώνει στο νησί Φλίντερς και διασώθηκαν περιπατητές"
-   }
+   "date": "2026-12-22T15:19:34+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Power Plant Tied to Musk May Violate Air Pollution Rules, Congressman Says",
+   "url": "https://www.nytimes.com/2026/12/22/us/elon-musk-power-plant-texas.html",
+   "date": "2026-12-22T15:07:29+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Festive 1p supermarket veg sale causes farmer fury",
+   "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T15:02:11+00:00",
+   "t": {}
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Chilean police use water cannons against river pollution protesters",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss",
+   "date": "2026-12-22T14:46:32+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "California faces more destructive king tides, peaking over holiday weekend",
+   "url": "https://www.theguardian.com/us-news/2026/dec/22/california-king-tides-high-surf-flooding",
+   "date": "2026-12-22T14:00:08+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Christmas Eve supermoon to light up UK night sky",
+   "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T13:08:24+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T12:25:25+00:00",
+   "t": {}
   },
   {
    "source": "NYTIMES",
@@ -95,134 +108,6 @@
     "ar": "هل يستطيع أ. المساعدة في إنقاذ المناخ أم أنها ستحافظ على تدفق النفط؟",
     "de": "Kann K.I. Helfen Sie, das Klima zu retten, oder hält es den Ölfluss aufrecht?",
     "el": "Μπορεί η A.I. Βοηθήστε να σωθεί το κλίμα ή θα διατηρήσει τη ροή του πετρελαίου;"
-   }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
-   "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
-   "date": "2026-12-22T09:26:52+00:00",
-   "t": {
-    "pt": "Centenas de voos cancelados porque tempestade atrapalha viagens antes do Natal nos EUA",
-    "es": "Cientos de vuelos cancelados debido a que la tormenta interrumpe los viajes previos a Navidad en EE. UU.",
-    "it": "Centinaia di voli cancellati a causa della tempesta che interrompe i viaggi prenatalizi negli Stati Uniti",
-    "zh": "由于风暴扰乱了美国圣诞节前的旅行，数百个航班被取消",
-    "fr": "Des centaines de vols annulés alors que la tempête perturbe les voyages avant Noël aux États-Unis",
-    "ar": "ألغيت مئات الرحلات الجوية بسبب العاصفة التي عطلت السفر قبل عيد الميلاد في الولايات المتحدة",
-    "de": "Hunderte Flüge wurden gestrichen, da der Sturm den vorweihnachtlichen Reiseverkehr in den USA störte",
-    "el": "Εκατοντάδες πτήσεις ακυρώθηκαν καθώς η καταιγίδα διακόπτει τα ταξίδια πριν από τα Χριστούγεννα στις ΗΠΑ"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Scuba-diving spiders and a circus of puffins: hopeful sea sightings in the UK in 2026 – in pictures",
-   "url": "https://www.theguardian.com/environment/gallery/2026/dec/22/scuba-diving-spiders-puffins-sea-sightings-uk-2026-wildlife-trusts-marine-review",
-   "date": "2026-12-22T09:00:03+00:00",
-   "t": {
-    "pt": "Aranhas mergulhadoras e um circo de papagaios-do-mar: avistamentos esperançosos do mar no Reino Unido em 2026 – em fotos",
-    "es": "Arañas buceadoras y un circo de frailecillos: avistamientos marinos esperanzadores en el Reino Unido en 2026 – en imágenes",
-    "it": "Ragni subacquei e un circo di pulcinelle di mare: promettenti avvistamenti marini nel Regno Unito nel 2026 – in immagini",
-    "zh": "水肺潜水蜘蛛和海雀马戏团：2026 年英国充满希望的海上目击事件——图片",
-    "fr": "Araignées en plongée sous-marine et cirque de macareux : observations marines pleines d'espoir au Royaume-Uni en 2026 – en images",
-    "ar": "عناكب الغوص وسيرك البفن: مشاهد بحرية مفعمة بالأمل في المملكة المتحدة عام 2026 – بالصور",
-    "de": "Tauchende Spinnen und ein Zirkus von Papageientauchern: Hoffnungsvolle Meeressichtungen im Vereinigten Königreich im Jahr 2026 – in Bildern",
-    "el": "Αράχνες κατάδυσης και ένα τσίρκο με φουσκωτά: ελπιδοφόρες θαλάσσιες θεάσεις στο Ηνωμένο Βασίλειο το 2026 – σε φωτογραφίες"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
-   "url": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
-   "date": "2026-12-22T09:00:02+00:00",
-   "t": {
-    "pt": "A poluição por dióxido de nitrogênio proveniente de veículos caiu pela metade na Europa Ocidental, mostra estudo",
-    "es": "La contaminación por dióxido de nitrógeno procedente de vehículos se ha reducido a la mitad en Europa occidental, según un estudio",
-    "it": "Secondo uno studio, l’inquinamento da biossido di azoto causato dai veicoli si è dimezzato in tutta l’Europa occidentale",
-    "zh": "研究显示，西欧车辆产生的二氧化氮污染已减少一半",
-    "fr": "La pollution au dioxyde d'azote provenant des véhicules a diminué de moitié en Europe occidentale, selon une étude",
-    "ar": "أظهرت دراسة أن تلوث ثاني أكسيد النيتروجين الناتج عن المركبات انخفض إلى النصف في جميع أنحاء أوروبا الغربية",
-    "de": "Eine Studie zeigt, dass sich die Stickstoffdioxidbelastung durch Fahrzeuge in Westeuropa halbiert hat",
-    "el": "Η ρύπανση από το διοξείδιο του αζώτου από τα οχήματα έχει μειωθεί κατά το ήμισυ στη Δυτική Ευρώπη, σύμφωνα με μελέτη"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "SpaceX successfully catches booster after Starship rocket launch",
-   "url": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-22T08:53:39+00:00",
-   "t": {
-    "pt": "SpaceX obtém reforço com sucesso após lançamento do foguete Starship",
-    "es": "SpaceX captura con éxito un refuerzo después del lanzamiento del cohete Starship",
-    "it": "SpaceX cattura con successo il booster dopo il lancio del razzo Starship",
-    "zh": "SpaceX 在 Starship 火箭发射后成功捕获助推器",
-    "fr": "SpaceX réussit à attraper un booster après le lancement de la fusée Starship",
-    "ar": "نجحت شركة SpaceX في التقاط الصاروخ بعد إطلاق صاروخ Starship",
-    "de": "SpaceX fängt erfolgreich Trägerrakete nach Starship-Raketenstart ein",
-    "el": "Το SpaceX πιάνει με επιτυχία ενισχυτή μετά την εκτόξευση πυραύλου Starship"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Guardian readers raise more than £400,000 for charity appeal",
-   "url": "https://www.theguardian.com/society/2026/dec/22/guardian-charity-appeal-2026-climate-disasters",
-   "date": "2026-12-22T08:14:35+00:00",
-   "t": {
-    "pt": "Leitores do Guardian arrecadam mais de £ 400.000 para apelo de caridade",
-    "es": "Los lectores de The Guardian recaudan más de 400.000 libras esterlinas para una campaña benéfica",
-    "it": "I lettori del Guardian raccolgono più di £ 400.000 per un appello di beneficenza",
-    "zh": "《卫报》读者为慈善呼吁筹集了超过 40 万英镑",
-    "fr": "Les lecteurs du Guardian récoltent plus de 400 000 £ pour un appel caritatif",
-    "ar": "يجمع قراء صحيفة الغارديان أكثر من 400 ألف جنيه إسترليني لصالح الأعمال الخيرية",
-    "de": "Guardian-Leser sammeln mehr als 400.000 Pfund für wohltätige Zwecke",
-    "el": "Οι αναγνώστες του Guardian συγκεντρώνουν περισσότερες από 400.000 £ για φιλανθρωπική έκκληση"
-   }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Death toll rises to 19 as search for Ecuador flood victims continues",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
-   "date": "2026-12-22T05:05:02+00:00",
-   "t": {
-    "pt": "O número de mortos sobe para 19 enquanto a busca por vítimas das enchentes no Equador continua",
-    "es": "El número de muertos aumenta a 19 mientras continúa la búsqueda de víctimas de las inundaciones en Ecuador",
-    "it": "Il bilancio delle vittime sale a 19 mentre continua la ricerca delle vittime delle alluvioni in Ecuador",
-    "zh": "厄瓜多尔洪水灾民搜寻工作仍在继续，死亡人数上升至 19 人",
-    "fr": "Le bilan des morts s'élève à 19 alors que la recherche des victimes des inondations en Équateur se poursuit",
-    "ar": "ارتفاع عدد القتلى إلى 19 مع استمرار البحث عن ضحايا فيضانات الإكوادور",
-    "de": "Die Zahl der Todesopfer steigt auf 19, während die Suche nach Flutopfern in Ecuador fortgesetzt wird",
-    "el": "Στους 19 ανέρχεται ο αριθμός των νεκρών καθώς συνεχίζονται οι έρευνες για τα θύματα των πλημμυρών του Ισημερινού"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "One Way to Get a Climate Grant Back: Call It Something Else",
-   "url": "https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html",
-   "date": "2026-12-21T23:20:42+00:00",
-   "t": {
-    "pt": "Uma maneira de recuperar um subsídio climático: chame de outra coisa",
-    "es": "Una forma de recuperar una subvención climática: llámelo de otra manera",
-    "it": "Un modo per riavere un sussidio per il clima: chiamarlo in un altro modo",
-    "zh": "收回气候补助金的一种方法：换个名字",
-    "fr": "Une façon de récupérer une subvention climatique : appelez-la autrement",
-    "ar": "إحدى الطرق لاستعادة منحة المناخ: أطلق عليها شيئًا آخر",
-    "de": "Eine Möglichkeit, einen Klimazuschuss zurückzubekommen: Nennen Sie es anders",
-    "el": "Ένας τρόπος για να λάβετε μια επιχορήγηση για το κλίμα: Ονομάστε το κάτι άλλο"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
-   "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
-   "date": "2026-12-21T10:00:38+00:00",
-   "t": {
-    "pt": "Desenvolvedores de data centers apostam que os democratas do Texas não os atrapalharão",
-    "es": "Los desarrolladores de centros de datos apuestan a que los demócratas de Texas no los descarrilarán",
-    "it": "Gli sviluppatori di data center scommettono che i democratici del Texas non li faranno deragliare",
-    "zh": "数据中心开发商打赌德克萨斯州民主党不会让他们脱轨",
-    "fr": "Les développeurs de centres de données parient que les démocrates du Texas ne les feront pas dérailler",
-    "ar": "يراهن مطورو مراكز البيانات على أن الديمقراطيين في تكساس لن يخرجوهم عن مسارهم",
-    "de": "Entwickler von Rechenzentren wetten, dass die Demokraten in Texas sie nicht entgleisen lassen",
-    "el": "Οι προγραμματιστές του Data Center στοιχηματίζουν ότι οι Δημοκρατικοί του Τέξας δεν θα τους εκτροχιάσουν"
    }
   },
   {
@@ -384,6 +269,13 @@
     "de": "Der Fonds für Klimaverluste und -schäden existiert, das Geld jedoch nicht",
     "el": "Ταμείο για την απώλεια και τη ζημιά του κλίματος υπάρχει, αλλά τα χρήματα δεν υπάρχουν"
    }
+  },
+  {
+   "source": "DW",
+   "title": "Uganda minister at COP31: 'We need a just transition'",
+   "url": "https://www.dw.com/en/uganda-minister-at-cop31-we-need-a-just-transition/a-79997209?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-11-23T13:18:00+00:00",
+   "t": {}
   }
  ]
 }
