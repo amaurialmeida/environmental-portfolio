@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-22T19:17:42.321484+00:00",
+ "updated": "2026-12-22T23:52:36.036286+00:00",
  "items": [
+  {
+   "source": "BBC",
+   "title": "Severe weather threatens busy US holiday travel",
+   "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T21:24:46+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "US plan to ‘erase’ a layer of public land management leads to widespread alarm",
+   "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
+   "date": "2026-12-22T21:15:51+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "SpaceX makes historic double catch of Starship rocket",
+   "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T20:13:34+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Severe storm to cause major holiday disruption in the US",
+   "url": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T19:30:55+00:00",
+   "t": {}
+  },
   {
    "source": "NYTIMES",
    "title": "Small Solar Hits a Big Roadblock",
@@ -57,41 +85,6 @@
    "title": "Power Plant Tied to Musk May Violate Air Pollution Rules, Congressman Says",
    "url": "https://www.nytimes.com/2026/12/22/us/elon-musk-power-plant-texas.html",
    "date": "2026-12-22T15:07:29+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Festive 1p supermarket veg sale causes farmer fury",
-   "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-22T15:02:11+00:00",
-   "t": {}
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Chilean police use water cannons against river pollution protesters",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss",
-   "date": "2026-12-22T14:46:32+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "California faces more destructive king tides, peaking over holiday weekend",
-   "url": "https://www.theguardian.com/us-news/2026/dec/22/california-king-tides-high-surf-flooding",
-   "date": "2026-12-22T14:00:08+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Christmas Eve supermoon to light up UK night sky",
-   "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-22T13:08:24+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-22T12:25:25+00:00",
    "t": {}
   },
   {
