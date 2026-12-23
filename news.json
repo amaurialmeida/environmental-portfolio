@@ -1,16 +1,37 @@
 {
- "updated": "2026-12-22T23:52:36.036286+00:00",
+ "updated": "2026-12-23T05:57:01.684606+00:00",
  "items": [
   {
    "source": "BBC",
    "title": "Severe weather threatens busy US holiday travel",
    "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-22T21:24:46+00:00",
+   "date": "2026-12-23T03:45:09+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "SpaceX completes first full recovery of Starship rocket",
+   "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T01:19:18+00:00",
    "t": {}
   },
   {
    "source": "GUARDIAN",
-   "title": "US plan to ‘erase’ a layer of public land management leads to widespread alarm",
+   "title": "Chile charges Anglo American executives over copper mine river spill",
+   "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+   "date": "2026-12-23T00:44:34+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+   "url": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T00:10:34+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Widespread alarm over US plan to ‘erase’ part of public lands management",
    "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
    "date": "2026-12-22T21:15:51+00:00",
    "t": {}
@@ -20,13 +41,6 @@
    "title": "SpaceX makes historic double catch of Starship rocket",
    "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-22T20:13:34+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Severe storm to cause major holiday disruption in the US",
-   "url": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-22T19:30:55+00:00",
    "t": {}
   },
   {
@@ -53,13 +67,6 @@
    }
   },
   {
-   "source": "BBC",
-   "title": "At least 23 killed in second deadly mudslide in Peru",
-   "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-22T18:26:43+00:00",
-   "t": {}
-  },
-  {
    "source": "GUARDIAN",
    "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
    "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
@@ -71,13 +78,6 @@
    "title": "Vulnerable sea turtle species at risk from microplastics in their eggs",
    "url": "https://www.theguardian.com/environment/2026/dec/22/sea-turtles-olive-ridley-at-risk-microplastics-eggs",
    "date": "2026-12-22T16:53:01+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-   "date": "2026-12-22T15:19:34+00:00",
    "t": {}
   },
   {
@@ -262,13 +262,6 @@
     "de": "Der Fonds für Klimaverluste und -schäden existiert, das Geld jedoch nicht",
     "el": "Ταμείο για την απώλεια και τη ζημιά του κλίματος υπάρχει, αλλά τα χρήματα δεν υπάρχουν"
    }
-  },
-  {
-   "source": "DW",
-   "title": "Uganda minister at COP31: 'We need a just transition'",
-   "url": "https://www.dw.com/en/uganda-minister-at-cop31-we-need-a-just-transition/a-79997209?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-11-23T13:18:00+00:00",
-   "t": {}
   }
  ]
 }
