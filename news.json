@@ -1,11 +1,39 @@
 {
- "updated": "2026-12-23T13:42:31.877441+00:00",
+ "updated": "2026-12-23T19:58:29.683555+00:00",
  "items": [
   {
    "source": "GUARDIAN",
-   "title": "Mistletoe claims world record for largest genome ever assembled",
-   "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
-   "date": "2026-12-23T13:20:10+00:00",
+   "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+   "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+   "date": "2026-12-23T15:37:13+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Step away from the vol-au-vent! Why I say you should rethink smoked salmon this Christmas | Cody Dahler",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/23/smoked-salmon-fish-christmas-factory-farm-chemicals",
+   "date": "2026-12-23T15:31:30+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "A New Orleans backyard staple, almost erased by Hurricane Katrina, stages a comeback",
+   "url": "https://www.theguardian.com/environment/2026/dec/23/mirliton-squash-new-orleans-hurricane-katrina",
+   "date": "2026-12-23T15:00:37+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+   "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+   "date": "2026-12-23T14:57:51+00:00",
+   "t": {}
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Man United’s Lammens says Forest game is ‘most important of our lives’",
+   "url": "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives?traffic_source=rss",
+   "date": "2026-12-23T14:27:33+00:00",
    "t": {}
   },
   {
@@ -13,27 +41,6 @@
    "title": "Severe weather threatens busy US holiday travel",
    "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-23T12:54:11+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "‘What has been achieved is remarkable’: has an English seaside town found the answer to tackling children’s mental health?",
-   "url": "https://www.theguardian.com/environment/2026/dec/23/english-seaside-town-childrens-mental-health-thrive-fleetwood",
-   "date": "2026-12-23T12:39:47+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Dozens of miners trapped in Bolivia after flash floods linked to El Niño",
-   "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-   "date": "2026-12-23T12:33:43+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
-   "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
-   "date": "2026-12-23T11:00:30+00:00",
    "t": {}
   },
   {
@@ -62,6 +69,34 @@
    "title": "Christmas Eve supermoon set to light up sky",
    "url": "https://www.bbc.co.uk/news/videos/cw62pm50vpl6o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-23T06:06:07+00:00",
+   "t": {}
+  },
+  {
+   "source": "NATURE",
+   "title": "Climate change is causing more clouds to form at night — amplifying global warming",
+   "url": "https://www.nature.com/articles/d41586-026-04180-y",
+   "date": "2026-12-23T00:00:00+00:00",
+   "t": {}
+  },
+  {
+   "source": "NATURE",
+   "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
+   "url": "https://www.nature.com/articles/d41586-026-04096-7",
+   "date": "2026-12-23T00:00:00+00:00",
+   "t": {}
+  },
+  {
+   "source": "NATURE",
+   "title": "Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
+   "url": "https://www.nature.com/articles/s41586-026-11573-6",
+   "date": "2026-12-23T00:00:00+00:00",
+   "t": {}
+  },
+  {
+   "source": "NATURE",
+   "title": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
+   "url": "https://www.nature.com/articles/s41586-026-11435-1",
+   "date": "2026-12-23T00:00:00+00:00",
    "t": {}
   },
   {
@@ -127,22 +162,6 @@
    }
   },
   {
-   "source": "NATURE",
-   "title": "Retinas, robots and rainforests: experts explain a year of remarkable science",
-   "url": "https://www.nature.com/articles/d41586-026-03860-z",
-   "date": "2026-12-17T00:00:00+00:00",
-   "t": {
-    "pt": "Retinas, robôs e florestas tropicais: especialistas explicam um ano de ciência notável",
-    "es": "Retinas, robots y selvas tropicales: los expertos explican un año de ciencia notable",
-    "it": "Retine, robot e foreste pluviali: gli esperti raccontano un anno di scienza straordinaria",
-    "zh": "视网膜、机器人和雨林：专家解释这一年的非凡科学成果",
-    "fr": "Rétines, robots et forêts tropicales : les experts expliquent une année de science remarquable",
-    "ar": "شبكية العين والروبوتات والغابات المطيرة: يشرح الخبراء عامًا من العلوم الرائعة",
-    "de": "Netzhäute, Roboter und Regenwälder: Experten erklären ein Jahr bemerkenswerter Wissenschaft",
-    "el": "Αμφιβληστροειδής, ρομπότ και τροπικά δάση: οι ειδικοί εξηγούν μια χρονιά αξιοσημείωτης επιστήμης"
-   }
-  },
-  {
    "source": "NPR",
    "title": "A fight over drinking water boils up in Massachusetts",
    "url": "https://www.npr.org/2026/12/16/nx-s1-6059410/a-fight-over-drinking-water-boils-up-in-massachusetts",
@@ -156,22 +175,6 @@
     "ar": "صراع على مياه الشرب يشتعل في ولاية ماساتشوستس",
     "de": "In Massachusetts tobt ein Streit um Trinkwasser",
     "el": "Καβγάς για το πόσιμο νερό βράζει στη Μασαχουσέτη"
-   }
-  },
-  {
-   "source": "NATURE",
-   "title": "Heat and carbon stored in the ocean could take a shortcut towards the surface",
-   "url": "https://www.nature.com/articles/d41586-026-03856-9",
-   "date": "2026-12-16T00:00:00+00:00",
-   "t": {
-    "pt": "Calor e carbono armazenados no oceano podem pegar um atalho em direção à superfície",
-    "es": "El calor y el carbono almacenados en el océano podrían tomar un atajo hacia la superficie",
-    "it": "Il calore e il carbonio immagazzinati nell’oceano potrebbero prendere una scorciatoia verso la superficie",
-    "zh": "海洋中储存的热量和碳可以走捷径到达地表",
-    "fr": "La chaleur et le carbone stockés dans l’océan pourraient emprunter un raccourci vers la surface",
-    "ar": "يمكن للحرارة والكربون المخزنين في المحيط أن يأخذا طريقًا مختصرًا نحو السطح",
-    "de": "Im Ozean gespeicherte Wärme und Kohlenstoff könnten eine Abkürzung zur Oberfläche nehmen",
-    "el": "Η θερμότητα και ο άνθρακας που αποθηκεύονται στον ωκεανό θα μπορούσαν να οδηγήσουν σε συντόμευση προς την επιφάνεια"
    }
   },
   {
