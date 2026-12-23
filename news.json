@@ -1,46 +1,67 @@
 {
- "updated": "2026-12-23T05:57:01.684606+00:00",
+ "updated": "2026-12-23T13:42:31.877441+00:00",
  "items": [
+  {
+   "source": "GUARDIAN",
+   "title": "Mistletoe claims world record for largest genome ever assembled",
+   "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
+   "date": "2026-12-23T13:20:10+00:00",
+   "t": {}
+  },
   {
    "source": "BBC",
    "title": "Severe weather threatens busy US holiday travel",
    "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-23T03:45:09+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "SpaceX completes first full recovery of Starship rocket",
-   "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-23T01:19:18+00:00",
+   "date": "2026-12-23T12:54:11+00:00",
    "t": {}
   },
   {
    "source": "GUARDIAN",
-   "title": "Chile charges Anglo American executives over copper mine river spill",
-   "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-   "date": "2026-12-23T00:44:34+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
-   "url": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-23T00:10:34+00:00",
+   "title": "‘What has been achieved is remarkable’: has an English seaside town found the answer to tackling children’s mental health?",
+   "url": "https://www.theguardian.com/environment/2026/dec/23/english-seaside-town-childrens-mental-health-thrive-fleetwood",
+   "date": "2026-12-23T12:39:47+00:00",
    "t": {}
   },
   {
    "source": "GUARDIAN",
-   "title": "Widespread alarm over US plan to ‘erase’ part of public lands management",
-   "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
-   "date": "2026-12-22T21:15:51+00:00",
+   "title": "Dozens of miners trapped in Bolivia after flash floods linked to El Niño",
+   "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+   "date": "2026-12-23T12:33:43+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
+   "date": "2026-12-23T11:00:30+00:00",
    "t": {}
   },
   {
    "source": "BBC",
-   "title": "SpaceX makes historic double catch of Starship rocket",
-   "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-22T20:13:34+00:00",
+   "title": "Dozens killed in second deadly mudslide in Peru in a week",
+   "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T10:18:51+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "At San Onofre Surf Beach, El Niño Is a Glimpse of a Gnarlier Future",
+   "url": "https://www.nytimes.com/2026/12/23/climate/california-surfing-san-onofre-el-nino.html",
+   "date": "2026-12-23T10:02:34+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Final supermoon of 2026 to brighten UK skies tonight",
+   "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T09:18:38+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Christmas Eve supermoon set to light up sky",
+   "url": "https://www.bbc.co.uk/news/videos/cw62pm50vpl6o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T06:06:07+00:00",
    "t": {}
   },
   {
@@ -67,41 +88,11 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
-   "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
-   "date": "2026-12-22T18:00:09+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Vulnerable sea turtle species at risk from microplastics in their eggs",
-   "url": "https://www.theguardian.com/environment/2026/dec/22/sea-turtles-olive-ridley-at-risk-microplastics-eggs",
-   "date": "2026-12-22T16:53:01+00:00",
-   "t": {}
-  },
-  {
    "source": "NYTIMES",
    "title": "Power Plant Tied to Musk May Violate Air Pollution Rules, Congressman Says",
    "url": "https://www.nytimes.com/2026/12/22/us/elon-musk-power-plant-texas.html",
    "date": "2026-12-22T15:07:29+00:00",
    "t": {}
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?",
-   "url": "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html",
-   "date": "2026-12-22T10:01:37+00:00",
-   "t": {
-    "pt": "A IA pode Ajude a salvar o clima ou isso manterá o fluxo do petróleo?",
-    "es": "¿Puede la IA? ¿Ayudaremos a salvar el clima o mantendremos el flujo de petróleo?",
-    "it": "L'A.I. Aiutate a salvare il clima o manterrete il flusso del petrolio?",
-    "zh": "人工智能可以吗？帮助拯救气候，还是保持石油供应？",
-    "fr": "L’IA peut-elle Contribuer à sauver le climat, ou maintiendra-t-il le flux de pétrole ?",
-    "ar": "هل يستطيع أ. المساعدة في إنقاذ المناخ أم أنها ستحافظ على تدفق النفط؟",
-    "de": "Kann K.I. Helfen Sie, das Klima zu retten, oder hält es den Ölfluss aufrecht?",
-    "el": "Μπορεί η A.I. Βοηθήστε να σωθεί το κλίμα ή θα διατηρήσει τη ροή του πετρελαίου;"
-   }
   },
   {
    "source": "NPR",
@@ -181,22 +172,6 @@
     "ar": "يمكن للحرارة والكربون المخزنين في المحيط أن يأخذا طريقًا مختصرًا نحو السطح",
     "de": "Im Ozean gespeicherte Wärme und Kohlenstoff könnten eine Abkürzung zur Oberfläche nehmen",
     "el": "Η θερμότητα και ο άνθρακας που αποθηκεύονται στον ωκεανό θα μπορούσαν να οδηγήσουν σε συντόμευση προς την επιφάνεια"
-   }
-  },
-  {
-   "source": "NATURE",
-   "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes",
-   "url": "https://www.nature.com/articles/s41586-026-11430-6",
-   "date": "2026-12-16T00:00:00+00:00",
-   "t": {
-    "pt": "Determinantes ecológicos de doença e imunidade em síndromes mielodisplásicas",
-    "es": "Determinantes ecológicos de la enfermedad y la inmunidad en los síndromes mielodisplásicos.",
-    "it": "Determinanti ecologici della malattia e dell'immunità nelle sindromi mielodisplastiche",
-    "zh": "骨髓增生异常综合征疾病和免疫的生态决定因素",
-    "fr": "Déterminants écologiques de la maladie et de l'immunité dans les syndromes myélodysplasiques",
-    "ar": "المحددات البيئية للمرض والمناعة في متلازمات خلل التنسج النقوي",
-    "de": "Ökologische Determinanten von Krankheit und Immunität bei myelodysplastischen Syndromen",
-    "el": "Οικολογικοί καθοριστικοί παράγοντες της νόσου και της ανοσίας σε μυελοδυσπλαστικά σύνδρομα"
    }
   },
   {
