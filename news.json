@@ -1,6 +1,118 @@
 {
- "updated": "2026-12-24T15:40:40.051681+00:00",
+ "updated": "2026-12-24T21:17:06.424821+00:00",
  "items": [
+  {
+   "source": "BBC",
+   "title": "BBC Inside Science",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T21:00:00+00:00",
+   "t": {
+    "pt": "BBC por dentro da ciência",
+    "es": "BBC dentro de la ciencia",
+    "it": "BBC Dentro la scienza",
+    "zh": "BBC 科学内幕",
+    "fr": "BBC à l'intérieur de la science",
+    "ar": "بي بي سي داخل العلوم",
+    "de": "BBC Inside Science",
+    "el": "BBC Inside Science"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+   "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T20:54:43+00:00",
+   "t": {
+    "pt": "Caminhada espacial na véspera de Natal interrompida por conector 'meticuloso' na Estação Espacial Internacional",
+    "es": "Paseo espacial de Nochebuena interrumpido por conector 'quisquilloso' en la Estación Espacial Internacional",
+    "it": "La passeggiata spaziale della vigilia di Natale è stata interrotta da un connettore \"schizzinoso\" sulla Stazione Spaziale Internazionale",
+    "zh": "平安夜太空行走因国际空间站“挑剔”的连接器而中断",
+    "fr": "La sortie dans l'espace de la veille de Noël perturbée par un connecteur « capricieux » sur la Station spatiale internationale",
+    "ar": "تعطل السير في الفضاء عشية عيد الميلاد بسبب الموصل \"الصعب\" في محطة الفضاء الدولية",
+    "de": "Der Weltraumspaziergang an Heiligabend wurde durch einen „heiklen“ Stecker auf der Internationalen Raumstation unterbrochen",
+    "el": "Ο διαστημικός περίπατος της παραμονής των Χριστουγέννων διαταράχθηκε από «επιμελή» συνδετήρα στον Διεθνή Διαστημικό Σταθμό"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+   "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+   "date": "2026-12-24T20:24:59+00:00",
+   "t": {
+    "pt": "Tempestade violenta deixa mais de 250 mil lares nos EUA impotentes antes do Natal",
+    "es": "Una fuerte tormenta deja sin electricidad a más de 250.000 hogares en EE. UU. antes de Navidad",
+    "it": "Una violenta tempesta lascia impotenti più di 250.000 case negli Stati Uniti prima di Natale",
+    "zh": "圣诞节前肆虐的风暴导致超过25万个美国家庭停电",
+    "fr": "Une violente tempête laisse plus de 250 000 foyers américains impuissants avant Noël",
+    "ar": "العاصفة الهائجة تترك أكثر من 250 ألف منزل أمريكي بلا كهرباء قبل عيد الميلاد",
+    "de": "Ein wütender Sturm macht vor Weihnachten mehr als 250.000 US-Haushalte stromlos",
+    "el": "Η μαινόμενη καταιγίδα αφήνει αδύναμα περισσότερα από 250.000 σπίτια στις ΗΠΑ πριν από τα Χριστούγεννα"
+   }
+  },
+  {
+   "source": "NPR",
+   "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+   "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+   "date": "2026-12-24T19:39:49+00:00",
+   "t": {
+    "pt": "Pequenas correções ajudam cidades como Nova York a se recuperarem mais rapidamente de fortes chuvas e inundações",
+    "es": "Pequeñas soluciones que ayudan a ciudades como Nueva York a recuperarse más rápido de fuertes lluvias e inundaciones",
+    "it": "Piccole soluzioni aiutano città come New York a riprendersi più velocemente da forti piogge e inondazioni",
+    "zh": "小修复可帮助纽约等城市更快地从暴雨和洪水中恢复过来",
+    "fr": "De petites solutions aident des villes comme New York à se remettre plus rapidement des fortes pluies et des inondations",
+    "ar": "إصلاحات صغيرة تساعد مدن مثل نيويورك على التعافي بشكل أسرع من الأمطار الغزيرة والفيضانات",
+    "de": "Kleine Korrekturen helfen Städten wie New York, sich schneller von starken Regenfällen und Überschwemmungen zu erholen",
+    "el": "Μικρές διορθώσεις που βοηθούν πόλεις όπως η Νέα Υόρκη να ανακάμψουν πιο γρήγορα από τις έντονες βροχοπτώσεις και τις πλημμύρες"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Couple told to move caravan parked outside their flood-wrecked home",
+   "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T18:33:42+00:00",
+   "t": {
+    "pt": "Casal disse para mover caravana estacionada do lado de fora de sua casa destruída pela enchente",
+    "es": "Se le pide a una pareja que mueva la caravana estacionada afuera de su casa destruida por las inundaciones",
+    "it": "Alla coppia è stato detto di spostare la roulotte parcheggiata fuori dalla loro casa distrutta dall'alluvione",
+    "zh": "夫妇被告知搬走停在被洪水毁坏的家门外的大篷车",
+    "fr": "Un couple a été invité à déplacer sa caravane garée devant sa maison détruite par les inondations.",
+    "ar": "طلب من الزوجين نقل القافلة المتوقفة خارج منزلهما الذي دمرته الفيضانات",
+    "de": "Ehepaar wurde aufgefordert, den vor seinem überschwemmten Haus geparkten Wohnwagen wegzuräumen",
+    "el": "Ζευγάρι είπαν να μετακινήσουν το τροχόσπιτο που ήταν σταθμευμένο έξω από το σπίτι τους που είχε καταστρέψει τις πλημμύρες"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "The Big Climate Stories You May Have Missed",
+   "url": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
+   "date": "2026-12-24T17:27:07+00:00",
+   "t": {
+    "pt": "As grandes histórias climáticas que você pode ter perdido",
+    "es": "Las grandes historias climáticas que quizás te hayas perdido",
+    "it": "Le grandi storie sul clima che potresti aver perso",
+    "zh": "您可能错过的重大气候故事",
+    "fr": "Les grandes histoires climatiques que vous avez peut-être manquées",
+    "ar": "قصص المناخ الكبيرة التي ربما فاتتك",
+    "de": "Die großen Klimageschichten, die Sie vielleicht verpasst haben",
+    "el": "Οι μεγάλες ιστορίες για το κλίμα που μπορεί να έχετε χάσει"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "26 miners rescued from flooded gold mine in northern Bolivia",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+   "date": "2026-12-24T16:36:17+00:00",
+   "t": {
+    "pt": "26 mineiros resgatados de mina de ouro inundada no norte da Bolívia",
+    "es": "Rescatados 26 mineros de mina de oro inundada en el norte de Bolivia",
+    "it": "26 minatori salvati da una miniera d'oro allagata nel nord della Bolivia",
+    "zh": "玻利维亚北部金矿被淹 26 名矿工获救",
+    "fr": "26 mineurs sauvés d'une mine d'or inondée dans le nord de la Bolivie",
+    "ar": "إنقاذ 26 من عمال المناجم من منجم للذهب غمرته المياه في شمال بوليفيا",
+    "de": "26 Bergleute aus überfluteter Goldmine im Norden Boliviens gerettet",
+    "el": "26 ανθρακωρύχοι διασώθηκαν από πλημμυρισμένο ορυχείο χρυσού στη βόρεια Βολιβία"
+   }
+  },
   {
    "source": "GUARDIAN",
    "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
@@ -50,22 +162,6 @@
    }
   },
   {
-   "source": "BBC",
-   "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-   "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T14:22:48+00:00",
-   "t": {
-    "pt": "Nasa compartilha imagem do aglomerado de estrelas ‘Árvore de Natal’ na véspera do feriado",
-    "es": "La NASA comparte imagen del cúmulo de estrellas del 'árbol de Navidad' en vísperas de las fiestas",
-    "it": "La NASA condivide l'immagine dell'ammasso stellare \"Albero di Natale\" alla vigilia delle vacanze",
-    "zh": "美国宇航局在节日前夕分享“圣诞树”星团的图像",
-    "fr": "La Nasa partage une image de l'amas d'étoiles « Arbre de Noël » la veille des vacances",
-    "ar": "ناسا تنشر صورة لمجموعة النجوم \"شجرة عيد الميلاد\" عشية العطلة",
-    "de": "Die NASA veröffentlicht am Vorabend des Feiertags ein Bild des Sternhaufens „Christmas Tree“.",
-    "el": "Η Nasa μοιράζεται την εικόνα του αστρικού συμπλέγματος «Χριστουγεννιάτικο Δέντρο» την παραμονή των εορτών"
-   }
-  },
-  {
    "source": "GUARDIAN",
    "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
    "url": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
@@ -95,70 +191,6 @@
     "ar": "إدارة ترامب تلغي القواعد المتعلقة بمنع انبعاثات غاز الميثان",
     "de": "Trump-Regierung will Regeln zur Vermeidung von Methanemissionen abschaffen",
     "el": "Η κυβέρνηση Τραμπ θα καταργήσει τους κανόνες για την πρόληψη των εκπομπών μεθανίου"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T12:52:12+00:00",
-   "t": {
-    "pt": "SpaceX de Musk diz que restringiu a velocidade dos satélites na Ucrânia por causa da guerra de drones",
-    "es": "SpaceX de Musk dice que restringió las velocidades de los satélites en Ucrania por la guerra con drones",
-    "it": "SpaceX di Musk afferma di aver limitato la velocità dei satelliti in Ucraina a causa della guerra dei droni",
-    "zh": "马斯克旗下的 SpaceX 表示，由于无人机战争，该公司限制了乌克兰的卫星速度",
-    "fr": "SpaceX de Musk affirme avoir limité la vitesse des satellites en Ukraine à cause de la guerre des drones",
-    "ar": "تقول شركة SpaceX التابعة لشركة Musk إنها قيدت سرعات الأقمار الصناعية في أوكرانيا بسبب حرب الطائرات بدون طيار",
-    "de": "SpaceX von Musk gibt an, die Satellitengeschwindigkeit in der Ukraine wegen Drohnenkriegs eingeschränkt zu haben",
-    "el": "Η SpaceX του Μασκ λέει ότι περιόρισε τις ταχύτητες των δορυφόρων στην Ουκρανία λόγω πολέμου με drone"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Christmas supermoon shines in festive skies",
-   "url": "https://www.bbc.co.uk/news/articles/cm5yy5k5ld4do?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T11:39:33+00:00",
-   "t": {
-    "pt": "Superlua de Natal brilha em céus festivos",
-    "es": "La superluna navideña brilla en el cielo festivo",
-    "it": "La superluna di Natale splende nei cieli festivi",
-    "zh": "圣诞超级月亮在节日的天空中闪耀",
-    "fr": "La super lune de Noël brille dans un ciel festif",
-    "ar": "يضيء قمر عيد الميلاد العملاق في سماء الأعياد",
-    "de": "Der Weihnachts-Supermond erstrahlt am festlichen Himmel",
-    "el": "Το χριστουγεννιάτικο supermoon λάμπει στους εορταστικούς ουρανούς"
-   }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Holiday travellers face delays as storms sweep across US",
-   "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
-   "date": "2026-12-24T09:59:33+00:00",
-   "t": {
-    "pt": "Viajantes de férias enfrentam atrasos enquanto tempestades varrem os EUA",
-    "es": "Los viajeros de vacaciones enfrentan retrasos mientras las tormentas azotan EE. UU.",
-    "it": "I viaggiatori in vacanza devono affrontare ritardi a causa delle tempeste che colpiscono gli Stati Uniti",
-    "zh": "暴风雨席卷美国，度假旅客面临延误",
-    "fr": "Les voyageurs en vacances sont confrontés à des retards alors que les tempêtes balayent les États-Unis",
-    "ar": "يواجه المسافرون في العطلات تأخيرات مع اجتياح العواصف للولايات المتحدة",
-    "de": "Urlaubsreisende müssen mit Verzögerungen rechnen, da Stürme über die USA fegen",
-    "el": "Οι ταξιδιώτες των διακοπών αντιμετωπίζουν καθυστερήσεις καθώς οι καταιγίδες σαρώνουν τις ΗΠΑ"
-   }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Death toll from Nepal flood disaster rises to 4,568",
-   "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
-   "date": "2026-12-24T08:57:40+00:00",
-   "t": {
-    "pt": "Número de mortos em desastre de inundação no Nepal sobe para 4.568",
-    "es": "El número de muertos por las inundaciones en Nepal aumenta a 4.568",
-    "it": "Il bilancio delle vittime dell'alluvione in Nepal sale a 4.568",
-    "zh": "尼泊尔洪灾死亡人数升至4,568人",
-    "fr": "Le bilan des inondations catastrophiques au Népal s'élève à 4 568",
-    "ar": "ارتفاع عدد قتلى كارثة الفيضانات في نيبال إلى 4568 شخصا",
-    "de": "Zahl der Todesopfer durch Überschwemmungskatastrophe in Nepal steigt auf 4.568",
-    "el": "Στους 4.568 ανέρχεται ο αριθμός των νεκρών από τις πλημμύρες στο Νεπάλ"
    }
   },
   {
@@ -194,6 +226,70 @@
    }
   },
   {
+   "source": "NATURE",
+   "title": "Climate change is causing more clouds to form at night — amplifying global warming",
+   "url": "https://www.nature.com/articles/d41586-026-04180-y",
+   "date": "2026-12-23T00:00:00+00:00",
+   "t": {
+    "pt": "A mudança climática está causando a formação de mais nuvens à noite – amplificando o aquecimento global",
+    "es": "El cambio climático está provocando que se formen más nubes durante la noche, amplificando el calentamiento global",
+    "it": "Il cambiamento climatico sta causando la formazione di più nuvole durante la notte, amplificando il riscaldamento globale",
+    "zh": "气候变化导致夜间形成更多云——加剧全球变暖",
+    "fr": "Le changement climatique entraîne la formation de davantage de nuages la nuit, amplifiant ainsi le réchauffement climatique.",
+    "ar": "يتسبب تغير المناخ في تشكل المزيد من السحب ليلاً، مما يؤدي إلى تفاقم ظاهرة الاحتباس الحراري",
+    "de": "Der Klimawandel führt dazu, dass sich nachts mehr Wolken bilden – was die globale Erwärmung verstärkt",
+    "el": "Η κλιματική αλλαγή προκαλεί τη δημιουργία περισσότερων νεφών τη νύχτα – ενισχύοντας την υπερθέρμανση του πλανήτη"
+   }
+  },
+  {
+   "source": "NATURE",
+   "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
+   "url": "https://www.nature.com/articles/d41586-026-04096-7",
+   "date": "2026-12-23T00:00:00+00:00",
+   "t": {
+    "pt": "‘Terremotos moleculares’ ondulam através da principal enzima produtora de metano da Terra",
+    "es": "Los 'terremotos moleculares' afectan a la principal enzima productora de metano de la Tierra",
+    "it": "I “terremoti molecolari” si propagano attraverso il principale enzima produttore di metano della Terra",
+    "zh": "“分子地震”波及地球主要产生甲烷的酶",
+    "fr": "Les « tremblements de terre moléculaires » se répercutent sur la principale enzyme productrice de méthane sur Terre",
+    "ar": "تموج \"الزلازل الجزيئية\" عبر الإنزيم الرئيسي لإنتاج الميثان على الأرض",
+    "de": "„Molekulare Erdbeben“ erschüttern das wichtigste methanproduzierende Enzym der Erde",
+    "el": "Οι «μοριακοί σεισμοί» κυματίζουν το κύριο ένζυμο της Γης που παράγει μεθάνιο"
+   }
+  },
+  {
+   "source": "NATURE",
+   "title": "Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
+   "url": "https://www.nature.com/articles/s41586-026-11573-6",
+   "date": "2026-12-23T00:00:00+00:00",
+   "t": {
+    "pt": "Correção do autor: Módulos solares tandem de perovskita/silício para energia fotovoltaica automotiva",
+    "es": "Corrección del autor: Módulos solares en tándem de perovskita/silicio para energía fotovoltaica en automoción",
+    "it": "Correzione dell'autore: Moduli solari tandem in perovskite/silicio per il fotovoltaico automobilistico",
+    "zh": "作者更正：用于汽车光伏的钙钛矿/硅串联太阳能模块",
+    "fr": "Correction de l'auteur : Modules solaires tandem pérovskite/silicium pour le photovoltaïque automobile",
+    "ar": "تصحيح المؤلف: وحدات الطاقة الشمسية الترادفية من البيروفسكايت/السيليكون المستخدمة في الخلايا الكهروضوئية للسيارات",
+    "de": "Korrektur des Autors: Perowskit/Silizium-Tandem-Solarmodule für die Automobil-Photovoltaik",
+    "el": "Διόρθωση συγγραφέα: Διαδοχικές ηλιακές μονάδες Perovskite/πυριτίου για φωτοβολταϊκά αυτοκίνητα"
+   }
+  },
+  {
+   "source": "NATURE",
+   "title": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
+   "url": "https://www.nature.com/articles/s41586-026-11435-1",
+   "date": "2026-12-23T00:00:00+00:00",
+   "t": {
+    "pt": "Mudanças rápidas na rede neocortical via plasticidade induzida pelo platô dendrítico",
+    "es": "Cambios rápidos en la red neocortical a través de la plasticidad inducida por la meseta dendrítica",
+    "it": "Rapidi cambiamenti della rete neocorticale attraverso la plasticità indotta dal plateau dendritico",
+    "zh": "通过树突平台诱导的可塑性快速改变新皮质网络",
+    "fr": "Modifications rapides du réseau néocortical via la plasticité induite par le plateau dendritique",
+    "ar": "تتغير الشبكة القشرية الحديثة السريعة عبر اللدونة الناجمة عن الهضبة الجذعية",
+    "de": "Schnelle Veränderungen des neokortikalen Netzwerks durch durch das dendritische Plateau induzierte Plastizität",
+    "el": "Γρήγορες αλλαγές νεοφλοιώδους δικτύου μέσω πλαστικότητας επαγόμενης από δενδριτικό οροπέδιο"
+   }
+  },
+  {
    "source": "NYTIMES",
    "title": "Small Solar Hits a Big Roadblock",
    "url": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
@@ -207,22 +303,6 @@
     "ar": "الطاقة الشمسية الصغيرة تصطدم بحاجز كبير",
     "de": "Small Solar stößt auf eine große Hürde",
     "el": "Μικρή ηλιακή ενέργεια χτυπά ένα μεγάλο οδόφραγμα"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-   "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-   "date": "2026-12-22T18:31:08+00:00",
-   "t": {
-    "pt": "Em um rugido de rocha e lama devido à enchente no Nepal, ela ficou órfã",
-    "es": "En un rugido de roca y barro por la inundación de Nepal, ella quedó huérfana",
-    "it": "A causa del ruggito di roccia e fango causato dall'alluvione del Nepal, è rimasta orfana",
-    "zh": "在尼泊尔洪水的岩石和泥土的咆哮中，她成了孤儿",
-    "fr": "Dans le rugissement de roche et de boue provoqué par les inondations au Népal, elle est devenue orpheline",
-    "ar": "في هدير الصخور والطين من فيضان نيبال، أصبحت يتيمة",
-    "de": "Unter dem Gebrüll von Steinen und Schlamm der Überschwemmung in Nepal wurde sie zur Waise",
-    "el": "Σε ένα βρυχηθμό βράχου και λάσπης από την πλημμύρα του Νεπάλ, έμεινε ορφανή"
    }
   },
   {
@@ -290,22 +370,6 @@
    }
   },
   {
-   "source": "NPR",
-   "title": "Oil and gas companies are abandoning wells that leak chemicals into the air and water",
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6008142/oil-and-gas-companies-are-abandoning-wells-that-leak-chemicals-into-the-air-and-water",
-   "date": "2026-12-09T23:27:16+00:00",
-   "t": {
-    "pt": "As empresas de petróleo e gás estão abandonando poços que vazam produtos químicos no ar e na água",
-    "es": "Las empresas de petróleo y gas están abandonando los pozos que filtran sustancias químicas al aire y al agua.",
-    "it": "Le compagnie petrolifere e del gas stanno abbandonando i pozzi che perdono sostanze chimiche nell’aria e nell’acqua",
-    "zh": "石油和天然气公司正在放弃将化学物质泄漏到空气和水中的油井",
-    "fr": "Les sociétés pétrolières et gazières abandonnent les puits qui rejettent des produits chimiques dans l’air et dans l’eau",
-    "ar": "وتتخلى شركات النفط والغاز عن الآبار التي تتسبب في تسرب المواد الكيميائية إلى الهواء والماء",
-    "de": "Öl- und Gasunternehmen verlassen Bohrlöcher, durch die Chemikalien in die Luft und ins Wasser gelangen",
-    "el": "Οι εταιρείες πετρελαίου και φυσικού αερίου εγκαταλείπουν πηγάδια που διαρρέουν χημικά στον αέρα και το νερό"
-   }
-  },
-  {
    "source": "DW",
    "title": "Germany's energy transition boosted by first electricity highway",
    "url": "https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf",
@@ -319,22 +383,6 @@
     "ar": "تم تعزيز تحول الطاقة في ألمانيا من خلال أول طريق سريع للكهرباء",
     "de": "Deutschlands Energiewende wird durch die erste Stromautobahn vorangetrieben",
     "el": "Η ενεργειακή μετάβαση της Γερμανίας ενισχύθηκε από τον πρώτο αυτοκινητόδρομο ηλεκτρικής ενέργειας"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Climate loss and damage fund exists, but the money doesn't",
-   "url": "https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-11-25T09:49:00+00:00",
-   "t": {
-    "pt": "O fundo para perdas e danos climáticos existe, mas o dinheiro não",
-    "es": "Existe un fondo para pérdidas y daños climáticos, pero el dinero no",
-    "it": "Il fondo per le perdite e i danni climatici esiste, ma i soldi no",
-    "zh": "气候损失和损害基金存在，但资金不存在",
-    "fr": "Un fonds pour les pertes et dommages climatiques existe, mais pas l’argent",
-    "ar": "صندوق الخسائر والأضرار المناخية موجود، لكن الأموال غير موجودة",
-    "de": "Der Fonds für Klimaverluste und -schäden existiert, das Geld jedoch nicht",
-    "el": "Ταμείο για την απώλεια και τη ζημιά του κλίματος υπάρχει, αλλά τα χρήματα δεν υπάρχουν"
    }
   }
  ]
