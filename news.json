@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-23T19:58:29.683555+00:00",
+ "updated": "2026-12-24T00:19:07.871892+00:00",
  "items": [
+  {
+   "source": "BBC",
+   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T23:54:02+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T23:35:36+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+   "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+   "date": "2026-12-23T22:46:32+00:00",
+   "t": {}
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+   "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+   "date": "2026-12-23T22:32:54+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Administration Sends Money Meant For Blue-State Water Projects to Florida",
+   "url": "https://www.nytimes.com/2026/12/23/climate/water-blue-states-everglades-trump-army.html",
+   "date": "2026-12-23T21:56:20+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
+   "date": "2026-12-23T21:46:48+00:00",
+   "t": {}
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
+   "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
+   "date": "2026-12-23T21:32:01+00:00",
+   "t": {}
+  },
   {
    "source": "GUARDIAN",
    "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
@@ -13,27 +62,6 @@
    "title": "Step away from the vol-au-vent! Why I say you should rethink smoked salmon this Christmas | Cody Dahler",
    "url": "https://www.theguardian.com/commentisfree/2026/dec/23/smoked-salmon-fish-christmas-factory-farm-chemicals",
    "date": "2026-12-23T15:31:30+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "A New Orleans backyard staple, almost erased by Hurricane Katrina, stages a comeback",
-   "url": "https://www.theguardian.com/environment/2026/dec/23/mirliton-squash-new-orleans-hurricane-katrina",
-   "date": "2026-12-23T15:00:37+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-   "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-   "date": "2026-12-23T14:57:51+00:00",
-   "t": {}
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Man United’s Lammens says Forest game is ‘most important of our lives’",
-   "url": "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives?traffic_source=rss",
-   "date": "2026-12-23T14:27:33+00:00",
    "t": {}
   },
   {
@@ -55,20 +83,6 @@
    "title": "At San Onofre Surf Beach, El Niño Is a Glimpse of a Gnarlier Future",
    "url": "https://www.nytimes.com/2026/12/23/climate/california-surfing-san-onofre-el-nino.html",
    "date": "2026-12-23T10:02:34+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Final supermoon of 2026 to brighten UK skies tonight",
-   "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-23T09:18:38+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Christmas Eve supermoon set to light up sky",
-   "url": "https://www.bbc.co.uk/news/videos/cw62pm50vpl6o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-23T06:06:07+00:00",
    "t": {}
   },
   {
@@ -121,13 +135,6 @@
     "de": "Unter dem Gebrüll von Steinen und Schlamm der Überschwemmung in Nepal wurde sie zur Waise",
     "el": "Σε ένα βρυχηθμό βράχου και λάσπης από την πλημμύρα του Νεπάλ, έμεινε ορφανή"
    }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Power Plant Tied to Musk May Violate Air Pollution Rules, Congressman Says",
-   "url": "https://www.nytimes.com/2026/12/22/us/elon-musk-power-plant-texas.html",
-   "date": "2026-12-22T15:07:29+00:00",
-   "t": {}
   },
   {
    "source": "NPR",
@@ -223,22 +230,6 @@
     "ar": "تم تعزيز تحول الطاقة في ألمانيا من خلال أول طريق سريع للكهرباء",
     "de": "Deutschlands Energiewende wird durch die erste Stromautobahn vorangetrieben",
     "el": "Η ενεργειακή μετάβαση της Γερμανίας ενισχύθηκε από τον πρώτο αυτοκινητόδρομο ηλεκτρικής ενέργειας"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Climate loss and damage fund exists, but the money doesn't",
-   "url": "https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-11-25T09:49:00+00:00",
-   "t": {
-    "pt": "O fundo para perdas e danos climáticos existe, mas o dinheiro não",
-    "es": "Existe un fondo para pérdidas y daños climáticos, pero el dinero no",
-    "it": "Il fondo per le perdite e i danni climatici esiste, ma i soldi no",
-    "zh": "气候损失和损害基金存在，但资金不存在",
-    "fr": "Un fonds pour les pertes et dommages climatiques existe, mais pas l’argent",
-    "ar": "صندوق الخسائر والأضرار المناخية موجود، لكن الأموال غير موجودة",
-    "de": "Der Fonds für Klimaverluste und -schäden existiert, das Geld jedoch nicht",
-    "el": "Ταμείο για την απώλεια και τη ζημιά του κλίματος υπάρχει, αλλά τα χρήματα δεν υπάρχουν"
    }
   }
  ]
