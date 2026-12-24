@@ -1,124 +1,277 @@
 {
- "updated": "2026-12-24T00:19:07.871892+00:00",
+ "updated": "2026-12-24T07:23:58.014080+00:00",
  "items": [
   {
    "source": "BBC",
-   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-23T23:54:02+00:00",
-   "t": {}
+   "title": "Beavers return to valley after 500-year absence",
+   "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T06:17:34+00:00",
+   "t": {
+    "pt": "Castores retornam ao vale após 500 anos de ausência",
+    "es": "Los castores regresan al valle después de 500 años de ausencia",
+    "it": "I castori tornano a valle dopo 500 anni di assenza",
+    "zh": "海狸在消失 500 年后重返山谷",
+    "fr": "Les castors reviennent dans la vallée après 500 ans d'absence",
+    "ar": "يعود القنادس إلى الوادي بعد غياب دام 500 عام",
+    "de": "Biber kehren nach 500-jähriger Abwesenheit ins Tal zurück",
+    "el": "Οι κάστορες επιστρέφουν στην κοιλάδα μετά από 500 χρόνια απουσίας"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "How curious Y-shaped dolosse protect coastlines around the world",
+   "url": "https://www.theguardian.com/news/2026/dec/24/how-curious-y-shaped-dolosse-protect-coastlines-around-the-world",
+   "date": "2026-12-24T06:00:56+00:00",
+   "t": {
+    "pt": "Como a curiosa dolosse em forma de Y protege as costas de todo o mundo",
+    "es": "Cómo las curiosas dolosse en forma de Y protegen las costas de todo el mundo",
+    "it": "Come le curiose dolosse a forma di Y proteggono le coste di tutto il mondo",
+    "zh": "奇特的 Y 形火山石如何保护世界各地的海岸线",
+    "fr": "Comment les dolosses en forme de Y protègent les côtes du monde entier",
+    "ar": "كيف تحمي الدولوسات الغريبة على شكل حرف Y الخطوط الساحلية حول العالم",
+    "de": "Wie seltsam Y-förmige Dolosse Küsten auf der ganzen Welt schützen",
+    "el": "Πόσο περίεργες ντολόσες σε σχήμα Υ προστατεύουν τις ακτές σε όλο τον κόσμο"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+   "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+   "date": "2026-12-24T06:00:54+00:00",
+   "t": {
+    "pt": "As metas verdes “agressivas” da Dinamarca não prejudicam a economia, diz ministro",
+    "es": "Los \"agresivos\" objetivos ecológicos de Dinamarca no frenan la economía, dice un ministro",
+    "it": "Gli obiettivi ambientali “aggressivi” della Danimarca non frenano l’economia, afferma il ministro",
+    "zh": "部长表示丹麦“积极”的绿色目标并未阻碍经济发展",
+    "fr": "Les objectifs verts « agressifs » du Danemark ne freinent pas l’économie, déclare le ministre",
+    "ar": "يقول الوزير إن الأهداف الخضراء \"العدوانية\" للدنمارك لا تعيق الاقتصاد",
+    "de": "Dänemarks „aggressive“ grüne Ziele bremsen die Wirtschaft nicht, sagt Minister",
+    "el": "Οι «επιθετικοί» πράσινοι στόχοι της Δανίας δεν εμποδίζουν την οικονομία, λέει ο υπουργός"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
+   "date": "2026-12-24T03:25:47+00:00",
+   "t": {
+    "pt": "Inundações na Bolívia destroem casas enquanto El Nino traz fortes chuvas",
+    "es": "Inundaciones en Bolivia destruyen viviendas mientras El Niño trae fuertes lluvias",
+    "it": "Le inondazioni in Bolivia distruggono le case mentre El Nino porta forti piogge",
+    "zh": "厄尔尼诺现象带来暴雨，玻利维亚洪水摧毁房屋",
+    "fr": "Les inondations en Bolivie détruisent des maisons alors qu'El Nino apporte de fortes pluies",
+    "ar": "فيضانات بوليفيا تدمر المنازل بسبب ظاهرة النينيو التي تجلب أمطارا غزيرة",
+    "de": "Überschwemmungen in Bolivien zerstören Häuser, während El Niño heftige Regenfälle mit sich bringt",
+    "el": "Οι πλημμύρες στη Βολιβία καταστρέφουν σπίτια καθώς το Ελ Νίνιο φέρνει έντονες βροχοπτώσεις"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+   "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T02:24:17+00:00",
+   "t": {
+    "pt": "A maior e final superlua de 2026 ilumina o céu noturno em todo o mundo",
+    "es": "La última y más grande superluna de 2026 ilumina el cielo nocturno en todo el mundo",
+    "it": "L’ultima e più grande superluna del 2026 illumina il cielo notturno di tutto il mondo",
+    "zh": "2026 年最后一次也是最大的超级月亮照亮了世界各地的夜空",
+    "fr": "La dernière et plus grande super lune de 2026 illumine le ciel nocturne du monde entier",
+    "ar": "القمر العملاق الأخير والأكبر لعام 2026 يضيئ سماء الليل حول العالم",
+    "de": "Der letzte und größte Supermond des Jahres 2026 erhellt den Nachthimmel auf der ganzen Welt",
+    "el": "Το τελευταίο και μεγαλύτερο supermoon του 2026 φωτίζει τον νυχτερινό ουρανό σε όλο τον κόσμο"
+   }
   },
   {
    "source": "BBC",
    "title": "Severe weather sweeps across US on busiest travel day before Christmas",
    "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-23T23:35:36+00:00",
-   "t": {}
+   "date": "2026-12-24T01:46:12+00:00",
+   "t": {
+    "pt": "Mau tempo atinge os EUA no dia mais movimentado de viagens antes do Natal",
+    "es": "El mal tiempo azota EE.UU. en el día de mayor actividad turística antes de Navidad",
+    "it": "Il maltempo si abbatte sugli Stati Uniti nel giorno più trafficato prima di Natale",
+    "zh": "圣诞节前最繁忙的旅行日恶劣天气席卷美国",
+    "fr": "Des conditions météorologiques extrêmes balayent les États-Unis lors de la journée de voyage la plus chargée avant Noël",
+    "ar": "يجتاح الطقس القاسي الولايات المتحدة في أكثر أيام السفر ازدحامًا قبل عيد الميلاد",
+    "de": "Am geschäftigsten Reisetag vor Weihnachten herrscht in den USA Unwetter",
+    "el": "Ο κακός καιρός σαρώνει τις ΗΠΑ την πιο πολυσύχναστη ημέρα ταξιδιού πριν από τα Χριστούγεννα"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T23:54:02+00:00",
+   "t": {
+    "pt": "SpaceX de Musk diz que restringiu Starlink na Ucrânia devido ao uso de drones",
+    "es": "SpaceX de Musk dice que restringió Starlink en Ucrania por el uso de drones",
+    "it": "SpaceX di Musk afferma di aver limitato Starlink in Ucraina sull'uso dei droni",
+    "zh": "马斯克旗下 SpaceX 表示，因无人机使用而限制乌克兰境内的 Starlink",
+    "fr": "SpaceX de Musk affirme avoir restreint Starlink en Ukraine en raison de l'utilisation de drones",
+    "ar": "تقول شركة SpaceX التابعة لشركة Musk إنها قيدت Starlink في أوكرانيا بسبب استخدام الطائرات بدون طيار",
+    "de": "SpaceX von Musk gibt an, Starlink in der Ukraine wegen der Nutzung von Drohnen eingeschränkt zu haben",
+    "el": "Το SpaceX του Μασκ λέει ότι περιόρισε το Starlink στην Ουκρανία λόγω χρήσης drone"
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
    "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
    "date": "2026-12-23T22:46:32+00:00",
-   "t": {}
+   "t": {
+    "pt": "Inundações prendem mineiros bolivianos e Paraguai declara desastre enquanto o El Niño atinge",
+    "es": "Las inundaciones atrapan a los mineros bolivianos y Paraguay declara desastre mientras El Niño muerde",
+    "it": "Le inondazioni intrappolano i minatori boliviani e il Paraguay dichiara il disastro mentre El Niño morde",
+    "zh": "厄尔尼诺现象袭来，玻利维亚矿工遭遇洪水，巴拉圭宣布灾难",
+    "fr": "Les inondations piègent les mineurs boliviens et le Paraguay déclare un désastre face au phénomène El Niño.",
+    "ar": "الفيضانات تحاصر عمال المناجم في بوليفيا وباراغواي تعلن الكارثة مع ظاهرة النينيو",
+    "de": "Überschwemmungen fangen bolivianische Bergleute ein und Paraguay ruft eine Katastrophe aus, als El Niño zuschlägt",
+    "el": "Πλημμύρες παγιδεύουν Βολιβιανούς ανθρακωρύχους και η Παραγουάη κηρύσσει την καταστροφή καθώς δαγκώνει το Ελ Νίνιο"
+   }
   },
   {
    "source": "AL JAZEERA",
    "title": "Chile shuts down major copper mine amid environmental contamination crisis",
    "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
    "date": "2026-12-23T22:32:54+00:00",
-   "t": {}
+   "t": {
+    "pt": "Chile fecha grande mina de cobre em meio a crise de contaminação ambiental",
+    "es": "Chile cierra importante mina de cobre en medio de crisis de contaminación ambiental",
+    "it": "Il Cile chiude un’importante miniera di rame a causa della crisi di contaminazione ambientale",
+    "zh": "智利因环境污染危机关闭主要铜矿",
+    "fr": "Le Chili ferme une importante mine de cuivre en raison d'une crise de contamination environnementale",
+    "ar": "تشيلي تغلق منجمًا كبيرًا للنحاس وسط أزمة التلوث البيئي",
+    "de": "Chile schließt große Kupfermine inmitten der Umweltverschmutzungskrise",
+    "el": "Η Χιλή κλείνει το μεγάλο ορυχείο χαλκού εν μέσω κρίσης περιβαλλοντικής μόλυνσης"
+   }
   },
   {
    "source": "NYTIMES",
    "title": "Administration Sends Money Meant For Blue-State Water Projects to Florida",
    "url": "https://www.nytimes.com/2026/12/23/climate/water-blue-states-everglades-trump-army.html",
-   "date": "2026-12-23T21:56:20+00:00",
-   "t": {}
+   "date": "2026-12-23T21:56:21+00:00",
+   "t": {
+    "pt": "Administração envia dinheiro destinado a projetos hídricos do Blue-State para a Flórida",
+    "es": "La administración envía dinero destinado a proyectos de agua del estado azul a Florida",
+    "it": "L'amministrazione invia denaro destinato ai progetti idrici della Blue-State in Florida",
+    "zh": "政府将用于蓝州水务项目的资金发送至佛罗里达州",
+    "fr": "L’administration envoie de l’argent destiné aux projets d’eau de Blue-State en Floride",
+    "ar": "الإدارة ترسل الأموال المخصصة لمشاريع المياه في الولاية الزرقاء إلى فلوريدا",
+    "de": "Verwaltung schickt Geld für Blue-State-Wasserprojekte nach Florida",
+    "el": "Η διοίκηση στέλνει χρήματα που προορίζονται για έργα Blue-State Water στη Φλόριντα"
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
    "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
    "date": "2026-12-23T21:46:48+00:00",
-   "t": {}
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
-   "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
-   "date": "2026-12-23T21:32:01+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
-   "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-   "date": "2026-12-23T15:37:13+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Step away from the vol-au-vent! Why I say you should rethink smoked salmon this Christmas | Cody Dahler",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/23/smoked-salmon-fish-christmas-factory-farm-chemicals",
-   "date": "2026-12-23T15:31:30+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Severe weather threatens busy US holiday travel",
-   "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-23T12:54:11+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Dozens killed in second deadly mudslide in Peru in a week",
-   "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-23T10:18:51+00:00",
-   "t": {}
+   "t": {
+    "pt": "Milhões na Califórnia se preparam para ‘marés reais’ e inundações em meio a ondas de frio",
+    "es": "Millones de personas en California se preparan para las “mareas reales” y las inundaciones en medio de una ola de frío",
+    "it": "Milioni di persone in California si preparano alle “maree reali” e alle inondazioni durante l’ondata di freddo",
+    "zh": "加州数百万人在寒流中迎接“大潮”和洪水",
+    "fr": "Des millions de personnes en Californie se préparent aux « marées royales » et aux inondations en pleine vague de froid",
+    "ar": "الملايين في كاليفورنيا يستعدون لـ \"المد والجزر\" والفيضانات وسط موجة البرد",
+    "de": "Millionen in Kalifornien bereiten sich auf „King Tide“ und Überschwemmungen inmitten eines Kälteeinbruchs",
+    "el": "Εκατομμύρια στην Καλιφόρνια προετοιμάζονται για «βασιλικές παλίρροιες» και πλημμύρες εν μέσω ψύχους"
+   }
   },
   {
    "source": "NYTIMES",
    "title": "At San Onofre Surf Beach, El Niño Is a Glimpse of a Gnarlier Future",
    "url": "https://www.nytimes.com/2026/12/23/climate/california-surfing-san-onofre-el-nino.html",
    "date": "2026-12-23T10:02:34+00:00",
-   "t": {}
+   "t": {
+    "pt": "Na San Onofre Surf Beach, El Niño é um vislumbre de um futuro mais sombrio",
+    "es": "En San Onofre Surf Beach, El Niño es un atisbo de un futuro más retorcido",
+    "it": "Alla San Onofre Surf Beach, El Niño è uno scorcio di un futuro più nodoso",
+    "zh": "在圣奥诺弗雷冲浪海滩，厄尔尼诺现象预示着更加严峻的未来",
+    "fr": "Sur la plage de surf de San Onofre, El Niño est un aperçu d'un avenir plus sombre",
+    "ar": "على شاطئ سان أونوفري لركوب الأمواج، تعتبر ظاهرة النينيو لمحة عن مستقبل أكثر غرابة",
+    "de": "Am San Onofre Surf Beach ist El Niño ein Vorgeschmack auf eine kniffligere Zukunft",
+    "el": "Στην παραλία San Onofre Surf Beach, το El Niño είναι μια ματιά σε ένα πιο όμορφο μέλλον"
+   }
   },
   {
    "source": "NATURE",
    "title": "Climate change is causing more clouds to form at night — amplifying global warming",
    "url": "https://www.nature.com/articles/d41586-026-04180-y",
    "date": "2026-12-23T00:00:00+00:00",
-   "t": {}
+   "t": {
+    "pt": "A mudança climática está causando a formação de mais nuvens à noite – amplificando o aquecimento global",
+    "es": "El cambio climático está provocando que se formen más nubes durante la noche, amplificando el calentamiento global",
+    "it": "Il cambiamento climatico sta causando la formazione di più nuvole durante la notte, amplificando il riscaldamento globale",
+    "zh": "气候变化导致夜间形成更多云——加剧全球变暖",
+    "fr": "Le changement climatique entraîne la formation de davantage de nuages la nuit, amplifiant ainsi le réchauffement climatique.",
+    "ar": "يتسبب تغير المناخ في تشكل المزيد من السحب ليلاً، مما يؤدي إلى تفاقم ظاهرة الاحتباس الحراري",
+    "de": "Der Klimawandel führt dazu, dass sich nachts mehr Wolken bilden – was die globale Erwärmung verstärkt",
+    "el": "Η κλιματική αλλαγή προκαλεί τη δημιουργία περισσότερων νεφών τη νύχτα – ενισχύοντας την υπερθέρμανση του πλανήτη"
+   }
   },
   {
    "source": "NATURE",
    "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
    "url": "https://www.nature.com/articles/d41586-026-04096-7",
    "date": "2026-12-23T00:00:00+00:00",
-   "t": {}
+   "t": {
+    "pt": "‘Terremotos moleculares’ ondulam através da principal enzima produtora de metano da Terra",
+    "es": "Los 'terremotos moleculares' afectan a la principal enzima productora de metano de la Tierra",
+    "it": "I “terremoti molecolari” si propagano attraverso il principale enzima produttore di metano della Terra",
+    "zh": "“分子地震”波及地球主要产生甲烷的酶",
+    "fr": "Les « tremblements de terre moléculaires » se répercutent sur la principale enzyme productrice de méthane sur Terre",
+    "ar": "تموج \"الزلازل الجزيئية\" عبر الإنزيم الرئيسي لإنتاج الميثان على الأرض",
+    "de": "„Molekulare Erdbeben“ erschüttern das wichtigste methanproduzierende Enzym der Erde",
+    "el": "Οι «μοριακοί σεισμοί» κυματίζουν το κύριο ένζυμο της Γης που παράγει μεθάνιο"
+   }
   },
   {
    "source": "NATURE",
    "title": "Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
    "url": "https://www.nature.com/articles/s41586-026-11573-6",
    "date": "2026-12-23T00:00:00+00:00",
-   "t": {}
+   "t": {
+    "pt": "Correção do autor: Módulos solares tandem de perovskita/silício para energia fotovoltaica automotiva",
+    "es": "Corrección del autor: Módulos solares en tándem de perovskita/silicio para energía fotovoltaica en automoción",
+    "it": "Correzione dell'autore: Moduli solari tandem in perovskite/silicio per il fotovoltaico automobilistico",
+    "zh": "作者更正：用于汽车光伏的钙钛矿/硅串联太阳能模块",
+    "fr": "Correction de l'auteur : Modules solaires tandem pérovskite/silicium pour le photovoltaïque automobile",
+    "ar": "تصحيح المؤلف: وحدات الطاقة الشمسية الترادفية من البيروفسكايت/السيليكون للخلايا الكهروضوئية في السيارات",
+    "de": "Korrektur des Autors: Perowskit/Silizium-Tandem-Solarmodule für die Automobil-Photovoltaik",
+    "el": "Διόρθωση συγγραφέα: Διαδοχικές ηλιακές μονάδες Perovskite/πυριτίου για φωτοβολταϊκά αυτοκίνητα"
+   }
   },
   {
    "source": "NATURE",
    "title": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
    "url": "https://www.nature.com/articles/s41586-026-11435-1",
    "date": "2026-12-23T00:00:00+00:00",
-   "t": {}
+   "t": {
+    "pt": "Mudanças rápidas na rede neocortical via plasticidade induzida pelo platô dendrítico",
+    "es": "Cambios rápidos en la red neocortical a través de la plasticidad inducida por la meseta dendrítica",
+    "it": "Rapidi cambiamenti della rete neocorticale attraverso la plasticità indotta dal plateau dendritico",
+    "zh": "通过树突平台诱导的可塑性快速改变新皮质网络",
+    "fr": "Modifications rapides du réseau néocortical via la plasticité induite par le plateau dendritique",
+    "ar": "تتغير الشبكة القشرية الحديثة السريعة عبر اللدونة الناجمة عن الهضبة الجذعية",
+    "de": "Schnelle Veränderungen des neokortikalen Netzwerks durch durch das dendritische Plateau induzierte Plastizität",
+    "el": "Γρήγορες αλλαγές νεοφλοιώδους δικτύου μέσω πλαστικότητας επαγόμενης από δενδριτικό οροπέδιο"
+   }
   },
   {
    "source": "NYTIMES",
    "title": "Small Solar Hits a Big Roadblock",
    "url": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
    "date": "2026-12-22T18:46:37+00:00",
-   "t": {}
+   "t": {
+    "pt": "Pequena energia solar atinge um grande obstáculo",
+    "es": "La energía solar pequeña se topa con un gran obstáculo",
+    "it": "Il piccolo solare incontra un grande ostacolo",
+    "zh": "小型太阳能遇到大障碍",
+    "fr": "Le petit solaire se heurte à un gros obstacle",
+    "ar": "الطاقة الشمسية الصغيرة تصطدم بحاجز كبير",
+    "de": "Small Solar stößt auf eine große Hürde",
+    "el": "Μικρή ηλιακή ενέργεια χτυπά ένα μεγάλο οδόφραγμα"
+   }
   },
   {
    "source": "NYTIMES",
