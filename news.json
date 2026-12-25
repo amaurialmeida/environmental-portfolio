@@ -1,54 +1,117 @@
 {
- "updated": "2026-12-25T16:33:42.616208+00:00",
+ "updated": "2026-12-25T21:56:19.339711+00:00",
  "items": [
   {
    "source": "BBC",
-   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
    "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-25T16:19:14+00:00",
-   "t": {}
+   "date": "2026-12-25T21:15:05+00:00",
+   "t": {
+    "pt": "Tempestades nos EUA deixam milhares de pessoas sem energia e viagens interrompidas no dia de Natal",
+    "es": "Tormentas en EE.UU. dejan a miles de personas sin electricidad y obstaculizan los viajes el día de Navidad",
+    "it": "Le tempeste statunitensi lasciano migliaia di persone senza elettricità e interrompono i viaggi il giorno di Natale",
+    "zh": "美国风暴导致数千人断电，圣诞节当天出行中断",
+    "fr": "Les tempêtes aux États-Unis laissent des milliers de personnes sans électricité et perturbent les déplacements le jour de Noël",
+    "ar": "العواصف الأمريكية تترك الآلاف بدون كهرباء وتعطل السفر يوم عيد الميلاد",
+    "de": "Unwetter in den USA führen am Weihnachtstag zu Tausenden ohne Strom und zu Reisebehinderungen",
+    "el": "Οι καταιγίδες στις ΗΠΑ αφήνουν χιλιάδες χωρίς ρεύμα και τα ταξίδια διακόπτονται την ημέρα των Χριστουγέννων"
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "Italian town votes on granting rights to bees as sentient beings in European first",
    "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
    "date": "2026-12-25T14:00:56+00:00",
-   "t": {}
+   "t": {
+    "pt": "Cidade italiana vota sobre a concessão de direitos às abelhas como seres sencientes na Europa",
+    "es": "Una ciudad italiana vota sobre la concesión de derechos a las abejas como seres sintientes por primera vez en Europa",
+    "it": "Le città italiane votano per la concessione dei diritti alle api come esseri senzienti in Europa",
+    "zh": "意大利小镇投票决定授予蜜蜂作为有感知生命的权利，这是欧洲第一",
+    "fr": "Une ville italienne vote sur l'octroi des droits aux abeilles en tant qu'êtres sensibles lors d'une première européenne",
+    "ar": "بلدة إيطالية تصوت على منح حقوق النحل ككائنات واعية في أوروبا أولاً",
+    "de": "Italienische Stadt stimmt zunächst in Europa über die Gewährung von Rechten für Bienen als fühlende Wesen ab",
+    "el": "Η ιταλική πόλη ψηφίζει για την παραχώρηση δικαιωμάτων στις μέλισσες ως αισθανόμενα όντα στην Ευρώπη πρώτα"
+   }
   },
   {
    "source": "AL JAZEERA",
    "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
    "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
    "date": "2026-12-25T12:38:55+00:00",
-   "t": {}
+   "t": {
+    "pt": "As viagens de Natal foram interrompidas quando tempestades e inundações atingiram os EUA: quais são as novidades?",
+    "es": "Los viajes navideños se vieron interrumpidos por tormentas e inundaciones en EE. UU.: ¿Qué es lo último?",
+    "it": "I viaggi di Natale sono stati interrotti da tempeste e inondazioni che hanno colpito gli Stati Uniti: quali sono le ultime novità?",
+    "zh": "暴风雨、洪水袭击美国，圣诞旅行中断：最新情况如何？",
+    "fr": "Les voyages de Noël perturbés par des tempêtes et des inondations qui frappent les États-Unis : quelles sont les dernières nouvelles ?",
+    "ar": "تعطل السفر في عيد الميلاد بسبب العواصف والفيضانات التي ضربت الولايات المتحدة: ما هو الأحدث؟",
+    "de": "Weihnachtsreisen wurden durch Stürme und Überschwemmungen in den USA unterbrochen: Was gibt es Neues?",
+    "el": "Τα χριστουγεννιάτικα ταξίδια διακόπηκαν καθώς καταιγίδες, πλημμύρες έπληξαν τις ΗΠΑ: Τι είναι το τελευταίο;"
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "Floating drones use UV light to clear US lakes of dangerous algae",
    "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
    "date": "2026-12-25T12:00:53+00:00",
-   "t": {}
+   "t": {
+    "pt": "Drones flutuantes usam luz ultravioleta para limpar lagos dos EUA de algas perigosas",
+    "es": "Drones flotantes utilizan luz ultravioleta para limpiar lagos de EE. UU. de algas peligrosas",
+    "it": "I droni galleggianti utilizzano la luce UV per ripulire i laghi statunitensi dalle alghe pericolose",
+    "zh": "漂浮无人机使用紫外线清除美国湖泊中的危险藻类",
+    "fr": "Des drones flottants utilisent la lumière UV pour débarrasser les lacs américains des algues dangereuses",
+    "ar": "تستخدم الطائرات العائمة بدون طيار الأشعة فوق البنفسجية لتطهير البحيرات الأمريكية من الطحالب الخطيرة",
+    "de": "Schwimmende Drohnen nutzen UV-Licht, um US-Seen von gefährlichen Algen zu befreien",
+    "el": "Τα πλωτά drones χρησιμοποιούν υπεριώδη ακτινοβολία για να καθαρίσουν τις λίμνες των ΗΠΑ από επικίνδυνα φύκια"
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "‘Open the window afterwards’: how festive candles and incense could be a health risk",
    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/christmas-candles-incense-oil-diffusers-air-pollution-health-risk",
    "date": "2026-12-25T11:00:51+00:00",
-   "t": {}
+   "t": {
+    "pt": "‘Abra a janela depois’: como velas festivas e incenso podem ser um risco para a saúde",
+    "es": "‘Abre la ventana después’: cómo las velas festivas y el incienso podrían ser un riesgo para la salud",
+    "it": "“Dopo apri la finestra”: come le candele e gli incensi festivi potrebbero essere un rischio per la salute",
+    "zh": "“事后打开窗户”：节日蜡烛和熏香如何危害健康",
+    "fr": "« Après, ouvrez la fenêtre » : comment les bougies et l’encens de fête pourraient constituer un risque pour la santé",
+    "ar": "\"افتح النافذة بعد ذلك\": كيف يمكن أن تشكل شموع الأعياد والبخور خطراً على الصحة",
+    "de": "„Danach das Fenster öffnen“: Wie gesundheitsgefährdend festliche Kerzen und Weihrauch sein können",
+    "el": "«Άνοιξε το παράθυρο μετά»: πώς τα γιορτινά κεριά και το θυμίαμα θα μπορούσαν να αποτελέσουν κίνδυνο για την υγεία"
+   }
   },
   {
    "source": "NYTIMES",
    "title": "As the Alps Get Warmer, Resorts Build New Lifts to Keep Skiing Alive",
    "url": "https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html",
    "date": "2026-12-25T10:00:09+00:00",
-   "t": {}
+   "t": {
+    "pt": "À medida que os Alpes ficam mais quentes, os resorts constroem novos elevadores para manter o esqui vivo",
+    "es": "A medida que los Alpes se calientan, los centros turísticos construyen nuevos remontes para mantener vivo el esquí",
+    "it": "Mentre le Alpi diventano più calde, le località costruiscono nuovi impianti di risalita per mantenere vivo lo sci",
+    "zh": "随着阿尔卑斯山变暖，度假村建造新缆车以保持滑雪活力",
+    "fr": "Alors que les Alpes se réchauffent, les stations construisent de nouvelles remontées mécaniques pour maintenir le ski en vie",
+    "ar": "مع ارتفاع درجات حرارة جبال الألب، تقوم المنتجعات ببناء مصاعد جديدة للحفاظ على نشاط التزلج",
+    "de": "Während die Alpen wärmer werden, bauen Skigebiete neue Lifte, um das Skifahren am Leben zu erhalten",
+    "el": "Καθώς οι Άλπεις θερμαίνονται, τα θέρετρα κατασκευάζουν νέους ανελκυστήρες για να συνεχίσουν το σκι ζωντανό"
+   }
   },
   {
    "source": "BBC",
    "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
    "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-25T09:14:22+00:00",
-   "t": {}
+   "t": {
+    "pt": "Vou passar o dia de Natal na Ilha Christmas com 100 milhões de caranguejos",
+    "es": "Pasaré el día de Navidad en la Isla de Navidad con 100 millones de cangrejos",
+    "it": "Trascorrerò il giorno di Natale sull'Isola di Natale con 100 milioni di granchi",
+    "zh": "我要在圣诞岛上和一亿只螃蟹一起过圣诞节",
+    "fr": "Je passe le jour de Noël sur l'île Christmas avec 100 millions de crabes",
+    "ar": "سأقضي يوم عيد الميلاد في جزيرة الكريسماس مع 100 مليون سلطعون",
+    "de": "Ich verbringe den Weihnachtstag auf der Weihnachtsinsel mit 100 Millionen Krabben",
+    "el": "Περνάω την ημέρα των Χριστουγέννων στο νησί των Χριστουγέννων με 100 εκατομμύρια καβούρια"
+   }
   },
   {
    "source": "GUARDIAN",
@@ -65,13 +128,6 @@
     "de": "Auf dem australischen Festland kommt es mitten im Sommer zu seltenem Weihnachtsschnee",
     "el": "Η ηπειρωτική Αυστραλία βιώνει σπάνιο χριστουγεννιάτικο χιόνι στη μέση του καλοκαιριού"
    }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "A Christmas of grief for Venezuela families six months after earthquake",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
-   "date": "2026-12-25T08:46:24+00:00",
-   "t": {}
   },
   {
    "source": "BBC",
@@ -238,14 +294,32 @@
    "title": "Can Peruvians force a German energy giant to pay for climate risks?",
    "url": "https://www.dw.com/en/can-peruvians-force-a-german-energy-giant-to-pay-for-climate-risks/a-80255430?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-17T15:14:00+00:00",
-   "t": {}
+   "t": {
+    "pt": "Poderão os peruanos forçar um gigante energético alemão a pagar pelos riscos climáticos?",
+    "es": "¿Pueden los peruanos obligar a un gigante energético alemán a pagar por los riesgos climáticos?",
+    "it": "Possono i peruviani costringere un gigante energetico tedesco a pagare per i rischi climatici?",
+    "zh": "秘鲁人能否迫使德国能源巨头为气候风险买单？",
+    "fr": "Les Péruviens peuvent-ils forcer un géant énergétique allemand à payer pour les risques climatiques ?",
+    "ar": "هل يستطيع البيروفيون إجبار شركة الطاقة الألمانية العملاقة على تحمل تكاليف المخاطر المناخية؟",
+    "de": "Können Peruaner einen deutschen Energieriesen zwingen, für Klimarisiken aufzukommen?",
+    "el": "Μπορούν οι Περουβιανοί να αναγκάσουν έναν γερμανικό ενεργειακό γίγαντα να πληρώσει για τους κλιματικούς κινδύνους;"
+   }
   },
   {
    "source": "DW",
    "title": "Germany's energy transition boosted by first electricity highway",
    "url": "https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-04T12:43:00+00:00",
-   "t": {}
+   "t": {
+    "pt": "Transição energética da Alemanha impulsionada pela primeira rodovia elétrica",
+    "es": "La transición energética de Alemania impulsada por la primera autopista eléctrica",
+    "it": "La transizione energetica della Germania potenziata dalla prima autostrada elettrica",
+    "zh": "首条电力高速公路推动德国能源转型",
+    "fr": "La transition énergétique de l'Allemagne stimulée par la première autoroute électrique",
+    "ar": "تم تعزيز تحول الطاقة في ألمانيا من خلال أول طريق سريع للكهرباء",
+    "de": "Deutschlands Energiewende wird durch die erste Stromautobahn vorangetrieben",
+    "el": "Η ενεργειακή μετάβαση της Γερμανίας ενισχύθηκε από τον πρώτο αυτοκινητόδρομο ηλεκτρικής ενέργειας"
+   }
   }
  ]
 }
