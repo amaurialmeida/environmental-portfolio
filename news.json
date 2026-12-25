@@ -1,37 +1,47 @@
 {
- "updated": "2026-12-24T21:17:06.424821+00:00",
+ "updated": "2026-12-25T01:23:20.061441+00:00",
  "items": [
   {
    "source": "BBC",
-   "title": "BBC Inside Science",
-   "url": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T21:00:00+00:00",
-   "t": {
-    "pt": "BBC por dentro da ciência",
-    "es": "BBC dentro de la ciencia",
-    "it": "BBC Dentro la scienza",
-    "zh": "BBC 科学内幕",
-    "fr": "BBC à l'intérieur de la science",
-    "ar": "بي بي سي داخل العلوم",
-    "de": "BBC Inside Science",
-    "el": "BBC Inside Science"
-   }
+   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-25T01:21:15+00:00",
+   "t": {}
+  },
+  {
+   "source": "NPR",
+   "title": "The effort to revamp the monitoring system for landslide-generated tsunamis in Alaska",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6047751/the-effort-to-revamp-the-monitoring-system-for-landslide-generated-tsunamis-in-alaska",
+   "date": "2026-12-24T23:46:06+00:00",
+   "t": {}
   },
   {
    "source": "BBC",
-   "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-   "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T20:54:43+00:00",
-   "t": {
-    "pt": "Caminhada espacial na véspera de Natal interrompida por conector 'meticuloso' na Estação Espacial Internacional",
-    "es": "Paseo espacial de Nochebuena interrumpido por conector 'quisquilloso' en la Estación Espacial Internacional",
-    "it": "La passeggiata spaziale della vigilia di Natale è stata interrotta da un connettore \"schizzinoso\" sulla Stazione Spaziale Internazionale",
-    "zh": "平安夜太空行走因国际空间站“挑剔”的连接器而中断",
-    "fr": "La sortie dans l'espace de la veille de Noël perturbée par un connecteur « capricieux » sur la Station spatiale internationale",
-    "ar": "تعطل السير في الفضاء عشية عيد الميلاد بسبب الموصل \"الصعب\" في محطة الفضاء الدولية",
-    "de": "Der Weltraumspaziergang an Heiligabend wurde durch einen „heiklen“ Stecker auf der Internationalen Raumstation unterbrochen",
-    "el": "Ο διαστημικός περίπατος της παραμονής των Χριστουγέννων διαταράχθηκε από «επιμελή» συνδετήρα στον Διεθνή Διαστημικό Σταθμό"
-   }
+   "title": "DR Congo floods kill at least 115 in Kinshasa",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T23:14:26+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+   "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T22:02:12+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+   "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T21:34:42+00:00",
+   "t": {}
+  },
+  {
+   "source": "DW",
+   "title": "Storms spark US holiday travel chaos",
+   "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-24T21:31:00+00:00",
+   "t": {}
   },
   {
    "source": "AL JAZEERA",
@@ -63,22 +73,6 @@
     "ar": "إصلاحات صغيرة تساعد مدن مثل نيويورك على التعافي بشكل أسرع من الأمطار الغزيرة والفيضانات",
     "de": "Kleine Korrekturen helfen Städten wie New York, sich schneller von starken Regenfällen und Überschwemmungen zu erholen",
     "el": "Μικρές διορθώσεις που βοηθούν πόλεις όπως η Νέα Υόρκη να ανακάμψουν πιο γρήγορα από τις έντονες βροχοπτώσεις και τις πλημμύρες"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Couple told to move caravan parked outside their flood-wrecked home",
-   "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T18:33:42+00:00",
-   "t": {
-    "pt": "Casal disse para mover caravana estacionada do lado de fora de sua casa destruída pela enchente",
-    "es": "Se le pide a una pareja que mueva la caravana estacionada afuera de su casa destruida por las inundaciones",
-    "it": "Alla coppia è stato detto di spostare la roulotte parcheggiata fuori dalla loro casa distrutta dall'alluvione",
-    "zh": "夫妇被告知搬走停在被洪水毁坏的家门外的大篷车",
-    "fr": "Un couple a été invité à déplacer sa caravane garée devant sa maison détruite par les inondations.",
-    "ar": "طلب من الزوجين نقل القافلة المتوقفة خارج منزلهما الذي دمرته الفيضانات",
-    "de": "Ehepaar wurde aufgefordert, den vor seinem überschwemmten Haus geparkten Wohnwagen wegzuräumen",
-    "el": "Ζευγάρι είπαν να μετακινήσουν το τροχόσπιτο που ήταν σταθμευμένο έξω από το σπίτι τους που είχε καταστρέψει τις πλημμύρες"
    }
   },
   {
@@ -143,22 +137,6 @@
     "ar": "لقد بنى \"Christmastown USA\" اقتصاده على خيال ثلجي. الشتاء الدافئ يعيد كتابة السيناريو",
     "de": "„Christmastown USA“ baute seine Wirtschaft auf einer verschneiten Fantasie auf. Wärmende Winter schreiben das Drehbuch neu",
     "el": "Το «Christmastown USA» έχτισε την οικονομία του σε μια χιονισμένη φαντασία. Οι ζεστοί χειμώνες ξαναγράφουν το σενάριο"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T14:53:43+00:00",
-   "t": {
-    "pt": "Uma véspera de Natal tempestuosa e mais interrupções nas viagens para milhões de americanos",
-    "es": "Una Nochebuena tormentosa y más interrupciones en los viajes para millones de estadounidenses",
-    "it": "Una vigilia di Natale tempestosa e ulteriori interruzioni dei viaggi si prospettano per milioni di americani",
-    "zh": "暴风雨的平安夜将给数百万美国人带来更多旅行干扰",
-    "fr": "Une veille de Noël orageuse et de nouvelles perturbations dans les voyages à venir pour des millions d'Américains",
-    "ar": "عشية عيد الميلاد العاصفة والمزيد من انقطاع السفر أمام ملايين الأمريكيين",
-    "de": "Ein stürmischer Weihnachtsabend und weitere Reiseunterbrechungen stehen Millionen Amerikanern bevor",
-    "el": "Μια θυελλώδης παραμονή Χριστουγέννων και περισσότερη αναστάτωση στα ταξίδια για εκατομμύρια Αμερικανούς"
    }
   },
   {
@@ -351,38 +329,6 @@
     "ar": "صراع على مياه الشرب يشتعل في ولاية ماساتشوستس",
     "de": "In Massachusetts tobt ein Streit um Trinkwasser",
     "el": "Καβγάς για το πόσιμο νερό βράζει στη Μασαχουσέτη"
-   }
-  },
-  {
-   "source": "NPR",
-   "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-   "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-   "date": "2026-12-14T19:04:49+00:00",
-   "t": {
-    "pt": "O cacique Raoni, que assumiu a luta pela Amazônia global, morre aos 94 anos",
-    "es": "Muere a los 94 años el líder brasileño Raoni, que globalizó la lucha por la Amazonia",
-    "it": "È morto a 94 anni il capo brasiliano Raoni, che ha portato la lotta per l’Amazzonia a livello globale",
-    "zh": "为亚马逊全球而战的巴西酋长拉奥尼去世，享年 94 岁",
-    "fr": "Le chef brésilien Raoni, qui s'est battu pour l'Amazonie mondiale, est décédé à 94 ans",
-    "ar": "توفي الرئيس البرازيلي راوني، الذي تولى الكفاح من أجل أمازون العالمية، عن عمر يناهز 94 عامًا",
-    "de": "Brasiliens Häuptling Raoni, der den Kampf um den Amazonas global aufnahm, ist im Alter von 94 Jahren gestorben",
-    "el": "Ο αρχηγός της Βραζιλίας Ραόνι, ο οποίος πήρε τον αγώνα για το παγκόσμιο Amazon, πέθανε σε ηλικία 94 ετών"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Germany's energy transition boosted by first electricity highway",
-   "url": "https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-04T12:43:00+00:00",
-   "t": {
-    "pt": "Transição energética da Alemanha impulsionada pela primeira rodovia elétrica",
-    "es": "La transición energética de Alemania impulsada por la primera autopista eléctrica",
-    "it": "La transizione energetica della Germania potenziata dalla prima autostrada elettrica",
-    "zh": "首条电力高速公路推动德国能源转型",
-    "fr": "La transition énergétique de l'Allemagne stimulée par la première autoroute électrique",
-    "ar": "تم تعزيز تحول الطاقة في ألمانيا من خلال أول طريق سريع للكهرباء",
-    "de": "Deutschlands Energiewende wird durch die erste Stromautobahn vorangetrieben",
-    "el": "Η ενεργειακή μετάβαση της Γερμανίας ενισχύθηκε από τον πρώτο αυτοκινητόδρομο ηλεκτρικής ενέργειας"
    }
   }
  ]
