@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-25T08:57:57.383613+00:00",
+ "updated": "2026-12-25T16:33:42.616208+00:00",
  "items": [
+  {
+   "source": "BBC",
+   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-25T16:19:14+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Italian town votes on granting rights to bees as sentient beings in European first",
+   "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
+   "date": "2026-12-25T14:00:56+00:00",
+   "t": {}
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+   "date": "2026-12-25T12:38:55+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+   "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+   "date": "2026-12-25T12:00:53+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "‘Open the window afterwards’: how festive candles and incense could be a health risk",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/christmas-candles-incense-oil-diffusers-air-pollution-health-risk",
+   "date": "2026-12-25T11:00:51+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "As the Alps Get Warmer, Resorts Build New Lifts to Keep Skiing Alive",
+   "url": "https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html",
+   "date": "2026-12-25T10:00:09+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+   "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-25T09:14:22+00:00",
+   "t": {}
+  },
   {
    "source": "GUARDIAN",
    "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
@@ -16,6 +65,13 @@
     "de": "Auf dem australischen Festland kommt es mitten im Sommer zu seltenem Weihnachtsschnee",
     "el": "Η ηπειρωτική Αυστραλία βιώνει σπάνιο χριστουγεννιάτικο χιόνι στη μέση του καλοκαιριού"
    }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "A Christmas of grief for Venezuela families six months after earthquake",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+   "date": "2026-12-25T08:46:24+00:00",
+   "t": {}
   },
   {
    "source": "BBC",
@@ -82,70 +138,6 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-   "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-   "date": "2026-12-25T05:00:46+00:00",
-   "t": {
-    "pt": "Raro panda todo branco na China faz sobrevivência ‘incrível’ até a idade adulta",
-    "es": "Un raro panda completamente blanco en China logra una supervivencia \"sorprendente\" hasta la edad adulta",
-    "it": "Il raro panda completamente bianco in Cina rende “straordinaria” la sopravvivenza fino all’età adulta",
-    "zh": "中国罕见的全白大熊猫“惊人”地存活到成年",
-    "fr": "En Chine, un rare panda entièrement blanc survit « incroyablement » jusqu'à l'âge adulte",
-    "ar": "الباندا البيضاء النادرة في الصين تحافظ على بقائها على قيد الحياة \"مذهلاً\" حتى مرحلة البلوغ",
-    "de": "Seltener rein weißer Panda in China überlebt „erstaunlich“ bis ins Erwachsenenalter",
-    "el": "Το σπάνιο ολόλευκο πάντα στην Κίνα κάνει «καταπληκτική» επιβίωση στην ενηλικίωση"
-   }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Christmas Eve flooding hits California’s Bay Area",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
-   "date": "2026-12-25T04:23:51+00:00",
-   "t": {
-    "pt": "Inundações na véspera de Natal atingem a área da baía da Califórnia",
-    "es": "Las inundaciones de Nochebuena azotan el área de la Bahía de California",
-    "it": "L’alluvione della vigilia di Natale colpisce la Bay Area della California",
-    "zh": "平安夜洪水袭击加州湾区",
-    "fr": "Les inondations de la veille de Noël frappent la Bay Area de Californie",
-    "ar": "فيضانات عشية عيد الميلاد تضرب منطقة خليج كاليفورنيا",
-    "de": "Überschwemmungen an Heiligabend erschüttern die kalifornische Bay Area",
-    "el": "Πλημμύρες παραμονής Χριστουγέννων πλήττουν την περιοχή του κόλπου της Καλιφόρνια"
-   }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
-   "date": "2026-12-25T03:45:37+00:00",
-   "t": {
-    "pt": "Carros arrastados por inundações repentinas na República Democrática do Congo em meio a chuvas torrenciais mortais",
-    "es": "Coches arrastrados por inundaciones repentinas en la República Democrática del Congo en medio de lluvias torrenciales mortales",
-    "it": "Auto travolte da improvvise inondazioni nella Repubblica Democratica del Congo in mezzo a piogge torrenziali mortali",
-    "zh": "在致命的暴雨中，刚果民主共和国的汽车被山洪冲走",
-    "fr": "Des voitures emportées par des crues soudaines en RD Congo au milieu de pluies torrentielles meurtrières",
-    "ar": "جرفت الفيضانات سيارات في جمهورية الكونغو الديمقراطية وسط أمطار غزيرة مميتة",
-    "de": "In der DR Kongo wurden Autos von Sturzfluten und tödlichen sintflutartigen Regenfällen weggeschwemmt",
-    "el": "Αυτοκίνητα παρασύρθηκαν από ξαφνικές πλημμύρες στη ΛΔ Κονγκό εν μέσω φονικών καταρρακτωδών βροχών"
-   }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
-   "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
-   "date": "2026-12-25T03:31:33+00:00",
-   "t": {
-    "pt": "Inundações matam pelo menos 115 pessoas na capital da RD Congo, afectando 5.600 famílias",
-    "es": "Las inundaciones matan al menos a 115 personas en la capital de la República Democrática del Congo y afectan a 5.600 hogares",
-    "it": "Le inondazioni uccidono almeno 115 persone nella capitale della Repubblica Democratica del Congo, colpendo 5.600 famiglie",
-    "zh": "刚果民主共和国首都洪水造成至少 115 人死亡，影响 5,600 个家庭",
-    "fr": "Les inondations font au moins 115 morts dans la capitale de la RDC, affectant 5 600 ménages",
-    "ar": "الفيضانات تقتل ما لا يقل عن 115 شخصًا في عاصمة جمهورية الكونغو الديمقراطية، وتؤثر على 5600 أسرة",
-    "de": "Bei Überschwemmungen kommen in der Hauptstadt der DR Kongo mindestens 115 Menschen ums Leben, 5.600 Haushalte sind davon betroffen",
-    "el": "Τουλάχιστον 115 νεκροί από πλημμύρες στην πρωτεύουσα της ΛΔ Κονγκό, επηρεάζοντας 5.600 νοικοκυριά"
-   }
-  },
-  {
    "source": "BBC",
    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
    "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
@@ -175,38 +167,6 @@
     "ar": "الجهود المبذولة لتجديد نظام مراقبة التسونامي الناتج عن الانهيارات الأرضية في ألاسكا",
     "de": "Der Versuch, das Überwachungssystem für durch Erdrutsche verursachte Tsunamis in Alaska zu erneuern",
     "el": "Η προσπάθεια ανανέωσης του συστήματος παρακολούθησης για τσουνάμι που προκαλούνται από κατολισθήσεις στην Αλάσκα"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "DR Congo floods kill at least 115 in Kinshasa",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T23:14:26+00:00",
-   "t": {
-    "pt": "Inundações na República Democrática do Congo matam pelo menos 115 em Kinshasa",
-    "es": "Las inundaciones en la República Democrática del Congo matan al menos a 115 personas en Kinshasa",
-    "it": "Le inondazioni della Repubblica Democratica del Congo uccidono almeno 115 persone a Kinshasa",
-    "zh": "刚果民主共和国金沙萨洪水造成至少 115 人死亡",
-    "fr": "Les inondations en RDC font au moins 115 morts à Kinshasa",
-    "ar": "فيضانات جمهورية الكونغو الديمقراطية تقتل 115 شخصًا على الأقل في كينشاسا",
-    "de": "Bei Überschwemmungen in der DR Kongo kommen in Kinshasa mindestens 115 Menschen ums Leben",
-    "el": "Τουλάχιστον 115 νεκροί από τις πλημμύρες στη ΛΔ Κονγκό στην Κινσάσα"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-   "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T22:02:12+00:00",
-   "t": {
-    "pt": "Vou passar o dia de Natal na Ilha Christmas com 100 milhões de caranguejos",
-    "es": "Pasaré el día de Navidad en la Isla de Navidad con 100 millones de cangrejos",
-    "it": "Trascorrerò il giorno di Natale sull'Isola di Natale con 100 milioni di granchi",
-    "zh": "我要在圣诞岛上和一亿只螃蟹一起过圣诞节",
-    "fr": "Je passe le jour de Noël sur l'île Christmas avec 100 millions de crabes",
-    "ar": "سأقضي يوم عيد الميلاد في جزيرة الكريسماس مع 100 مليون سلطعون",
-    "de": "Ich verbringe den Weihnachtstag auf der Weihnachtsinsel mit 100 Millionen Krabben",
-    "el": "Περνάω την ημέρα των Χριστουγέννων στο νησί των Χριστουγέννων με 100 εκατομμύρια καβούρια"
    }
   },
   {
@@ -258,118 +218,6 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-   "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-   "date": "2026-12-24T15:23:55+00:00",
-   "t": {
-    "pt": "26 mineiros bolivianos presos pelas enchentes do El Niño são resgatados após dois dias no subsolo",
-    "es": "Rescatan a 26 mineros bolivianos atrapados por las inundaciones de El Niño tras dos días bajo tierra",
-    "it": "26 minatori boliviani intrappolati dalle inondazioni del El Niño salvati dopo due giorni sottoterra",
-    "zh": "26名被厄尔尼诺洪水困住的玻利维亚矿工在地下两天后获救",
-    "fr": "26 mineurs boliviens piégés par les inondations d'El Niño sauvés après deux jours sous terre",
-    "ar": "إنقاذ 26 من عمال المناجم البوليفيين الذين حوصروا بسبب فيضانات النينيو بعد يومين تحت الأرض",
-    "de": "26 bolivianische Bergleute, die von El-Niño-Überschwemmungen eingeschlossen waren, wurden nach zwei Tagen unter Tage gerettet",
-    "el": "26 Βολιβιανοί ανθρακωρύχοι παγιδευμένοι από τις πλημμύρες του Ελ Νίνιο διασώθηκαν μετά από δύο ημέρες υπόγεια"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are rewriting the script",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/christmastown-leavenworth-washington-climate-change",
-   "date": "2026-12-24T15:00:27+00:00",
-   "t": {
-    "pt": "‘Christmastown USA’ construiu a sua economia com base numa fantasia nevada. O aquecimento dos invernos está reescrevendo o roteiro",
-    "es": "\"Christmastown USA\" construyó su economía sobre una fantasía nevada. Los inviernos cálidos están reescribiendo el guión",
-    "it": "“Christmastown USA” ha costruito la sua economia su una fantasia nevosa. Gli inverni caldi stanno riscrivendo il copione",
-    "zh": "“美国圣诞城”的经济建立在冰雪幻想之上。暖冬正在改写剧本",
-    "fr": "« Christmastown USA » a construit son économie sur un fantasme enneigé. Les hivers chauds réécrivent le scénario",
-    "ar": "لقد بنى \"Christmastown USA\" اقتصاده على خيال ثلجي. الشتاء الدافئ يعيد كتابة السيناريو",
-    "de": "„Christmastown USA“ baute seine Wirtschaft auf einer verschneiten Fantasie auf. Wärmende Winter schreiben das Drehbuch neu",
-    "el": "Το «Christmastown USA» έχτισε την οικονομία του σε μια χιονισμένη φαντασία. Οι ζεστοί χειμώνες ξαναγράφουν το σενάριο"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Administration Sends Money Meant For Blue-State Water Projects to Florida",
-   "url": "https://www.nytimes.com/2026/12/23/climate/water-blue-states-everglades-trump-army.html",
-   "date": "2026-12-23T21:56:21+00:00",
-   "t": {
-    "pt": "Administração envia dinheiro destinado a projetos hídricos do Blue-State para a Flórida",
-    "es": "La administración envía dinero destinado a proyectos de agua del estado azul a Florida",
-    "it": "L'amministrazione invia denaro destinato ai progetti idrici della Blue-State in Florida",
-    "zh": "政府将用于蓝州水务项目的资金发送至佛罗里达州",
-    "fr": "L’administration envoie de l’argent destiné aux projets d’eau de Blue-State en Floride",
-    "ar": "الإدارة ترسل الأموال المخصصة لمشاريع المياه في الولاية الزرقاء إلى فلوريدا",
-    "de": "Verwaltung schickt Geld für Blue-State-Wasserprojekte nach Florida",
-    "el": "Η διοίκηση στέλνει χρήματα που προορίζονται για έργα Blue-State Water στη Φλόριντα"
-   }
-  },
-  {
-   "source": "NATURE",
-   "title": "Climate change is causing more clouds to form at night — amplifying global warming",
-   "url": "https://www.nature.com/articles/d41586-026-04180-y",
-   "date": "2026-12-23T00:00:00+00:00",
-   "t": {
-    "pt": "A mudança climática está causando a formação de mais nuvens à noite – amplificando o aquecimento global",
-    "es": "El cambio climático está provocando que se formen más nubes durante la noche, amplificando el calentamiento global",
-    "it": "Il cambiamento climatico sta causando la formazione di più nuvole durante la notte, amplificando il riscaldamento globale",
-    "zh": "气候变化导致夜间形成更多云——加剧全球变暖",
-    "fr": "Le changement climatique entraîne la formation de davantage de nuages la nuit, amplifiant ainsi le réchauffement climatique.",
-    "ar": "يتسبب تغير المناخ في تشكل المزيد من السحب ليلاً، مما يؤدي إلى تفاقم ظاهرة الاحتباس الحراري",
-    "de": "Der Klimawandel führt dazu, dass sich nachts mehr Wolken bilden – was die globale Erwärmung verstärkt",
-    "el": "Η κλιματική αλλαγή προκαλεί τη δημιουργία περισσότερων νεφών τη νύχτα – ενισχύοντας την υπερθέρμανση του πλανήτη"
-   }
-  },
-  {
-   "source": "NATURE",
-   "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
-   "url": "https://www.nature.com/articles/d41586-026-04096-7",
-   "date": "2026-12-23T00:00:00+00:00",
-   "t": {
-    "pt": "‘Terremotos moleculares’ ondulam através da principal enzima produtora de metano da Terra",
-    "es": "Los 'terremotos moleculares' afectan a la principal enzima productora de metano de la Tierra",
-    "it": "I “terremoti molecolari” si propagano attraverso il principale enzima produttore di metano della Terra",
-    "zh": "“分子地震”波及地球主要产生甲烷的酶",
-    "fr": "Les « tremblements de terre moléculaires » se répercutent sur la principale enzyme productrice de méthane sur Terre",
-    "ar": "تموج \"الزلازل الجزيئية\" عبر الإنزيم الرئيسي لإنتاج الميثان على الأرض",
-    "de": "„Molekulare Erdbeben“ erschüttern das wichtigste methanproduzierende Enzym der Erde",
-    "el": "Οι «μοριακοί σεισμοί» κυματίζουν το κύριο ένζυμο της Γης που παράγει μεθάνιο"
-   }
-  },
-  {
-   "source": "NATURE",
-   "title": "Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
-   "url": "https://www.nature.com/articles/s41586-026-11573-6",
-   "date": "2026-12-23T00:00:00+00:00",
-   "t": {
-    "pt": "Correção do autor: Módulos solares tandem de perovskita/silício para energia fotovoltaica automotiva",
-    "es": "Corrección del autor: Módulos solares en tándem de perovskita/silicio para energía fotovoltaica en automoción",
-    "it": "Correzione dell'autore: Moduli solari tandem in perovskite/silicio per il fotovoltaico automobilistico",
-    "zh": "作者更正：用于汽车光伏的钙钛矿/硅串联太阳能模块",
-    "fr": "Correction de l'auteur : Modules solaires tandem pérovskite/silicium pour le photovoltaïque automobile",
-    "ar": "تصحيح المؤلف: وحدات الطاقة الشمسية الترادفية من البيروفسكايت/السيليكون المستخدمة في الخلايا الكهروضوئية للسيارات",
-    "de": "Korrektur des Autors: Perowskit/Silizium-Tandem-Solarmodule für die Automobil-Photovoltaik",
-    "el": "Διόρθωση συγγραφέα: Διαδοχικές ηλιακές μονάδες Perovskite/πυριτίου για φωτοβολταϊκά αυτοκίνητα"
-   }
-  },
-  {
-   "source": "NATURE",
-   "title": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
-   "url": "https://www.nature.com/articles/s41586-026-11435-1",
-   "date": "2026-12-23T00:00:00+00:00",
-   "t": {
-    "pt": "Mudanças rápidas na rede neocortical via plasticidade induzida pelo platô dendrítico",
-    "es": "Cambios rápidos en la red neocortical a través de la plasticidad inducida por la meseta dendrítica",
-    "it": "Rapidi cambiamenti della rete neocorticale attraverso la plasticità indotta dal plateau dendritico",
-    "zh": "通过树突平台诱导的可塑性快速改变新皮质网络",
-    "fr": "Modifications rapides du réseau néocortical via la plasticité induite par le plateau dendritique",
-    "ar": "تتغير الشبكة القشرية الحديثة السريعة عبر اللدونة الناجمة عن الهضبة الجذعية",
-    "de": "Schnelle Veränderungen des neokortikalen Netzwerks durch durch das dendritische Plateau induzierte Plastizität",
-    "el": "Γρήγορες αλλαγές νεοφλοιώδους δικτύου μέσω πλαστικότητας επαγόμενης από δενδριτικό οροπέδιο"
-   }
-  },
-  {
    "source": "NPR",
    "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
    "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
@@ -384,6 +232,20 @@
     "de": "Ist billigeres Benzin unterwegs? Der Kongress stimmt dafür, E15 das ganze Jahr über legal zu machen",
     "el": "Υπάρχει φθηνότερη βενζίνη στο δρόμο; Το Κογκρέσο ψηφίζει για τη νομιμοποίηση της Ε15 καθ' όλη τη διάρκεια του έτους"
    }
+  },
+  {
+   "source": "DW",
+   "title": "Can Peruvians force a German energy giant to pay for climate risks?",
+   "url": "https://www.dw.com/en/can-peruvians-force-a-german-energy-giant-to-pay-for-climate-risks/a-80255430?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-17T15:14:00+00:00",
+   "t": {}
+  },
+  {
+   "source": "DW",
+   "title": "Germany's energy transition boosted by first electricity highway",
+   "url": "https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-04T12:43:00+00:00",
+   "t": {}
   }
  ]
 }
