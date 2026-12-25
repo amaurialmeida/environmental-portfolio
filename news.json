@@ -1,62 +1,228 @@
 {
- "updated": "2026-12-25T01:23:20.061441+00:00",
+ "updated": "2026-12-25T08:57:57.383613+00:00",
  "items": [
   {
+   "source": "GUARDIAN",
+   "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+   "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+   "date": "2026-12-25T08:50:57+00:00",
+   "t": {
+    "pt": "A Austrália continental experimenta rara neve de Natal no meio do verão",
+    "es": "Australia continental experimenta una rara nieve navideña en pleno verano",
+    "it": "L'Australia continentale sperimenta rare nevicate natalizie in piena estate",
+    "zh": "澳大利亚大陆夏季罕见遭遇圣诞降雪",
+    "fr": "L'Australie continentale connaît une rare neige de Noël en plein été",
+    "ar": "يشهد البر الرئيسي لأستراليا تساقط ثلوج عيد الميلاد النادرة في منتصف الصيف",
+    "de": "Auf dem australischen Festland kommt es mitten im Sommer zu seltenem Weihnachtsschnee",
+    "el": "Η ηπειρωτική Αυστραλία βιώνει σπάνιο χριστουγεννιάτικο χιόνι στη μέση του καλοκαιριού"
+   }
+  },
+  {
    "source": "BBC",
-   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+   "title": "How the West's new animal arrivals are settling in",
+   "url": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-25T08:32:25+00:00",
+   "t": {
+    "pt": "Como os novos animais que chegam ao Ocidente estão se instalando",
+    "es": "Cómo se están asentando los nuevos animales llegados a Occidente",
+    "it": "Come si stanno ambientando i nuovi arrivi di animali dall'Occidente",
+    "zh": "西方新来的动物如何安顿下来",
+    "fr": "Comment les nouveaux arrivants d’animaux en Occident s’installent",
+    "ar": "كيف يستقر الوافدون الجدد من الحيوانات في الغرب؟",
+    "de": "Wie sich die neuen Tierankömmlinge im Westen einleben",
+    "el": "Πώς εγκαθίστανται οι νέες αφίξεις ζώων της Δύσης"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
+   "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
+   "date": "2026-12-25T05:40:21+00:00",
+   "t": {
+    "pt": "Em um rugido de rocha e lama devido à enchente no Nepal, ela ficou órfã",
+    "es": "En un rugido de roca y barro por la inundación de Nepal, ella quedó huérfana",
+    "it": "A causa del ruggito di roccia e fango causato dall'alluvione del Nepal, è rimasta orfana",
+    "zh": "在尼泊尔洪水的岩石和泥土的咆哮中，她成了孤儿",
+    "fr": "Dans le rugissement de roche et de boue provoqué par les inondations au Népal, elle est devenue orpheline",
+    "ar": "في هدير الصخور والطين من فيضان نيبال، أصبحت يتيمة",
+    "de": "Unter dem Gebrüll von Steinen und Schlamm der Überschwemmung in Nepal wurde sie zur Waise",
+    "el": "Σε ένα βρυχηθμό βράχου και λάσπης από την πλημμύρα του Νεπάλ, έμεινε ορφανή"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again.",
+   "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
+   "date": "2026-12-25T05:01:18+00:00",
+   "t": {
+    "pt": "Cansadas dos desastres, as vítimas das inundações no Nepal tentam reconstruir. De novo.",
+    "es": "Cansadas de los desastres, las víctimas de las inundaciones en Nepal intentan reconstruir. De nuevo.",
+    "it": "Stanchi dei disastri, le vittime delle inondazioni del Nepal cercano di ricostruire. Ancora.",
+    "zh": "尼泊尔洪水灾民厌倦了灾难，尝试重建。再次。",
+    "fr": "Lasses des catastrophes, les victimes des inondations au Népal tentent de reconstruire. Encore.",
+    "ar": "ضحايا الفيضانات في نيبال، الذين سئموا الكوارث، يحاولون إعادة البناء. مرة أخرى.",
+    "de": "Nepals Flutopfer sind der Katastrophe überdrüssig und versuchen, wieder aufzubauen. Wieder.",
+    "el": "Κουρασμένοι από καταστροφές, τα θύματα των πλημμυρών του Νεπάλ προσπαθούν να ξαναχτίσουν. Πάλι."
+   }
+  },
+  {
+   "source": "NPR",
+   "title": "California encourages Colorado River states to follow its lead",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+   "date": "2026-12-25T05:01:00+00:00",
+   "t": {
+    "pt": "Califórnia incentiva os estados do Rio Colorado a seguirem seu exemplo",
+    "es": "California alienta a los estados del río Colorado a seguir su ejemplo",
+    "it": "La California incoraggia gli stati del fiume Colorado a seguire il suo esempio",
+    "zh": "加州鼓励科罗拉多河各州效仿",
+    "fr": "La Californie encourage les États du fleuve Colorado à suivre son exemple",
+    "ar": "وتشجع كاليفورنيا ولايات نهر كولورادو على أن تحذو حذوها",
+    "de": "Kalifornien ermutigt die Bundesstaaten des Colorado River, seinem Beispiel zu folgen",
+    "el": "Η Καλιφόρνια ενθαρρύνει τις πολιτείες του ποταμού Κολοράντο να ακολουθήσουν το παράδειγμά της"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+   "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+   "date": "2026-12-25T05:00:46+00:00",
+   "t": {
+    "pt": "Raro panda todo branco na China faz sobrevivência ‘incrível’ até a idade adulta",
+    "es": "Un raro panda completamente blanco en China logra una supervivencia \"sorprendente\" hasta la edad adulta",
+    "it": "Il raro panda completamente bianco in Cina rende “straordinaria” la sopravvivenza fino all’età adulta",
+    "zh": "中国罕见的全白大熊猫“惊人”地存活到成年",
+    "fr": "En Chine, un rare panda entièrement blanc survit « incroyablement » jusqu'à l'âge adulte",
+    "ar": "الباندا البيضاء النادرة في الصين تحافظ على بقائها على قيد الحياة \"مذهلاً\" حتى مرحلة البلوغ",
+    "de": "Seltener rein weißer Panda in China überlebt „erstaunlich“ bis ins Erwachsenenalter",
+    "el": "Το σπάνιο ολόλευκο πάντα στην Κίνα κάνει «καταπληκτική» επιβίωση στην ενηλικίωση"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Christmas Eve flooding hits California’s Bay Area",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
+   "date": "2026-12-25T04:23:51+00:00",
+   "t": {
+    "pt": "Inundações na véspera de Natal atingem a área da baía da Califórnia",
+    "es": "Las inundaciones de Nochebuena azotan el área de la Bahía de California",
+    "it": "L’alluvione della vigilia di Natale colpisce la Bay Area della California",
+    "zh": "平安夜洪水袭击加州湾区",
+    "fr": "Les inondations de la veille de Noël frappent la Bay Area de Californie",
+    "ar": "فيضانات عشية عيد الميلاد تضرب منطقة خليج كاليفورنيا",
+    "de": "Überschwemmungen an Heiligabend erschüttern die kalifornische Bay Area",
+    "el": "Πλημμύρες παραμονής Χριστουγέννων πλήττουν την περιοχή του κόλπου της Καλιφόρνια"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
+   "date": "2026-12-25T03:45:37+00:00",
+   "t": {
+    "pt": "Carros arrastados por inundações repentinas na República Democrática do Congo em meio a chuvas torrenciais mortais",
+    "es": "Coches arrastrados por inundaciones repentinas en la República Democrática del Congo en medio de lluvias torrenciales mortales",
+    "it": "Auto travolte da improvvise inondazioni nella Repubblica Democratica del Congo in mezzo a piogge torrenziali mortali",
+    "zh": "在致命的暴雨中，刚果民主共和国的汽车被山洪冲走",
+    "fr": "Des voitures emportées par des crues soudaines en RD Congo au milieu de pluies torrentielles meurtrières",
+    "ar": "جرفت الفيضانات سيارات في جمهورية الكونغو الديمقراطية وسط أمطار غزيرة مميتة",
+    "de": "In der DR Kongo wurden Autos von Sturzfluten und tödlichen sintflutartigen Regenfällen weggeschwemmt",
+    "el": "Αυτοκίνητα παρασύρθηκαν από ξαφνικές πλημμύρες στη ΛΔ Κονγκό εν μέσω φονικών καταρρακτωδών βροχών"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+   "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+   "date": "2026-12-25T03:31:33+00:00",
+   "t": {
+    "pt": "Inundações matam pelo menos 115 pessoas na capital da RD Congo, afectando 5.600 famílias",
+    "es": "Las inundaciones matan al menos a 115 personas en la capital de la República Democrática del Congo y afectan a 5.600 hogares",
+    "it": "Le inondazioni uccidono almeno 115 persone nella capitale della Repubblica Democratica del Congo, colpendo 5.600 famiglie",
+    "zh": "刚果民主共和国首都洪水造成至少 115 人死亡，影响 5,600 个家庭",
+    "fr": "Les inondations font au moins 115 morts dans la capitale de la RDC, affectant 5 600 ménages",
+    "ar": "الفيضانات تقتل ما لا يقل عن 115 شخصًا في عاصمة جمهورية الكونغو الديمقراطية، وتؤثر على 5600 أسرة",
+    "de": "Bei Überschwemmungen kommen in der Hauptstadt der DR Kongo mindestens 115 Menschen ums Leben, 5.600 Haushalte sind davon betroffen",
+    "el": "Τουλάχιστον 115 νεκροί από πλημμύρες στην πρωτεύουσα της ΛΔ Κονγκό, επηρεάζοντας 5.600 νοικοκυριά"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
    "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-25T01:21:15+00:00",
-   "t": {}
+   "t": {
+    "pt": "Tempestades na véspera de Natal trazem caos nos voos e alertas de enchentes para os EUA",
+    "es": "Las tormentas de Nochebuena traen caos aéreo y advertencias de inundaciones en EE. UU.",
+    "it": "Le tempeste della vigilia di Natale portano negli Stati Uniti caos nei voli e allarmi di inondazioni",
+    "zh": "平安夜风暴给美国带来航班混乱和洪水警告",
+    "fr": "Les tempêtes de la veille de Noël entraînent le chaos des vols et des avertissements d'inondations aux États-Unis",
+    "ar": "عواصف عشية عيد الميلاد تجلب فوضى الطيران وتحذيرات من الفيضانات إلى الولايات المتحدة",
+    "de": "Stürme an Heiligabend bringen Flugchaos und Überschwemmungswarnungen in die USA",
+    "el": "Οι καταιγίδες της παραμονής των Χριστουγέννων φέρνουν χάος στις πτήσεις και προειδοποιήσεις για πλημμύρες στις ΗΠΑ"
+   }
   },
   {
    "source": "NPR",
    "title": "The effort to revamp the monitoring system for landslide-generated tsunamis in Alaska",
    "url": "https://www.npr.org/2026/12/24/nx-s1-6047751/the-effort-to-revamp-the-monitoring-system-for-landslide-generated-tsunamis-in-alaska",
    "date": "2026-12-24T23:46:06+00:00",
-   "t": {}
+   "t": {
+    "pt": "O esforço para renovar o sistema de monitoramento de tsunamis gerados por deslizamentos de terra no Alasca",
+    "es": "El esfuerzo por modernizar el sistema de monitoreo de tsunamis generados por deslizamientos de tierra en Alaska",
+    "it": "Lo sforzo di rinnovare il sistema di monitoraggio degli tsunami generati dalle frane in Alaska",
+    "zh": "改造阿拉斯加山体滑坡引发的海啸监测系统",
+    "fr": "L'effort visant à réorganiser le système de surveillance des tsunamis générés par des glissements de terrain en Alaska",
+    "ar": "الجهود المبذولة لتجديد نظام مراقبة التسونامي الناتج عن الانهيارات الأرضية في ألاسكا",
+    "de": "Der Versuch, das Überwachungssystem für durch Erdrutsche verursachte Tsunamis in Alaska zu erneuern",
+    "el": "Η προσπάθεια ανανέωσης του συστήματος παρακολούθησης για τσουνάμι που προκαλούνται από κατολισθήσεις στην Αλάσκα"
+   }
   },
   {
    "source": "BBC",
    "title": "DR Congo floods kill at least 115 in Kinshasa",
    "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-24T23:14:26+00:00",
-   "t": {}
+   "t": {
+    "pt": "Inundações na República Democrática do Congo matam pelo menos 115 em Kinshasa",
+    "es": "Las inundaciones en la República Democrática del Congo matan al menos a 115 personas en Kinshasa",
+    "it": "Le inondazioni della Repubblica Democratica del Congo uccidono almeno 115 persone a Kinshasa",
+    "zh": "刚果民主共和国金沙萨洪水造成至少 115 人死亡",
+    "fr": "Les inondations en RDC font au moins 115 morts à Kinshasa",
+    "ar": "فيضانات جمهورية الكونغو الديمقراطية تقتل 115 شخصًا على الأقل في كينشاسا",
+    "de": "Bei Überschwemmungen in der DR Kongo kommen in Kinshasa mindestens 115 Menschen ums Leben",
+    "el": "Τουλάχιστον 115 νεκροί από τις πλημμύρες στη ΛΔ Κονγκό στην Κινσάσα"
+   }
   },
   {
    "source": "BBC",
    "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
    "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-24T22:02:12+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
-   "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-24T21:34:42+00:00",
-   "t": {}
+   "t": {
+    "pt": "Vou passar o dia de Natal na Ilha Christmas com 100 milhões de caranguejos",
+    "es": "Pasaré el día de Navidad en la Isla de Navidad con 100 millones de cangrejos",
+    "it": "Trascorrerò il giorno di Natale sull'Isola di Natale con 100 milioni di granchi",
+    "zh": "我要在圣诞岛上和一亿只螃蟹一起过圣诞节",
+    "fr": "Je passe le jour de Noël sur l'île Christmas avec 100 millions de crabes",
+    "ar": "سأقضي يوم عيد الميلاد في جزيرة الكريسماس مع 100 مليون سلطعون",
+    "de": "Ich verbringe den Weihnachtstag auf der Weihnachtsinsel mit 100 Millionen Krabben",
+    "el": "Περνάω την ημέρα των Χριστουγέννων στο νησί των Χριστουγέννων με 100 εκατομμύρια καβούρια"
+   }
   },
   {
    "source": "DW",
    "title": "Storms spark US holiday travel chaos",
    "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-24T21:31:00+00:00",
-   "t": {}
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-   "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
-   "date": "2026-12-24T20:24:59+00:00",
    "t": {
-    "pt": "Tempestade violenta deixa mais de 250 mil lares nos EUA impotentes antes do Natal",
-    "es": "Una fuerte tormenta deja sin electricidad a más de 250.000 hogares en EE. UU. antes de Navidad",
-    "it": "Una violenta tempesta lascia impotenti più di 250.000 case negli Stati Uniti prima di Natale",
-    "zh": "圣诞节前肆虐的风暴导致超过25万个美国家庭停电",
-    "fr": "Une violente tempête laisse plus de 250 000 foyers américains impuissants avant Noël",
-    "ar": "العاصفة الهائجة تترك أكثر من 250 ألف منزل أمريكي بلا كهرباء قبل عيد الميلاد",
-    "de": "Ein wütender Sturm macht vor Weihnachten mehr als 250.000 US-Haushalte stromlos",
-    "el": "Η μαινόμενη καταιγίδα αφήνει αδύναμα περισσότερα από 250.000 σπίτια στις ΗΠΑ πριν από τα Χριστούγεννα"
+    "pt": "Tempestades provocam caos nas viagens de férias nos EUA",
+    "es": "Las tormentas provocan el caos en los viajes de vacaciones en EE. UU.",
+    "it": "Le tempeste scatenano il caos nei viaggi durante le vacanze negli Stati Uniti",
+    "zh": "暴风雨引发美国假日旅游混乱",
+    "fr": "Les tempêtes provoquent le chaos dans les voyages de vacances aux États-Unis",
+    "ar": "تثير العواصف فوضى السفر أثناء العطلات في الولايات المتحدة",
+    "de": "Stürme lösen Urlaubschaos in den USA aus",
+    "el": "Οι καταιγίδες προκαλούν χάος στις διακοπές στις ΗΠΑ"
    }
   },
   {
@@ -92,22 +258,6 @@
    }
   },
   {
-   "source": "AL JAZEERA",
-   "title": "26 miners rescued from flooded gold mine in northern Bolivia",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
-   "date": "2026-12-24T16:36:17+00:00",
-   "t": {
-    "pt": "26 mineiros resgatados de mina de ouro inundada no norte da Bolívia",
-    "es": "Rescatados 26 mineros de mina de oro inundada en el norte de Bolivia",
-    "it": "26 minatori salvati da una miniera d'oro allagata nel nord della Bolivia",
-    "zh": "玻利维亚北部金矿被淹 26 名矿工获救",
-    "fr": "26 mineurs sauvés d'une mine d'or inondée dans le nord de la Bolivie",
-    "ar": "إنقاذ 26 من عمال المناجم من منجم للذهب غمرته المياه في شمال بوليفيا",
-    "de": "26 Bergleute aus überfluteter Goldmine im Norden Boliviens gerettet",
-    "el": "26 ανθρακωρύχοι διασώθηκαν από πλημμυρισμένο ορυχείο χρυσού στη βόρεια Βολιβία"
-   }
-  },
-  {
    "source": "GUARDIAN",
    "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
    "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
@@ -140,38 +290,6 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
-   "url": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
-   "date": "2026-12-24T14:00:26+00:00",
-   "t": {
-    "pt": "O trabalho enfrenta desafio legal depois de isentar a maioria dos locais abandonados das regras de biodiversidade",
-    "es": "Los sindicatos enfrentan un desafío legal después de eximir a la mayoría de los sitios abandonados de las reglas de biodiversidad",
-    "it": "Il lavoro si trova ad affrontare una sfida legale dopo aver esentato la maggior parte dei siti dismessi dalle norme sulla biodiversità",
-    "zh": "工党在将大多数棕地场地排除在生物多样性规则之外后面临法律挑战",
-    "fr": "Les syndicats font face à une contestation judiciaire après avoir exempté la plupart des friches industrielles des règles sur la biodiversité",
-    "ar": "يواجه العمل تحديًا قانونيًا بعد إعفاء معظم المواقع المبنية من قواعد التنوع البيولوجي",
-    "de": "Labour steht vor einer rechtlichen Herausforderung, nachdem es die meisten Brachflächen von den Biodiversitätsvorschriften ausgenommen hat",
-    "el": "Οι εργαζόμενοι αντιμετωπίζουν νομική αμφισβήτηση αφού εξαιρούν τις περισσότερες τοποθεσίες της περιοχής από τους κανόνες για τη βιοποικιλότητα"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Trump administration to scrap rules around preventing methane emissions",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
-   "date": "2026-12-24T13:00:25+00:00",
-   "t": {
-    "pt": "Administração Trump eliminará regras sobre prevenção de emissões de metano",
-    "es": "La administración Trump eliminará las reglas para prevenir las emisiones de metano",
-    "it": "L’amministrazione Trump abolirà le norme sulla prevenzione delle emissioni di metano",
-    "zh": "特朗普政府废除有关防止甲烷排放的规则",
-    "fr": "L’administration Trump va abandonner les règles relatives à la prévention des émissions de méthane",
-    "ar": "إدارة ترامب تلغي القواعد المتعلقة بمنع انبعاثات غاز الميثان",
-    "de": "Trump-Regierung will Regeln zur Vermeidung von Methanemissionen abschaffen",
-    "el": "Η κυβέρνηση Τραμπ θα καταργήσει τους κανόνες για την πρόληψη των εκπομπών μεθανίου"
-   }
-  },
-  {
    "source": "NYTIMES",
    "title": "Administration Sends Money Meant For Blue-State Water Projects to Florida",
    "url": "https://www.nytimes.com/2026/12/23/climate/water-blue-states-everglades-trump-army.html",
@@ -185,22 +303,6 @@
     "ar": "الإدارة ترسل الأموال المخصصة لمشاريع المياه في الولاية الزرقاء إلى فلوريدا",
     "de": "Verwaltung schickt Geld für Blue-State-Wasserprojekte nach Florida",
     "el": "Η διοίκηση στέλνει χρήματα που προορίζονται για έργα Blue-State Water στη Φλόριντα"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "At San Onofre Surf Beach, El Niño Is a Glimpse of a Gnarlier Future",
-   "url": "https://www.nytimes.com/2026/12/23/climate/california-surfing-san-onofre-el-nino.html",
-   "date": "2026-12-23T10:02:34+00:00",
-   "t": {
-    "pt": "Na San Onofre Surf Beach, El Niño é um vislumbre de um futuro mais sombrio",
-    "es": "En San Onofre Surf Beach, El Niño es un atisbo de un futuro más retorcido",
-    "it": "Alla San Onofre Surf Beach, El Niño è uno scorcio di un futuro più nodoso",
-    "zh": "在圣奥诺弗雷冲浪海滩，厄尔尼诺现象预示着更加严峻的未来",
-    "fr": "Sur la plage de surf de San Onofre, El Niño est un aperçu d'un avenir plus sombre",
-    "ar": "على شاطئ سان أونوفري لركوب الأمواج، تعتبر ظاهرة النينيو لمحة عن مستقبل أكثر غرابة",
-    "de": "Am San Onofre Surf Beach ist El Niño ein Vorgeschmack auf eine kniffligere Zukunft",
-    "el": "Στην παραλία San Onofre Surf Beach, το El Niño είναι μια ματιά σε ένα πιο όμορφο μέλλον"
    }
   },
   {
@@ -268,22 +370,6 @@
    }
   },
   {
-   "source": "NYTIMES",
-   "title": "Small Solar Hits a Big Roadblock",
-   "url": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
-   "date": "2026-12-22T18:46:37+00:00",
-   "t": {
-    "pt": "Pequena energia solar atinge um grande obstáculo",
-    "es": "La energía solar pequeña se topa con un gran obstáculo",
-    "it": "Il piccolo solare incontra un grande ostacolo",
-    "zh": "小型太阳能遇到大障碍",
-    "fr": "Le petit solaire se heurte à un gros obstacle",
-    "ar": "الطاقة الشمسية الصغيرة تصطدم بحاجز كبير",
-    "de": "Small Solar stößt auf eine große Hürde",
-    "el": "Μικρή ηλιακή ενέργεια χτυπά ένα μεγάλο οδόφραγμα"
-   }
-  },
-  {
    "source": "NPR",
    "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
    "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
@@ -297,38 +383,6 @@
     "ar": "هل البنزين الأرخص في الطريق؟ يصوت الكونجرس على جعل E15 قانونيًا على مدار العام",
     "de": "Ist billigeres Benzin unterwegs? Der Kongress stimmt dafür, E15 das ganze Jahr über legal zu machen",
     "el": "Υπάρχει φθηνότερη βενζίνη στο δρόμο; Το Κογκρέσο ψηφίζει για τη νομιμοποίηση της Ε15 καθ' όλη τη διάρκεια του έτους"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Can Peruvians force a German energy giant to pay for climate risks?",
-   "url": "https://www.dw.com/en/can-peruvians-force-a-german-energy-giant-to-pay-for-climate-risks/a-80255430?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-17T15:14:00+00:00",
-   "t": {
-    "pt": "Poderão os peruanos forçar um gigante energético alemão a pagar pelos riscos climáticos?",
-    "es": "¿Pueden los peruanos obligar a un gigante energético alemán a pagar por los riesgos climáticos?",
-    "it": "Possono i peruviani costringere un gigante energetico tedesco a pagare per i rischi climatici?",
-    "zh": "秘鲁人能否迫使德国能源巨头为气候风险买单？",
-    "fr": "Les Péruviens peuvent-ils forcer un géant énergétique allemand à payer pour les risques climatiques ?",
-    "ar": "هل يستطيع البيروفيون إجبار شركة الطاقة الألمانية العملاقة على تحمل تكاليف المخاطر المناخية؟",
-    "de": "Können Peruaner einen deutschen Energieriesen zwingen, für Klimarisiken aufzukommen?",
-    "el": "Μπορούν οι Περουβιανοί να αναγκάσουν έναν γερμανικό ενεργειακό γίγαντα να πληρώσει για τους κλιματικούς κινδύνους;"
-   }
-  },
-  {
-   "source": "NPR",
-   "title": "A fight over drinking water boils up in Massachusetts",
-   "url": "https://www.npr.org/2026/12/16/nx-s1-6059410/a-fight-over-drinking-water-boils-up-in-massachusetts",
-   "date": "2026-12-16T23:17:46+00:00",
-   "t": {
-    "pt": "Uma briga por água potável ferve em Massachusetts",
-    "es": "Estalla una pelea por el agua potable en Massachusetts",
-    "it": "Nel Massachusetts scoppia una battaglia per l’acqua potabile",
-    "zh": "马萨诸塞州爆发饮用水争夺战",
-    "fr": "Une lutte pour l’eau potable fait rage dans le Massachusetts",
-    "ar": "صراع على مياه الشرب يشتعل في ولاية ماساتشوستس",
-    "de": "In Massachusetts tobt ein Streit um Trinkwasser",
-    "el": "Καβγάς για το πόσιμο νερό βράζει στη Μασαχουσέτη"
    }
   }
  ]
