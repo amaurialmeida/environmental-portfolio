@@ -1,6 +1,150 @@
 {
- "updated": "2026-12-26T02:18:34.411798+00:00",
+ "updated": "2026-12-26T09:51:19.920925+00:00",
  "items": [
+  {
+   "source": "GUARDIAN",
+   "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+   "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+   "date": "2026-12-26T08:00:17+00:00",
+   "t": {
+    "pt": "‘Minha casa explodiu no mangue’: reconstruindo as vidas destruídas pelo furacão Melissa",
+    "es": "‘Mi casa voló hacia el manglar’: reconstruyendo las vidas destrozadas por el huracán Melissa",
+    "it": "“La mia casa è esplosa tra le mangrovie”: ricostruire le vite distrutte dall’uragano Melissa",
+    "zh": "“我的房子被吹进了红树林”：重建被飓风梅丽莎撕裂的生活",
+    "fr": "« Ma maison a explosé dans la mangrove » : reconstruire les vies détruites par l'ouragan Melissa",
+    "ar": "\"لقد انفجر منزلي في أشجار المنغروف\": إعادة بناء الحياة التي مزقها إعصار ميليسا",
+    "de": "„Mein Haus ist in die Mangroven geflogen“: Wiederaufbau der vom Hurrikan Melissa zerstörten Leben",
+    "el": "«Το σπίτι μου φύσηξε στο μαγγρόβιο»: ξαναχτίζω τις ζωές που διαλύθηκαν από τον τυφώνα Melissa"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Year in wildlife – in pictures",
+   "url": "https://www.theguardian.com/environment/gallery/2026/dec/26/year-in-wildlife-in-pictures",
+   "date": "2026-12-26T08:00:16+00:00",
+   "t": {
+    "pt": "Ano na vida selvagem – em fotos",
+    "es": "El año en la vida salvaje – en imágenes",
+    "it": "Un anno nella fauna selvatica – in immagini",
+    "zh": "野生动物年——图片中",
+    "fr": "Année dans la faune – en images",
+    "ar": "عام في الحياة البرية – بالصور",
+    "de": "Jahr in der Tierwelt – in Bildern",
+    "el": "Έτος στην άγρια ζωή – σε εικόνες"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+   "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+   "date": "2026-12-26T07:27:33+00:00",
+   "t": {
+    "pt": "Deslizamentos de terra no Equador matam pelo menos 17 enquanto o número de mortos por deslizamentos de terra no Peru ultrapassa 70",
+    "es": "Deslizamientos de tierra en Ecuador matan al menos a 17 personas mientras el número de muertos por deslizamientos de tierra en Perú supera los 70",
+    "it": "Le frane dell'Ecuador uccidono almeno 17 persone mentre il bilancio delle vittime delle frane di fango in Perù supera i 70",
+    "zh": "厄瓜多尔山体滑坡造成至少17人死亡，秘鲁泥石流死亡人数攀升至70多人",
+    "fr": "Les glissements de terrain en Équateur font au moins 17 morts et le bilan des coulées de boue au Pérou dépasse les 70",
+    "ar": "تسببت الانهيارات الأرضية في الإكوادور في مقتل 17 شخصًا على الأقل، فيما ارتفع عدد قتلى الانهيارات الطينية في البيرو إلى أكثر من 70 شخصًا",
+    "de": "Bei Erdrutschen in Ecuador kommen mindestens 17 Menschen ums Leben, während die Zahl der Todesopfer durch Schlammlawinen in Peru auf über 70 steigt",
+    "el": "Τουλάχιστον 17 σκοτώθηκαν από κατολισθήσεις στο Εκουαδόρ καθώς ο αριθμός των νεκρών από κατολισθήσεις στο Περού ξεπέρασε τους 70"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Manchester United vs Nottingham Forest: Premier League – teams, prediction",
+   "url": "https://www.aljazeera.com/sports/2026/12/26/manchester-united-vs-nottingham-forest-premier-league-teams-prediction?traffic_source=rss",
+   "date": "2026-12-26T06:44:55+00:00",
+   "t": {
+    "pt": "Manchester United x Nottingham Forest: Premier League – times, previsão",
+    "es": "Manchester United vs Nottingham Forest: Premier League – equipos, predicción",
+    "it": "Manchester United-Nottingham Forest: Premier League – squadre, pronostico",
+    "zh": "曼联 vs 诺丁汉森林：英超联赛 – 球队、预测",
+    "fr": "Manchester United vs Nottingham Forest : Premier League – équipes, pronostics",
+    "ar": "مانشستر يونايتد ضد نوتنجهام فورست: الدوري الإنجليزي الممتاز – الفرق، التنبؤ",
+    "de": "Manchester United gegen Nottingham Forest: Premier League – Mannschaften, Vorhersage",
+    "el": "Μάντσεστερ Γιουνάιτεντ vs Νότιγχαμ Φόρεστ: Πρέμιερ Λιγκ – ομάδες, πρόβλεψη"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "17 people killed in landslides and floods in Ecuador",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+   "date": "2026-12-26T06:13:54+00:00",
+   "t": {
+    "pt": "17 pessoas mortas em deslizamentos de terra e inundações no Equador",
+    "es": "17 personas muertas por deslizamientos de tierra e inundaciones en Ecuador",
+    "it": "17 persone uccise in frane e inondazioni in Ecuador",
+    "zh": "厄瓜多尔山体滑坡和洪水造成17人死亡",
+    "fr": "17 personnes tuées dans des glissements de terrain et des inondations en Équateur",
+    "ar": "مقتل 17 شخصا في انهيارات أرضية وفيضانات في الإكوادور",
+    "de": "17 Menschen kamen bei Erdrutschen und Überschwemmungen in Ecuador ums Leben",
+    "el": "17 άνθρωποι σκοτώθηκαν σε κατολισθήσεις και πλημμύρες στον Ισημερινό"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "How Italy’s Operation Red Deer is bringing a ‘special’ species back from the brink of extinction",
+   "url": "https://www.theguardian.com/environment/2026/dec/26/italy-how-operation-red-deer-bringing-back-endemic-species-rewilding-aoe",
+   "date": "2026-12-26T06:00:14+00:00",
+   "t": {
+    "pt": "Como a Operação Red Deer da Itália está trazendo uma espécie “especial” de volta da beira da extinção",
+    "es": "Cómo la Operación Ciervo Rojo de Italia está recuperando a una especie “especial” del borde de la extinción",
+    "it": "Come l’operazione Cervo Rosso in Italia sta riportando una specie “speciale” dall’orlo dell’estinzione",
+    "zh": "意大利的红鹿行动如何将一种“特殊”物种从灭绝边缘拉回来",
+    "fr": "Comment l’opération Red Deer en Italie ramène une espèce « spéciale » au bord de l’extinction",
+    "ar": "كيف نجحت عملية Red Deer الإيطالية في إعادة نوع \"خاص\" من حافة الانقراض",
+    "de": "Wie Italiens Operation Red Deer eine „besondere“ Tierart vor dem Aussterben bewahrt",
+    "el": "Πώς η επιχείρηση Red Deer της Ιταλίας επαναφέρει ένα «ειδικό» είδος από το χείλος της εξαφάνισης"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+   "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
+   "date": "2026-12-26T04:19:01+00:00",
+   "t": {
+    "pt": "Incêndio florestal na Nova Zelândia destrói 16 casas e obriga centenas a evacuar",
+    "es": "Un incendio forestal en Nueva Zelanda destruye 16 casas y obliga a cientos a evacuar",
+    "it": "Un incendio in Nuova Zelanda distrugge 16 case e costringe centinaia di persone all’evacuazione",
+    "zh": "新西兰山火烧毁16所房屋，迫使数百人撤离",
+    "fr": "Un incendie de forêt en Nouvelle-Zélande détruit 16 maisons et oblige des centaines de personnes à évacuer",
+    "ar": "حريق غابات في نيوزيلندا يدمر 16 منزلا ويجبر المئات على الإخلاء",
+    "de": "Ein Waldbrand in Neuseeland zerstört 16 Häuser und zwingt Hunderte zur Evakuierung",
+    "el": "Η πυρκαγιά στη Νέα Ζηλανδία καταστρέφει 16 σπίτια, αναγκάζει εκατοντάδες να εκκενώσουν"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "At least 17 dead in Ecuador after El Nino-linked floods and landslides",
+   "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+   "date": "2026-12-26T03:31:11+00:00",
+   "t": {
+    "pt": "Pelo menos 17 mortos no Equador após inundações e deslizamentos de terra ligados ao El Niño",
+    "es": "Al menos 17 muertos en Ecuador tras inundaciones y deslizamientos de tierra relacionados con El Niño",
+    "it": "Almeno 17 morti in Ecuador dopo le inondazioni e le frane legate al fenomeno El Nino",
+    "zh": "厄瓜多尔发生厄尔尼诺现象引发的洪水和山体滑坡，造成至少 17 人死亡",
+    "fr": "Au moins 17 morts en Équateur après des inondations et des glissements de terrain liés à El Niño",
+    "ar": "لقي 17 شخصا على الأقل حتفهم في الإكوادور بعد فيضانات وانهيارات أرضية مرتبطة بظاهرة النينو",
+    "de": "Mindestens 17 Tote in Ecuador nach Überschwemmungen und Erdrutschen im Zusammenhang mit El Niño",
+    "el": "Τουλάχιστον 17 νεκροί στον Ισημερινό μετά τις πλημμύρες και τις κατολισθήσεις που συνδέονται με το Ελ Νίνο"
+   }
+  },
+  {
+   "source": "DW",
+   "title": "Ecuador floods and landslides kill at least 17",
+   "url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-26T03:09:00+00:00",
+   "t": {
+    "pt": "Inundações e deslizamentos de terra no Equador matam pelo menos 17",
+    "es": "Inundaciones y deslizamientos de tierra en Ecuador matan al menos a 17 personas",
+    "it": "Le inondazioni e le frane dell’Ecuador uccidono almeno 17 persone",
+    "zh": "厄瓜多尔洪水和山体滑坡造成至少17人死亡",
+    "fr": "Équateur : inondations et glissements de terrain font au moins 17 morts",
+    "ar": "الفيضانات والانهيارات الأرضية في الإكوادور تقتل 17 شخصًا على الأقل",
+    "de": "Bei Überschwemmungen und Erdrutschen in Ecuador kommen mindestens 17 Menschen ums Leben",
+    "el": "Τουλάχιστον 17 σκοτώνονται από πλημμύρες και κατολισθήσεις στον Ισημερινό"
+   }
+  },
   {
    "source": "BBC",
    "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
@@ -15,54 +159,6 @@
     "ar": "العواصف الأمريكية تترك الآلاف بدون كهرباء وتعطل السفر يوم عيد الميلاد",
     "de": "Unwetter in den USA führen am Weihnachtstag zu Tausenden ohne Strom und zu Reisebehinderungen",
     "el": "Οι καταιγίδες στις ΗΠΑ αφήνουν χιλιάδες χωρίς ρεύμα και τα ταξίδια διακόπτονται την ημέρα των Χριστουγέννων"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Italian town votes on granting rights to bees as sentient beings in European first",
-   "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
-   "date": "2026-12-25T14:00:56+00:00",
-   "t": {
-    "pt": "Cidade italiana vota sobre a concessão de direitos às abelhas como seres sencientes na Europa",
-    "es": "Una ciudad italiana vota sobre la concesión de derechos a las abejas como seres sintientes por primera vez en Europa",
-    "it": "Le città italiane votano per la concessione dei diritti alle api come esseri senzienti in Europa",
-    "zh": "意大利小镇投票决定授予蜜蜂作为有感知生命的权利，这是欧洲第一",
-    "fr": "Une ville italienne vote sur l'octroi des droits aux abeilles en tant qu'êtres sensibles lors d'une première européenne",
-    "ar": "بلدة إيطالية تصوت على منح حقوق النحل ككائنات واعية في أوروبا أولاً",
-    "de": "Italienische Stadt stimmt zunächst in Europa über die Gewährung von Rechten für Bienen als fühlende Wesen ab",
-    "el": "Η ιταλική πόλη ψηφίζει για την παραχώρηση δικαιωμάτων στις μέλισσες ως αισθανόμενα όντα στην Ευρώπη πρώτα"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Floating drones use UV light to clear US lakes of dangerous algae",
-   "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
-   "date": "2026-12-25T12:00:53+00:00",
-   "t": {
-    "pt": "Drones flutuantes usam luz ultravioleta para limpar lagos dos EUA de algas perigosas",
-    "es": "Drones flotantes utilizan luz ultravioleta para limpiar lagos de EE. UU. de algas peligrosas",
-    "it": "I droni galleggianti utilizzano la luce UV per ripulire i laghi statunitensi dalle alghe pericolose",
-    "zh": "漂浮无人机使用紫外线清除美国湖泊中的危险藻类",
-    "fr": "Des drones flottants utilisent la lumière UV pour débarrasser les lacs américains des algues dangereuses",
-    "ar": "تستخدم الطائرات العائمة بدون طيار الأشعة فوق البنفسجية لتطهير البحيرات الأمريكية من الطحالب الخطيرة",
-    "de": "Schwimmende Drohnen nutzen UV-Licht, um US-Seen von gefährlichen Algen zu befreien",
-    "el": "Τα πλωτά drones χρησιμοποιούν υπεριώδη ακτινοβολία για να καθαρίσουν τις λίμνες των ΗΠΑ από επικίνδυνα φύκια"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "‘Open the window afterwards’: how festive candles and incense could be a health risk",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/christmas-candles-incense-oil-diffusers-air-pollution-health-risk",
-   "date": "2026-12-25T11:00:51+00:00",
-   "t": {
-    "pt": "‘Abra a janela depois’: como velas festivas e incenso podem ser um risco para a saúde",
-    "es": "‘Abre la ventana después’: cómo las velas festivas y el incienso podrían ser un riesgo para la salud",
-    "it": "“Dopo apri la finestra”: come le candele e gli incensi festivi potrebbero essere un rischio per la salute",
-    "zh": "“事后打开窗户”：节日蜡烛和熏香如何危害健康",
-    "fr": "« Après, ouvrez la fenêtre » : comment les bougies et l’encens de fête pourraient constituer un risque pour la santé",
-    "ar": "\"افتح النافذة بعد ذلك\": كيف يمكن أن تشكل شموع الأعياد والبخور خطراً على الصحة",
-    "de": "„Danach das Fenster öffnen“: Wie gesundheitsgefährdend festliche Kerzen und Weihrauch sein können",
-    "el": "«Άνοιξε το παράθυρο μετά»: πώς τα γιορτινά κεριά και το θυμίαμα θα μπορούσαν να αποτελέσουν κίνδυνο για την υγεία"
    }
   },
   {
@@ -95,22 +191,6 @@
     "ar": "سأقضي يوم عيد الميلاد في جزيرة الكريسماس مع 100 مليون سلطعون",
     "de": "Ich verbringe den Weihnachtstag auf der Weihnachtsinsel mit 100 Millionen Krabben",
     "el": "Περνάω την ημέρα των Χριστουγέννων στο νησί των Χριστουγέννων με 100 εκατομμύρια καβούρια"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
-   "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
-   "date": "2026-12-25T08:50:57+00:00",
-   "t": {
-    "pt": "A Austrália continental experimenta rara neve de Natal no meio do verão",
-    "es": "Australia continental experimenta una rara nieve navideña en pleno verano",
-    "it": "L'Australia continentale sperimenta rare nevicate natalizie in piena estate",
-    "zh": "澳大利亚大陆夏季罕见遭遇圣诞降雪",
-    "fr": "L'Australie continentale connaît une rare neige de Noël en plein été",
-    "ar": "يشهد البر الرئيسي لأستراليا تساقط ثلوج عيد الميلاد النادرة في منتصف الصيف",
-    "de": "Auf dem australischen Festland kommt es mitten im Sommer zu seltenem Weihnachtsschnee",
-    "el": "Η ηπειρωτική Αυστραλία βιώνει σπάνιο χριστουγεννιάτικο χιόνι στη μέση του καλοκαιριού"
    }
   },
   {
