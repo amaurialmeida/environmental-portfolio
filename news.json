@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-26T09:51:19.920925+00:00",
+ "updated": "2026-12-26T16:19:41.278093+00:00",
  "items": [
+  {
+   "source": "BBC",
+   "title": "US storm continues to disrupt holiday travel",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T15:12:08+00:00",
+   "t": {
+    "pt": "Tempestade nos EUA continua a atrapalhar viagens de férias",
+    "es": "La tormenta estadounidense continúa perturbando los viajes de vacaciones",
+    "it": "La tempesta negli Stati Uniti continua a disturbare i viaggi di vacanza",
+    "zh": "美国风暴继续扰乱假期旅行",
+    "fr": "La tempête aux États-Unis continue de perturber les voyages de vacances",
+    "ar": "تستمر العاصفة الأمريكية في تعطيل السفر لقضاء العطلات",
+    "de": "Der Sturm in den USA beeinträchtigt weiterhin den Urlaubsreiseverkehr",
+    "el": "Η καταιγίδα στις ΗΠΑ συνεχίζει να διακόπτει τα ταξίδια διακοπών"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
+   "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+   "date": "2026-12-26T11:00:21+00:00",
+   "t": {
+    "pt": "Os efeitos do El Niño ‘Godzilla’ podem reavivar o interesse dos EUA na crise climática, dizem especialistas",
+    "es": "Los efectos de El Niño de 'Godzilla' podrían reavivar el interés de Estados Unidos en la crisis climática, dicen los expertos",
+    "it": "Gli effetti di “Godzilla” El Niño potrebbero ravvivare l’interesse degli Stati Uniti per la crisi climatica, dicono gli esperti",
+    "zh": "专家表示，“哥斯拉”厄尔尼诺现象的影响可能会重燃美国对气候危机的兴趣",
+    "fr": "Les effets d’El Niño « Godzilla » pourraient raviver l’intérêt des États-Unis pour la crise climatique, selon les experts",
+    "ar": "يقول الخبراء إن تأثيرات ظاهرة النينيو \"غودزيلا\" يمكن أن تحيي اهتمام الولايات المتحدة بأزمة المناخ",
+    "de": "Die Auswirkungen von „Godzilla“ El Niño könnten das Interesse der USA an der Klimakrise wiederbeleben, sagen Experten",
+    "el": "Οι επιπτώσεις του «Godzilla» El Niño θα μπορούσαν να αναζωογονήσουν το ενδιαφέρον των ΗΠΑ για την κλιματική κρίση, λένε οι ειδικοί"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Trump Kept a Coal Plant Open. Now Its Neighbors Fear for Their Wells.",
+   "url": "https://www.nytimes.com/2026/12/26/climate/trump-kept-a-coal-plant-open-now-its-neighbors-fear-for-their-wells.html",
+   "date": "2026-12-26T10:00:19+00:00",
+   "t": {
+    "pt": "Trump manteve uma usina de carvão aberta. Agora seus vizinhos temem por seus poços.",
+    "es": "Trump mantuvo abierta una planta de carbón. Ahora sus vecinos temen por sus pozos.",
+    "it": "Trump ha mantenuto aperta una centrale a carbone. Ora i suoi vicini temono per i loro pozzi.",
+    "zh": "特朗普让燃煤电厂保持开放。现在它的邻居们担心他们的水井。",
+    "fr": "Trump a maintenu une centrale à charbon ouverte. Aujourd’hui, ses voisins craignent pour leurs puits.",
+    "ar": "أبقى ترامب مصنعًا للفحم مفتوحًا. والآن يخشى جيرانها على آبارهم.",
+    "de": "Trump ließ ein Kohlekraftwerk offen. Jetzt fürchten seine Nachbarn um ihre Brunnen.",
+    "el": "Ο Τραμπ κράτησε ένα εργοστάσιο άνθρακα ανοιχτό. Τώρα οι γείτονές του φοβούνται για τα πηγάδια τους."
+   }
+  },
   {
    "source": "GUARDIAN",
    "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
@@ -50,86 +98,6 @@
    }
   },
   {
-   "source": "AL JAZEERA",
-   "title": "Manchester United vs Nottingham Forest: Premier League – teams, prediction",
-   "url": "https://www.aljazeera.com/sports/2026/12/26/manchester-united-vs-nottingham-forest-premier-league-teams-prediction?traffic_source=rss",
-   "date": "2026-12-26T06:44:55+00:00",
-   "t": {
-    "pt": "Manchester United x Nottingham Forest: Premier League – times, previsão",
-    "es": "Manchester United vs Nottingham Forest: Premier League – equipos, predicción",
-    "it": "Manchester United-Nottingham Forest: Premier League – squadre, pronostico",
-    "zh": "曼联 vs 诺丁汉森林：英超联赛 – 球队、预测",
-    "fr": "Manchester United vs Nottingham Forest : Premier League – équipes, pronostics",
-    "ar": "مانشستر يونايتد ضد نوتنجهام فورست: الدوري الإنجليزي الممتاز – الفرق، التنبؤ",
-    "de": "Manchester United gegen Nottingham Forest: Premier League – Mannschaften, Vorhersage",
-    "el": "Μάντσεστερ Γιουνάιτεντ vs Νότιγχαμ Φόρεστ: Πρέμιερ Λιγκ – ομάδες, πρόβλεψη"
-   }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "17 people killed in landslides and floods in Ecuador",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
-   "date": "2026-12-26T06:13:54+00:00",
-   "t": {
-    "pt": "17 pessoas mortas em deslizamentos de terra e inundações no Equador",
-    "es": "17 personas muertas por deslizamientos de tierra e inundaciones en Ecuador",
-    "it": "17 persone uccise in frane e inondazioni in Ecuador",
-    "zh": "厄瓜多尔山体滑坡和洪水造成17人死亡",
-    "fr": "17 personnes tuées dans des glissements de terrain et des inondations en Équateur",
-    "ar": "مقتل 17 شخصا في انهيارات أرضية وفيضانات في الإكوادور",
-    "de": "17 Menschen kamen bei Erdrutschen und Überschwemmungen in Ecuador ums Leben",
-    "el": "17 άνθρωποι σκοτώθηκαν σε κατολισθήσεις και πλημμύρες στον Ισημερινό"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "How Italy’s Operation Red Deer is bringing a ‘special’ species back from the brink of extinction",
-   "url": "https://www.theguardian.com/environment/2026/dec/26/italy-how-operation-red-deer-bringing-back-endemic-species-rewilding-aoe",
-   "date": "2026-12-26T06:00:14+00:00",
-   "t": {
-    "pt": "Como a Operação Red Deer da Itália está trazendo uma espécie “especial” de volta da beira da extinção",
-    "es": "Cómo la Operación Ciervo Rojo de Italia está recuperando a una especie “especial” del borde de la extinción",
-    "it": "Come l’operazione Cervo Rosso in Italia sta riportando una specie “speciale” dall’orlo dell’estinzione",
-    "zh": "意大利的红鹿行动如何将一种“特殊”物种从灭绝边缘拉回来",
-    "fr": "Comment l’opération Red Deer en Italie ramène une espèce « spéciale » au bord de l’extinction",
-    "ar": "كيف نجحت عملية Red Deer الإيطالية في إعادة نوع \"خاص\" من حافة الانقراض",
-    "de": "Wie Italiens Operation Red Deer eine „besondere“ Tierart vor dem Aussterben bewahrt",
-    "el": "Πώς η επιχείρηση Red Deer της Ιταλίας επαναφέρει ένα «ειδικό» είδος από το χείλος της εξαφάνισης"
-   }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
-   "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
-   "date": "2026-12-26T04:19:01+00:00",
-   "t": {
-    "pt": "Incêndio florestal na Nova Zelândia destrói 16 casas e obriga centenas a evacuar",
-    "es": "Un incendio forestal en Nueva Zelanda destruye 16 casas y obliga a cientos a evacuar",
-    "it": "Un incendio in Nuova Zelanda distrugge 16 case e costringe centinaia di persone all’evacuazione",
-    "zh": "新西兰山火烧毁16所房屋，迫使数百人撤离",
-    "fr": "Un incendie de forêt en Nouvelle-Zélande détruit 16 maisons et oblige des centaines de personnes à évacuer",
-    "ar": "حريق غابات في نيوزيلندا يدمر 16 منزلا ويجبر المئات على الإخلاء",
-    "de": "Ein Waldbrand in Neuseeland zerstört 16 Häuser und zwingt Hunderte zur Evakuierung",
-    "el": "Η πυρκαγιά στη Νέα Ζηλανδία καταστρέφει 16 σπίτια, αναγκάζει εκατοντάδες να εκκενώσουν"
-   }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "At least 17 dead in Ecuador after El Nino-linked floods and landslides",
-   "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
-   "date": "2026-12-26T03:31:11+00:00",
-   "t": {
-    "pt": "Pelo menos 17 mortos no Equador após inundações e deslizamentos de terra ligados ao El Niño",
-    "es": "Al menos 17 muertos en Ecuador tras inundaciones y deslizamientos de tierra relacionados con El Niño",
-    "it": "Almeno 17 morti in Ecuador dopo le inondazioni e le frane legate al fenomeno El Nino",
-    "zh": "厄瓜多尔发生厄尔尼诺现象引发的洪水和山体滑坡，造成至少 17 人死亡",
-    "fr": "Au moins 17 morts en Équateur après des inondations et des glissements de terrain liés à El Niño",
-    "ar": "لقي 17 شخصا على الأقل حتفهم في الإكوادور بعد فيضانات وانهيارات أرضية مرتبطة بظاهرة النينو",
-    "de": "Mindestens 17 Tote in Ecuador nach Überschwemmungen und Erdrutschen im Zusammenhang mit El Niño",
-    "el": "Τουλάχιστον 17 νεκροί στον Ισημερινό μετά τις πλημμύρες και τις κατολισθήσεις που συνδέονται με το Ελ Νίνο"
-   }
-  },
-  {
    "source": "DW",
    "title": "Ecuador floods and landslides kill at least 17",
    "url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf",
@@ -146,26 +114,10 @@
    }
   },
   {
-   "source": "BBC",
-   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-25T21:15:05+00:00",
-   "t": {
-    "pt": "Tempestades nos EUA deixam milhares de pessoas sem energia e viagens interrompidas no dia de Natal",
-    "es": "Tormentas en EE.UU. dejan a miles de personas sin electricidad y obstaculizan los viajes el día de Navidad",
-    "it": "Le tempeste statunitensi lasciano migliaia di persone senza elettricità e interrompono i viaggi il giorno di Natale",
-    "zh": "美国风暴导致数千人断电，圣诞节当天出行中断",
-    "fr": "Les tempêtes aux États-Unis laissent des milliers de personnes sans électricité et perturbent les déplacements le jour de Noël",
-    "ar": "العواصف الأمريكية تترك الآلاف بدون كهرباء وتعطل السفر يوم عيد الميلاد",
-    "de": "Unwetter in den USA führen am Weihnachtstag zu Tausenden ohne Strom und zu Reisebehinderungen",
-    "el": "Οι καταιγίδες στις ΗΠΑ αφήνουν χιλιάδες χωρίς ρεύμα και τα ταξίδια διακόπτονται την ημέρα των Χριστουγέννων"
-   }
-  },
-  {
    "source": "NYTIMES",
    "title": "As the Alps Get Warmer, Resorts Build New Lifts to Keep Skiing Alive",
    "url": "https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html",
-   "date": "2026-12-25T10:00:09+00:00",
+   "date": "2026-12-25T10:00:10+00:00",
    "t": {
     "pt": "À medida que os Alpes ficam mais quentes, os resorts constroem novos elevadores para manter o esqui vivo",
     "es": "A medida que los Alpes se calientan, los centros turísticos construyen nuevos remontes para mantener vivo el esquí",
@@ -290,22 +242,6 @@
    }
   },
   {
-   "source": "DW",
-   "title": "Storms spark US holiday travel chaos",
-   "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-24T21:31:00+00:00",
-   "t": {
-    "pt": "Tempestades provocam caos nas viagens de férias nos EUA",
-    "es": "Las tormentas provocan el caos en los viajes de vacaciones en EE. UU.",
-    "it": "Le tempeste scatenano il caos nei viaggi durante le vacanze negli Stati Uniti",
-    "zh": "暴风雨引发美国假日旅游混乱",
-    "fr": "Les tempêtes provoquent le chaos dans les voyages de vacances aux États-Unis",
-    "ar": "تثير العواصف فوضى السفر أثناء العطلات في الولايات المتحدة",
-    "de": "Stürme lösen Urlaubschaos in den USA aus",
-    "el": "Οι καταιγίδες προκαλούν χάος στις διακοπές στις ΗΠΑ"
-   }
-  },
-  {
    "source": "NPR",
    "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
    "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
@@ -319,22 +255,6 @@
     "ar": "إصلاحات صغيرة تساعد مدن مثل نيويورك على التعافي بشكل أسرع من الأمطار الغزيرة والفيضانات",
     "de": "Kleine Korrekturen helfen Städten wie New York, sich schneller von starken Regenfällen und Überschwemmungen zu erholen",
     "el": "Μικρές διορθώσεις που βοηθούν πόλεις όπως η Νέα Υόρκη να ανακάμψουν πιο γρήγορα από τις έντονες βροχοπτώσεις και τις πλημμύρες"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "The Big Climate Stories You May Have Missed",
-   "url": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
-   "date": "2026-12-24T17:27:07+00:00",
-   "t": {
-    "pt": "As grandes histórias climáticas que você pode ter perdido",
-    "es": "Las grandes historias climáticas que quizás te hayas perdido",
-    "it": "Le grandi storie sul clima che potresti aver perso",
-    "zh": "您可能错过的重大气候故事",
-    "fr": "Les grandes histoires climatiques que vous avez peut-être manquées",
-    "ar": "قصص المناخ الكبيرة التي ربما فاتتك",
-    "de": "Die großen Klimageschichten, die Sie vielleicht verpasst haben",
-    "el": "Οι μεγάλες ιστορίες για το κλίμα που μπορεί να έχετε χάσει"
    }
   },
   {
