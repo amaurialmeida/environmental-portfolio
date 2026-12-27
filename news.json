@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-27T14:30:07.623470+00:00",
+ "updated": "2026-12-27T19:42:56.181672+00:00",
  "items": [
+  {
+   "source": "DW",
+   "title": "Are plastic-free coffee pods better for the planet or just marketing?",
+   "url": "https://www.dw.com/en/are-plastic-free-coffee-pods-better-for-the-planet-or-just-marketing/a-79983624?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-27T19:25:00+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate",
+   "url": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html",
+   "date": "2026-12-27T19:15:05+00:00",
+   "t": {
+    "pt": "A ONU, enfrentando uma crise de liderança, está prestes a perder a voz sobre o clima",
+    "es": "La ONU, ante una crisis de liderazgo, está a punto de perder su voz en materia de clima",
+    "it": "Le Nazioni Unite, di fronte ad una crisi di leadership, stanno per perdere la voce forte sul clima",
+    "zh": "面临领导危机的联合国即将在气候问题上失去发言权",
+    "fr": "L’ONU, confrontée à une crise de leadership, est sur le point de perdre sa voix forte sur le climat",
+    "ar": "الأمم المتحدة، في مواجهة أزمة القيادة، على وشك أن تفقد صوتها العالي بشأن المناخ",
+    "de": "Die Vereinten Nationen stehen vor einer Führungskrise und sind dabei, ihre lautstarke Stimme in Sachen Klima zu verlieren",
+    "el": "Ο ΟΗΕ, που αντιμετωπίζει την κρίση ηγεσίας, πρόκειται να χάσει μια δυνατή φωνή για το κλίμα"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+   "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T19:07:14+00:00",
+   "t": {}
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+   "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+   "date": "2026-12-27T19:04:23+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "US northeast braces for another powerful winter storm",
+   "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T17:48:06+00:00",
+   "t": {}
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
+   "date": "2026-12-27T15:23:21+00:00",
+   "t": {}
+  },
   {
    "source": "BBC",
    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
@@ -19,19 +70,10 @@
   },
   {
    "source": "AL JAZEERA",
-   "title": "Manchester United vs Nottingham Forest LIVE: Premier League",
+   "title": "Manchester United 2-0 Nottingham Forest LIVE: Premier League",
    "url": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss",
    "date": "2026-12-27T13:00:54+00:00",
-   "t": {
-    "pt": "Manchester United x Nottingham Forest AO VIVO: Premier League",
-    "es": "Manchester United vs Nottingham Forest EN VIVO: Premier League",
-    "it": "Manchester United-Nottingham Forest LIVE: Premier League",
-    "zh": "曼联 vs 诺丁汉森林直播：英超联赛",
-    "fr": "Manchester United contre Nottingham Forest EN DIRECT : Premier League",
-    "ar": "مانشستر يونايتد ضد نوتنجهام فورست بث مباشر: الدوري الإنجليزي",
-    "de": "Manchester United gegen Nottingham Forest LIVE: Premier League",
-    "el": "Μάντσεστερ Γιουνάιτεντ - Νότιγχαμ Φόρεστ LIVE: Premier League"
-   }
+   "t": {}
   },
   {
    "source": "GUARDIAN",
@@ -53,7 +95,7 @@
    "source": "NYTIMES",
    "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
    "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
-   "date": "2026-12-27T10:01:57+00:00",
+   "date": "2026-12-27T10:01:58+00:00",
    "t": {
     "pt": "O clima quente atrapalha a colheita de batata no Peru, forçando os restaurantes a racionar",
     "es": "El clima cálido interrumpe las cosechas de papa en Perú y obliga a los restaurantes a racionar",
@@ -63,22 +105,6 @@
     "ar": "الطقس الدافئ يعطل حصاد البطاطس في بيرو، مما يجبر المطاعم على تقنين حصصها",
     "de": "Warmes Wetter stört Perus Kartoffelernte und zwingt Restaurants zur Rationierung",
     "el": "Ο ζεστός καιρός διαταράσσει τη συγκομιδή πατάτας στο Περού, αναγκάζοντας τα εστιατόρια σε σιτηρέσιο"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate",
-   "url": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html",
-   "date": "2026-12-27T10:01:40+00:00",
-   "t": {
-    "pt": "A ONU, enfrentando uma crise de liderança, está prestes a perder a voz sobre o clima",
-    "es": "La ONU, ante una crisis de liderazgo, está a punto de perder su voz en materia de clima",
-    "it": "Le Nazioni Unite, di fronte ad una crisi di leadership, stanno per perdere la voce forte sul clima",
-    "zh": "面临领导危机的联合国即将在气候问题上失去发言权",
-    "fr": "L’ONU, confrontée à une crise de leadership, est sur le point de perdre sa voix forte sur le climat",
-    "ar": "الأمم المتحدة، في مواجهة أزمة القيادة، على وشك أن تفقد صوتها العالي بشأن المناخ",
-    "de": "Die Vereinten Nationen stehen vor einer Führungskrise und sind dabei, ihre lautstarke Stimme in Sachen Klima zu verlieren",
-    "el": "Ο ΟΗΕ, που αντιμετωπίζει την κρίση ηγεσίας, πρόκειται να χάσει μια δυνατή φωνή για το κλίμα"
    }
   },
   {
@@ -95,38 +121,6 @@
     "ar": "السماء هي الحد - ماذا يمكنك أن تفعل بمدرسة تكلف جنيهًا إسترلينيًا واحدًا؟",
     "de": "Es gibt keine Grenzen – was kann man mit einer Schule machen, die 1 £ kostet?",
     "el": "Ο ουρανός είναι το όριο - τι μπορείτε να κάνετε με ένα σχολείο που κοστίζει 1 £;"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "New Manx scheme could pay landowners to help nature",
-   "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-27T07:17:44+00:00",
-   "t": {
-    "pt": "O novo esquema Manx poderia pagar aos proprietários de terras para ajudar a natureza",
-    "es": "El nuevo plan de Manx podría pagar a los propietarios de tierras para ayudar a la naturaleza",
-    "it": "Il progetto New Manx potrebbe pagare i proprietari terrieri per aiutare la natura",
-    "zh": "新的马恩岛计划可以向土地所有者支付费用以帮助自然",
-    "fr": "Un nouveau programme Manx pourrait rémunérer les propriétaires fonciers pour aider la nature",
-    "ar": "يمكن لمخطط مانكس الجديد أن يدفع لأصحاب الأراضي لمساعدة الطبيعة",
-    "de": "Neues Manx-Programm könnte Landbesitzer dafür bezahlen, der Natur zu helfen",
-    "el": "Το νέο σύστημα Manx θα μπορούσε να πληρώσει τους ιδιοκτήτες γης για να βοηθήσουν τη φύση"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Beavers and their baby create new wetland habitat",
-   "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-27T07:14:48+00:00",
-   "t": {
-    "pt": "Castores e seus filhotes criam novo habitat pantanoso",
-    "es": "Los castores y sus crías crean un nuevo hábitat de humedales",
-    "it": "I castori e il loro cucciolo creano un nuovo habitat per le zone umide",
-    "zh": "海狸和它们的宝宝创造了新的湿地栖息地",
-    "fr": "Les castors et leur bébé créent un nouvel habitat humide",
-    "ar": "يخلق القنادس وأطفالهم موطنًا جديدًا للأراضي الرطبة",
-    "de": "Biber und ihr Baby schaffen neuen Lebensraum für Feuchtgebiete",
-    "el": "Οι κάστορες και το μωρό τους δημιουργούν νέο υγρότοπο"
    }
   },
   {
