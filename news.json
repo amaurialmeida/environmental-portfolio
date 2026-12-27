@@ -1,12 +1,21 @@
 {
- "updated": "2026-12-26T20:50:38.958062+00:00",
+ "updated": "2026-12-27T00:42:00.377196+00:00",
  "items": [
   {
    "source": "AL JAZEERA",
    "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
    "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
    "date": "2026-12-26T19:31:34+00:00",
-   "t": {}
+   "t": {
+    "pt": "Paraguai anuncia evacuação da cidade antes das inundações previstas pelo El Niño",
+    "es": "Paraguay anuncia evacuación de ciudad antes de inundaciones previstas por El Niño",
+    "it": "Il Paraguay annuncia l'evacuazione della città prima della prevista inondazione del El Nino",
+    "zh": "巴拉圭宣布在预期的厄尔尼诺洪水之前疏散城镇",
+    "fr": "Le Paraguay annonce l'évacuation de la ville avant les inondations prévues par El Niño",
+    "ar": "باراغواي تعلن إخلاء بلدة قبل فيضانات النينيو المتوقعة",
+    "de": "Paraguay kündigt die Evakuierung der Stadt vor der erwarteten Überschwemmung durch El Niño an",
+    "el": "Η Παραγουάη ανακοινώνει την εκκένωση της πόλης πριν από την αναμενόμενη πλημμύρα στο Ελ Νίνο"
+   }
   },
   {
    "source": "BBC",
