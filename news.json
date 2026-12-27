@@ -1,12 +1,69 @@
 {
- "updated": "2026-12-27T19:42:56.181672+00:00",
+ "updated": "2026-12-27T23:48:24.382143+00:00",
  "items": [
+  {
+   "source": "AL JAZEERA",
+   "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+   "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+   "date": "2026-12-27T23:11:19+00:00",
+   "t": {
+    "pt": "Acidente de barco no Equador mata pelo menos seis durante tempestades provocadas pelo El Niño",
+    "es": "Accidente de barco en Ecuador mata al menos a seis personas durante las tormentas provocadas por El Niño",
+    "it": "Incidente in barca in Ecuador uccide almeno sei persone durante le tempeste alimentate da El Nino",
+    "zh": "厄瓜多尔在厄尔尼诺现象引发的风暴中发生船只事故，造成至少六人死亡",
+    "fr": "Un accident de bateau en Équateur fait au moins six morts lors de tempêtes provoquées par El Nino",
+    "ar": "أدى حادث قارب في الإكوادور إلى مقتل ستة أشخاص على الأقل خلال العواصف التي تغذيها ظاهرة النينو",
+    "de": "Bei einem Bootsunfall in Ecuador kommen bei den durch El Niño ausgelösten Stürmen mindestens sechs Menschen ums Leben",
+    "el": "Ναυτικό δυστύχημα στον Ισημερινό σκοτώνει τουλάχιστον έξι κατά τη διάρκεια των καταιγίδων που πυροδότησε το Ελ Νίνιο"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "US northeast braces for another powerful winter storm",
+   "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T22:04:40+00:00",
+   "t": {
+    "pt": "Nordeste dos EUA se prepara para outra poderosa tempestade de inverno",
+    "es": "El noreste de EE.UU. se prepara para otra poderosa tormenta invernal",
+    "it": "Il nord-est degli Stati Uniti si prepara ad un’altra potente tempesta invernale",
+    "zh": "美国东北部准备迎接另一场强大的冬季风暴",
+    "fr": "Le nord-est des États-Unis se prépare à une autre puissante tempête hivernale",
+    "ar": "يستعد شمال شرق الولايات المتحدة لعاصفة شتوية قوية أخرى",
+    "de": "Der Nordosten der USA bereitet sich auf einen weiteren starken Wintersturm vor",
+    "el": "Οι βορειοανατολικές ΗΠΑ προετοιμάζονται για άλλη μια ισχυρή χειμερινή καταιγίδα"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+   "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T21:44:10+00:00",
+   "t": {
+    "pt": "Astronautas completam caminhada espacial de seis horas para consertar bomba defeituosa na ISS",
+    "es": "Los astronautas completan una caminata espacial de seis horas para reparar una bomba defectuosa en la ISS",
+    "it": "Gli astronauti completano una passeggiata spaziale di sei ore per riparare la pompa difettosa della ISS",
+    "zh": "宇航员完成六小时太空行走以修复国际空间站上有故障的泵",
+    "fr": "Les astronautes effectuent une sortie dans l'espace de six heures pour réparer une pompe défectueuse sur l'ISS",
+    "ar": "أكمل رواد الفضاء عملية سير في الفضاء لمدة ست ساعات لإصلاح المضخة المعيبة في محطة الفضاء الدولية",
+    "de": "Astronauten absolvieren einen sechsstündigen Weltraumspaziergang, um eine defekte Pumpe auf der ISS zu reparieren",
+    "el": "Οι αστροναύτες ολοκληρώνουν ένα εξάωρο διαστημικό περίπατο για να επιδιορθώσουν την ελαττωματική αντλία στον ISS"
+   }
+  },
   {
    "source": "DW",
    "title": "Are plastic-free coffee pods better for the planet or just marketing?",
    "url": "https://www.dw.com/en/are-plastic-free-coffee-pods-better-for-the-planet-or-just-marketing/a-79983624?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-27T19:25:00+00:00",
-   "t": {}
+   "t": {
+    "pt": "As cápsulas de café sem plástico são melhores para o planeta ou apenas para marketing?",
+    "es": "¿Las cápsulas de café sin plástico son mejores para el planeta o simplemente son marketing?",
+    "it": "Le cialde del caffè senza plastica sono migliori per il pianeta o solo per il marketing?",
+    "zh": "无塑料咖啡包是对地球更好还是只是为了营销？",
+    "fr": "Les dosettes de café sans plastique sont-elles meilleures pour la planète ou simplement marketing ?",
+    "ar": "هل كبسولات القهوة الخالية من البلاستيك أفضل لكوكب الأرض أم مجرد تسويق؟",
+    "de": "Sind plastikfreie Kaffeepads besser für den Planeten oder nur für das Marketing?",
+    "el": "Τα δοχεία καφέ χωρίς πλαστικό είναι καλύτερα για τον πλανήτη ή απλώς μάρκετινγκ;"
+   }
   },
   {
    "source": "NYTIMES",
@@ -29,28 +86,48 @@
    "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
    "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-27T19:07:14+00:00",
-   "t": {}
+   "t": {
+    "pt": "Astronautas completam caminhada espacial de seis horas para consertar bomba defeituosa na ISS",
+    "es": "Los astronautas completan una caminata espacial de seis horas para reparar una bomba defectuosa en la ISS",
+    "it": "Gli astronauti completano una passeggiata spaziale di sei ore per riparare la pompa difettosa della ISS",
+    "zh": "宇航员完成六小时太空行走以修复国际空间站上有故障的泵",
+    "fr": "Les astronautes effectuent une sortie dans l'espace de six heures pour réparer une pompe défectueuse sur l'ISS",
+    "ar": "أكمل رواد الفضاء عملية سير في الفضاء لمدة ست ساعات لإصلاح المضخة المعيبة في محطة الفضاء الدولية",
+    "de": "Astronauten absolvieren einen sechsstündigen Weltraumspaziergang, um eine defekte Pumpe auf der ISS zu reparieren",
+    "el": "Οι αστροναύτες ολοκληρώνουν ένα εξάωρο διαστημικό περίπατο για να επιδιορθώσουν την ελαττωματική αντλία στον ISS"
+   }
   },
   {
    "source": "AL JAZEERA",
    "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
    "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
    "date": "2026-12-27T19:04:23+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "US northeast braces for another powerful winter storm",
-   "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-27T17:48:06+00:00",
-   "t": {}
+   "t": {
+    "pt": "Manchester United venceu Nottingham Forest por 2 a 0 e saiu da zona de rebaixamento",
+    "es": "Manchester United venció 2-0 a Nottingham Forest y salió de la zona de descenso",
+    "it": "Il Manchester United batte il Nottingham Forest 2-0 ed esce dalla zona retrocessione",
+    "zh": "曼联2-0击败诺丁汉森林，脱离降级区",
+    "fr": "Manchester United a battu Nottingham Forest 2-0 pour sortir de la zone de relégation",
+    "ar": "فاز مانشستر يونايتد على نوتنغهام فورست 2-0 ليخرج من منطقة الهبوط",
+    "de": "Manchester United besiegte Nottingham Forest mit 2:0 und verlässt damit die Abstiegszone",
+    "el": "Η Μάντσεστερ Γιουνάιτεντ κέρδισε τη Νότιγχαμ Φόρεστ με 2-0 και αποχώρησε από τη ζώνη του υποβιβασμού"
+   }
   },
   {
    "source": "AL JAZEERA",
    "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
    "date": "2026-12-27T15:23:21+00:00",
-   "t": {}
+   "t": {
+    "pt": "Inundações do El Nino causam destruição no Paraguai, Brasil e Equador",
+    "es": "Las inundaciones de El Niño causan destrucción en Paraguay, Brasil y Ecuador",
+    "it": "Le inondazioni di El Nino provocano distruzioni in Paraguay, Brasile ed Ecuador",
+    "zh": "厄尔尼诺洪水对巴拉圭、巴西和厄瓜多尔造成破坏",
+    "fr": "Les inondations causées par El Nino provoquent des destructions au Paraguay, au Brésil et en Équateur",
+    "ar": "وتسببت فيضانات النينو في دمار في أنحاء باراجواي والبرازيل والإكوادور",
+    "de": "El Niño-Überschwemmungen verursachen in Paraguay, Brasilien und Ecuador Zerstörung",
+    "el": "Οι πλημμύρες του Ελ Νίνιο προκαλούν καταστροφές σε Παραγουάη, Βραζιλία και Εκουαδόρ"
+   }
   },
   {
    "source": "BBC",
@@ -67,13 +144,6 @@
     "de": "Nach Angaben des Präsidenten sind bei der durch El Niño verursachten Hitzewelle in Bolivien 13 Menschen ums Leben gekommen",
     "el": "Ο καύσωνας που συνδέεται με το Ελ Νίνιο στη Βολιβία σκοτώνει 13, δήλωσε ο πρόεδρος"
    }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Manchester United 2-0 Nottingham Forest LIVE: Premier League",
-   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss",
-   "date": "2026-12-27T13:00:54+00:00",
-   "t": {}
   },
   {
    "source": "GUARDIAN",
@@ -105,22 +175,6 @@
     "ar": "الطقس الدافئ يعطل حصاد البطاطس في بيرو، مما يجبر المطاعم على تقنين حصصها",
     "de": "Warmes Wetter stört Perus Kartoffelernte und zwingt Restaurants zur Rationierung",
     "el": "Ο ζεστός καιρός διαταράσσει τη συγκομιδή πατάτας στο Περού, αναγκάζοντας τα εστιατόρια σε σιτηρέσιο"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "The sky's the limit - what can you do with a school that cost £1?",
-   "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-27T09:22:35+00:00",
-   "t": {
-    "pt": "O céu é o limite - o que você pode fazer com uma escola que custa £ 1?",
-    "es": "El cielo es el límite: ¿qué se puede hacer con una escuela que cuesta £1?",
-    "it": "Il limite è il cielo: cosa puoi fare con una scuola che costa £ 1?",
-    "zh": "天空是无限的——你能用 1 英镑的学校做什么？",
-    "fr": "Il n'y a pas de limite : que pouvez-vous faire avec une école qui coûte 1 £ ?",
-    "ar": "السماء هي الحد - ماذا يمكنك أن تفعل بمدرسة تكلف جنيهًا إسترلينيًا واحدًا؟",
-    "de": "Es gibt keine Grenzen – was kann man mit einer Schule machen, die 1 £ kostet?",
-    "el": "Ο ουρανός είναι το όριο - τι μπορείτε να κάνετε με ένα σχολείο που κοστίζει 1 £;"
    }
   },
   {
