@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-27T00:42:00.377196+00:00",
+ "updated": "2026-12-27T07:09:17.710221+00:00",
  "items": [
+  {
+   "source": "BBC",
+   "title": "Rise in rare bird sightings part of climate change",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T07:08:19+00:00",
+   "t": {
+    "pt": "Aumento de avistamentos de aves raras faz parte das mudanças climáticas",
+    "es": "El aumento de los avistamientos de aves raras es parte del cambio climático",
+    "it": "L’aumento degli avvistamenti di uccelli rari è parte del cambiamento climatico",
+    "zh": "稀有鸟类目击事件的增加是气候变化的一部分",
+    "fr": "L’augmentation des observations d’oiseaux rares fait partie du changement climatique",
+    "ar": "ارتفاع مشاهدات الطيور النادرة جزء من تغير المناخ",
+    "de": "Die Zunahme seltener Vogelbeobachtungen ist Teil des Klimawandels",
+    "el": "Η αύξηση των παρατηρήσεων σπάνιων πουλιών αποτελεί μέρος της κλιματικής αλλαγής"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Can putting away digital screens make for a happier life?",
+   "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T06:38:24+00:00",
+   "t": {
+    "pt": "Será que guardar as telas digitais pode contribuir para uma vida mais feliz?",
+    "es": "¿Dejar de lado las pantallas digitales puede contribuir a una vida más feliz?",
+    "it": "Mettere via gli schermi digitali può rendere la vita più felice?",
+    "zh": "抛弃数字屏幕能让生活更幸福吗？",
+    "fr": "Le fait de mettre de côté les écrans numériques peut-il rendre la vie plus heureuse ?",
+    "ar": "هل يمكن أن يؤدي التخلص من الشاشات الرقمية إلى حياة أكثر سعادة؟",
+    "de": "Kann das Weglegen digitaler Bildschirme zu einem glücklicheren Leben führen?",
+    "el": "Μπορεί η κατάργηση των ψηφιακών οθονών να κάνει μια πιο ευτυχισμένη ζωή;"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+   "date": "2026-12-27T06:21:25+00:00",
+   "t": {
+    "pt": "O primeiro ciclone da temporada se dirige para Queensland enquanto Victoria e SA se preparam para o perigo catastrófico de incêndio florestal",
+    "es": "El primer ciclón de la temporada se dirige a Queensland mientras Victoria y Sudáfrica se preparan para un peligro de incendios forestales catastróficos",
+    "it": "Il primo ciclone della stagione si dirige verso il Queensland mentre Victoria e SA si preparano al catastrofico pericolo di incendi boschivi",
+    "zh": "本季第一个气旋袭击昆士兰州，维多利亚州和南澳州正准备应对灾难性的丛林火灾危险",
+    "fr": "Le premier cyclone de la saison se dirige vers le Queensland alors que Victoria et l'Afrique du Sud se préparent à un danger catastrophique de feu de brousse",
+    "ar": "يتجه الإعصار الأول لهذا الموسم إلى كوينزلاند حيث تستعد فيكتوريا وجنوب أستراليا لخطر حرائق الغابات الكارثية",
+    "de": "Der erste Zyklon der Saison zieht auf Queensland zu, während Victoria und Südafrika sich auf eine katastrophale Buschfeuergefahr einstellen",
+    "el": "Ο πρώτος κυκλώνας της σεζόν κατευθύνεται προς το Κουίνσλαντ καθώς η Victoria και η SA προετοιμάζονται για καταστροφικό κίνδυνο πυρκαγιάς"
+   }
+  },
   {
    "source": "AL JAZEERA",
    "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
@@ -98,38 +146,6 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-   "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-   "date": "2026-12-26T07:27:33+00:00",
-   "t": {
-    "pt": "Deslizamentos de terra no Equador matam pelo menos 17 enquanto o número de mortos por deslizamentos de terra no Peru ultrapassa 70",
-    "es": "Deslizamientos de tierra en Ecuador matan al menos a 17 personas mientras el número de muertos por deslizamientos de tierra en Perú supera los 70",
-    "it": "Le frane dell'Ecuador uccidono almeno 17 persone mentre il bilancio delle vittime delle frane di fango in Perù supera i 70",
-    "zh": "厄瓜多尔山体滑坡造成至少17人死亡，秘鲁泥石流死亡人数攀升至70多人",
-    "fr": "Les glissements de terrain en Équateur font au moins 17 morts et le bilan des coulées de boue au Pérou dépasse les 70",
-    "ar": "تسببت الانهيارات الأرضية في الإكوادور في مقتل 17 شخصًا على الأقل، فيما ارتفع عدد قتلى الانهيارات الطينية في البيرو إلى أكثر من 70 شخصًا",
-    "de": "Bei Erdrutschen in Ecuador kommen mindestens 17 Menschen ums Leben, während die Zahl der Todesopfer durch Schlammlawinen in Peru auf über 70 steigt",
-    "el": "Τουλάχιστον 17 σκοτώθηκαν από κατολισθήσεις στο Εκουαδόρ καθώς ο αριθμός των νεκρών από κατολισθήσεις στο Περού ξεπέρασε τους 70"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Ecuador floods and landslides kill at least 17",
-   "url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-26T03:09:00+00:00",
-   "t": {
-    "pt": "Inundações e deslizamentos de terra no Equador matam pelo menos 17",
-    "es": "Inundaciones y deslizamientos de tierra en Ecuador matan al menos a 17 personas",
-    "it": "Le inondazioni e le frane dell’Ecuador uccidono almeno 17 persone",
-    "zh": "厄瓜多尔洪水和山体滑坡造成至少17人死亡",
-    "fr": "Équateur : inondations et glissements de terrain font au moins 17 morts",
-    "ar": "الفيضانات والانهيارات الأرضية في الإكوادور تقتل 17 شخصًا على الأقل",
-    "de": "Bei Überschwemmungen und Erdrutschen in Ecuador kommen mindestens 17 Menschen ums Leben",
-    "el": "Τουλάχιστον 17 σκοτώνονται από πλημμύρες και κατολισθήσεις στον Ισημερινό"
-   }
-  },
-  {
    "source": "NYTIMES",
    "title": "As the Alps Get Warmer, Resorts Build New Lifts to Keep Skiing Alive",
    "url": "https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html",
@@ -159,22 +175,6 @@
     "ar": "سأقضي يوم عيد الميلاد في جزيرة الكريسماس مع 100 مليون سلطعون",
     "de": "Ich verbringe den Weihnachtstag auf der Weihnachtsinsel mit 100 Millionen Krabben",
     "el": "Περνάω την ημέρα των Χριστουγέννων στο νησί των Χριστουγέννων με 100 εκατομμύρια καβούρια"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "How the West's new animal arrivals are settling in",
-   "url": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-25T08:32:25+00:00",
-   "t": {
-    "pt": "Como os novos animais que chegam ao Ocidente estão se instalando",
-    "es": "Cómo se están asentando los nuevos animales llegados a Occidente",
-    "it": "Come si stanno ambientando i nuovi arrivi di animali dall'Occidente",
-    "zh": "西方新来的动物如何安顿下来",
-    "fr": "Comment les nouveaux arrivants d’animaux en Occident s’installent",
-    "ar": "كيف يستقر الوافدون الجدد من الحيوانات في الغرب؟",
-    "de": "Wie sich die neuen Tierankömmlinge im Westen einleben",
-    "el": "Πώς εγκαθίστανται οι νέες αφίξεις ζώων της Δύσης"
    }
   },
   {
@@ -223,22 +223,6 @@
     "ar": "وتشجع كاليفورنيا ولايات نهر كولورادو على أن تحذو حذوها",
     "de": "Kalifornien ermutigt die Bundesstaaten des Colorado River, seinem Beispiel zu folgen",
     "el": "Η Καλιφόρνια ενθαρρύνει τις πολιτείες του ποταμού Κολοράντο να ακολουθήσουν το παράδειγμά της"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-25T01:21:15+00:00",
-   "t": {
-    "pt": "Tempestades na véspera de Natal trazem caos nos voos e alertas de enchentes para os EUA",
-    "es": "Las tormentas de Nochebuena traen caos aéreo y advertencias de inundaciones en EE. UU.",
-    "it": "Le tempeste della vigilia di Natale portano negli Stati Uniti caos nei voli e allarmi di inondazioni",
-    "zh": "平安夜风暴给美国带来航班混乱和洪水警告",
-    "fr": "Les tempêtes de la veille de Noël entraînent le chaos des vols et des avertissements d'inondations aux États-Unis",
-    "ar": "عواصف عشية عيد الميلاد تجلب فوضى الطيران وتحذيرات من الفيضانات إلى الولايات المتحدة",
-    "de": "Stürme an Heiligabend bringen Flugchaos und Überschwemmungswarnungen in die USA",
-    "el": "Οι καταιγίδες της παραμονής των Χριστουγέννων φέρνουν χάος στις πτήσεις και προειδοποιήσεις για πλημμύρες στις ΗΠΑ"
    }
   },
   {
