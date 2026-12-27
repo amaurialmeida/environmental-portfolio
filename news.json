@@ -1,36 +1,132 @@
 {
- "updated": "2026-12-27T07:09:17.710221+00:00",
+ "updated": "2026-12-27T14:30:07.623470+00:00",
  "items": [
   {
    "source": "BBC",
-   "title": "Rise in rare bird sightings part of climate change",
-   "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-27T07:08:19+00:00",
+   "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+   "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T13:34:38+00:00",
    "t": {
-    "pt": "Aumento de avistamentos de aves raras faz parte das mudanças climáticas",
-    "es": "El aumento de los avistamientos de aves raras es parte del cambio climático",
-    "it": "L’aumento degli avvistamenti di uccelli rari è parte del cambiamento climatico",
-    "zh": "稀有鸟类目击事件的增加是气候变化的一部分",
-    "fr": "L’augmentation des observations d’oiseaux rares fait partie du changement climatique",
-    "ar": "ارتفاع مشاهدات الطيور النادرة جزء من تغير المناخ",
-    "de": "Die Zunahme seltener Vogelbeobachtungen ist Teil des Klimawandels",
-    "el": "Η αύξηση των παρατηρήσεων σπάνιων πουλιών αποτελεί μέρος της κλιματικής αλλαγής"
+    "pt": "Onda de calor ligada ao El Niño na Bolívia mata 13, diz presidente",
+    "es": "Ola de calor relacionada con El Niño mata a 13 personas en Bolivia, dice el presidente",
+    "it": "L’ondata di caldo legata a El Niño in Bolivia uccide 13 persone, dice il presidente",
+    "zh": "总统称玻利维亚与厄尔尼诺现象有关的热浪已造成13人死亡",
+    "fr": "La vague de chaleur liée à El Niño en Bolivie fait 13 morts, selon le président",
+    "ar": "يقول الرئيس إن موجة الحر المرتبطة بالنينيو في بوليفيا تقتل 13 شخصًا",
+    "de": "Nach Angaben des Präsidenten sind bei der durch El Niño verursachten Hitzewelle in Bolivien 13 Menschen ums Leben gekommen",
+    "el": "Ο καύσωνας που συνδέεται με το Ελ Νίνιο στη Βολιβία σκοτώνει 13, δήλωσε ο πρόεδρος"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Manchester United vs Nottingham Forest LIVE: Premier League",
+   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss",
+   "date": "2026-12-27T13:00:54+00:00",
+   "t": {
+    "pt": "Manchester United x Nottingham Forest AO VIVO: Premier League",
+    "es": "Manchester United vs Nottingham Forest EN VIVO: Premier League",
+    "it": "Manchester United-Nottingham Forest LIVE: Premier League",
+    "zh": "曼联 vs 诺丁汉森林直播：英超联赛",
+    "fr": "Manchester United contre Nottingham Forest EN DIRECT : Premier League",
+    "ar": "مانشستر يونايتد ضد نوتنجهام فورست بث مباشر: الدوري الإنجليزي",
+    "de": "Manchester United gegen Nottingham Forest LIVE: Premier League",
+    "el": "Μάντσεστερ Γιουνάιτεντ - Νότιγχαμ Φόρεστ LIVE: Premier League"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Natural return: New Yorkers can now choose to be composted after death",
+   "url": "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york",
+   "date": "2026-12-27T13:00:51+00:00",
+   "t": {
+    "pt": "Retorno natural: os nova-iorquinos agora podem optar pela compostagem após a morte",
+    "es": "Retorno natural: los neoyorquinos ahora pueden optar por convertirse en abono después de la muerte",
+    "it": "Ritorno naturale: i newyorkesi ora possono scegliere di essere compostati dopo la morte",
+    "zh": "自然回归：纽约人现在可以选择死后堆肥",
+    "fr": "Retour naturel : les New-Yorkais peuvent désormais choisir de se faire composter après leur mort",
+    "ar": "العودة الطبيعية: يمكن لسكان نيويورك الآن اختيار التحول إلى سماد بعد الموت",
+    "de": "Natürliche Rückkehr: New Yorker können sich jetzt dafür entscheiden, nach dem Tod kompostiert zu werden",
+    "el": "Φυσική επιστροφή: Οι Νεοϋορκέζοι μπορούν πλέον να επιλέξουν να κομποστοποιηθούν μετά θάνατον"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
+   "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
+   "date": "2026-12-27T10:01:57+00:00",
+   "t": {
+    "pt": "O clima quente atrapalha a colheita de batata no Peru, forçando os restaurantes a racionar",
+    "es": "El clima cálido interrumpe las cosechas de papa en Perú y obliga a los restaurantes a racionar",
+    "it": "Il clima caldo interrompe i raccolti di patate del Perù, costringendo i ristoranti a razionare",
+    "zh": "温暖的天气破坏了秘鲁的马铃薯收成，迫使餐馆实行配给",
+    "fr": "Le temps chaud perturbe les récoltes de pommes de terre au Pérou, obligeant les restaurants à rationner",
+    "ar": "الطقس الدافئ يعطل حصاد البطاطس في بيرو، مما يجبر المطاعم على تقنين حصصها",
+    "de": "Warmes Wetter stört Perus Kartoffelernte und zwingt Restaurants zur Rationierung",
+    "el": "Ο ζεστός καιρός διαταράσσει τη συγκομιδή πατάτας στο Περού, αναγκάζοντας τα εστιατόρια σε σιτηρέσιο"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate",
+   "url": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html",
+   "date": "2026-12-27T10:01:40+00:00",
+   "t": {
+    "pt": "A ONU, enfrentando uma crise de liderança, está prestes a perder a voz sobre o clima",
+    "es": "La ONU, ante una crisis de liderazgo, está a punto de perder su voz en materia de clima",
+    "it": "Le Nazioni Unite, di fronte ad una crisi di leadership, stanno per perdere la voce forte sul clima",
+    "zh": "面临领导危机的联合国即将在气候问题上失去发言权",
+    "fr": "L’ONU, confrontée à une crise de leadership, est sur le point de perdre sa voix forte sur le climat",
+    "ar": "الأمم المتحدة، في مواجهة أزمة القيادة، على وشك أن تفقد صوتها العالي بشأن المناخ",
+    "de": "Die Vereinten Nationen stehen vor einer Führungskrise und sind dabei, ihre lautstarke Stimme in Sachen Klima zu verlieren",
+    "el": "Ο ΟΗΕ, που αντιμετωπίζει την κρίση ηγεσίας, πρόκειται να χάσει μια δυνατή φωνή για το κλίμα"
    }
   },
   {
    "source": "BBC",
-   "title": "Can putting away digital screens make for a happier life?",
-   "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-27T06:38:24+00:00",
+   "title": "The sky's the limit - what can you do with a school that cost £1?",
+   "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T09:22:35+00:00",
    "t": {
-    "pt": "Será que guardar as telas digitais pode contribuir para uma vida mais feliz?",
-    "es": "¿Dejar de lado las pantallas digitales puede contribuir a una vida más feliz?",
-    "it": "Mettere via gli schermi digitali può rendere la vita più felice?",
-    "zh": "抛弃数字屏幕能让生活更幸福吗？",
-    "fr": "Le fait de mettre de côté les écrans numériques peut-il rendre la vie plus heureuse ?",
-    "ar": "هل يمكن أن يؤدي التخلص من الشاشات الرقمية إلى حياة أكثر سعادة؟",
-    "de": "Kann das Weglegen digitaler Bildschirme zu einem glücklicheren Leben führen?",
-    "el": "Μπορεί η κατάργηση των ψηφιακών οθονών να κάνει μια πιο ευτυχισμένη ζωή;"
+    "pt": "O céu é o limite - o que você pode fazer com uma escola que custa £ 1?",
+    "es": "El cielo es el límite: ¿qué se puede hacer con una escuela que cuesta £1?",
+    "it": "Il limite è il cielo: cosa puoi fare con una scuola che costa £ 1?",
+    "zh": "天空是无限的——你能用 1 英镑的学校做什么？",
+    "fr": "Il n'y a pas de limite : que pouvez-vous faire avec une école qui coûte 1 £ ?",
+    "ar": "السماء هي الحد - ماذا يمكنك أن تفعل بمدرسة تكلف جنيهًا إسترلينيًا واحدًا؟",
+    "de": "Es gibt keine Grenzen – was kann man mit einer Schule machen, die 1 £ kostet?",
+    "el": "Ο ουρανός είναι το όριο - τι μπορείτε να κάνετε με ένα σχολείο που κοστίζει 1 £;"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "New Manx scheme could pay landowners to help nature",
+   "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T07:17:44+00:00",
+   "t": {
+    "pt": "O novo esquema Manx poderia pagar aos proprietários de terras para ajudar a natureza",
+    "es": "El nuevo plan de Manx podría pagar a los propietarios de tierras para ayudar a la naturaleza",
+    "it": "Il progetto New Manx potrebbe pagare i proprietari terrieri per aiutare la natura",
+    "zh": "新的马恩岛计划可以向土地所有者支付费用以帮助自然",
+    "fr": "Un nouveau programme Manx pourrait rémunérer les propriétaires fonciers pour aider la nature",
+    "ar": "يمكن لمخطط مانكس الجديد أن يدفع لأصحاب الأراضي لمساعدة الطبيعة",
+    "de": "Neues Manx-Programm könnte Landbesitzer dafür bezahlen, der Natur zu helfen",
+    "el": "Το νέο σύστημα Manx θα μπορούσε να πληρώσει τους ιδιοκτήτες γης για να βοηθήσουν τη φύση"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Beavers and their baby create new wetland habitat",
+   "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T07:14:48+00:00",
+   "t": {
+    "pt": "Castores e seus filhotes criam novo habitat pantanoso",
+    "es": "Los castores y sus crías crean un nuevo hábitat de humedales",
+    "it": "I castori e il loro cucciolo creano un nuovo habitat per le zone umide",
+    "zh": "海狸和它们的宝宝创造了新的湿地栖息地",
+    "fr": "Les castors et leur bébé créent un nouvel habitat humide",
+    "ar": "يخلق القنادس وأطفالهم موطنًا جديدًا للأراضي الرطبة",
+    "de": "Biber und ihr Baby schaffen neuen Lebensraum für Feuchtgebiete",
+    "el": "Οι κάστορες και το μωρό τους δημιουργούν νέο υγρότοπο"
    }
   },
   {
@@ -47,38 +143,6 @@
     "ar": "يتجه الإعصار الأول لهذا الموسم إلى كوينزلاند حيث تستعد فيكتوريا وجنوب أستراليا لخطر حرائق الغابات الكارثية",
     "de": "Der erste Zyklon der Saison zieht auf Queensland zu, während Victoria und Südafrika sich auf eine katastrophale Buschfeuergefahr einstellen",
     "el": "Ο πρώτος κυκλώνας της σεζόν κατευθύνεται προς το Κουίνσλαντ καθώς η Victoria και η SA προετοιμάζονται για καταστροφικό κίνδυνο πυρκαγιάς"
-   }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-   "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
-   "date": "2026-12-26T19:31:34+00:00",
-   "t": {
-    "pt": "Paraguai anuncia evacuação da cidade antes das inundações previstas pelo El Niño",
-    "es": "Paraguay anuncia evacuación de ciudad antes de inundaciones previstas por El Niño",
-    "it": "Il Paraguay annuncia l'evacuazione della città prima della prevista inondazione del El Nino",
-    "zh": "巴拉圭宣布在预期的厄尔尼诺洪水之前疏散城镇",
-    "fr": "Le Paraguay annonce l'évacuation de la ville avant les inondations prévues par El Niño",
-    "ar": "باراغواي تعلن إخلاء بلدة قبل فيضانات النينيو المتوقعة",
-    "de": "Paraguay kündigt die Evakuierung der Stadt vor der erwarteten Überschwemmung durch El Niño an",
-    "el": "Η Παραγουάη ανακοινώνει την εκκένωση της πόλης πριν από την αναμενόμενη πλημμύρα στο Ελ Νίνο"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "US storm continues to disrupt holiday travel",
-   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-26T15:12:08+00:00",
-   "t": {
-    "pt": "Tempestade nos EUA continua a atrapalhar viagens de férias",
-    "es": "La tormenta estadounidense continúa perturbando los viajes de vacaciones",
-    "it": "La tempesta negli Stati Uniti continua a disturbare i viaggi di vacanza",
-    "zh": "美国风暴继续扰乱假期旅行",
-    "fr": "La tempête aux États-Unis continue de perturber les voyages de vacances",
-    "ar": "تستمر العاصفة الأمريكية في تعطيل السفر لقضاء العطلات",
-    "de": "Der Sturm in den USA beeinträchtigt weiterhin den Urlaubsreiseverkehr",
-    "el": "Η καταιγίδα στις ΗΠΑ συνεχίζει να διακόπτει τα ταξίδια διακοπών"
    }
   },
   {
@@ -130,22 +194,6 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "Year in wildlife – in pictures",
-   "url": "https://www.theguardian.com/environment/gallery/2026/dec/26/year-in-wildlife-in-pictures",
-   "date": "2026-12-26T08:00:16+00:00",
-   "t": {
-    "pt": "Ano na vida selvagem – em fotos",
-    "es": "El año en la vida salvaje – en imágenes",
-    "it": "Un anno nella fauna selvatica – in immagini",
-    "zh": "野生动物年——图片中",
-    "fr": "Année dans la faune – en images",
-    "ar": "عام في الحياة البرية – بالصور",
-    "de": "Jahr in der Tierwelt – in Bildern",
-    "el": "Έτος στην άγρια ζωή – σε εικόνες"
-   }
-  },
-  {
    "source": "NYTIMES",
    "title": "As the Alps Get Warmer, Resorts Build New Lifts to Keep Skiing Alive",
    "url": "https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html",
@@ -159,54 +207,6 @@
     "ar": "مع ارتفاع درجات حرارة جبال الألب، تقوم المنتجعات ببناء مصاعد جديدة للحفاظ على نشاط التزلج",
     "de": "Während die Alpen wärmer werden, bauen Skigebiete neue Lifte, um das Skifahren am Leben zu erhalten",
     "el": "Καθώς οι Άλπεις θερμαίνονται, τα θέρετρα κατασκευάζουν νέους ανελκυστήρες για να συνεχίσουν το σκι ζωντανό"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-   "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-25T09:14:22+00:00",
-   "t": {
-    "pt": "Vou passar o dia de Natal na Ilha Christmas com 100 milhões de caranguejos",
-    "es": "Pasaré el día de Navidad en la Isla de Navidad con 100 millones de cangrejos",
-    "it": "Trascorrerò il giorno di Natale sull'Isola di Natale con 100 milioni di granchi",
-    "zh": "我要在圣诞岛上和一亿只螃蟹一起过圣诞节",
-    "fr": "Je passe le jour de Noël sur l'île Christmas avec 100 millions de crabes",
-    "ar": "سأقضي يوم عيد الميلاد في جزيرة الكريسماس مع 100 مليون سلطعون",
-    "de": "Ich verbringe den Weihnachtstag auf der Weihnachtsinsel mit 100 Millionen Krabben",
-    "el": "Περνάω την ημέρα των Χριστουγέννων στο νησί των Χριστουγέννων με 100 εκατομμύρια καβούρια"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-   "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-   "date": "2026-12-25T05:40:21+00:00",
-   "t": {
-    "pt": "Em um rugido de rocha e lama devido à enchente no Nepal, ela ficou órfã",
-    "es": "En un rugido de roca y barro por la inundación de Nepal, ella quedó huérfana",
-    "it": "A causa del ruggito di roccia e fango causato dall'alluvione del Nepal, è rimasta orfana",
-    "zh": "在尼泊尔洪水的岩石和泥土的咆哮中，她成了孤儿",
-    "fr": "Dans le rugissement de roche et de boue provoqué par les inondations au Népal, elle est devenue orpheline",
-    "ar": "في هدير الصخور والطين من فيضان نيبال، أصبحت يتيمة",
-    "de": "Unter dem Gebrüll von Steinen und Schlamm der Überschwemmung in Nepal wurde sie zur Waise",
-    "el": "Σε ένα βρυχηθμό βράχου και λάσπης από την πλημμύρα του Νεπάλ, έμεινε ορφανή"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again.",
-   "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
-   "date": "2026-12-25T05:01:18+00:00",
-   "t": {
-    "pt": "Cansadas dos desastres, as vítimas das inundações no Nepal tentam reconstruir. De novo.",
-    "es": "Cansadas de los desastres, las víctimas de las inundaciones en Nepal intentan reconstruir. De nuevo.",
-    "it": "Stanchi dei disastri, le vittime delle inondazioni del Nepal cercano di ricostruire. Ancora.",
-    "zh": "尼泊尔洪水灾民厌倦了灾难，尝试重建。再次。",
-    "fr": "Lasses des catastrophes, les victimes des inondations au Népal tentent de reconstruire. Encore.",
-    "ar": "ضحايا الفيضانات في نيبال، الذين سئموا الكوارث، يحاولون إعادة البناء. مرة أخرى.",
-    "de": "Nepals Flutopfer sind der Katastrophe überdrüssig und versuchen, wieder aufzubauen. Wieder.",
-    "el": "Κουρασμένοι από καταστροφές, τα θύματα των πλημμυρών του Νεπάλ προσπαθούν να ξαναχτίσουν. Πάλι."
    }
   },
   {
