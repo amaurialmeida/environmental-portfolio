@@ -1,21 +1,54 @@
 {
- "updated": "2026-12-28T06:18:07.690778+00:00",
+ "updated": "2026-12-28T17:44:27.615027+00:00",
  "items": [
   {
-   "source": "AL JAZEERA",
-   "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
-   "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
-   "date": "2026-12-27T23:11:19+00:00",
-   "t": {
-    "pt": "Acidente de barco no Equador mata pelo menos seis durante tempestades provocadas pelo El Niño",
-    "es": "Accidente de barco en Ecuador mata al menos a seis personas durante las tormentas provocadas por El Niño",
-    "it": "Incidente in barca in Ecuador uccide almeno sei persone durante le tempeste alimentate da El Nino",
-    "zh": "厄瓜多尔在厄尔尼诺现象引发的风暴中发生船只事故，造成至少六人死亡",
-    "fr": "Un accident de bateau en Équateur fait au moins six morts lors de tempêtes provoquées par El Nino",
-    "ar": "أدى حادث قارب في الإكوادور إلى مقتل ستة أشخاص على الأقل خلال العواصف التي تغذيها ظاهرة النينو",
-    "de": "Bei einem Bootsunfall in Ecuador kommen bei den durch El Niño ausgelösten Stürmen mindestens sechs Menschen ums Leben",
-    "el": "Ναυτικό δυστύχημα στον Ισημερινό σκοτώνει τουλάχιστον έξι κατά τη διάρκεια των καταιγίδων που πυροδότησε το Ελ Νίνιο"
-   }
+   "source": "NYTIMES",
+   "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
+   "url": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
+   "date": "2026-12-28T15:40:34+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "'Fireball' meteor shower to end the year and start 2027",
+   "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-28T14:16:14+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "The Trump E.P.A.’s Most Significant Rollbacks in 2026",
+   "url": "https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html",
+   "date": "2026-12-28T13:19:15+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
+   "url": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
+   "date": "2026-12-28T13:00:22+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "‘Cheeky and clever’: does the rhesus macaque hold the secret of how to thrive in a human world?",
+   "url": "https://www.theguardian.com/environment/2026/dec/28/rhesus-macaques-monkeys-survival-success-cheeky-clever-aoe",
+   "date": "2026-12-28T13:00:21+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "‘Young people bring ideas’: how a UK climate and nature service could help solve Neets crisis",
+   "url": "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
+   "date": "2026-12-28T12:00:20+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+   "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+   "date": "2026-12-28T09:56:40+00:00",
+   "t": {}
   },
   {
    "source": "BBC",
@@ -98,38 +131,6 @@
    }
   },
   {
-   "source": "BBC",
-   "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-   "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-27T13:34:38+00:00",
-   "t": {
-    "pt": "Onda de calor ligada ao El Niño na Bolívia mata 13, diz presidente",
-    "es": "Ola de calor relacionada con El Niño mata a 13 personas en Bolivia, dice el presidente",
-    "it": "L’ondata di caldo legata a El Niño in Bolivia uccide 13 persone, dice il presidente",
-    "zh": "总统称玻利维亚与厄尔尼诺现象有关的热浪已造成13人死亡",
-    "fr": "La vague de chaleur liée à El Niño en Bolivie fait 13 morts, selon le président",
-    "ar": "يقول الرئيس إن موجة الحر المرتبطة بالنينيو في بوليفيا تقتل 13 شخصًا",
-    "de": "Nach Angaben des Präsidenten sind bei der durch El Niño verursachten Hitzewelle in Bolivien 13 Menschen ums Leben gekommen",
-    "el": "Ο καύσωνας που συνδέεται με το Ελ Νίνιο στη Βολιβία σκοτώνει 13, δήλωσε ο πρόεδρος"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Natural return: New Yorkers can now choose to be composted after death",
-   "url": "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york",
-   "date": "2026-12-27T13:00:51+00:00",
-   "t": {
-    "pt": "Retorno natural: os nova-iorquinos agora podem optar pela compostagem após a morte",
-    "es": "Retorno natural: los neoyorquinos ahora pueden optar por convertirse en abono después de la muerte",
-    "it": "Ritorno naturale: i newyorkesi ora possono scegliere di essere compostati dopo la morte",
-    "zh": "自然回归：纽约人现在可以选择死后堆肥",
-    "fr": "Retour naturel : les New-Yorkais peuvent désormais choisir de se faire composter après leur mort",
-    "ar": "العودة الطبيعية: يمكن لسكان نيويورك الآن اختيار التحول إلى سماد بعد الموت",
-    "de": "Natürliche Rückkehr: New Yorker können sich jetzt dafür entscheiden, nach dem Tod kompostiert zu werden",
-    "el": "Φυσική επιστροφή: Οι Νεοϋορκέζοι μπορούν πλέον να επιλέξουν να κομποστοποιηθούν μετά θάνατον"
-   }
-  },
-  {
    "source": "NYTIMES",
    "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
    "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
@@ -143,86 +144,6 @@
     "ar": "الطقس الدافئ يعطل حصاد البطاطس في بيرو، مما يجبر المطاعم على تقنين حصصها",
     "de": "Warmes Wetter stört Perus Kartoffelernte und zwingt Restaurants zur Rationierung",
     "el": "Ο ζεστός καιρός διαταράσσει τη συγκομιδή πατάτας στο Περού, αναγκάζοντας τα εστιατόρια σε σιτηρέσιο"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
-   "date": "2026-12-27T06:21:25+00:00",
-   "t": {
-    "pt": "O primeiro ciclone da temporada se dirige para Queensland enquanto Victoria e SA se preparam para o perigo catastrófico de incêndio florestal",
-    "es": "El primer ciclón de la temporada se dirige a Queensland mientras Victoria y Sudáfrica se preparan para un peligro de incendios forestales catastróficos",
-    "it": "Il primo ciclone della stagione si dirige verso il Queensland mentre Victoria e SA si preparano al catastrofico pericolo di incendi boschivi",
-    "zh": "本季第一个气旋袭击昆士兰州，维多利亚州和南澳州正准备应对灾难性的丛林火灾危险",
-    "fr": "Le premier cyclone de la saison se dirige vers le Queensland alors que Victoria et l'Afrique du Sud se préparent à un danger catastrophique de feu de brousse",
-    "ar": "يتجه الإعصار الأول لهذا الموسم إلى كوينزلاند حيث تستعد فيكتوريا وجنوب أستراليا لخطر حرائق الغابات الكارثية",
-    "de": "Der erste Zyklon der Saison zieht auf Queensland zu, während Victoria und Südafrika sich auf eine katastrophale Buschfeuergefahr einstellen",
-    "el": "Ο πρώτος κυκλώνας της σεζόν κατευθύνεται προς το Κουίνσλαντ καθώς η Victoria και η SA προετοιμάζονται για καταστροφικό κίνδυνο πυρκαγιάς"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
-   "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
-   "date": "2026-12-26T11:00:21+00:00",
-   "t": {
-    "pt": "Os efeitos do El Niño ‘Godzilla’ podem reavivar o interesse dos EUA na crise climática, dizem especialistas",
-    "es": "Los efectos de El Niño de 'Godzilla' podrían reavivar el interés de Estados Unidos en la crisis climática, dicen los expertos",
-    "it": "Gli effetti di “Godzilla” El Niño potrebbero ravvivare l’interesse degli Stati Uniti per la crisi climatica, dicono gli esperti",
-    "zh": "专家表示，“哥斯拉”厄尔尼诺现象的影响可能会重燃美国对气候危机的兴趣",
-    "fr": "Les effets d’El Niño « Godzilla » pourraient raviver l’intérêt des États-Unis pour la crise climatique, selon les experts",
-    "ar": "يقول الخبراء إن تأثيرات ظاهرة النينيو \"غودزيلا\" يمكن أن تحيي اهتمام الولايات المتحدة بأزمة المناخ",
-    "de": "Die Auswirkungen von „Godzilla“ El Niño könnten das Interesse der USA an der Klimakrise wiederbeleben, sagen Experten",
-    "el": "Οι επιπτώσεις του «Godzilla» El Niño θα μπορούσαν να αναζωογονήσουν το ενδιαφέρον των ΗΠΑ για την κλιματική κρίση, λένε οι ειδικοί"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Trump Kept a Coal Plant Open. Now Its Neighbors Fear for Their Wells.",
-   "url": "https://www.nytimes.com/2026/12/26/climate/trump-kept-a-coal-plant-open-now-its-neighbors-fear-for-their-wells.html",
-   "date": "2026-12-26T10:00:19+00:00",
-   "t": {
-    "pt": "Trump manteve uma usina de carvão aberta. Agora seus vizinhos temem por seus poços.",
-    "es": "Trump mantuvo abierta una planta de carbón. Ahora sus vecinos temen por sus pozos.",
-    "it": "Trump ha mantenuto aperta una centrale a carbone. Ora i suoi vicini temono per i loro pozzi.",
-    "zh": "特朗普让燃煤电厂保持开放。现在它的邻居们担心他们的水井。",
-    "fr": "Trump a maintenu une centrale à charbon ouverte. Aujourd’hui, ses voisins craignent pour leurs puits.",
-    "ar": "أبقى ترامب مصنعًا للفحم مفتوحًا. والآن يخشى جيرانها على آبارهم.",
-    "de": "Trump ließ ein Kohlekraftwerk offen. Jetzt fürchten seine Nachbarn um ihre Brunnen.",
-    "el": "Ο Τραμπ κράτησε ένα εργοστάσιο άνθρακα ανοιχτό. Τώρα οι γείτονές του φοβούνται για τα πηγάδια τους."
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
-   "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
-   "date": "2026-12-26T08:00:17+00:00",
-   "t": {
-    "pt": "‘Minha casa explodiu no mangue’: reconstruindo as vidas destruídas pelo furacão Melissa",
-    "es": "‘Mi casa voló hacia el manglar’: reconstruyendo las vidas destrozadas por el huracán Melissa",
-    "it": "“La mia casa è esplosa tra le mangrovie”: ricostruire le vite distrutte dall’uragano Melissa",
-    "zh": "“我的房子被吹进了红树林”：重建被飓风梅丽莎撕裂的生活",
-    "fr": "« Ma maison a explosé dans la mangrove » : reconstruire les vies détruites par l'ouragan Melissa",
-    "ar": "\"لقد انفجر منزلي في أشجار المنغروف\": إعادة بناء الحياة التي مزقها إعصار ميليسا",
-    "de": "„Mein Haus ist in die Mangroven geflogen“: Wiederaufbau der vom Hurrikan Melissa zerstörten Leben",
-    "el": "«Το σπίτι μου φύσηξε στο μαγγρόβιο»: ξαναχτίζω τις ζωές που διαλύθηκαν από τον τυφώνα Melissa"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "As the Alps Get Warmer, Resorts Build New Lifts to Keep Skiing Alive",
-   "url": "https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html",
-   "date": "2026-12-25T10:00:10+00:00",
-   "t": {
-    "pt": "À medida que os Alpes ficam mais quentes, os resorts constroem novos elevadores para manter o esqui vivo",
-    "es": "A medida que los Alpes se calientan, los centros turísticos construyen nuevos remontes para mantener vivo el esquí",
-    "it": "Mentre le Alpi diventano più calde, le località costruiscono nuovi impianti di risalita per mantenere vivo lo sci",
-    "zh": "随着阿尔卑斯山变暖，度假村建造新缆车以保持滑雪活力",
-    "fr": "Alors que les Alpes se réchauffent, les stations construisent de nouvelles remontées mécaniques pour maintenir le ski en vie",
-    "ar": "مع ارتفاع درجات حرارة جبال الألب، تقوم المنتجعات ببناء مصاعد جديدة للحفاظ على نشاط التزلج",
-    "de": "Während die Alpen wärmer werden, bauen Skigebiete neue Lifte, um das Skifahren am Leben zu erhalten",
-    "el": "Καθώς οι Άλπεις θερμαίνονται, τα θέρετρα κατασκευάζουν νέους ανελκυστήρες για να συνεχίσουν το σκι ζωντανό"
    }
   },
   {
