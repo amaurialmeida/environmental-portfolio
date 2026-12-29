@@ -1,96 +1,197 @@
 {
- "updated": "2026-12-29T09:30:36.043104+00:00",
+ "updated": "2026-12-29T17:57:19.938010+00:00",
  "items": [
+  {
+   "source": "BBC",
+   "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-29T17:09:57+00:00",
+   "t": {
+    "pt": "Três mortos após tempestades no nordeste dos EUA enquanto a Costa Oeste se prepara para um clima mais severo",
+    "es": "Tres muertos tras tormentas en el noreste de EE. UU. mientras la costa oeste se prepara para un clima más severo",
+    "it": "Tre morti dopo le tempeste nel nord-est degli Stati Uniti mentre la costa occidentale si prepara a condizioni meteorologiche più severe",
+    "zh": "美国东北部暴风雨造成三人死亡，西海岸准备迎接更恶劣的天气",
+    "fr": "Trois morts après des tempêtes dans le nord-est des États-Unis alors que la côte ouest se prépare à des conditions météorologiques plus violentes",
+    "ar": "ثلاثة قتلى بعد عواصف في شمال شرق الولايات المتحدة بينما يستعد الساحل الغربي لطقس أكثر قسوة",
+    "de": "Drei Tote nach Stürmen im Nordosten der USA, während sich die Westküste auf schlimmeres Wetter vorbereitet",
+    "el": "Τρεις νεκροί μετά από καταιγίδες στις βορειοανατολικές ΗΠΑ καθώς η Δυτική Ακτή προετοιμάζεται για πιο έντονα καιρικά φαινόμενα"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
+   "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
+   "date": "2026-12-29T16:00:04+00:00",
+   "t": {
+    "pt": "A rodovia mais pitoresca da Califórnia está desmoronando no Pacífico. Ele pode sobreviver?",
+    "es": "La carretera más pintoresca de California se está desmoronando hacia el Pacífico. ¿Podrá sobrevivir?",
+    "it": "L’autostrada più panoramica della California si sta sgretolando nel Pacifico. Può sopravvivere?",
+    "zh": "加州最美丽的高速公路正在崩塌进入太平洋。它能生存吗？",
+    "fr": "L’autoroute la plus pittoresque de Californie s’effondre dans le Pacifique. Peut-il survivre ?",
+    "ar": "الطريق السريع الأكثر جمالا في كاليفورنيا ينهار في المحيط الهادئ. هل يمكنها البقاء على قيد الحياة؟",
+    "de": "Kaliforniens schönster Highway stürzt in den Pazifik. Kann es überleben?",
+    "el": "Ο πιο γραφικός αυτοκινητόδρομος της Καλιφόρνια καταρρέει στον Ειρηνικό. Μπορεί να επιβιώσει;"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Three petrochemical companies produce ‘staggering concentration of toxic pollution’",
+   "url": "https://www.theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
+   "date": "2026-12-29T14:37:50+00:00",
+   "t": {
+    "pt": "Três empresas petroquímicas produzem ‘concentração impressionante de poluição tóxica’",
+    "es": "Tres empresas petroquímicas producen una “asombrosa concentración de contaminación tóxica”",
+    "it": "Tre aziende petrolchimiche producono “concentrazioni sconcertanti di inquinamento tossico”",
+    "zh": "三大石化企业产生“有毒污染物浓度惊人”",
+    "fr": "Trois entreprises pétrochimiques produisent une « concentration stupéfiante de pollution toxique »",
+    "ar": "ثلاث شركات بتروكيماوية تنتج \"تركيزات مذهلة من التلوث السام\"",
+    "de": "Drei petrochemische Unternehmen produzieren „erstaunliche Konzentration giftiger Schadstoffe“",
+    "el": "Τρεις πετροχημικές εταιρείες παράγουν «εκπληκτική συγκέντρωση τοξικής ρύπανσης»"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "UK electric car charger rollout slows for second year in a row",
+   "url": "https://www.theguardian.com/environment/2026/dec/29/uk-electric-car-charger-rollout-ev-sales-targets",
+   "date": "2026-12-29T14:00:53+00:00",
+   "t": {
+    "pt": "Lançamento de carregadores para carros elétricos no Reino Unido desacelera pelo segundo ano consecutivo",
+    "es": "El lanzamiento de cargadores para automóviles eléctricos en el Reino Unido se desacelera por segundo año consecutivo",
+    "it": "Il lancio dei caricabatterie per auto elettriche nel Regno Unito rallenta per il secondo anno consecutivo",
+    "zh": "英国电动汽车充电器的推出连续第二年放缓",
+    "fr": "Le déploiement des chargeurs de voitures électriques au Royaume-Uni ralentit pour la deuxième année consécutive",
+    "ar": "يتباطأ طرح شاحن السيارة الكهربائية في المملكة المتحدة للسنة الثانية على التوالي",
+    "de": "Die Einführung von Ladegeräten für Elektroautos in Großbritannien verlangsamt sich zum zweiten Mal in Folge",
+    "el": "Η κυκλοφορία φορτιστή ηλεκτρικών αυτοκινήτων στο Ηνωμένο Βασίλειο επιβραδύνεται για δεύτερη συνεχή χρονιά"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
+   "url": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
+   "date": "2026-12-29T13:35:23+00:00",
+   "t": {
+    "pt": "5 vislumbres de esperança num ano sombrio e sombrio para o clima",
+    "es": "Cinco destellos de esperanza en un año sombrío y sombrío para el clima",
+    "it": "5 barlumi di speranza in un anno triste e cupo per il clima",
+    "zh": "气候悲观的一年里的 5 条希望之光",
+    "fr": "5 lueurs d’espoir dans une année sombre et sombre pour le climat",
+    "ar": "5 بصيص من الأمل في عام كئيب بالنسبة للمناخ",
+    "de": "5 Hoffnungsschimmer in einem düsteren, düsteren Jahr für das Klima",
+    "el": "5 ακτίνες ελπίδας σε μια καταστροφική, ζοφερή χρονιά για το κλίμα"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "How owls became the latest social media scandal: ‘They make people lose their reason’",
+   "url": "https://www.theguardian.com/environment/2026/dec/29/owls-latest-social-media-scandal",
+   "date": "2026-12-29T12:41:20+00:00",
+   "t": {
+    "pt": "Como as corujas se tornaram o último escândalo nas redes sociais: ‘Elas fazem as pessoas perderem a razão’",
+    "es": "Cómo los búhos se convirtieron en el último escándalo de las redes sociales: “Hacen que la gente pierda la razón”",
+    "it": "Come i gufi sono diventati l’ultimo scandalo sui social media: “Fanno perdere la ragione”",
+    "zh": "猫头鹰如何成为最新的社交媒体丑闻：“它们让人们失去理智”",
+    "fr": "Comment les hiboux sont devenus le dernier scandale sur les réseaux sociaux : « Ils font perdre la raison aux gens »",
+    "ar": "كيف أصبحت البوم أحدث فضيحة على وسائل التواصل الاجتماعي: \"إنها تجعل الناس يفقدون عقلهم\"",
+    "de": "Wie Eulen zum neuesten Social-Media-Skandal wurden: „Sie bringen Menschen dazu, ihren Verstand zu verlieren“",
+    "el": "Πώς οι κουκουβάγιες έγιναν το τελευταίο σκάνδαλο στα social media: «Κάνουν τους ανθρώπους να χάνουν τη λογική τους»"
+   }
+  },
   {
    "source": "BBC",
    "title": "Wildlife shelter to honour farmer",
    "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-29T08:11:52+00:00",
-   "t": {}
+   "t": {
+    "pt": "Abrigo de vida selvagem em homenagem a agricultor",
+    "es": "Refugio de vida silvestre en honor a los agricultores",
+    "it": "Rifugio per la fauna selvatica in onore dell'agricoltore",
+    "zh": "野生动物收容所向农民致敬",
+    "fr": "Un refuge faunique en l'honneur d'un agriculteur",
+    "ar": "مأوى للحياة البرية لتكريم المزارعين",
+    "de": "Wildschutzgebiet zu Ehren des Bauern",
+    "el": "Καταφύγιο άγριας ζωής για να τιμήσει τον αγρότη"
+   }
   },
   {
    "source": "BBC",
    "title": "'Fireball' meteor shower to end the year and start 2027",
    "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-29T07:06:39+00:00",
-   "t": {}
+   "t": {
+    "pt": "Chuva de meteoros ‘bola de fogo’ terminará o ano e começará 2027",
+    "es": "Lluvia de meteoritos 'bola de fuego' terminará el año y comenzará 2027",
+    "it": "Una pioggia di meteoriti “palla di fuoco” finirà l’anno e inizierà il 2027",
+    "zh": "“火球”流星雨将于今年结束并于 2027 年开始",
+    "fr": "Une pluie de météores « boule de feu » clôturera l’année et débutera 2027",
+    "ar": "زخات شهب \"كرة نارية\" تنتهي العام وتبدأ عام 2027",
+    "de": "„Feuerball“-Meteorschauer soll das Jahr beenden und 2027 beginnen",
+    "el": "Βροχή μετεωριτών «Fireball» για το τέλος του έτους και την έναρξη του 2027"
+   }
   },
   {
    "source": "BBC",
    "title": "Cushendun teenager joins project to save hometown coastline",
    "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-29T06:58:34+00:00",
-   "t": {}
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
-   "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
-   "date": "2026-12-29T06:25:22+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Ukraine on track to connect most renewable energy in almost five years",
-   "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
-   "date": "2026-12-29T06:00:42+00:00",
-   "t": {}
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
-   "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
-   "date": "2026-12-29T04:38:17+00:00",
-   "t": {}
+   "t": {
+    "pt": "Adolescente de Cushendun se junta a projeto para salvar o litoral de sua cidade natal",
+    "es": "Adolescente de Cushendun se une al proyecto para salvar la costa de su ciudad natal",
+    "it": "L'adolescente di Cushendun si unisce al progetto per salvare la costa della sua città natale",
+    "zh": "库申登少年加入拯救家乡海岸线的项目",
+    "fr": "Un adolescent de Cushendun rejoint un projet visant à sauver le littoral de sa ville natale",
+    "ar": "ينضم مراهق كوشندون إلى مشروع لإنقاذ الساحل في مسقط رأسه",
+    "de": "Teenager aus Cushendun schließt sich Projekt zur Rettung der Küste seiner Heimatstadt an",
+    "el": "Ο έφηβος του Cushendun συμμετέχει στο έργο για τη διάσωση της ακτογραμμής της πόλης"
+   }
   },
   {
    "source": "DW",
    "title": "US: Powerful storm kills several people on East Coast",
    "url": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-rdf",
    "date": "2026-12-29T03:53:00+00:00",
-   "t": {}
+   "t": {
+    "pt": "EUA: Forte tempestade mata várias pessoas na Costa Leste",
+    "es": "EE.UU.: Una poderosa tormenta mata a varias personas en la costa este",
+    "it": "Stati Uniti: una potente tempesta uccide diverse persone sulla costa orientale",
+    "zh": "美国：强大风暴造成东海岸多人死亡",
+    "fr": "États-Unis : une puissante tempête fait plusieurs morts sur la côte Est",
+    "ar": "الولايات المتحدة: عاصفة قوية تقتل عدة أشخاص على الساحل الشرقي",
+    "de": "USA: Ein heftiger Sturm tötet mehrere Menschen an der Ostküste",
+    "el": "ΗΠΑ: Ισχυρή καταιγίδα σκοτώνει αρκετούς ανθρώπους στην ανατολική ακτή"
+   }
   },
   {
    "source": "NYTIMES",
    "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
    "url": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
    "date": "2026-12-28T18:18:04+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "'Fireball' meteor shower to end the year and start 2027",
-   "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-28T14:16:14+00:00",
-   "t": {}
+   "t": {
+    "pt": "Cidades dos EUA recorrem ao poder público em meio a interrupções e serviços precários",
+    "es": "Ciudades de EE. UU. recurren a la energía pública en medio de cortes y servicio deficiente",
+    "it": "Le città degli Stati Uniti si rivolgono all’energia pubblica tra interruzioni e servizi scadenti",
+    "zh": "美国城市在停电和服务质量差的情况下求助于公共电力",
+    "fr": "Les villes américaines se tournent vers l’électricité publique malgré les pannes et le mauvais service",
+    "ar": "المدن الأمريكية تلجأ إلى السلطة العامة وسط انقطاع الخدمة وسوء الخدمة",
+    "de": "US-Städte wenden sich aufgrund von Ausfällen und schlechtem Service an die öffentliche Stromversorgung",
+    "el": "Οι πόλεις των ΗΠΑ στρέφονται στη δημόσια τροφοδοσία εν μέσω διακοπών και κακής εξυπηρέτησης"
+   }
   },
   {
    "source": "NYTIMES",
    "title": "The Trump E.P.A.’s Most Significant Rollbacks in 2026",
    "url": "https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html",
    "date": "2026-12-28T13:19:15+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
-   "url": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
-   "date": "2026-12-28T13:00:22+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "‘Cheeky and clever’: does the rhesus macaque hold the secret of how to thrive in a human world?",
-   "url": "https://www.theguardian.com/environment/2026/dec/28/rhesus-macaques-monkeys-survival-success-cheeky-clever-aoe",
-   "date": "2026-12-28T13:00:21+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "‘Young people bring ideas’: how a UK climate and nature service could help solve Neets crisis",
-   "url": "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
-   "date": "2026-12-28T12:00:20+00:00",
-   "t": {}
+   "t": {
+    "pt": "As reversões mais significativas da Trump E.P.A. em 2026",
+    "es": "Los retrocesos más significativos de la E.P.A. de Trump en 2026",
+    "it": "I rollback più significativi della Trump E.P.A. nel 2026",
+    "zh": "特朗普环保署 2026 年最重大的倒退",
+    "fr": "Les reculs les plus importants de l’EPA de Trump en 2026",
+    "ar": "أهم التراجعات عن وكالة حماية البيئة ترامب في عام 2026",
+    "de": "Die bedeutendsten Rollbacks der Trump E.P.A. im Jahr 2026",
+    "el": "Οι πιο σημαντικές ανατροπές του Trump E.P.A. το 2026"
+   }
   },
   {
    "source": "NYTIMES",
@@ -106,22 +207,6 @@
     "ar": "الأمم المتحدة، في مواجهة أزمة القيادة، على وشك أن تفقد صوتها العالي بشأن المناخ",
     "de": "Die Vereinten Nationen stehen vor einer Führungskrise und sind dabei, ihre lautstarke Stimme in Sachen Klima zu verlieren",
     "el": "Ο ΟΗΕ, που αντιμετωπίζει την κρίση ηγεσίας, πρόκειται να χάσει μια δυνατή φωνή για το κλίμα"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
-   "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
-   "date": "2026-12-27T10:01:58+00:00",
-   "t": {
-    "pt": "O clima quente atrapalha a colheita de batata no Peru, forçando os restaurantes a racionar",
-    "es": "El clima cálido interrumpe las cosechas de papa en Perú y obliga a los restaurantes a racionar",
-    "it": "Il clima caldo interrompe i raccolti di patate del Perù, costringendo i ristoranti a razionare",
-    "zh": "温暖的天气破坏了秘鲁的马铃薯收成，迫使餐馆实行配给",
-    "fr": "Le temps chaud perturbe les récoltes de pommes de terre au Pérou, obligeant les restaurants à rationner",
-    "ar": "الطقس الدافئ يعطل حصاد البطاطس في بيرو، مما يجبر المطاعم على تقنين حصصها",
-    "de": "Warmes Wetter stört Perus Kartoffelernte und zwingt Restaurants zur Rationierung",
-    "el": "Ο ζεστός καιρός διαταράσσει τη συγκομιδή πατάτας στο Περού, αναγκάζοντας τα εστιατόρια σε σιτηρέσιο"
    }
   },
   {
@@ -170,6 +255,70 @@
     "ar": "إصلاحات صغيرة تساعد مدن مثل نيويورك على التعافي بشكل أسرع من الأمطار الغزيرة والفيضانات",
     "de": "Kleine Korrekturen helfen Städten wie New York, sich schneller von starken Regenfällen und Überschwemmungen zu erholen",
     "el": "Μικρές διορθώσεις που βοηθούν πόλεις όπως η Νέα Υόρκη να ανακάμψουν πιο γρήγορα από τις έντονες βροχοπτώσεις και τις πλημμύρες"
+   }
+  },
+  {
+   "source": "NATURE",
+   "title": "Climate change is causing more clouds to form at night — amplifying global warming",
+   "url": "https://www.nature.com/articles/d41586-026-04180-y",
+   "date": "2026-12-23T00:00:00+00:00",
+   "t": {
+    "pt": "A mudança climática está causando a formação de mais nuvens à noite – amplificando o aquecimento global",
+    "es": "El cambio climático está provocando que se formen más nubes durante la noche, amplificando el calentamiento global",
+    "it": "Il cambiamento climatico sta causando la formazione di più nuvole durante la notte, amplificando il riscaldamento globale",
+    "zh": "气候变化导致夜间形成更多云——加剧全球变暖",
+    "fr": "Le changement climatique entraîne la formation de davantage de nuages la nuit, amplifiant ainsi le réchauffement climatique.",
+    "ar": "يتسبب تغير المناخ في تشكل المزيد من السحب ليلاً، مما يؤدي إلى تفاقم ظاهرة الاحتباس الحراري",
+    "de": "Der Klimawandel führt dazu, dass sich nachts mehr Wolken bilden – was die globale Erwärmung verstärkt",
+    "el": "Η κλιματική αλλαγή προκαλεί τη δημιουργία περισσότερων νεφών τη νύχτα – ενισχύοντας την υπερθέρμανση του πλανήτη"
+   }
+  },
+  {
+   "source": "NATURE",
+   "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
+   "url": "https://www.nature.com/articles/d41586-026-04096-7",
+   "date": "2026-12-23T00:00:00+00:00",
+   "t": {
+    "pt": "‘Terremotos moleculares’ ondulam através da principal enzima produtora de metano da Terra",
+    "es": "Los 'terremotos moleculares' afectan la principal enzima productora de metano de la Tierra",
+    "it": "I “terremoti molecolari” si propagano attraverso il principale enzima produttore di metano della Terra",
+    "zh": "“分子地震”波及地球主要产生甲烷的酶",
+    "fr": "Les « tremblements de terre moléculaires » se répercutent sur la principale enzyme produisant du méthane sur Terre",
+    "ar": "تموج \"الزلازل الجزيئية\" عبر الإنزيم الرئيسي لإنتاج الميثان على الأرض",
+    "de": "„Molekulare Erdbeben“ erschüttern das wichtigste methanproduzierende Enzym der Erde",
+    "el": "Οι «μοριακοί σεισμοί» κυματίζουν το κύριο ένζυμο που παράγει μεθάνιο στη Γη"
+   }
+  },
+  {
+   "source": "NATURE",
+   "title": "Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
+   "url": "https://www.nature.com/articles/s41586-026-11573-6",
+   "date": "2026-12-23T00:00:00+00:00",
+   "t": {
+    "pt": "Correção do autor: Módulos solares tandem de perovskita/silício para energia fotovoltaica automotiva",
+    "es": "Corrección del autor: Módulos solares en tándem de perovskita/silicio para energía fotovoltaica en automoción",
+    "it": "Correzione dell'autore: Moduli solari tandem in perovskite/silicio per il fotovoltaico automobilistico",
+    "zh": "作者更正：用于汽车光伏的钙钛矿/硅串联太阳能模块",
+    "fr": "Correction de l'auteur : Modules solaires tandem pérovskite/silicium pour le photovoltaïque automobile",
+    "ar": "تصحيح المؤلف: وحدات الطاقة الشمسية الترادفية من البيروفسكايت/السيليكون للخلايا الكهروضوئية في السيارات",
+    "de": "Korrektur des Autors: Perowskit/Silizium-Tandem-Solarmodule für die Automobil-Photovoltaik",
+    "el": "Διόρθωση συγγραφέα: Διαδοχικές ηλιακές μονάδες Perovskite/πυριτίου για φωτοβολταϊκά αυτοκίνητα"
+   }
+  },
+  {
+   "source": "NATURE",
+   "title": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
+   "url": "https://www.nature.com/articles/s41586-026-11435-1",
+   "date": "2026-12-23T00:00:00+00:00",
+   "t": {
+    "pt": "Mudanças rápidas na rede neocortical via plasticidade induzida pelo platô dendrítico",
+    "es": "Cambios rápidos en la red neocortical a través de la plasticidad inducida por la meseta dendrítica",
+    "it": "Rapidi cambiamenti della rete neocorticale attraverso la plasticità indotta dal plateau dendritico",
+    "zh": "通过树突平台诱导的可塑性快速改变新皮质网络",
+    "fr": "Modifications rapides du réseau néocortical via la plasticité induite par le plateau dendritique",
+    "ar": "تتغير الشبكة القشرية الحديثة السريعة عبر اللدونة الناجمة عن الهضبة الجذعية",
+    "de": "Schnelle Veränderungen des neokortikalen Netzwerks durch durch das dendritische Plateau induzierte Plastizität",
+    "el": "Γρήγορες αλλαγές νεοφλοιώδους δικτύου μέσω πλαστικότητας επαγόμενης από δενδριτικό οροπέδιο"
    }
   },
   {
