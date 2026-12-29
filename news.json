@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-29T01:51:06.431287+00:00",
+ "updated": "2026-12-29T09:30:36.043104+00:00",
  "items": [
+  {
+   "source": "BBC",
+   "title": "Wildlife shelter to honour farmer",
+   "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-29T08:11:52+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "'Fireball' meteor shower to end the year and start 2027",
+   "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-29T07:06:39+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Cushendun teenager joins project to save hometown coastline",
+   "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-29T06:58:34+00:00",
+   "t": {}
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+   "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
+   "date": "2026-12-29T06:25:22+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Ukraine on track to connect most renewable energy in almost five years",
+   "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+   "date": "2026-12-29T06:00:42+00:00",
+   "t": {}
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+   "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
+   "date": "2026-12-29T04:38:17+00:00",
+   "t": {}
+  },
+  {
+   "source": "DW",
+   "title": "US: Powerful storm kills several people on East Coast",
+   "url": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-29T03:53:00+00:00",
+   "t": {}
+  },
   {
    "source": "NYTIMES",
    "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
@@ -44,61 +93,6 @@
    "t": {}
   },
   {
-   "source": "GUARDIAN",
-   "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
-   "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
-   "date": "2026-12-28T09:56:40+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "US northeast braces for another powerful winter storm",
-   "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-27T22:04:40+00:00",
-   "t": {
-    "pt": "Nordeste dos EUA se prepara para outra poderosa tempestade de inverno",
-    "es": "El noreste de EE.UU. se prepara para otra poderosa tormenta invernal",
-    "it": "Il nord-est degli Stati Uniti si prepara ad un’altra potente tempesta invernale",
-    "zh": "美国东北部准备迎接另一场强大的冬季风暴",
-    "fr": "Le nord-est des États-Unis se prépare à une autre puissante tempête hivernale",
-    "ar": "يستعد شمال شرق الولايات المتحدة لعاصفة شتوية قوية أخرى",
-    "de": "Der Nordosten der USA bereitet sich auf einen weiteren starken Wintersturm vor",
-    "el": "Οι βορειοανατολικές ΗΠΑ προετοιμάζονται για άλλη μια ισχυρή χειμερινή καταιγίδα"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-   "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-27T21:44:10+00:00",
-   "t": {
-    "pt": "Astronautas completam caminhada espacial de seis horas para consertar bomba defeituosa na ISS",
-    "es": "Los astronautas completan una caminata espacial de seis horas para reparar una bomba defectuosa en la ISS",
-    "it": "Gli astronauti completano una passeggiata spaziale di sei ore per riparare la pompa difettosa della ISS",
-    "zh": "宇航员完成六小时太空行走以修复国际空间站上有故障的泵",
-    "fr": "Les astronautes effectuent une sortie dans l'espace de six heures pour réparer une pompe défectueuse sur l'ISS",
-    "ar": "أكمل رواد الفضاء عملية سير في الفضاء لمدة ست ساعات لإصلاح المضخة المعيبة في محطة الفضاء الدولية",
-    "de": "Astronauten absolvieren einen sechsstündigen Weltraumspaziergang, um eine defekte Pumpe auf der ISS zu reparieren",
-    "el": "Οι αστροναύτες ολοκληρώνουν ένα εξάωρο διαστημικό περίπατο για να επιδιορθώσουν την ελαττωματική αντλία στον ISS"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Are plastic-free coffee pods better for the planet or just marketing?",
-   "url": "https://www.dw.com/en/are-plastic-free-coffee-pods-better-for-the-planet-or-just-marketing/a-79983624?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-27T19:25:00+00:00",
-   "t": {
-    "pt": "As cápsulas de café sem plástico são melhores para o planeta ou apenas para marketing?",
-    "es": "¿Las cápsulas de café sin plástico son mejores para el planeta o simplemente son marketing?",
-    "it": "Le cialde del caffè senza plastica sono migliori per il pianeta o solo per il marketing?",
-    "zh": "无塑料咖啡包是对地球更好还是只是为了营销？",
-    "fr": "Les dosettes de café sans plastique sont-elles meilleures pour la planète ou simplement marketing ?",
-    "ar": "هل كبسولات القهوة الخالية من البلاستيك أفضل لكوكب الأرض أم مجرد تسويق؟",
-    "de": "Sind plastikfreie Kaffeepads besser für den Planeten oder nur für das Marketing?",
-    "el": "Τα δοχεία καφέ χωρίς πλαστικό είναι καλύτερα για τον πλανήτη ή απλώς μάρκετινγκ;"
-   }
-  },
-  {
    "source": "NYTIMES",
    "title": "The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate",
    "url": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html",
@@ -112,22 +106,6 @@
     "ar": "الأمم المتحدة، في مواجهة أزمة القيادة، على وشك أن تفقد صوتها العالي بشأن المناخ",
     "de": "Die Vereinten Nationen stehen vor einer Führungskrise und sind dabei, ihre lautstarke Stimme in Sachen Klima zu verlieren",
     "el": "Ο ΟΗΕ, που αντιμετωπίζει την κρίση ηγεσίας, πρόκειται να χάσει μια δυνατή φωνή για το κλίμα"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-   "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-27T19:07:14+00:00",
-   "t": {
-    "pt": "Astronautas completam caminhada espacial de seis horas para consertar bomba defeituosa na ISS",
-    "es": "Los astronautas completan una caminata espacial de seis horas para reparar una bomba defectuosa en la ISS",
-    "it": "Gli astronauti completano una passeggiata spaziale di sei ore per riparare la pompa difettosa della ISS",
-    "zh": "宇航员完成六小时太空行走以修复国际空间站上有故障的泵",
-    "fr": "Les astronautes effectuent une sortie dans l'espace de six heures pour réparer une pompe défectueuse sur l'ISS",
-    "ar": "أكمل رواد الفضاء عملية سير في الفضاء لمدة ست ساعات لإصلاح المضخة المعيبة في محطة الفضاء الدولية",
-    "de": "Astronauten absolvieren einen sechsstündigen Weltraumspaziergang, um eine defekte Pumpe auf der ISS zu reparieren",
-    "el": "Οι αστροναύτες ολοκληρώνουν ένα εξάωρο διαστημικό περίπατο για να επιδιορθώσουν την ελαττωματική αντλία στον ISS"
    }
   },
   {
