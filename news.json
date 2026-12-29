@@ -1,20 +1,84 @@
 {
- "updated": "2026-12-29T17:57:19.938010+00:00",
+ "updated": "2026-12-29T23:32:18.488548+00:00",
  "items": [
   {
    "source": "BBC",
-   "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-29T17:09:57+00:00",
+   "date": "2026-12-29T22:06:58+00:00",
    "t": {
-    "pt": "Três mortos após tempestades no nordeste dos EUA enquanto a Costa Oeste se prepara para um clima mais severo",
-    "es": "Tres muertos tras tormentas en el noreste de EE. UU. mientras la costa oeste se prepara para un clima más severo",
-    "it": "Tre morti dopo le tempeste nel nord-est degli Stati Uniti mentre la costa occidentale si prepara a condizioni meteorologiche più severe",
-    "zh": "美国东北部暴风雨造成三人死亡，西海岸准备迎接更恶劣的天气",
-    "fr": "Trois morts après des tempêtes dans le nord-est des États-Unis alors que la côte ouest se prépare à des conditions météorologiques plus violentes",
-    "ar": "ثلاثة قتلى بعد عواصف في شمال شرق الولايات المتحدة بينما يستعد الساحل الغربي لطقس أكثر قسوة",
-    "de": "Drei Tote nach Stürmen im Nordosten der USA, während sich die Westküste auf schlimmeres Wetter vorbereitet",
-    "el": "Τρεις νεκροί μετά από καταιγίδες στις βορειοανατολικές ΗΠΑ καθώς η Δυτική Ακτή προετοιμάζεται για πιο έντονα καιρικά φαινόμενα"
+    "pt": "Quatro mortos após tempestades no nordeste dos EUA enquanto a Costa Oeste se prepara para um clima mais severo",
+    "es": "Cuatro muertos tras tormentas en el noreste de EE. UU. mientras la costa oeste se prepara para un clima más severo",
+    "it": "Quattro morti dopo le tempeste nel nord-est degli Stati Uniti mentre la costa occidentale si prepara a condizioni meteorologiche più severe",
+    "zh": "美国东北部暴风雨造成四人死亡，西海岸准备迎接更恶劣的天气",
+    "fr": "Quatre morts après des tempêtes dans le nord-est des États-Unis alors que la côte ouest se prépare à des conditions météorologiques plus violentes",
+    "ar": "قتل أربعة أشخاص بعد عواصف في شمال شرق الولايات المتحدة بينما يستعد الساحل الغربي لطقس أكثر قسوة",
+    "de": "Vier Tote nach Stürmen im Nordosten der USA, während sich die Westküste auf schlimmeres Wetter vorbereitet",
+    "el": "Τέσσερις νεκροί μετά από καταιγίδες στις βορειοανατολικές ΗΠΑ, καθώς η Δυτική Ακτή προετοιμάζεται για πιο έντονα καιρικά φαινόμενα"
+   }
+  },
+  {
+   "source": "NPR",
+   "title": "The planned development of new energy sources could harm rare Arizona desert wilderness",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6089096/the-planned-development-of-new-energy-sources-could-harm-rare-arizona-desert-wilderness",
+   "date": "2026-12-29T20:58:57+00:00",
+   "t": {
+    "pt": "O desenvolvimento planejado de novas fontes de energia pode prejudicar a rara natureza selvagem do deserto do Arizona",
+    "es": "El desarrollo planificado de nuevas fuentes de energía podría dañar la rara naturaleza del desierto de Arizona",
+    "it": "Lo sviluppo pianificato di nuove fonti energetiche potrebbe danneggiare la rara natura selvaggia del deserto dell'Arizona",
+    "zh": "计划开发新能源可能会损害亚利桑那州稀有的沙漠荒野",
+    "fr": "Le développement prévu de nouvelles sources d’énergie pourrait nuire aux rares zones sauvages du désert de l’Arizona",
+    "ar": "إن التطوير المخطط لمصادر الطاقة الجديدة يمكن أن يضر بصحراء أريزونا النادرة",
+    "de": "Die geplante Entwicklung neuer Energiequellen könnte der seltenen Wüstenwildnis Arizonas schaden",
+    "el": "Η σχεδιαζόμενη ανάπτυξη νέων πηγών ενέργειας θα μπορούσε να βλάψει τη σπάνια έρημο της Αριζόνα"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Dirtier Air, Dirtier Water",
+   "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
+   "date": "2026-12-29T19:53:48+00:00",
+   "t": {
+    "pt": "Ar mais sujo, água mais suja",
+    "es": "Aire más sucio, agua más sucia",
+    "it": "Aria più sporca, acqua più sporca",
+    "zh": "空气更脏，水更脏",
+    "fr": "Air plus sale, eau plus sale",
+    "ar": "هواء أقذر، مياه أقذر",
+    "de": "Schmutzigere Luft, schmutzigeres Wasser",
+    "el": "Πιο βρώμικος αέρας, πιο βρώμικο νερό"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate",
+   "url": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html",
+   "date": "2026-12-29T19:06:43+00:00",
+   "t": {
+    "pt": "A ONU, enfrentando uma crise de liderança, está prestes a perder a voz sobre o clima",
+    "es": "La ONU, ante una crisis de liderazgo, está a punto de perder su voz en materia de clima",
+    "it": "Le Nazioni Unite, di fronte ad una crisi di leadership, stanno per perdere la voce forte sul clima",
+    "zh": "面临领导危机的联合国即将在气候问题上失去发言权",
+    "fr": "L’ONU, confrontée à une crise de leadership, est sur le point de perdre sa voix forte sur le climat",
+    "ar": "الأمم المتحدة، في مواجهة أزمة القيادة، على وشك أن تفقد صوتها العالي بشأن المناخ",
+    "de": "Die Vereinten Nationen stehen vor einer Führungskrise und sind dabei, ihre lautstarke Stimme in Sachen Klima zu verlieren",
+    "el": "Ο ΟΗΕ, που αντιμετωπίζει την κρίση ηγεσίας, πρόκειται να χάσει μια δυνατή φωνή για το κλίμα"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Flooding and power outages as storms hit US coasts",
+   "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-29T18:15:14+00:00",
+   "t": {
+    "pt": "Inundações e cortes de energia enquanto tempestades atingem a costa dos EUA",
+    "es": "Inundaciones y cortes de energía mientras las tormentas azotan las costas de EE. UU.",
+    "it": "Inondazioni e interruzioni di corrente mentre le tempeste colpiscono le coste degli Stati Uniti",
+    "zh": "风暴袭击美国海岸引发洪水和停电",
+    "fr": "Inondations et pannes de courant alors que les tempêtes frappent les côtes américaines",
+    "ar": "فيضانات وانقطاع التيار الكهربائي بسبب العواصف التي ضربت السواحل الأمريكية",
+    "de": "Überschwemmungen und Stromausfälle, während Stürme die Küsten der USA heimsuchen",
+    "el": "Πλημμύρες και διακοπές ρεύματος καθώς καταιγίδες έπληξαν τις ακτές των ΗΠΑ"
    }
   },
   {
@@ -130,22 +194,6 @@
    }
   },
   {
-   "source": "BBC",
-   "title": "Cushendun teenager joins project to save hometown coastline",
-   "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-29T06:58:34+00:00",
-   "t": {
-    "pt": "Adolescente de Cushendun se junta a projeto para salvar o litoral de sua cidade natal",
-    "es": "Adolescente de Cushendun se une al proyecto para salvar la costa de su ciudad natal",
-    "it": "L'adolescente di Cushendun si unisce al progetto per salvare la costa della sua città natale",
-    "zh": "库申登少年加入拯救家乡海岸线的项目",
-    "fr": "Un adolescent de Cushendun rejoint un projet visant à sauver le littoral de sa ville natale",
-    "ar": "ينضم مراهق كوشندون إلى مشروع لإنقاذ الساحل في مسقط رأسه",
-    "de": "Teenager aus Cushendun schließt sich Projekt zur Rettung der Küste seiner Heimatstadt an",
-    "el": "Ο έφηβος του Cushendun συμμετέχει στο έργο για τη διάσωση της ακτογραμμής της πόλης"
-   }
-  },
-  {
    "source": "DW",
    "title": "US: Powerful storm kills several people on East Coast",
    "url": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-rdf",
@@ -175,38 +223,6 @@
     "ar": "المدن الأمريكية تلجأ إلى السلطة العامة وسط انقطاع الخدمة وسوء الخدمة",
     "de": "US-Städte wenden sich aufgrund von Ausfällen und schlechtem Service an die öffentliche Stromversorgung",
     "el": "Οι πόλεις των ΗΠΑ στρέφονται στη δημόσια τροφοδοσία εν μέσω διακοπών και κακής εξυπηρέτησης"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "The Trump E.P.A.’s Most Significant Rollbacks in 2026",
-   "url": "https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html",
-   "date": "2026-12-28T13:19:15+00:00",
-   "t": {
-    "pt": "As reversões mais significativas da Trump E.P.A. em 2026",
-    "es": "Los retrocesos más significativos de la E.P.A. de Trump en 2026",
-    "it": "I rollback più significativi della Trump E.P.A. nel 2026",
-    "zh": "特朗普环保署 2026 年最重大的倒退",
-    "fr": "Les reculs les plus importants de l’EPA de Trump en 2026",
-    "ar": "أهم التراجعات عن وكالة حماية البيئة ترامب في عام 2026",
-    "de": "Die bedeutendsten Rollbacks der Trump E.P.A. im Jahr 2026",
-    "el": "Οι πιο σημαντικές ανατροπές του Trump E.P.A. το 2026"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate",
-   "url": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html",
-   "date": "2026-12-27T19:15:05+00:00",
-   "t": {
-    "pt": "A ONU, enfrentando uma crise de liderança, está prestes a perder a voz sobre o clima",
-    "es": "La ONU, ante una crisis de liderazgo, está a punto de perder su voz en materia de clima",
-    "it": "Le Nazioni Unite, di fronte ad una crisi di leadership, stanno per perdere la voce forte sul clima",
-    "zh": "面临领导危机的联合国即将在气候问题上失去发言权",
-    "fr": "L’ONU, confrontée à une crise de leadership, est sur le point de perdre sa voix forte sur le climat",
-    "ar": "الأمم المتحدة، في مواجهة أزمة القيادة، على وشك أن تفقد صوتها العالي بشأن المناخ",
-    "de": "Die Vereinten Nationen stehen vor einer Führungskrise und sind dabei, ihre lautstarke Stimme in Sachen Klima zu verlieren",
-    "el": "Ο ΟΗΕ, που αντιμετωπίζει την κρίση ηγεσίας, πρόκειται να χάσει μια δυνατή φωνή για το κλίμα"
    }
   },
   {
@@ -319,22 +335,6 @@
     "ar": "تتغير الشبكة القشرية الحديثة السريعة عبر اللدونة الناجمة عن الهضبة الجذعية",
     "de": "Schnelle Veränderungen des neokortikalen Netzwerks durch durch das dendritische Plateau induzierte Plastizität",
     "el": "Γρήγορες αλλαγές νεοφλοιώδους δικτύου μέσω πλαστικότητας επαγόμενης από δενδριτικό οροπέδιο"
-   }
-  },
-  {
-   "source": "NPR",
-   "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-   "date": "2026-12-18T15:52:14+00:00",
-   "t": {
-    "pt": "A gasolina mais barata está a caminho? Congresso vota para tornar o E15 legal durante todo o ano",
-    "es": "¿Está en camino gasolina más barata? El Congreso vota para que el E15 sea legal durante todo el año",
-    "it": "La benzina più economica è in arrivo? Il Congresso vota per rendere legale l’E15 tutto l’anno",
-    "zh": "汽油价格会更便宜吗？国会投票使 E15 全年合法",
-    "fr": "L’essence moins chère est-elle en route ? Le Congrès vote pour rendre l'E15 légal toute l'année",
-    "ar": "هل البنزين الأرخص في الطريق؟ يصوت الكونجرس على جعل E15 قانونيًا على مدار العام",
-    "de": "Ist billigeres Benzin unterwegs? Der Kongress stimmt dafür, E15 das ganze Jahr über legal zu machen",
-    "el": "Υπάρχει φθηνότερη βενζίνη στο δρόμο; Το Κογκρέσο ψηφίζει για τη νομιμοποίηση της Ε15 καθ' όλη τη διάρκεια του έτους"
    }
   },
   {
