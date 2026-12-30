@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-30T14:18:02.841345+00:00",
+ "updated": "2026-12-30T21:18:49.152534+00:00",
  "items": [
+  {
+   "source": "NYTIMES",
+   "title": "A Heater Hanging in Your Window? Plug-in Heat Pumps Hit the Market",
+   "url": "https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html",
+   "date": "2026-12-30T20:33:21+00:00",
+   "t": {
+    "pt": "Um aquecedor pendurado na sua janela? Bombas de calor plug-in chegam ao mercado",
+    "es": "¿Un calentador colgado en tu ventana? Las bombas de calor enchufables llegan al mercado",
+    "it": "Una stufa appesa alla finestra? Le pompe di calore plug-in arrivano sul mercato",
+    "zh": "窗户上挂着加热器吗？插电式热泵上市",
+    "fr": "Un radiateur accroché à votre fenêtre ? Les pompes à chaleur rechargeables arrivent sur le marché",
+    "ar": "سخان معلق في نافذتك؟ المضخات الحرارية الموصولة بالكهرباء تصل إلى السوق",
+    "de": "Eine Heizung hängt in Ihrem Fenster? Plug-in-Wärmepumpen kommen auf den Markt",
+    "el": "Μια θερμάστρα κρέμεται στο παράθυρό σας; Οι βυσματωμένες αντλίες θερμότητας βγαίνουν στην αγορά"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+   "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+   "date": "2026-12-30T19:50:05+00:00",
+   "t": {
+    "pt": "As temperaturas globais sobem novamente enquanto o El Niño recorde causa estragos",
+    "es": "Las temperaturas globales vuelven a aumentar a medida que El Niño, que batió récords, causa estragos",
+    "it": "Le temperature globali aumentano di nuovo mentre El Niño da record provoca il caos",
+    "zh": "创纪录的厄尔尼诺现象造成严重破坏，全球气温再次上升",
+    "fr": "Les températures mondiales augmentent à nouveau alors que le phénomène El Niño, record, fait des ravages",
+    "ar": "ترتفع درجات الحرارة العالمية مرة أخرى مع تسبب ظاهرة النينيو في إحداث الفوضى",
+    "de": "Die globalen Temperaturen steigen erneut, während der rekordverdächtige El Niño verheerende Schäden anrichtet",
+    "el": "Οι παγκόσμιες θερμοκρασίες αυξάνονται και πάλι καθώς το Ελ Νίνιο σπέρνει τον όλεθρο"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T18:09:22+00:00",
+   "t": {
+    "pt": "Califórnia se recupera de outra tempestade de inverno enquanto o desfile de Ano Novo enfrenta incertezas",
+    "es": "California se recupera de otra tormenta invernal mientras el desfile de Año Nuevo enfrenta incertidumbre",
+    "it": "La California si riprende da un'altra tempesta invernale mentre la parata di Capodanno affronta l'incertezza",
+    "zh": "加州遭遇另一场冬季风暴，新年游行面临不确定性",
+    "fr": "La Californie est sous le choc d'une nouvelle tempête hivernale alors que le défilé du Nouvel An est confronté à l'incertitude",
+    "ar": "تعاني ولاية كاليفورنيا من عاصفة شتوية أخرى، حيث يواجه موكب العام الجديد حالة من عدم اليقين",
+    "de": "Kalifornien leidet unter einem weiteren Wintersturm, während die Neujahrsparade ungewiss ist",
+    "el": "Η Καλιφόρνια παρασύρεται από μια άλλη χειμερινή καταιγίδα καθώς η πρωτοχρονιάτικη παρέλαση αντιμετωπίζει αβεβαιότητα"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
+   "url": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
+   "date": "2026-12-30T17:59:14+00:00",
+   "t": {
+    "pt": "Centenas de peixes-boi se refugiam do frio nas águas do parque estadual da Flórida",
+    "es": "Cientos de manatíes se refugian de la ola de frío en aguas de un parque estatal de Florida",
+    "it": "Centinaia di lamantini si rifugiano dal freddo nelle acque del parco statale della Florida",
+    "zh": "数百头海牛在佛罗里达州立公园水域躲避寒流",
+    "fr": "Des centaines de lamantins se réfugient contre la vague de froid dans les eaux du parc d'État de Floride",
+    "ar": "يلجأ المئات من خراف البحر من موجة البرد إلى مياه متنزه ولاية فلوريدا",
+    "de": "Hunderte Seekühe suchen Zuflucht vor der Kältewelle in den Gewässern des Florida State Park",
+    "el": "Εκατοντάδες λαγάνες βρίσκουν καταφύγιο από το κρύο στα νερά του κρατικού πάρκου της Φλόριντα"
+   }
+  },
+  {
+   "source": "NPR",
+   "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+   "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+   "date": "2026-12-30T17:31:40+00:00",
+   "t": {
+    "pt": "Saudações dos pântanos centrais do Iraque, onde a água está a regressar após a seca",
+    "es": "Saludos desde las marismas centrales de Irak, donde el agua regresa después de la sequía",
+    "it": "Saluti dalle paludi centrali dell'Iraq, dove l'acqua sta ritornando dopo la siccità",
+    "zh": "来自伊拉克中央沼泽的问候，干旱后水正在恢复",
+    "fr": "Salutations des marais centraux de l'Irak, où l'eau revient après la sécheresse",
+    "ar": "تحية من اهوار العراق الوسطى حيث تعود المياه بعد الجفاف",
+    "de": "Grüße aus den zentralen Sümpfen des Irak, wo das Wasser nach der Dürre zurückkehrt",
+    "el": "Χαιρετισμούς από τα κεντρικά έλη του Ιράκ, όπου το νερό επιστρέφει μετά την ξηρασία"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Sculpture exhibition draws on stranded whales to highlight polluted oceans",
+   "url": "https://www.theguardian.com/environment/2026/dec/30/sculpture-exhibition-stranded-whales-polluted-oceans",
+   "date": "2026-12-30T16:00:24+00:00",
+   "t": {
+    "pt": "Exposição de esculturas retrata baleias encalhadas para destacar oceanos poluídos",
+    "es": "Exposición de esculturas se basa en ballenas varadas para resaltar los océanos contaminados",
+    "it": "La mostra di sculture si ispira alle balene spiaggiate per evidenziare gli oceani inquinati",
+    "zh": "雕塑展览以搁浅的鲸鱼为主题，突出污染海洋",
+    "fr": "Une exposition de sculptures s'inspire des baleines échouées pour mettre en lumière les océans pollués",
+    "ar": "يعتمد معرض النحت على الحيتان العالقة لتسليط الضوء على المحيطات الملوثة",
+    "de": "Skulpturenausstellung greift auf gestrandete Wale zurück, um verschmutzte Ozeane hervorzuheben",
+    "el": "Η έκθεση γλυπτικής βασίζεται σε λανθάνουσες φάλαινες για να αναδείξει τους μολυσμένους ωκεανούς"
+   }
+  },
   {
    "source": "BBC",
    "title": "Butterfly numbers booming in an 'unlikely spot'",
@@ -19,18 +115,18 @@
   },
   {
    "source": "GUARDIAN",
-   "title": "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear",
-   "url": "https://www.theguardian.com/environment/2026/dec/30/attacks-culls-sightings-2026-year-of-the-bear-aoe",
-   "date": "2026-12-30T13:00:21+00:00",
+   "title": "A calming swim in the ocean is the perfect antidote to these anxiety-inducing times | Clarke Gayford",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/31/a-calming-swim-in-the-ocean-is-the-perfect-antidote-to-these-head-spinning-times",
+   "date": "2026-12-30T14:00:25+00:00",
    "t": {
-    "pt": "Avistamentos recordes, ataques fatais, abates brutais: por que 2026 foi o ano do urso",
-    "es": "Avistamientos récord, ataques fatales, sacrificios brutales: por qué 2026 fue el año del oso",
-    "it": "Avvistamenti record, attacchi mortali, abbattimenti brutali: perché il 2026 è stato l'anno dell'orso",
-    "zh": "创纪录的目击事件、致命袭击、残酷扑杀：为什么 2026 年是熊年",
-    "fr": "Observations records, attaques mortelles, abattages brutaux : pourquoi 2026 a été l'année de l'ours",
-    "ar": "مشاهدات قياسية، وهجمات مميتة، وعمليات إعدام وحشية: لماذا كان عام 2026 عام الدب؟",
-    "de": "Rekordsichtungen, tödliche Angriffe, brutale Tötungen: Warum 2026 das Jahr des Bären war",
-    "el": "Ρεκόρ θεάσεις, θανατηφόρες επιθέσεις, βάναυσες θανατώσεις: γιατί το 2026 ήταν η χρονιά της αρκούδας"
+    "pt": "Um mergulho relaxante no oceano é o antídoto perfeito para estes tempos de ansiedade | Clarke Gayford",
+    "es": "Un relajante baño en el océano es el antídoto perfecto para estos tiempos que provocan ansiedad | Clarke Gayford",
+    "it": "Una nuotata rilassante nell'oceano è l'antidoto perfetto a questi tempi ansiosi | Clarke Gayford",
+    "zh": "在海里平静地游泳是缓解焦虑的完美解药|克拉克·盖福德",
+    "fr": "Une baignade apaisante dans l’océan est l’antidote parfait à ces temps anxiogènes | Clarke Gayford",
+    "ar": "السباحة الهادئة في المحيط هي الترياق المثالي لهذه الأوقات المسببة للقلق | كلارك جيفورد",
+    "de": "Ein beruhigendes Bad im Meer ist das perfekte Gegenmittel gegen diese angstauslösenden Zeiten | Clarke Gayford",
+    "el": "Ένα χαλαρωτικό κολύμπι στον ωκεανό είναι το τέλειο αντίδοτο σε αυτές τις στιγμές που προκαλούν άγχος | Κλαρκ Γκέιφορντ"
    }
   },
   {
@@ -50,22 +146,6 @@
    }
   },
   {
-   "source": "AL JAZEERA",
-   "title": "Giant hailstones pelt Argentina during severe storm",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
-   "date": "2026-12-30T11:59:18+00:00",
-   "t": {
-    "pt": "Pedras de granizo gigantescas atingem a Argentina durante forte tempestade",
-    "es": "Granizo gigante azota Argentina durante fuerte tormenta",
-    "it": "Chicchi di grandine gigante colpiscono l'Argentina durante una forte tempesta",
-    "zh": "暴风雨中巨型冰雹袭击阿根廷",
-    "fr": "Des grêlons géants frappent l'Argentine lors d'une violente tempête",
-    "ar": "حبات البرد العملاقة تضرب الأرجنتين خلال عاصفة شديدة",
-    "de": "Riesige Hagelkörner prasseln während eines schweren Sturms auf Argentinien ein",
-    "el": "Γιγαντιαία χαλάζι πλήττουν την Αργεντινή κατά τη διάρκεια σφοδρής καταιγίδας"
-   }
-  },
-  {
    "source": "BBC",
    "title": "New woodland on course for half a million trees",
    "url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss",
@@ -79,70 +159,6 @@
     "ar": "غابة جديدة في طريقها لزراعة نصف مليون شجرة",
     "de": "Neue Wälder auf dem Weg zu einer halben Million Bäumen",
     "el": "Νέο δάσος σε πορεία για μισό εκατομμύριο δέντρα"
-   }
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
-   "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-   "date": "2026-12-30T09:16:55+00:00",
-   "t": {
-    "pt": "ONU alerta que fortes chuvas pioram a crise em Gaza enquanto tendas inundam pelo segundo dia",
-    "es": "La ONU advierte que las fuertes lluvias empeorarán la crisis de Gaza mientras las tiendas de campaña se inundan por segundo día",
-    "it": "Le Nazioni Unite avvertono che forti piogge peggioreranno la crisi di Gaza con le tende allagate per il secondo giorno",
-    "zh": "联合国警告大雨加剧加沙危机，帐篷连续第二天被淹",
-    "fr": "L'ONU prévient que les fortes pluies aggravent la crise à Gaza alors que les tentes sont inondées pour le deuxième jour",
-    "ar": "الأمم المتحدة تحذر من تفاقم الأمطار الغزيرة أزمة غزة مع فيضانات الخيام لليوم الثاني",
-    "de": "UN warnt davor, dass starker Regen die Gaza-Krise verschlimmert, da Zelte am zweiten Tag überschwemmt werden",
-    "el": "Ο ΟΗΕ προειδοποιεί ότι η έντονη βροχόπτωση επιδεινώνει την κρίση στη Γάζα καθώς οι σκηνές πλημμυρίζουν για δεύτερη ημέρα"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
-   "date": "2026-12-30T08:00:15+00:00",
-   "t": {
-    "pt": "Se 2026 foi o ano de uma vida perigosa, 2027 parece uma escolha direta entre expansão e queda | Larry Elliott",
-    "es": "Si 2026 fue el año de vivir peligrosamente, 2027 parece una elección directa entre auge y caída | Larry Elliott",
-    "it": "Se il 2026 è stato l’anno in cui si è vissuto pericolosamente, il 2027 sembra una scelta diretta tra boom e crisi | Larry Elliot",
-    "zh": "如果说 2026 年是危险生活的一年，那么 2027 年看起来就是繁荣与萧条之间的直接选择 |拉里·埃利奥特",
-    "fr": "Si 2026 a été l’année de la vie dangereuse, 2027 s’annonce comme un choix direct entre le boom et la récession | Larry Elliott",
-    "ar": "إذا كان عام 2026 هو عام الحياة الخطرة، فإن عام 2027 يبدو وكأنه خيار مباشر بين الازدهار والكساد | لاري إليوت",
-    "de": "Wenn 2026 das Jahr des gefährlichen Lebens war, scheint 2027 eine direkte Wahl zwischen Boom und Pleite zu sein | Larry Elliott",
-    "el": "Αν το 2026 ήταν η χρονιά της επικίνδυνης ζωής, το 2027 μοιάζει με μια ευθεία επιλογή μεταξύ άνθησης και κατάρρευσης | Λάρι Έλιοτ"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
-   "date": "2026-12-30T07:41:27+00:00",
-   "t": {
-    "pt": "Sydney está sufocando antes da mudança legal, já que o BoM prevê um clima frio de 'jaqueta' para muitos na véspera de Ano Novo",
-    "es": "Sydney se sofoca antes del cambio frío mientras BoM pronostica un clima frío de \"chaqueta\" para muchos en la víspera de Año Nuevo",
-    "it": "Sydney è soffocata in vista di cambiamenti freddi mentre la BoM prevede tempo freddo per molti alla vigilia di Capodanno",
-    "zh": "悉尼将迎来凉爽变化，BoM 预测除夕夜许多人将迎来寒冷的“夹克”天气",
-    "fr": "Sydney s'étouffe à l'approche d'un changement cool alors que la BoM prévoit un temps froid pour beaucoup le soir du Nouvel An.",
-    "ar": "سيدني تتعرق بشدة قبل التغيير البارد حيث يتوقع بنك إنجلترا طقسًا باردًا للكثيرين عشية رأس السنة الجديدة",
-    "de": "Sydney schwitzt vor kühlem Wandel, da BoM für viele kühles „Jacken“-Wetter für Silvester vorhersagt",
-    "el": "Το Σίδνεϊ κατακλύζεται εν όψει της δροσερής αλλαγής καθώς η BoM προβλέπει ψυχρός καιρός με «τζάκετ» για πολλούς την παραμονή της Πρωτοχρονιάς"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "How raising cows taught city school kids about their food",
-   "url": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-30T07:25:07+00:00",
-   "t": {
-    "pt": "Como criar vacas ensinou crianças de escolas municipais sobre sua alimentação",
-    "es": "Cómo la cría de vacas enseñó a los niños de las escuelas de la ciudad sobre su alimentación",
-    "it": "Come l'allevamento delle mucche ha insegnato ai bambini delle scuole cittadine come mangiare",
-    "zh": "饲养奶牛如何教会城市学校的孩子们关于食物的知识",
-    "fr": "Comment élever des vaches a appris aux écoliers de la ville à connaître leur alimentation",
-    "ar": "كيف علمت تربية الأبقار أطفال المدارس في المدينة عن طعامهم",
-    "de": "Wie die Aufzucht von Kühen Stadtschulkindern etwas über ihre Ernährung beibrachte",
-    "el": "Πώς η εκτροφή αγελάδων δίδαξε τα παιδιά του σχολείου της πόλης για το φαγητό τους"
    }
   },
   {
@@ -165,7 +181,7 @@
    "source": "NYTIMES",
    "title": "Dirtier Air, Dirtier Water",
    "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
-   "date": "2026-12-29T19:53:48+00:00",
+   "date": "2026-12-29T19:53:49+00:00",
    "t": {
     "pt": "Ar mais sujo, água mais suja",
     "es": "Aire más sucio, agua más sucia",
@@ -194,22 +210,6 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
-   "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
-   "date": "2026-12-29T16:00:04+00:00",
-   "t": {
-    "pt": "A rodovia mais pitoresca da Califórnia está desmoronando no Pacífico. Ele pode sobreviver?",
-    "es": "La carretera más pintoresca de California se está desmoronando hacia el Pacífico. ¿Podrá sobrevivir?",
-    "it": "L’autostrada più panoramica della California si sta sgretolando nel Pacifico. Può sopravvivere?",
-    "zh": "加州最美丽的高速公路正在崩塌进入太平洋。它能生存吗？",
-    "fr": "L’autoroute la plus pittoresque de Californie s’effondre dans le Pacifique. Peut-il survivre ?",
-    "ar": "الطريق السريع الأكثر جمالا في كاليفورنيا ينهار في المحيط الهادئ. هل يمكنها البقاء على قيد الحياة؟",
-    "de": "Kaliforniens schönster Highway stürzt in den Pazifik. Kann es überleben?",
-    "el": "Ο πιο γραφικός αυτοκινητόδρομος της Καλιφόρνια καταρρέει στον Ειρηνικό. Μπορεί να επιβιώσει;"
-   }
-  },
-  {
    "source": "NYTIMES",
    "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
    "url": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
@@ -223,22 +223,6 @@
     "ar": "5 بصيص من الأمل في عام كئيب بالنسبة للمناخ",
     "de": "5 Hoffnungsschimmer in einem düsteren, düsteren Jahr für das Klima",
     "el": "5 ακτίνες ελπίδας σε μια καταστροφική, ζοφερή χρονιά για το κλίμα"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
-   "url": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
-   "date": "2026-12-28T18:18:04+00:00",
-   "t": {
-    "pt": "Cidades dos EUA recorrem ao poder público em meio a interrupções e serviços precários",
-    "es": "Ciudades de EE. UU. recurren a la energía pública en medio de cortes y servicio deficiente",
-    "it": "Le città degli Stati Uniti si rivolgono all’energia pubblica tra interruzioni e servizi scadenti",
-    "zh": "美国城市在停电和服务质量差的情况下求助于公共电力",
-    "fr": "Les villes américaines se tournent vers l’électricité publique malgré les pannes et le mauvais service",
-    "ar": "المدن الأمريكية تلجأ إلى السلطة العامة وسط انقطاع الخدمة وسوء الخدمة",
-    "de": "US-Städte wenden sich aufgrund von Ausfällen und schlechtem Service an die öffentliche Stromversorgung",
-    "el": "Οι πόλεις των ΗΠΑ στρέφονται στη δημόσια τροφοδοσία εν μέσω διακοπών και κακής εξυπηρέτησης"
    }
   },
   {
@@ -271,22 +255,6 @@
     "ar": "الجهود المبذولة لتجديد نظام مراقبة التسونامي الناتج عن الانهيارات الأرضية في ألاسكا",
     "de": "Der Versuch, das Überwachungssystem für durch Erdrutsche verursachte Tsunamis in Alaska zu erneuern",
     "el": "Η προσπάθεια ανανέωσης του συστήματος παρακολούθησης για τσουνάμι που προκαλούνται από κατολισθήσεις στην Αλάσκα"
-   }
-  },
-  {
-   "source": "NPR",
-   "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
-   "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
-   "date": "2026-12-24T19:39:49+00:00",
-   "t": {
-    "pt": "Pequenas correções ajudam cidades como Nova York a se recuperarem mais rapidamente de fortes chuvas e inundações",
-    "es": "Pequeñas soluciones que ayudan a ciudades como Nueva York a recuperarse más rápido de fuertes lluvias e inundaciones",
-    "it": "Piccole soluzioni aiutano città come New York a riprendersi più velocemente da forti piogge e inondazioni",
-    "zh": "小修复可帮助纽约等城市更快地从暴雨和洪水中恢复过来",
-    "fr": "De petites solutions aident des villes comme New York à se remettre plus rapidement des fortes pluies et des inondations",
-    "ar": "إصلاحات صغيرة تساعد مدن مثل نيويورك على التعافي بشكل أسرع من الأمطار الغزيرة والفيضانات",
-    "de": "Kleine Korrekturen helfen Städten wie New York, sich schneller von starken Regenfällen und Überschwemmungen zu erholen",
-    "el": "Μικρές διορθώσεις που βοηθούν πόλεις όπως η Νέα Υόρκη να ανακάμψουν πιο γρήγορα από τις έντονες βροχοπτώσεις και τις πλημμύρες"
    }
   },
   {
