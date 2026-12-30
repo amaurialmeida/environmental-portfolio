@@ -1,26 +1,149 @@
 {
- "updated": "2026-12-30T06:14:28.427852+00:00",
+ "updated": "2026-12-30T14:18:02.841345+00:00",
  "items": [
   {
    "source": "BBC",
-   "title": "'The space mission that's kept me awake at night'",
-   "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-30T06:05:25+00:00",
-   "t": {}
+   "title": "Butterfly numbers booming in an 'unlikely spot'",
+   "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T14:14:11+00:00",
+   "t": {
+    "pt": "Números de borboletas crescendo em um ‘local improvável’",
+    "es": "El número de mariposas está en auge en un \"lugar improbable\"",
+    "it": "Numeri di farfalle in forte espansione in un “luogo improbabile”",
+    "zh": "蝴蝶数量在“不太可能的地方”蓬勃发展",
+    "fr": "Le nombre de papillons explose dans un « endroit improbable »",
+    "ar": "أعداد الفراشات تزدهر في \"مكان غير محتمل\"",
+    "de": "Schmetterlingszahlen boomen an „unwahrscheinlicher Stelle“",
+    "el": "Οι αριθμοί των πεταλούδων ανεβαίνουν σε ένα «απίθανο σημείο»"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Record sightings, fatal attacks, brutal culls: why 2026 was the year of the bear",
+   "url": "https://www.theguardian.com/environment/2026/dec/30/attacks-culls-sightings-2026-year-of-the-bear-aoe",
+   "date": "2026-12-30T13:00:21+00:00",
+   "t": {
+    "pt": "Avistamentos recordes, ataques fatais, abates brutais: por que 2026 foi o ano do urso",
+    "es": "Avistamientos récord, ataques fatales, sacrificios brutales: por qué 2026 fue el año del oso",
+    "it": "Avvistamenti record, attacchi mortali, abbattimenti brutali: perché il 2026 è stato l'anno dell'orso",
+    "zh": "创纪录的目击事件、致命袭击、残酷扑杀：为什么 2026 年是熊年",
+    "fr": "Observations records, attaques mortelles, abattages brutaux : pourquoi 2026 a été l'année de l'ours",
+    "ar": "مشاهدات قياسية، وهجمات مميتة، وعمليات إعدام وحشية: لماذا كان عام 2026 عام الدب؟",
+    "de": "Rekordsichtungen, tödliche Angriffe, brutale Tötungen: Warum 2026 das Jahr des Bären war",
+    "el": "Ρεκόρ θεάσεις, θανατηφόρες επιθέσεις, βάναυσες θανατώσεις: γιατί το 2026 ήταν η χρονιά της αρκούδας"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T12:01:59+00:00",
+   "t": {
+    "pt": "Seis mortos durante a tempestade na Costa Leste dos EUA enquanto a Costa Oeste se prepara para a própria perturbação",
+    "es": "Seis muertos durante tormenta en la costa este de EE. UU. mientras la costa oeste se prepara para su propia perturbación",
+    "it": "Sei morti durante la tempesta sulla costa orientale degli Stati Uniti mentre la costa occidentale si prepara al disastro",
+    "zh": "美国东海岸风暴造成六人死亡，西海岸准备迎接自身的破坏",
+    "fr": "Six morts lors d'une tempête sur la côte Est des États-Unis alors que la côte Ouest se prépare à ses propres perturbations",
+    "ar": "ستة قتلى خلال عاصفة الساحل الشرقي للولايات المتحدة بينما يستعد الساحل الغربي للاضطراب",
+    "de": "Sechs Tote bei Sturm an der US-Ostküste, während die Westküste sich auf eigene Störungen vorbereitet",
+    "el": "Έξι νεκροί κατά τη διάρκεια της καταιγίδας στην Ανατολική Ακτή των ΗΠΑ, καθώς η Δυτική Ακτή προετοιμάζεται για δική της αναστάτωση"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Giant hailstones pelt Argentina during severe storm",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
+   "date": "2026-12-30T11:59:18+00:00",
+   "t": {
+    "pt": "Pedras de granizo gigantescas atingem a Argentina durante forte tempestade",
+    "es": "Granizo gigante azota Argentina durante fuerte tormenta",
+    "it": "Chicchi di grandine gigante colpiscono l'Argentina durante una forte tempesta",
+    "zh": "暴风雨中巨型冰雹袭击阿根廷",
+    "fr": "Des grêlons géants frappent l'Argentine lors d'une violente tempête",
+    "ar": "حبات البرد العملاقة تضرب الأرجنتين خلال عاصفة شديدة",
+    "de": "Riesige Hagelkörner prasseln während eines schweren Sturms auf Argentinien ein",
+    "el": "Γιγαντιαία χαλάζι πλήττουν την Αργεντινή κατά τη διάρκεια σφοδρής καταιγίδας"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "New woodland on course for half a million trees",
+   "url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T10:19:59+00:00",
+   "t": {
+    "pt": "Nova floresta a caminho de meio milhão de árvores",
+    "es": "Nuevo bosque en camino de medio millón de árboles",
+    "it": "Nuovi boschi in corsa per mezzo milione di alberi",
+    "zh": "新林地将种植 50 万棵树",
+    "fr": "Une nouvelle forêt en route pour un demi-million d’arbres",
+    "ar": "غابة جديدة في طريقها لزراعة نصف مليون شجرة",
+    "de": "Neue Wälder auf dem Weg zu einer halben Million Bäumen",
+    "el": "Νέο δάσος σε πορεία για μισό εκατομμύριο δέντρα"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+   "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
+   "date": "2026-12-30T09:16:55+00:00",
+   "t": {
+    "pt": "ONU alerta que fortes chuvas pioram a crise em Gaza enquanto tendas inundam pelo segundo dia",
+    "es": "La ONU advierte que las fuertes lluvias empeorarán la crisis de Gaza mientras las tiendas de campaña se inundan por segundo día",
+    "it": "Le Nazioni Unite avvertono che forti piogge peggioreranno la crisi di Gaza con le tende allagate per il secondo giorno",
+    "zh": "联合国警告大雨加剧加沙危机，帐篷连续第二天被淹",
+    "fr": "L'ONU prévient que les fortes pluies aggravent la crise à Gaza alors que les tentes sont inondées pour le deuxième jour",
+    "ar": "الأمم المتحدة تحذر من تفاقم الأمطار الغزيرة أزمة غزة مع فيضانات الخيام لليوم الثاني",
+    "de": "UN warnt davor, dass starker Regen die Gaza-Krise verschlimmert, da Zelte am zweiten Tag überschwemmt werden",
+    "el": "Ο ΟΗΕ προειδοποιεί ότι η έντονη βροχόπτωση επιδεινώνει την κρίση στη Γάζα καθώς οι σκηνές πλημμυρίζουν για δεύτερη ημέρα"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+   "date": "2026-12-30T08:00:15+00:00",
+   "t": {
+    "pt": "Se 2026 foi o ano de uma vida perigosa, 2027 parece uma escolha direta entre expansão e queda | Larry Elliott",
+    "es": "Si 2026 fue el año de vivir peligrosamente, 2027 parece una elección directa entre auge y caída | Larry Elliott",
+    "it": "Se il 2026 è stato l’anno in cui si è vissuto pericolosamente, il 2027 sembra una scelta diretta tra boom e crisi | Larry Elliot",
+    "zh": "如果说 2026 年是危险生活的一年，那么 2027 年看起来就是繁荣与萧条之间的直接选择 |拉里·埃利奥特",
+    "fr": "Si 2026 a été l’année de la vie dangereuse, 2027 s’annonce comme un choix direct entre le boom et la récession | Larry Elliott",
+    "ar": "إذا كان عام 2026 هو عام الحياة الخطرة، فإن عام 2027 يبدو وكأنه خيار مباشر بين الازدهار والكساد | لاري إليوت",
+    "de": "Wenn 2026 das Jahr des gefährlichen Lebens war, scheint 2027 eine direkte Wahl zwischen Boom und Pleite zu sein | Larry Elliott",
+    "el": "Αν το 2026 ήταν η χρονιά της επικίνδυνης ζωής, το 2027 μοιάζει με μια ευθεία επιλογή μεταξύ άνθησης και κατάρρευσης | Λάρι Έλιοτ"
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
    "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
-   "date": "2026-12-30T04:36:50+00:00",
-   "t": {}
+   "date": "2026-12-30T07:41:27+00:00",
+   "t": {
+    "pt": "Sydney está sufocando antes da mudança legal, já que o BoM prevê um clima frio de 'jaqueta' para muitos na véspera de Ano Novo",
+    "es": "Sydney se sofoca antes del cambio frío mientras BoM pronostica un clima frío de \"chaqueta\" para muchos en la víspera de Año Nuevo",
+    "it": "Sydney è soffocata in vista di cambiamenti freddi mentre la BoM prevede tempo freddo per molti alla vigilia di Capodanno",
+    "zh": "悉尼将迎来凉爽变化，BoM 预测除夕夜许多人将迎来寒冷的“夹克”天气",
+    "fr": "Sydney s'étouffe à l'approche d'un changement cool alors que la BoM prévoit un temps froid pour beaucoup le soir du Nouvel An.",
+    "ar": "سيدني تتعرق بشدة قبل التغيير البارد حيث يتوقع بنك إنجلترا طقسًا باردًا للكثيرين عشية رأس السنة الجديدة",
+    "de": "Sydney schwitzt vor kühlem Wandel, da BoM für viele kühles „Jacken“-Wetter für Silvester vorhersagt",
+    "el": "Το Σίδνεϊ κατακλύζεται εν όψει της δροσερής αλλαγής καθώς η BoM προβλέπει ψυχρός καιρός με «τζάκετ» για πολλούς την παραμονή της Πρωτοχρονιάς"
+   }
   },
   {
    "source": "BBC",
-   "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
-   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-30T02:28:36+00:00",
-   "t": {}
+   "title": "How raising cows taught city school kids about their food",
+   "url": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T07:25:07+00:00",
+   "t": {
+    "pt": "Como criar vacas ensinou crianças de escolas municipais sobre sua alimentação",
+    "es": "Cómo la cría de vacas enseñó a los niños de las escuelas de la ciudad sobre su alimentación",
+    "it": "Come l'allevamento delle mucche ha insegnato ai bambini delle scuole cittadine come mangiare",
+    "zh": "饲养奶牛如何教会城市学校的孩子们关于食物的知识",
+    "fr": "Comment élever des vaches a appris aux écoliers de la ville à connaître leur alimentation",
+    "ar": "كيف علمت تربية الأبقار أطفال المدارس في المدينة عن طعامهم",
+    "de": "Wie die Aufzucht von Kühen Stadtschulkindern etwas über ihre Ernährung beibrachte",
+    "el": "Πώς η εκτροφή αγελάδων δίδαξε τα παιδιά του σχολείου της πόλης για το φαγητό τους"
+   }
   },
   {
    "source": "NPR",
@@ -71,22 +194,6 @@
    }
   },
   {
-   "source": "BBC",
-   "title": "Flooding and power outages as storms hit US coasts",
-   "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-29T18:15:14+00:00",
-   "t": {
-    "pt": "Inundações e cortes de energia enquanto tempestades atingem a costa dos EUA",
-    "es": "Inundaciones y cortes de energía mientras las tormentas azotan las costas de EE. UU.",
-    "it": "Inondazioni e interruzioni di corrente mentre le tempeste colpiscono le coste degli Stati Uniti",
-    "zh": "风暴袭击美国海岸引发洪水和停电",
-    "fr": "Inondations et pannes de courant alors que les tempêtes frappent les côtes américaines",
-    "ar": "فيضانات وانقطاع التيار الكهربائي بسبب العواصف التي ضربت السواحل الأمريكية",
-    "de": "Überschwemmungen und Stromausfälle, während Stürme die Küsten der USA heimsuchen",
-    "el": "Πλημμύρες και διακοπές ρεύματος καθώς καταιγίδες έπληξαν τις ακτές των ΗΠΑ"
-   }
-  },
-  {
    "source": "GUARDIAN",
    "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
    "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
@@ -103,29 +210,6 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations",
-   "url": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
-   "date": "2026-12-29T15:40:13+00:00",
-   "t": {}
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Three petrochemical companies produce ‘staggering concentration of toxic pollution’",
-   "url": "https://www.theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
-   "date": "2026-12-29T14:37:50+00:00",
-   "t": {
-    "pt": "Três empresas petroquímicas produzem ‘concentração impressionante de poluição tóxica’",
-    "es": "Tres empresas petroquímicas producen una “asombrosa concentración de contaminación tóxica”",
-    "it": "Tre aziende petrolchimiche producono “concentrazioni sconcertanti di inquinamento tossico”",
-    "zh": "三大石化企业产生“有毒污染物浓度惊人”",
-    "fr": "Trois entreprises pétrochimiques produisent une « concentration stupéfiante de pollution toxique »",
-    "ar": "ثلاث شركات بتروكيماوية تنتج \"تركيزات مذهلة من التلوث السام\"",
-    "de": "Drei petrochemische Unternehmen produzieren „erstaunliche Konzentration giftiger Schadstoffe“",
-    "el": "Τρεις πετροχημικές εταιρείες παράγουν «εκπληκτική συγκέντρωση τοξικής ρύπανσης»"
-   }
-  },
-  {
    "source": "NYTIMES",
    "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
    "url": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
@@ -139,38 +223,6 @@
     "ar": "5 بصيص من الأمل في عام كئيب بالنسبة للمناخ",
     "de": "5 Hoffnungsschimmer in einem düsteren, düsteren Jahr für das Klima",
     "el": "5 ακτίνες ελπίδας σε μια καταστροφική, ζοφερή χρονιά για το κλίμα"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Wildlife shelter to honour farmer",
-   "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-29T08:11:52+00:00",
-   "t": {
-    "pt": "Abrigo de vida selvagem em homenagem a agricultor",
-    "es": "Refugio de vida silvestre en honor a los agricultores",
-    "it": "Rifugio per la fauna selvatica in onore dell'agricoltore",
-    "zh": "野生动物收容所向农民致敬",
-    "fr": "Un refuge faunique en l'honneur d'un agriculteur",
-    "ar": "مأوى للحياة البرية لتكريم المزارعين",
-    "de": "Wildschutzgebiet zu Ehren des Bauern",
-    "el": "Καταφύγιο άγριας ζωής για να τιμήσει τον αγρότη"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "US: Powerful storm kills several people on East Coast",
-   "url": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-29T03:53:00+00:00",
-   "t": {
-    "pt": "EUA: Forte tempestade mata várias pessoas na Costa Leste",
-    "es": "EE.UU.: Una poderosa tormenta mata a varias personas en la costa este",
-    "it": "Stati Uniti: una potente tempesta uccide diverse persone sulla costa orientale",
-    "zh": "美国：强大风暴造成东海岸多人死亡",
-    "fr": "États-Unis : une puissante tempête fait plusieurs morts sur la côte Est",
-    "ar": "الولايات المتحدة: عاصفة قوية تقتل عدة أشخاص على الساحل الشرقي",
-    "de": "USA: Ein heftiger Sturm tötet mehrere Menschen an der Ostküste",
-    "el": "ΗΠΑ: Ισχυρή καταιγίδα σκοτώνει αρκετούς ανθρώπους στην ανατολική ακτή"
    }
   },
   {
