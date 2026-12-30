@@ -1,21 +1,26 @@
 {
- "updated": "2026-12-29T23:32:18.488548+00:00",
+ "updated": "2026-12-30T06:14:28.427852+00:00",
  "items": [
   {
    "source": "BBC",
-   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+   "title": "'The space mission that's kept me awake at night'",
+   "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T06:05:25+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
+   "date": "2026-12-30T04:36:50+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-29T22:06:58+00:00",
-   "t": {
-    "pt": "Quatro mortos após tempestades no nordeste dos EUA enquanto a Costa Oeste se prepara para um clima mais severo",
-    "es": "Cuatro muertos tras tormentas en el noreste de EE. UU. mientras la costa oeste se prepara para un clima más severo",
-    "it": "Quattro morti dopo le tempeste nel nord-est degli Stati Uniti mentre la costa occidentale si prepara a condizioni meteorologiche più severe",
-    "zh": "美国东北部暴风雨造成四人死亡，西海岸准备迎接更恶劣的天气",
-    "fr": "Quatre morts après des tempêtes dans le nord-est des États-Unis alors que la côte ouest se prépare à des conditions météorologiques plus violentes",
-    "ar": "قتل أربعة أشخاص بعد عواصف في شمال شرق الولايات المتحدة بينما يستعد الساحل الغربي لطقس أكثر قسوة",
-    "de": "Vier Tote nach Stürmen im Nordosten der USA, während sich die Westküste auf schlimmeres Wetter vorbereitet",
-    "el": "Τέσσερις νεκροί μετά από καταιγίδες στις βορειοανατολικές ΗΠΑ, καθώς η Δυτική Ακτή προετοιμάζεται για πιο έντονα καιρικά φαινόμενα"
-   }
+   "date": "2026-12-30T02:28:36+00:00",
+   "t": {}
   },
   {
    "source": "NPR",
@@ -99,6 +104,13 @@
   },
   {
    "source": "GUARDIAN",
+   "title": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations",
+   "url": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
+   "date": "2026-12-29T15:40:13+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
    "title": "Three petrochemical companies produce ‘staggering concentration of toxic pollution’",
    "url": "https://www.theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
    "date": "2026-12-29T14:37:50+00:00",
@@ -111,22 +123,6 @@
     "ar": "ثلاث شركات بتروكيماوية تنتج \"تركيزات مذهلة من التلوث السام\"",
     "de": "Drei petrochemische Unternehmen produzieren „erstaunliche Konzentration giftiger Schadstoffe“",
     "el": "Τρεις πετροχημικές εταιρείες παράγουν «εκπληκτική συγκέντρωση τοξικής ρύπανσης»"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "UK electric car charger rollout slows for second year in a row",
-   "url": "https://www.theguardian.com/environment/2026/dec/29/uk-electric-car-charger-rollout-ev-sales-targets",
-   "date": "2026-12-29T14:00:53+00:00",
-   "t": {
-    "pt": "Lançamento de carregadores para carros elétricos no Reino Unido desacelera pelo segundo ano consecutivo",
-    "es": "El lanzamiento de cargadores para automóviles eléctricos en el Reino Unido se desacelera por segundo año consecutivo",
-    "it": "Il lancio dei caricabatterie per auto elettriche nel Regno Unito rallenta per il secondo anno consecutivo",
-    "zh": "英国电动汽车充电器的推出连续第二年放缓",
-    "fr": "Le déploiement des chargeurs de voitures électriques au Royaume-Uni ralentit pour la deuxième année consécutive",
-    "ar": "يتباطأ طرح شاحن السيارة الكهربائية في المملكة المتحدة للسنة الثانية على التوالي",
-    "de": "Die Einführung von Ladegeräten für Elektroautos in Großbritannien verlangsamt sich zum zweiten Mal in Folge",
-    "el": "Η κυκλοφορία φορτιστή ηλεκτρικών αυτοκινήτων στο Ηνωμένο Βασίλειο επιβραδύνεται για δεύτερη συνεχή χρονιά"
    }
   },
   {
@@ -146,22 +142,6 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "How owls became the latest social media scandal: ‘They make people lose their reason’",
-   "url": "https://www.theguardian.com/environment/2026/dec/29/owls-latest-social-media-scandal",
-   "date": "2026-12-29T12:41:20+00:00",
-   "t": {
-    "pt": "Como as corujas se tornaram o último escândalo nas redes sociais: ‘Elas fazem as pessoas perderem a razão’",
-    "es": "Cómo los búhos se convirtieron en el último escándalo de las redes sociales: “Hacen que la gente pierda la razón”",
-    "it": "Come i gufi sono diventati l’ultimo scandalo sui social media: “Fanno perdere la ragione”",
-    "zh": "猫头鹰如何成为最新的社交媒体丑闻：“它们让人们失去理智”",
-    "fr": "Comment les hiboux sont devenus le dernier scandale sur les réseaux sociaux : « Ils font perdre la raison aux gens »",
-    "ar": "كيف أصبحت البوم أحدث فضيحة على وسائل التواصل الاجتماعي: \"إنها تجعل الناس يفقدون عقلهم\"",
-    "de": "Wie Eulen zum neuesten Social-Media-Skandal wurden: „Sie bringen Menschen dazu, ihren Verstand zu verlieren“",
-    "el": "Πώς οι κουκουβάγιες έγιναν το τελευταίο σκάνδαλο στα social media: «Κάνουν τους ανθρώπους να χάνουν τη λογική τους»"
-   }
-  },
-  {
    "source": "BBC",
    "title": "Wildlife shelter to honour farmer",
    "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
@@ -175,22 +155,6 @@
     "ar": "مأوى للحياة البرية لتكريم المزارعين",
     "de": "Wildschutzgebiet zu Ehren des Bauern",
     "el": "Καταφύγιο άγριας ζωής για να τιμήσει τον αγρότη"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "'Fireball' meteor shower to end the year and start 2027",
-   "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-29T07:06:39+00:00",
-   "t": {
-    "pt": "Chuva de meteoros ‘bola de fogo’ terminará o ano e começará 2027",
-    "es": "Lluvia de meteoritos 'bola de fuego' terminará el año y comenzará 2027",
-    "it": "Una pioggia di meteoriti “palla di fuoco” finirà l’anno e inizierà il 2027",
-    "zh": "“火球”流星雨将于今年结束并于 2027 年开始",
-    "fr": "Une pluie de météores « boule de feu » clôturera l’année et débutera 2027",
-    "ar": "زخات شهب \"كرة نارية\" تنتهي العام وتبدأ عام 2027",
-    "de": "„Feuerball“-Meteorschauer soll das Jahr beenden und 2027 beginnen",
-    "el": "Βροχή μετεωριτών «Fireball» για το τέλος του έτους και την έναρξη του 2027"
    }
   },
   {
