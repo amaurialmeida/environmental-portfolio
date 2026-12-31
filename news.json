@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-30T21:18:49.152534+00:00",
+ "updated": "2026-12-31T02:38:00.363551+00:00",
  "items": [
+  {
+   "source": "BBC",
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T02:19:56+00:00",
+   "t": {
+    "pt": "Desfile das Rosas da Califórnia adiado pela primeira vez devido a tempestade implacável",
+    "es": "El Desfile de las Rosas de California se pospone por primera vez debido a una tormenta implacable",
+    "it": "La Rose Parade in California è stata rinviata per la prima volta a causa di una tempesta implacabile",
+    "zh": "加州玫瑰花车游行因无情风暴首次推迟",
+    "fr": "La Rose Parade de Californie reportée pour la première fois en raison d'une tempête incessante",
+    "ar": "تم تأجيل عرض Rose Parade في كاليفورنيا للمرة الأولى على الإطلاق بسبب عاصفة لا هوادة فيها",
+    "de": "Die Rosenparade in Kalifornien wurde zum ersten Mal wegen unerbittlichen Sturms verschoben",
+    "el": "Η παρέλαση των τριαντάφυλλων στην Καλιφόρνια αναβλήθηκε για πρώτη φορά λόγω ανηλεούς καταιγίδας"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "California hit with record breaking storm, impacting millions",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+   "date": "2026-12-31T00:30:02+00:00",
+   "t": {
+    "pt": "Califórnia atingida por tempestade recorde, impactando milhões",
+    "es": "California azotada por una tormenta récord que afecta a millones",
+    "it": "La California è stata colpita da una tempesta da record, che ha colpito milioni di persone",
+    "zh": "加州遭遇破纪录风暴，影响数百万人",
+    "fr": "La Californie frappée par une tempête record, affectant des millions de personnes",
+    "ar": "ضربت ولاية كاليفورنيا عاصفة قياسية، مما أثر على الملايين",
+    "de": "Kalifornien wurde von einem rekordverdächtigen Sturm heimgesucht, der Millionen Menschen in Mitleidenschaft zog",
+    "el": "Η Καλιφόρνια χτυπήθηκε από καταιγίδα που έσπασε ρεκόρ, επηρεάζοντας εκατομμύρια"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+   "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T00:10:50+00:00",
+   "t": {
+    "pt": "Caminho costeiro recorde da Inglaterra enfrentando redirecionamento em batalha com o mar",
+    "es": "La ruta costera sin precedentes de Inglaterra se enfrenta a un desvío en la batalla contra el mar",
+    "it": "Il percorso costiero da record dell'Inghilterra deve affrontare una deviazione in battaglia con il mare",
+    "zh": "英格兰破纪录的沿海道路在与大海的战斗中面临改道",
+    "fr": "Le sentier côtier record d'Angleterre risque d'être dévié dans la bataille contre la mer",
+    "ar": "يواجه المسار الساحلي الذي حطم الأرقام القياسية في إنجلترا تغيير المسار في معركة مع البحر",
+    "de": "Englands rekordverdächtiger Küstenweg wird im Kampf mit dem Meer umgeleitet",
+    "el": "Το παραλιακό μονοπάτι της Αγγλίας που σπάει ρεκόρ που αντιμετωπίζει αλλαγή διαδρομής στη μάχη με τη θάλασσα"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+   "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T21:31:57+00:00",
+   "t": {
+    "pt": "Forte tempestade atinge a Califórnia, inundando ruas e submergindo veículos",
+    "es": "Poderosa tormenta azota California, inundando calles y sumergiendo vehículos",
+    "it": "Una potente tempesta si abbatte sulla California, allagando strade e sommergendo veicoli",
+    "zh": "强大风暴袭击加州，街道被淹，车辆被淹没",
+    "fr": "Une puissante tempête frappe la Californie, inondant les rues et submergeant les véhicules",
+    "ar": "عاصفة قوية تضرب ولاية كاليفورنيا، مما يؤدي إلى إغراق الشوارع وإغراق المركبات",
+    "de": "Ein heftiger Sturm fegt über Kalifornien hinweg, überschwemmt Straßen und setzt Fahrzeuge unter Wasser",
+    "el": "Ισχυρή καταιγίδα πλήττει την Καλιφόρνια, πλημμυρίζοντας δρόμους και βυθίζοντας οχήματα"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Trump Administration Reinstates Mining Leases Near Boundary Waters Canoe Area",
+   "url": "https://www.nytimes.com/2026/12/30/climate/mining-leases-minnesota-boundary-waters.html",
+   "date": "2026-12-30T21:18:40+00:00",
+   "t": {
+    "pt": "Administração Trump restabelece arrendamentos de mineração perto da área de canoagem de Boundary Waters",
+    "es": "La administración Trump restablece los arrendamientos mineros cerca del área de canoas de Boundary Waters",
+    "it": "L’amministrazione Trump ripristina i contratti di locazione mineraria vicino all’area di Boundary Waters Canoe",
+    "zh": "特朗普政府恢复边界水域独木舟区附近的采矿租约",
+    "fr": "L’administration Trump rétablit les baux miniers près de la zone de canotage des eaux limitrophes",
+    "ar": "إدارة ترامب تعيد عقود إيجار التعدين بالقرب من منطقة زورق المياه الحدودية",
+    "de": "Die Trump-Administration setzt Bergbaupachtverträge in der Nähe des Kanugebiets Boundary Waters wieder in Kraft",
+    "el": "Η διοίκηση Trump επαναφέρει τις μισθώσεις εξόρυξης για κανό Near Boundary Waters"
+   }
+  },
   {
    "source": "NYTIMES",
    "title": "A Heater Hanging in Your Window? Plug-in Heat Pumps Hit the Market",
@@ -31,22 +111,6 @@
     "ar": "ترتفع درجات الحرارة العالمية مرة أخرى مع تسبب ظاهرة النينيو في إحداث الفوضى",
     "de": "Die globalen Temperaturen steigen erneut, während der rekordverdächtige El Niño verheerende Schäden anrichtet",
     "el": "Οι παγκόσμιες θερμοκρασίες αυξάνονται και πάλι καθώς το Ελ Νίνιο σπέρνει τον όλεθρο"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-30T18:09:22+00:00",
-   "t": {
-    "pt": "Califórnia se recupera de outra tempestade de inverno enquanto o desfile de Ano Novo enfrenta incertezas",
-    "es": "California se recupera de otra tormenta invernal mientras el desfile de Año Nuevo enfrenta incertidumbre",
-    "it": "La California si riprende da un'altra tempesta invernale mentre la parata di Capodanno affronta l'incertezza",
-    "zh": "加州遭遇另一场冬季风暴，新年游行面临不确定性",
-    "fr": "La Californie est sous le choc d'une nouvelle tempête hivernale alors que le défilé du Nouvel An est confronté à l'incertitude",
-    "ar": "تعاني ولاية كاليفورنيا من عاصفة شتوية أخرى، حيث يواجه موكب العام الجديد حالة من عدم اليقين",
-    "de": "Kalifornien leidet unter einem weiteren Wintersturm, während die Neujahrsparade ungewiss ist",
-    "el": "Η Καλιφόρνια παρασύρεται από μια άλλη χειμερινή καταιγίδα καθώς η πρωτοχρονιάτικη παρέλαση αντιμετωπίζει αβεβαιότητα"
    }
   },
   {
@@ -130,38 +194,6 @@
    }
   },
   {
-   "source": "BBC",
-   "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-30T12:01:59+00:00",
-   "t": {
-    "pt": "Seis mortos durante a tempestade na Costa Leste dos EUA enquanto a Costa Oeste se prepara para a própria perturbação",
-    "es": "Seis muertos durante tormenta en la costa este de EE. UU. mientras la costa oeste se prepara para su propia perturbación",
-    "it": "Sei morti durante la tempesta sulla costa orientale degli Stati Uniti mentre la costa occidentale si prepara al disastro",
-    "zh": "美国东海岸风暴造成六人死亡，西海岸准备迎接自身的破坏",
-    "fr": "Six morts lors d'une tempête sur la côte Est des États-Unis alors que la côte Ouest se prépare à ses propres perturbations",
-    "ar": "ستة قتلى خلال عاصفة الساحل الشرقي للولايات المتحدة بينما يستعد الساحل الغربي للاضطراب",
-    "de": "Sechs Tote bei Sturm an der US-Ostküste, während die Westküste sich auf eigene Störungen vorbereitet",
-    "el": "Έξι νεκροί κατά τη διάρκεια της καταιγίδας στην Ανατολική Ακτή των ΗΠΑ, καθώς η Δυτική Ακτή προετοιμάζεται για δική της αναστάτωση"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "New woodland on course for half a million trees",
-   "url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-30T10:19:59+00:00",
-   "t": {
-    "pt": "Nova floresta a caminho de meio milhão de árvores",
-    "es": "Nuevo bosque en camino de medio millón de árboles",
-    "it": "Nuovi boschi in corsa per mezzo milione di alberi",
-    "zh": "新林地将种植 50 万棵树",
-    "fr": "Une nouvelle forêt en route pour un demi-million d’arbres",
-    "ar": "غابة جديدة في طريقها لزراعة نصف مليون شجرة",
-    "de": "Neue Wälder auf dem Weg zu einer halben Million Bäumen",
-    "el": "Νέο δάσος σε πορεία για μισό εκατομμύριο δέντρα"
-   }
-  },
-  {
    "source": "NPR",
    "title": "The planned development of new energy sources could harm rare Arizona desert wilderness",
    "url": "https://www.npr.org/2026/12/29/nx-s1-6089096/the-planned-development-of-new-energy-sources-could-harm-rare-arizona-desert-wilderness",
@@ -207,22 +239,6 @@
     "ar": "الأمم المتحدة، في مواجهة أزمة القيادة، على وشك أن تفقد صوتها العالي بشأن المناخ",
     "de": "Die Vereinten Nationen stehen vor einer Führungskrise und sind dabei, ihre lautstarke Stimme in Sachen Klima zu verlieren",
     "el": "Ο ΟΗΕ, που αντιμετωπίζει την κρίση ηγεσίας, πρόκειται να χάσει μια δυνατή φωνή για το κλίμα"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
-   "url": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
-   "date": "2026-12-29T13:35:23+00:00",
-   "t": {
-    "pt": "5 vislumbres de esperança num ano sombrio e sombrio para o clima",
-    "es": "Cinco destellos de esperanza en un año sombrío y sombrío para el clima",
-    "it": "5 barlumi di speranza in un anno triste e cupo per il clima",
-    "zh": "气候悲观的一年里的 5 条希望之光",
-    "fr": "5 lueurs d’espoir dans une année sombre et sombre pour le climat",
-    "ar": "5 بصيص من الأمل في عام كئيب بالنسبة للمناخ",
-    "de": "5 Hoffnungsschimmer in einem düsteren, düsteren Jahr für das Klima",
-    "el": "5 ακτίνες ελπίδας σε μια καταστροφική, ζοφερή χρονιά για το κλίμα"
    }
   },
   {
