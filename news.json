@@ -1,68 +1,164 @@
 {
- "updated": "2026-12-31T02:38:00.363551+00:00",
+ "updated": "2026-12-31T10:46:36.161377+00:00",
  "items": [
   {
    "source": "BBC",
-   "title": "California's Rose Parade postponed for first time ever over relentless storm",
-   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-31T02:19:56+00:00",
+   "title": "Dozens feared dead after avalanche buries Kashmir village",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T10:33:42+00:00",
    "t": {
-    "pt": "Desfile das Rosas da Califórnia adiado pela primeira vez devido a tempestade implacável",
-    "es": "El Desfile de las Rosas de California se pospone por primera vez debido a una tormenta implacable",
-    "it": "La Rose Parade in California è stata rinviata per la prima volta a causa di una tempesta implacabile",
-    "zh": "加州玫瑰花车游行因无情风暴首次推迟",
-    "fr": "La Rose Parade de Californie reportée pour la première fois en raison d'une tempête incessante",
-    "ar": "تم تأجيل عرض Rose Parade في كاليفورنيا للمرة الأولى على الإطلاق بسبب عاصفة لا هوادة فيها",
-    "de": "Die Rosenparade in Kalifornien wurde zum ersten Mal wegen unerbittlichen Sturms verschoben",
-    "el": "Η παρέλαση των τριαντάφυλλων στην Καλιφόρνια αναβλήθηκε για πρώτη φορά λόγω ανηλεούς καταιγίδας"
+    "pt": "Dezenas temem-se de mortos após avalanche enterrar vilarejo na Caxemira",
+    "es": "Se teme que decenas de personas hayan muerto después de que una avalancha enterrara una aldea en Cachemira",
+    "it": "Si temono decine di morti dopo che una valanga ha seppellito un villaggio nel Kashmir",
+    "zh": "雪崩掩埋克什米尔村庄后数十人死亡",
+    "fr": "Des dizaines de morts après qu'une avalanche ait enseveli un village du Cachemire",
+    "ar": "مخاوف من مقتل العشرات بعد أن دفن انهيار جليدي قرية في كشمير",
+    "de": "Dutzende Tote befürchtet, nachdem Lawine Kaschmir-Dorf verschüttet hat",
+    "el": "Φοβούνται δεκάδες νεκροί μετά από χιονοστιβάδα που έθαψε το χωριό του Κασμίρ"
    }
   },
   {
-   "source": "AL JAZEERA",
-   "title": "California hit with record breaking storm, impacting millions",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
-   "date": "2026-12-31T00:30:02+00:00",
+   "source": "NYTIMES",
+   "title": "A Month’s Rain in a Few Days: What to Know About California’s Storm",
+   "url": "https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html",
+   "date": "2026-12-31T10:01:45+00:00",
    "t": {
-    "pt": "Califórnia atingida por tempestade recorde, impactando milhões",
-    "es": "California azotada por una tormenta récord que afecta a millones",
-    "it": "La California è stata colpita da una tempesta da record, che ha colpito milioni di persone",
-    "zh": "加州遭遇破纪录风暴，影响数百万人",
-    "fr": "La Californie frappée par une tempête record, affectant des millions de personnes",
-    "ar": "ضربت ولاية كاليفورنيا عاصفة قياسية، مما أثر على الملايين",
-    "de": "Kalifornien wurde von einem rekordverdächtigen Sturm heimgesucht, der Millionen Menschen in Mitleidenschaft zog",
-    "el": "Η Καλιφόρνια χτυπήθηκε από καταιγίδα που έσπασε ρεκόρ, επηρεάζοντας εκατομμύρια"
+    "pt": "Chuva de um mês em poucos dias: o que saber sobre a tempestade na Califórnia",
+    "es": "Un mes de lluvia en unos pocos días: lo que hay que saber sobre la tormenta de California",
+    "it": "Un mese di pioggia in pochi giorni: cosa sapere sulla tempesta in California",
+    "zh": "几天之内就下一个月的雨：关于加州风暴的了解",
+    "fr": "Un mois de pluie en quelques jours : ce qu’il faut savoir sur la tempête californienne",
+    "ar": "أمطار شهر في أيام قليلة: ما يجب معرفته عن عاصفة كاليفورنيا",
+    "de": "Ein Monat Regen in wenigen Tagen: Was Sie über den Sturm in Kalifornien wissen sollten",
+    "el": "Ένας μήνας βροχή σε λίγες μέρες: Τι πρέπει να γνωρίζετε για την καταιγίδα της Καλιφόρνια"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
+   "url": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
+   "date": "2026-12-31T10:00:48+00:00",
+   "t": {
+    "pt": "GPS bloqueado, prisões e mergulhos cancelados: como a guerra Rússia-Ucrânia está interferindo no trabalho científico no mar",
+    "es": "GPS bloqueado, detenciones y inmersiones canceladas: cómo la guerra Rusia-Ucrania interfiere con el trabajo científico en el mar",
+    "it": "GPS bloccato, arresti e immersioni cancellate: come la guerra Russia-Ucraina interferisce con il lavoro scientifico in mare",
+    "zh": "GPS 被屏蔽、逮捕和潜水取消：俄罗斯-乌克兰战争如何干扰海上科学工作",
+    "fr": "GPS bloqués, arrestations et plongées annulées : comment la guerre russo-ukrainienne perturbe les travaux scientifiques en mer",
+    "ar": "نظام تحديد المواقع المحظور والاعتقالات وإلغاء عمليات الغوص: كيف تتداخل الحرب الروسية الأوكرانية مع العمل العلمي في البحر",
+    "de": "Blockiertes GPS, Verhaftungen und abgesagte Tauchgänge: Wie der Krieg zwischen Russland und der Ukraine die wissenschaftliche Arbeit auf See beeinträchtigt",
+    "el": "Αποκλεισμένο GPS, συλλήψεις και ακυρωμένες καταδύσεις: πώς ο πόλεμος Ρωσίας-Ουκρανίας παρεμβαίνει στην επιστημονική εργασία στη θάλασσα"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Wildcats breed in English countryside for first time in more than a century",
+   "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+   "date": "2026-12-31T07:00:45+00:00",
+   "t": {
+    "pt": "Gatos selvagens se reproduzem no interior da Inglaterra pela primeira vez em mais de um século",
+    "es": "Los gatos monteses se reproducen en la campiña inglesa por primera vez en más de un siglo",
+    "it": "I gatti selvatici si riproducono nella campagna inglese per la prima volta dopo più di un secolo",
+    "zh": "野猫一个多世纪以来首次在英国乡村繁殖",
+    "fr": "Des chats sauvages se reproduisent dans la campagne anglaise pour la première fois depuis plus d'un siècle",
+    "ar": "تتكاثر القطط البرية في الريف الإنجليزي لأول مرة منذ أكثر من قرن",
+    "de": "Zum ersten Mal seit mehr als einem Jahrhundert brüten Wildkatzen auf dem Land in England",
+    "el": "Οι αγριόγατες αναπαράγονται στην αγγλική ύπαιθρο για πρώτη φορά μετά από περισσότερο από έναν αιώνα"
    }
   },
   {
    "source": "BBC",
-   "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-   "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-31T00:10:50+00:00",
+   "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T06:52:41+00:00",
    "t": {
-    "pt": "Caminho costeiro recorde da Inglaterra enfrentando redirecionamento em batalha com o mar",
-    "es": "La ruta costera sin precedentes de Inglaterra se enfrenta a un desvío en la batalla contra el mar",
-    "it": "Il percorso costiero da record dell'Inghilterra deve affrontare una deviazione in battaglia con il mare",
-    "zh": "英格兰破纪录的沿海道路在与大海的战斗中面临改道",
-    "fr": "Le sentier côtier record d'Angleterre risque d'être dévié dans la bataille contre la mer",
-    "ar": "يواجه المسار الساحلي الذي حطم الأرقام القياسية في إنجلترا تغيير المسار في معركة مع البحر",
-    "de": "Englands rekordverdächtiger Küstenweg wird im Kampf mit dem Meer umgeleitet",
-    "el": "Το παραλιακό μονοπάτι της Αγγλίας που σπάει ρεκόρ που αντιμετωπίζει αλλαγή διαδρομής στη μάχη με τη θάλασσα"
+    "pt": "Recorde de chuvas e ondas de calor no verão, clima da NI em 2026",
+    "es": "Lluvias récord y olas de calor de verano, el clima de NI en 2026",
+    "it": "Precipitazioni record e ondate di caldo estivo, il tempo di NI nel 2026",
+    "zh": "2026 年 NI 的天气将出现创纪录的降雨量和夏季热浪",
+    "fr": "Pluviométrie record et vagues de chaleur estivales, météo de NI en 2026",
+    "ar": "سجل هطول الأمطار وموجات الحرارة الصيفية، طقس NI في عام 2026",
+    "de": "Rekordniederschläge und sommerliche Hitzewellen, das Wetter in NI im Jahr 2026",
+    "el": "Ρεκόρ βροχοπτώσεων και καλοκαιρινοί καύσωνες, ο καιρός του NI το 2026"
+   }
+  },
+  {
+   "source": "DW",
+   "title": "California storm forces historic Rose Parade postponement",
+   "url": "https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf",
+   "date": "2026-12-31T06:20:00+00:00",
+   "t": {
+    "pt": "Tempestade na Califórnia força adiamento histórico da Rose Parade",
+    "es": "Tormenta en California obliga a aplazar el histórico Desfile de las Rosas",
+    "it": "La tempesta in California costringe la storica Rose Parade a rinviare",
+    "zh": "加州风暴迫使历史性的玫瑰花车游行推迟",
+    "fr": "La tempête californienne force le report historique de la Rose Parade",
+    "ar": "عاصفة كاليفورنيا تفرض تأجيلًا تاريخيًا لـ Rose Parade",
+    "de": "Der Sturm in Kalifornien erzwingt die historische Verschiebung der Rosenparade",
+    "el": "Η καταιγίδα στην Καλιφόρνια αναγκάζει την ιστορική αναβολή της Παρέλασης των Τριαντάφυλλων"
    }
   },
   {
    "source": "BBC",
-   "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
-   "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-30T21:31:57+00:00",
+   "title": "Astronaut wants to inspire more girls into space",
+   "url": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T06:14:43+00:00",
    "t": {
-    "pt": "Forte tempestade atinge a Califórnia, inundando ruas e submergindo veículos",
-    "es": "Poderosa tormenta azota California, inundando calles y sumergiendo vehículos",
-    "it": "Una potente tempesta si abbatte sulla California, allagando strade e sommergendo veicoli",
-    "zh": "强大风暴袭击加州，街道被淹，车辆被淹没",
-    "fr": "Une puissante tempête frappe la Californie, inondant les rues et submergeant les véhicules",
-    "ar": "عاصفة قوية تضرب ولاية كاليفورنيا، مما يؤدي إلى إغراق الشوارع وإغراق المركبات",
-    "de": "Ein heftiger Sturm fegt über Kalifornien hinweg, überschwemmt Straßen und setzt Fahrzeuge unter Wasser",
-    "el": "Ισχυρή καταιγίδα πλήττει την Καλιφόρνια, πλημμυρίζοντας δρόμους και βυθίζοντας οχήματα"
+    "pt": "Astronauta quer inspirar mais meninas para o espaço",
+    "es": "Astronauta quiere inspirar a más niñas a viajar al espacio",
+    "it": "L'astronauta vuole ispirare più ragazze nello spazio",
+    "zh": "宇航员希望激励更多女孩进入太空",
+    "fr": "Un astronaute veut inciter davantage de filles à aller dans l'espace",
+    "ar": "يريد رائد الفضاء إلهام المزيد من الفتيات للذهاب إلى الفضاء",
+    "de": "Astronaut möchte mehr Mädchen für den Weltraum begeistern",
+    "el": "Ο αστροναύτης θέλει να εμπνεύσει περισσότερα κορίτσια στο διάστημα"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "What hit the headlines in Sussex this year?",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T06:13:34+00:00",
+   "t": {
+    "pt": "O que chegou às manchetes em Sussex este ano?",
+    "es": "¿Qué llegó a los titulares en Sussex este año?",
+    "it": "Cosa ha fatto notizia nel Sussex quest’anno?",
+    "zh": "今年苏塞克斯的头条新闻是什么？",
+    "fr": "Qu’est-ce qui a fait la une des journaux dans le Sussex cette année ?",
+    "ar": "ما الذي تصدر عناوين الأخبار في ساسكس هذا العام؟",
+    "de": "Was sorgte dieses Jahr in Sussex für Schlagzeilen?",
+    "el": "Τι έγινε πρωτοσέλιδο στο Σάσεξ φέτος;"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Rock dust could remove millions of tonnes of CO2 from UK every year",
+   "url": "https://www.theguardian.com/news/2026/dec/31/enhanced-rock-weathering-co2-carbon-capture",
+   "date": "2026-12-31T06:00:44+00:00",
+   "t": {
+    "pt": "Pó de rocha pode remover milhões de toneladas de CO2 do Reino Unido todos os anos",
+    "es": "El polvo de roca podría eliminar millones de toneladas de CO2 del Reino Unido cada año",
+    "it": "La polvere di roccia potrebbe rimuovere milioni di tonnellate di CO2 dal Regno Unito ogni anno",
+    "zh": "岩尘每年可以从英国清除数百万吨二氧化碳",
+    "fr": "La poussière de roche pourrait éliminer des millions de tonnes de CO2 du Royaume-Uni chaque année",
+    "ar": "يمكن للغبار الصخري أن يزيل ملايين الأطنان من ثاني أكسيد الكربون من المملكة المتحدة كل عام",
+    "de": "Gesteinsstaub könnte jedes Jahr Millionen Tonnen CO2 aus Großbritannien entfernen",
+    "el": "Η σκόνη βράχου θα μπορούσε να απομακρύνει εκατομμύρια τόνους CO2 από το Ηνωμένο Βασίλειο κάθε χρόνο"
+   }
+  },
+  {
+   "source": "NYTIMES",
+   "title": "Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.",
+   "url": "https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html",
+   "date": "2026-12-31T05:01:10+00:00",
+   "t": {
+    "pt": "Incêndios florestais eram raros nas Terras Altas da Escócia. Agora está carbonizado e assustado.",
+    "es": "Los incendios forestales eran raros en las tierras altas de Escocia. Ahora está carbonizado y asustado.",
+    "it": "Gli incendi erano rari nelle Highland scozzesi. Ora è carbonizzato e spaventato.",
+    "zh": "苏格兰高地野火罕见。现在它已经烧焦了，而且很害怕。",
+    "fr": "Les incendies de forêt étaient rares dans les Highlands d'Écosse. Maintenant, il est carbonisé et effrayé.",
+    "ar": "كانت حرائق الغابات نادرة في المرتفعات الاسكتلندية. الآن أصبح متفحمًا وخائفًا.",
+    "de": "Im schottischen Hochland kam es selten zu Waldbränden. Jetzt ist es verkohlt und hat Angst.",
+    "el": "Η πυρκαγιά ήταν σπάνια στα Χάιλαντ της Σκωτίας. Τώρα είναι απανθρακωμένο και φοβισμένο."
    }
   },
   {
@@ -114,22 +210,6 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
-   "url": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
-   "date": "2026-12-30T17:59:14+00:00",
-   "t": {
-    "pt": "Centenas de peixes-boi se refugiam do frio nas águas do parque estadual da Flórida",
-    "es": "Cientos de manatíes se refugian de la ola de frío en aguas de un parque estatal de Florida",
-    "it": "Centinaia di lamantini si rifugiano dal freddo nelle acque del parco statale della Florida",
-    "zh": "数百头海牛在佛罗里达州立公园水域躲避寒流",
-    "fr": "Des centaines de lamantins se réfugient contre la vague de froid dans les eaux du parc d'État de Floride",
-    "ar": "يلجأ المئات من خراف البحر من موجة البرد إلى مياه متنزه ولاية فلوريدا",
-    "de": "Hunderte Seekühe suchen Zuflucht vor der Kältewelle in den Gewässern des Florida State Park",
-    "el": "Εκατοντάδες λαγάνες βρίσκουν καταφύγιο από το κρύο στα νερά του κρατικού πάρκου της Φλόριντα"
-   }
-  },
-  {
    "source": "NPR",
    "title": "Greetings from Iraq's central marshes, where water is returning after drought",
    "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
@@ -146,54 +226,6 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "Sculpture exhibition draws on stranded whales to highlight polluted oceans",
-   "url": "https://www.theguardian.com/environment/2026/dec/30/sculpture-exhibition-stranded-whales-polluted-oceans",
-   "date": "2026-12-30T16:00:24+00:00",
-   "t": {
-    "pt": "Exposição de esculturas retrata baleias encalhadas para destacar oceanos poluídos",
-    "es": "Exposición de esculturas se basa en ballenas varadas para resaltar los océanos contaminados",
-    "it": "La mostra di sculture si ispira alle balene spiaggiate per evidenziare gli oceani inquinati",
-    "zh": "雕塑展览以搁浅的鲸鱼为主题，突出污染海洋",
-    "fr": "Une exposition de sculptures s'inspire des baleines échouées pour mettre en lumière les océans pollués",
-    "ar": "يعتمد معرض النحت على الحيتان العالقة لتسليط الضوء على المحيطات الملوثة",
-    "de": "Skulpturenausstellung greift auf gestrandete Wale zurück, um verschmutzte Ozeane hervorzuheben",
-    "el": "Η έκθεση γλυπτικής βασίζεται σε λανθάνουσες φάλαινες για να αναδείξει τους μολυσμένους ωκεανούς"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Butterfly numbers booming in an 'unlikely spot'",
-   "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-30T14:14:11+00:00",
-   "t": {
-    "pt": "Números de borboletas crescendo em um ‘local improvável’",
-    "es": "El número de mariposas está en auge en un \"lugar improbable\"",
-    "it": "Numeri di farfalle in forte espansione in un “luogo improbabile”",
-    "zh": "蝴蝶数量在“不太可能的地方”蓬勃发展",
-    "fr": "Le nombre de papillons explose dans un « endroit improbable »",
-    "ar": "أعداد الفراشات تزدهر في \"مكان غير محتمل\"",
-    "de": "Schmetterlingszahlen boomen an „unwahrscheinlicher Stelle“",
-    "el": "Οι αριθμοί των πεταλούδων ανεβαίνουν σε ένα «απίθανο σημείο»"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "A calming swim in the ocean is the perfect antidote to these anxiety-inducing times | Clarke Gayford",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/31/a-calming-swim-in-the-ocean-is-the-perfect-antidote-to-these-head-spinning-times",
-   "date": "2026-12-30T14:00:25+00:00",
-   "t": {
-    "pt": "Um mergulho relaxante no oceano é o antídoto perfeito para estes tempos de ansiedade | Clarke Gayford",
-    "es": "Un relajante baño en el océano es el antídoto perfecto para estos tiempos que provocan ansiedad | Clarke Gayford",
-    "it": "Una nuotata rilassante nell'oceano è l'antidoto perfetto a questi tempi ansiosi | Clarke Gayford",
-    "zh": "在海里平静地游泳是缓解焦虑的完美解药|克拉克·盖福德",
-    "fr": "Une baignade apaisante dans l’océan est l’antidote parfait à ces temps anxiogènes | Clarke Gayford",
-    "ar": "السباحة الهادئة في المحيط هي الترياق المثالي لهذه الأوقات المسببة للقلق | كلارك جيفورد",
-    "de": "Ein beruhigendes Bad im Meer ist das perfekte Gegenmittel gegen diese angstauslösenden Zeiten | Clarke Gayford",
-    "el": "Ένα χαλαρωτικό κολύμπι στον ωκεανό είναι το τέλειο αντίδοτο σε αυτές τις στιγμές που προκαλούν άγχος | Κλαρκ Γκέιφορντ"
-   }
-  },
-  {
    "source": "NPR",
    "title": "The planned development of new energy sources could harm rare Arizona desert wilderness",
    "url": "https://www.npr.org/2026/12/29/nx-s1-6089096/the-planned-development-of-new-energy-sources-could-harm-rare-arizona-desert-wilderness",
@@ -207,38 +239,6 @@
     "ar": "إن التطوير المخطط لمصادر الطاقة الجديدة يمكن أن يضر بصحراء أريزونا النادرة",
     "de": "Die geplante Entwicklung neuer Energiequellen könnte der seltenen Wüstenwildnis Arizonas schaden",
     "el": "Η σχεδιαζόμενη ανάπτυξη νέων πηγών ενέργειας θα μπορούσε να βλάψει τη σπάνια έρημο της Αριζόνα"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Dirtier Air, Dirtier Water",
-   "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
-   "date": "2026-12-29T19:53:49+00:00",
-   "t": {
-    "pt": "Ar mais sujo, água mais suja",
-    "es": "Aire más sucio, agua más sucia",
-    "it": "Aria più sporca, acqua più sporca",
-    "zh": "空气更脏，水更脏",
-    "fr": "Air plus sale, eau plus sale",
-    "ar": "هواء أقذر، مياه أقذر",
-    "de": "Schmutzigere Luft, schmutzigeres Wasser",
-    "el": "Πιο βρώμικος αέρας, πιο βρώμικο νερό"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate",
-   "url": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html",
-   "date": "2026-12-29T19:06:43+00:00",
-   "t": {
-    "pt": "A ONU, enfrentando uma crise de liderança, está prestes a perder a voz sobre o clima",
-    "es": "La ONU, ante una crisis de liderazgo, está a punto de perder su voz en materia de clima",
-    "it": "Le Nazioni Unite, di fronte ad una crisi di leadership, stanno per perdere la voce forte sul clima",
-    "zh": "面临领导危机的联合国即将在气候问题上失去发言权",
-    "fr": "L’ONU, confrontée à une crise de leadership, est sur le point de perdre sa voix forte sur le climat",
-    "ar": "الأمم المتحدة، في مواجهة أزمة القيادة، على وشك أن تفقد صوتها العالي بشأن المناخ",
-    "de": "Die Vereinten Nationen stehen vor einer Führungskrise und sind dabei, ihre lautstarke Stimme in Sachen Klima zu verlieren",
-    "el": "Ο ΟΗΕ, που αντιμετωπίζει την κρίση ηγεσίας, πρόκειται να χάσει μια δυνατή φωνή για το κλίμα"
    }
   },
   {
