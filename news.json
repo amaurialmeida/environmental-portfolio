@@ -1,20 +1,116 @@
 {
- "updated": "2026-12-31T10:46:36.161377+00:00",
+ "updated": "2026-12-31T18:41:35.678046+00:00",
  "items": [
   {
    "source": "BBC",
-   "title": "Dozens feared dead after avalanche buries Kashmir village",
+   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
    "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-31T10:33:42+00:00",
+   "date": "2026-12-31T17:53:40+00:00",
    "t": {
-    "pt": "Dezenas temem-se de mortos após avalanche enterrar vilarejo na Caxemira",
-    "es": "Se teme que decenas de personas hayan muerto después de que una avalancha enterrara una aldea en Cachemira",
-    "it": "Si temono decine di morti dopo che una valanga ha seppellito un villaggio nel Kashmir",
-    "zh": "雪崩掩埋克什米尔村庄后数十人死亡",
-    "fr": "Des dizaines de morts après qu'une avalanche ait enseveli un village du Cachemire",
-    "ar": "مخاوف من مقتل العشرات بعد أن دفن انهيار جليدي قرية في كشمير",
-    "de": "Dutzende Tote befürchtet, nachdem Lawine Kaschmir-Dorf verschüttet hat",
-    "el": "Φοβούνται δεκάδες νεκροί μετά από χιονοστιβάδα που έθαψε το χωριό του Κασμίρ"
+    "pt": "Pelo menos 31 mortos e dezenas de desaparecidos após avalanche enterrar vilarejo na Caxemira",
+    "es": "Al menos 31 muertos y decenas de desaparecidos tras una avalancha que sepulta una aldea en Cachemira",
+    "it": "Almeno 31 morti e decine di dispersi dopo che una valanga ha seppellito un villaggio del Kashmir",
+    "zh": "雪崩掩埋克什米尔村庄 至少31人死亡、数十人失踪",
+    "fr": "Au moins 31 morts et des dizaines de disparus après qu'une avalanche ait enseveli un village du Cachemire",
+    "ar": "مقتل 31 شخصًا على الأقل وفقد العشرات بعد أن دفن انهيار جليدي قرية في كشمير",
+    "de": "Mindestens 31 Tote und Dutzende Vermisste, nachdem eine Lawine das Dorf Kaschmir verschüttet hat",
+    "el": "Τουλάχιστον 31 νεκροί και δεκάδες αγνοούμενοι μετά από χιονοστιβάδα που έθαψε το χωριό του Κασμίρ"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "BBC Inside Science",
+   "url": "https://www.bbc.co.uk/sounds/play/m0035v13?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T17:00:00+00:00",
+   "t": {
+    "pt": "BBC por dentro da ciência",
+    "es": "BBC dentro de la ciencia",
+    "it": "BBC Dentro la scienza",
+    "zh": "BBC 科学内幕",
+    "fr": "BBC à l'intérieur de la science",
+    "ar": "بي بي سي داخل العلوم",
+    "de": "BBC Inside Science",
+    "el": "BBC Inside Science"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Wildcats breed in England for first time in a century",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T16:30:59+00:00",
+   "t": {
+    "pt": "Gatos selvagens se reproduzem na Inglaterra pela primeira vez em um século",
+    "es": "Los gatos monteses se reproducen en Inglaterra por primera vez en un siglo",
+    "it": "I gatti selvatici si riproducono in Inghilterra per la prima volta in un secolo",
+    "zh": "野猫百年来首次在英格兰繁殖",
+    "fr": "Des chats sauvages se reproduisent en Angleterre pour la première fois depuis un siècle",
+    "ar": "تتكاثر القطط البرية في إنجلترا لأول مرة منذ قرن",
+    "de": "Zum ersten Mal seit einem Jahrhundert brüten Wildkatzen in England",
+    "el": "Οι αγριόγατες αναπαράγονται στην Αγγλία για πρώτη φορά μετά από έναν αιώνα"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
+   "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+   "date": "2026-12-31T15:38:06+00:00",
+   "t": {
+    "pt": "Lado bom: a Espanha aposta tudo na energia solar, pois mantém os preços da eletricidade baixos",
+    "es": "Lado soleado: España apuesta por la energía solar mientras mantiene bajos los precios de la electricidad",
+    "it": "Il lato positivo è che la Spagna punta tutto sul solare poiché mantiene bassi i prezzi dell’elettricità",
+    "zh": "阳光明媚的一面：西班牙全力以赴发展太阳能，以保持低电价",
+    "fr": "Côté ensoleillé : l’Espagne mise sur l’énergie solaire pour maintenir les prix de l’électricité à un niveau bas",
+    "ar": "الجانب المشمس للأعلى: إسبانيا تبذل قصارى جهدها للطاقة الشمسية لأنها تحافظ على انخفاض أسعار الكهرباء",
+    "de": "Die Sonnenseite oben: Spanien setzt voll auf Solarenergie, um die Strompreise niedrig zu halten",
+    "el": "Sunny side up: Η Ισπανία καταβάλλει κάθε δυνατή προσπάθεια για την ηλιακή ενέργεια, καθώς διατηρεί τις τιμές του ηλεκτρικού ρεύματος χαμηλές"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
+   "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
+   "date": "2026-12-31T14:49:08+00:00",
+   "t": {
+    "pt": "Agricultores indianos pedem permissão para se matar depois que El Niño destrói plantações",
+    "es": "Agricultores indios piden permiso para suicidarse después de que El Niño arruinara sus cultivos",
+    "it": "Gli agricoltori indiani chiedono il permesso di suicidarsi dopo che El Niño ha rovinato i raccolti",
+    "zh": "厄尔尼诺现象毁坏农作物后，印度农民请求允许自杀",
+    "fr": "Des agriculteurs indiens demandent la permission de se suicider après qu'El Niño ait détruit leurs récoltes",
+    "ar": "المزارعون الهنود يطلبون الإذن بقتل أنفسهم بعد أن دمرت ظاهرة النينيو المحاصيل",
+    "de": "Indische Bauern bitten um Erlaubnis, sich das Leben zu nehmen, nachdem El Niño die Ernte ruiniert hat",
+    "el": "Ινδοί αγρότες ζητούν άδεια να αυτοκτονήσουν αφού το Ελ Νίνιο καταστρέψει τις καλλιέργειες"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T14:48:18+00:00",
+   "t": {
+    "pt": "Desfile das Rosas da Califórnia adiado pela primeira vez devido a tempestade implacável",
+    "es": "El Desfile de las Rosas de California se pospone por primera vez debido a una tormenta implacable",
+    "it": "La Rose Parade in California è stata rinviata per la prima volta a causa di una tempesta implacabile",
+    "zh": "加州玫瑰花车游行因无情风暴首次推迟",
+    "fr": "La Rose Parade de Californie reportée pour la première fois en raison d'une tempête incessante",
+    "ar": "تم تأجيل عرض Rose Parade في كاليفورنيا للمرة الأولى على الإطلاق بسبب عاصفة لا هوادة فيها",
+    "de": "Die Rosenparade in Kalifornien wurde zum ersten Mal wegen unerbittlichen Sturms verschoben",
+    "el": "Η παρέλαση των τριαντάφυλλων στην Καλιφόρνια αναβλήθηκε για πρώτη φορά λόγω ανηλεούς καταιγίδας"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
+   "date": "2026-12-31T14:43:00+00:00",
+   "t": {
+    "pt": "Conservacionistas otimistas que flamingos da Flórida podem florescer após longa ausência",
+    "es": "Los conservacionistas son optimistas sobre que los flamencos de Florida puedan florecer después de una larga ausencia",
+    "it": "Gli ottimisti ambientalisti della Florida possono rifiorire dopo una lunga assenza",
+    "zh": "环保主义者乐观地认为佛罗里达火烈鸟在长期缺席后仍能繁衍生息",
+    "fr": "Les défenseurs de l'environnement sont optimistes quant à la capacité des flamants roses de Floride à prospérer après une longue absence",
+    "ar": "دعاة الحفاظ على البيئة متفائلون بأن طيور النحام في فلوريدا يمكن أن تزدهر بعد غياب طويل",
+    "de": "Naturschützer sind optimistisch, dass Florida-Flamingos nach langer Abwesenheit wieder gedeihen können",
+    "el": "Οι οικολόγοι αισιόδοξοι ότι τα φλαμίνγκο της Φλόριντα μπορούν να ανθίσουν μετά από μακρά απουσία"
    }
   },
   {
@@ -50,38 +146,6 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "Wildcats breed in English countryside for first time in more than a century",
-   "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
-   "date": "2026-12-31T07:00:45+00:00",
-   "t": {
-    "pt": "Gatos selvagens se reproduzem no interior da Inglaterra pela primeira vez em mais de um século",
-    "es": "Los gatos monteses se reproducen en la campiña inglesa por primera vez en más de un siglo",
-    "it": "I gatti selvatici si riproducono nella campagna inglese per la prima volta dopo più di un secolo",
-    "zh": "野猫一个多世纪以来首次在英国乡村繁殖",
-    "fr": "Des chats sauvages se reproduisent dans la campagne anglaise pour la première fois depuis plus d'un siècle",
-    "ar": "تتكاثر القطط البرية في الريف الإنجليزي لأول مرة منذ أكثر من قرن",
-    "de": "Zum ersten Mal seit mehr als einem Jahrhundert brüten Wildkatzen auf dem Land in England",
-    "el": "Οι αγριόγατες αναπαράγονται στην αγγλική ύπαιθρο για πρώτη φορά μετά από περισσότερο από έναν αιώνα"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
-   "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-31T06:52:41+00:00",
-   "t": {
-    "pt": "Recorde de chuvas e ondas de calor no verão, clima da NI em 2026",
-    "es": "Lluvias récord y olas de calor de verano, el clima de NI en 2026",
-    "it": "Precipitazioni record e ondate di caldo estivo, il tempo di NI nel 2026",
-    "zh": "2026 年 NI 的天气将出现创纪录的降雨量和夏季热浪",
-    "fr": "Pluviométrie record et vagues de chaleur estivales, météo de NI en 2026",
-    "ar": "سجل هطول الأمطار وموجات الحرارة الصيفية، طقس NI في عام 2026",
-    "de": "Rekordniederschläge und sommerliche Hitzewellen, das Wetter in NI im Jahr 2026",
-    "el": "Ρεκόρ βροχοπτώσεων και καλοκαιρινοί καύσωνες, ο καιρός του NI το 2026"
-   }
-  },
-  {
    "source": "DW",
    "title": "California storm forces historic Rose Parade postponement",
    "url": "https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf",
@@ -95,54 +159,6 @@
     "ar": "عاصفة كاليفورنيا تفرض تأجيلًا تاريخيًا لـ Rose Parade",
     "de": "Der Sturm in Kalifornien erzwingt die historische Verschiebung der Rosenparade",
     "el": "Η καταιγίδα στην Καλιφόρνια αναγκάζει την ιστορική αναβολή της Παρέλασης των Τριαντάφυλλων"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Astronaut wants to inspire more girls into space",
-   "url": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-31T06:14:43+00:00",
-   "t": {
-    "pt": "Astronauta quer inspirar mais meninas para o espaço",
-    "es": "Astronauta quiere inspirar a más niñas a viajar al espacio",
-    "it": "L'astronauta vuole ispirare più ragazze nello spazio",
-    "zh": "宇航员希望激励更多女孩进入太空",
-    "fr": "Un astronaute veut inciter davantage de filles à aller dans l'espace",
-    "ar": "يريد رائد الفضاء إلهام المزيد من الفتيات للذهاب إلى الفضاء",
-    "de": "Astronaut möchte mehr Mädchen für den Weltraum begeistern",
-    "el": "Ο αστροναύτης θέλει να εμπνεύσει περισσότερα κορίτσια στο διάστημα"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "What hit the headlines in Sussex this year?",
-   "url": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-31T06:13:34+00:00",
-   "t": {
-    "pt": "O que chegou às manchetes em Sussex este ano?",
-    "es": "¿Qué llegó a los titulares en Sussex este año?",
-    "it": "Cosa ha fatto notizia nel Sussex quest’anno?",
-    "zh": "今年苏塞克斯的头条新闻是什么？",
-    "fr": "Qu’est-ce qui a fait la une des journaux dans le Sussex cette année ?",
-    "ar": "ما الذي تصدر عناوين الأخبار في ساسكس هذا العام؟",
-    "de": "Was sorgte dieses Jahr in Sussex für Schlagzeilen?",
-    "el": "Τι έγινε πρωτοσέλιδο στο Σάσεξ φέτος;"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Rock dust could remove millions of tonnes of CO2 from UK every year",
-   "url": "https://www.theguardian.com/news/2026/dec/31/enhanced-rock-weathering-co2-carbon-capture",
-   "date": "2026-12-31T06:00:44+00:00",
-   "t": {
-    "pt": "Pó de rocha pode remover milhões de toneladas de CO2 do Reino Unido todos os anos",
-    "es": "El polvo de roca podría eliminar millones de toneladas de CO2 del Reino Unido cada año",
-    "it": "La polvere di roccia potrebbe rimuovere milioni di tonnellate di CO2 dal Regno Unito ogni anno",
-    "zh": "岩尘每年可以从英国清除数百万吨二氧化碳",
-    "fr": "La poussière de roche pourrait éliminer des millions de tonnes de CO2 du Royaume-Uni chaque année",
-    "ar": "يمكن للغبار الصخري أن يزيل ملايين الأطنان من ثاني أكسيد الكربون من المملكة المتحدة كل عام",
-    "de": "Gesteinsstaub könnte jedes Jahr Millionen Tonnen CO2 aus Großbritannien entfernen",
-    "el": "Η σκόνη βράχου θα μπορούσε να απομακρύνει εκατομμύρια τόνους CO2 από το Ηνωμένο Βασίλειο κάθε χρόνο"
    }
   },
   {
@@ -191,22 +207,6 @@
     "ar": "سخان معلق في نافذتك؟ المضخات الحرارية الموصولة بالكهرباء تصل إلى السوق",
     "de": "Eine Heizung hängt in Ihrem Fenster? Plug-in-Wärmepumpen kommen auf den Markt",
     "el": "Μια θερμάστρα κρέμεται στο παράθυρό σας; Οι βυσματωμένες αντλίες θερμότητας βγαίνουν στην αγορά"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
-   "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-   "date": "2026-12-30T19:50:05+00:00",
-   "t": {
-    "pt": "As temperaturas globais sobem novamente enquanto o El Niño recorde causa estragos",
-    "es": "Las temperaturas globales vuelven a aumentar a medida que El Niño, que batió récords, causa estragos",
-    "it": "Le temperature globali aumentano di nuovo mentre El Niño da record provoca il caos",
-    "zh": "创纪录的厄尔尼诺现象造成严重破坏，全球气温再次上升",
-    "fr": "Les températures mondiales augmentent à nouveau alors que le phénomène El Niño, record, fait des ravages",
-    "ar": "ترتفع درجات الحرارة العالمية مرة أخرى مع تسبب ظاهرة النينيو في إحداث الفوضى",
-    "de": "Die globalen Temperaturen steigen erneut, während der rekordverdächtige El Niño verheerende Schäden anrichtet",
-    "el": "Οι παγκόσμιες θερμοκρασίες αυξάνονται και πάλι καθώς το Ελ Νίνιο σπέρνει τον όλεθρο"
    }
   },
   {
