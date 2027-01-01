@@ -1,6 +1,71 @@
 {
- "updated": "2026-12-31T18:41:35.678046+00:00",
+ "updated": "2027-01-01T00:29:16.630402+00:00",
  "items": [
+  {
+   "source": "NYTIMES",
+   "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
+   "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
+   "date": "2026-12-31T22:59:52+00:00",
+   "t": {}
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+   "date": "2026-12-31T22:48:10+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
+   "url": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
+   "date": "2026-12-31T21:26:23+00:00",
+   "t": {}
+  },
+  {
+   "source": "NPR",
+   "title": "Georgia's Ocmulgee Mounds is the country's newest national park",
+   "url": "https://www.npr.org/2026/12/31/nx-s1-6076860-e1/georgias-ocmulgee-mounds-is-the-countrys-newest-national-park",
+   "date": "2026-12-31T21:22:58+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "BBC Inside Science",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct978t?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T21:00:00+00:00",
+   "t": {}
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "Lula excludes former environment minister from new cabinet",
+   "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+   "date": "2026-12-31T20:56:00+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+   "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T19:11:20+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T18:59:27+00:00",
+   "t": {
+    "pt": "Desfile das Rosas da Califórnia adiado pela primeira vez devido a tempestade implacável",
+    "es": "El Desfile de las Rosas de California se pospone por primera vez debido a una tormenta implacable",
+    "it": "La Rose Parade in California è stata rinviata per la prima volta a causa di una tempesta implacabile",
+    "zh": "加州玫瑰花车游行因无情风暴首次推迟",
+    "fr": "La Rose Parade de Californie reportée pour la première fois en raison d'une tempête incessante",
+    "ar": "تم تأجيل عرض Rose Parade في كاليفورنيا للمرة الأولى على الإطلاق بسبب عاصفة لا هوادة فيها",
+    "de": "Die Rosenparade in Kalifornien wurde zum ersten Mal wegen unerbittlichen Sturms verschoben",
+    "el": "Η παρέλαση των τριαντάφυλλων στην Καλιφόρνια αναβλήθηκε για πρώτη φορά λόγω ανηλεούς καταιγίδας"
+   }
+  },
   {
    "source": "BBC",
    "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
@@ -15,38 +80,6 @@
     "ar": "مقتل 31 شخصًا على الأقل وفقد العشرات بعد أن دفن انهيار جليدي قرية في كشمير",
     "de": "Mindestens 31 Tote und Dutzende Vermisste, nachdem eine Lawine das Dorf Kaschmir verschüttet hat",
     "el": "Τουλάχιστον 31 νεκροί και δεκάδες αγνοούμενοι μετά από χιονοστιβάδα που έθαψε το χωριό του Κασμίρ"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "BBC Inside Science",
-   "url": "https://www.bbc.co.uk/sounds/play/m0035v13?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-31T17:00:00+00:00",
-   "t": {
-    "pt": "BBC por dentro da ciência",
-    "es": "BBC dentro de la ciencia",
-    "it": "BBC Dentro la scienza",
-    "zh": "BBC 科学内幕",
-    "fr": "BBC à l'intérieur de la science",
-    "ar": "بي بي سي داخل العلوم",
-    "de": "BBC Inside Science",
-    "el": "BBC Inside Science"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "Wildcats breed in England for first time in a century",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-31T16:30:59+00:00",
-   "t": {
-    "pt": "Gatos selvagens se reproduzem na Inglaterra pela primeira vez em um século",
-    "es": "Los gatos monteses se reproducen en Inglaterra por primera vez en un siglo",
-    "it": "I gatti selvatici si riproducono in Inghilterra per la prima volta in un secolo",
-    "zh": "野猫百年来首次在英格兰繁殖",
-    "fr": "Des chats sauvages se reproduisent en Angleterre pour la première fois depuis un siècle",
-    "ar": "تتكاثر القطط البرية في إنجلترا لأول مرة منذ قرن",
-    "de": "Zum ersten Mal seit einem Jahrhundert brüten Wildkatzen in England",
-    "el": "Οι αγριόγατες αναπαράγονται στην Αγγλία για πρώτη φορά μετά από έναν αιώνα"
    }
   },
   {
@@ -82,22 +115,6 @@
    }
   },
   {
-   "source": "BBC",
-   "title": "California's Rose Parade postponed for first time ever over relentless storm",
-   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-31T14:48:18+00:00",
-   "t": {
-    "pt": "Desfile das Rosas da Califórnia adiado pela primeira vez devido a tempestade implacável",
-    "es": "El Desfile de las Rosas de California se pospone por primera vez debido a una tormenta implacable",
-    "it": "La Rose Parade in California è stata rinviata per la prima volta a causa di una tempesta implacabile",
-    "zh": "加州玫瑰花车游行因无情风暴首次推迟",
-    "fr": "La Rose Parade de Californie reportée pour la première fois en raison d'une tempête incessante",
-    "ar": "تم تأجيل عرض Rose Parade في كاليفورنيا للمرة الأولى على الإطلاق بسبب عاصفة لا هوادة فيها",
-    "de": "Die Rosenparade in Kalifornien wurde zum ersten Mal wegen unerbittlichen Sturms verschoben",
-    "el": "Η παρέλαση των τριαντάφυλλων στην Καλιφόρνια αναβλήθηκε για πρώτη φορά λόγω ανηλεούς καταιγίδας"
-   }
-  },
-  {
    "source": "GUARDIAN",
    "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
    "url": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
@@ -130,22 +147,6 @@
    }
   },
   {
-   "source": "GUARDIAN",
-   "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
-   "url": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
-   "date": "2026-12-31T10:00:48+00:00",
-   "t": {
-    "pt": "GPS bloqueado, prisões e mergulhos cancelados: como a guerra Rússia-Ucrânia está interferindo no trabalho científico no mar",
-    "es": "GPS bloqueado, detenciones y inmersiones canceladas: cómo la guerra Rusia-Ucrania interfiere con el trabajo científico en el mar",
-    "it": "GPS bloccato, arresti e immersioni cancellate: come la guerra Russia-Ucraina interferisce con il lavoro scientifico in mare",
-    "zh": "GPS 被屏蔽、逮捕和潜水取消：俄罗斯-乌克兰战争如何干扰海上科学工作",
-    "fr": "GPS bloqués, arrestations et plongées annulées : comment la guerre russo-ukrainienne perturbe les travaux scientifiques en mer",
-    "ar": "نظام تحديد المواقع المحظور والاعتقالات وإلغاء عمليات الغوص: كيف تتداخل الحرب الروسية الأوكرانية مع العمل العلمي في البحر",
-    "de": "Blockiertes GPS, Verhaftungen und abgesagte Tauchgänge: Wie der Krieg zwischen Russland und der Ukraine die wissenschaftliche Arbeit auf See beeinträchtigt",
-    "el": "Αποκλεισμένο GPS, συλλήψεις και ακυρωμένες καταδύσεις: πώς ο πόλεμος Ρωσίας-Ουκρανίας παρεμβαίνει στην επιστημονική εργασία στη θάλασσα"
-   }
-  },
-  {
    "source": "DW",
    "title": "California storm forces historic Rose Parade postponement",
    "url": "https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf",
@@ -175,38 +176,6 @@
     "ar": "كانت حرائق الغابات نادرة في المرتفعات الاسكتلندية. الآن أصبح متفحمًا وخائفًا.",
     "de": "Im schottischen Hochland kam es selten zu Waldbränden. Jetzt ist es verkohlt und hat Angst.",
     "el": "Η πυρκαγιά ήταν σπάνια στα Χάιλαντ της Σκωτίας. Τώρα είναι απανθρακωμένο και φοβισμένο."
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "Trump Administration Reinstates Mining Leases Near Boundary Waters Canoe Area",
-   "url": "https://www.nytimes.com/2026/12/30/climate/mining-leases-minnesota-boundary-waters.html",
-   "date": "2026-12-30T21:18:40+00:00",
-   "t": {
-    "pt": "Administração Trump restabelece arrendamentos de mineração perto da área de canoagem de Boundary Waters",
-    "es": "La administración Trump restablece los arrendamientos mineros cerca del área de canoas de Boundary Waters",
-    "it": "L’amministrazione Trump ripristina i contratti di locazione mineraria vicino all’area di Boundary Waters Canoe",
-    "zh": "特朗普政府恢复边界水域独木舟区附近的采矿租约",
-    "fr": "L’administration Trump rétablit les baux miniers près de la zone de canotage des eaux limitrophes",
-    "ar": "إدارة ترامب تعيد عقود إيجار التعدين بالقرب من منطقة زورق المياه الحدودية",
-    "de": "Die Trump-Administration setzt Bergbaupachtverträge in der Nähe des Kanugebiets Boundary Waters wieder in Kraft",
-    "el": "Η διοίκηση Trump επαναφέρει τις μισθώσεις εξόρυξης για κανό Near Boundary Waters"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "A Heater Hanging in Your Window? Plug-in Heat Pumps Hit the Market",
-   "url": "https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html",
-   "date": "2026-12-30T20:33:21+00:00",
-   "t": {
-    "pt": "Um aquecedor pendurado na sua janela? Bombas de calor plug-in chegam ao mercado",
-    "es": "¿Un calentador colgado en tu ventana? Las bombas de calor enchufables llegan al mercado",
-    "it": "Una stufa appesa alla finestra? Le pompe di calore plug-in arrivano sul mercato",
-    "zh": "窗户上挂着加热器吗？插电式热泵上市",
-    "fr": "Un radiateur accroché à votre fenêtre ? Les pompes à chaleur rechargeables arrivent sur le marché",
-    "ar": "سخان معلق في نافذتك؟ المضخات الحرارية الموصولة بالكهرباء تصل إلى السوق",
-    "de": "Eine Heizung hängt in Ihrem Fenster? Plug-in-Wärmepumpen kommen auf den Markt",
-    "el": "Μια θερμάστρα κρέμεται στο παράθυρό σας; Οι βυσματωμένες αντλίες θερμότητας βγαίνουν στην αγορά"
    }
   },
   {
@@ -255,22 +224,6 @@
     "ar": "وتشجع كاليفورنيا ولايات نهر كولورادو على أن تحذو حذوها",
     "de": "Kalifornien ermutigt die Bundesstaaten des Colorado River, seinem Beispiel zu folgen",
     "el": "Η Καλιφόρνια ενθαρρύνει τις πολιτείες του ποταμού Κολοράντο να ακολουθήσουν το παράδειγμά της"
-   }
-  },
-  {
-   "source": "NPR",
-   "title": "The effort to revamp the monitoring system for landslide-generated tsunamis in Alaska",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6047751/the-effort-to-revamp-the-monitoring-system-for-landslide-generated-tsunamis-in-alaska",
-   "date": "2026-12-24T23:46:06+00:00",
-   "t": {
-    "pt": "O esforço para renovar o sistema de monitoramento de tsunamis gerados por deslizamentos de terra no Alasca",
-    "es": "El esfuerzo por modernizar el sistema de monitoreo de tsunamis generados por deslizamientos de tierra en Alaska",
-    "it": "Lo sforzo di rinnovare il sistema di monitoraggio degli tsunami generati dalle frane in Alaska",
-    "zh": "改造阿拉斯加山体滑坡引发的海啸监测系统",
-    "fr": "L'effort visant à réorganiser le système de surveillance des tsunamis générés par des glissements de terrain en Alaska",
-    "ar": "الجهود المبذولة لتجديد نظام مراقبة التسونامي الناتج عن الانهيارات الأرضية في ألاسكا",
-    "de": "Der Versuch, das Überwachungssystem für durch Erdrutsche verursachte Tsunamis in Alaska zu erneuern",
-    "el": "Η προσπάθεια ανανέωσης του συστήματος παρακολούθησης για τσουνάμι που προκαλούνται από κατολισθήσεις στην Αλάσκα"
    }
   },
   {
