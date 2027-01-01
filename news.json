@@ -1,46 +1,60 @@
 {
- "updated": "2027-01-01T16:40:10.557269+00:00",
+ "updated": "2027-01-01T22:44:03.334783+00:00",
  "items": [
   {
    "source": "BBC",
-   "title": "Powerful storm threatens second tornado near Los Angeles",
+   "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+   "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T22:23:24+00:00",
+   "t": {}
+  },
+  {
+   "source": "NYTIMES",
+   "title": "As the Alps Get Warmer, Resorts Build New Lifts to Keep Skiing Alive",
+   "url": "https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html",
+   "date": "2027-01-01T21:51:22+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-01T16:37:30+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
-   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-01T15:42:07+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-01T15:17:33+00:00",
+   "date": "2027-01-01T21:48:47+00:00",
    "t": {}
   },
   {
    "source": "AL JAZEERA",
-   "title": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
-   "date": "2027-01-01T14:35:31+00:00",
+   "title": "New year storm hits California",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+   "date": "2027-01-01T21:46:06+00:00",
+   "t": {}
+  },
+  {
+   "source": "DW",
+   "title": "Storm Eric disrupts New Year travel, cuts power across France",
+   "url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf",
+   "date": "2027-01-01T20:04:00+00:00",
    "t": {}
   },
   {
    "source": "BBC",
-   "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-01T13:10:09+00:00",
+   "title": "Storm Eric brings snow and ice for parts of the UK",
+   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T19:31:21+00:00",
+   "t": {}
+  },
+  {
+   "source": "BBC",
+   "title": "Kashmir avalanches kill at least 72 people",
+   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T18:29:39+00:00",
    "t": {}
   },
   {
    "source": "AL JAZEERA",
-   "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
-   "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
-   "date": "2027-01-01T11:50:58+00:00",
+   "title": "New Year floods and landslides hit Indonesia",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+   "date": "2027-01-01T17:11:11+00:00",
    "t": {}
   },
   {
@@ -149,22 +163,6 @@
     "ar": "تعد تلال أوكمولجي في جورجيا أحدث حديقة وطنية في البلاد",
     "de": "Die Ocmulgee Mounds in Georgia sind der neueste Nationalpark des Landes",
     "el": "Το Ocmulgee Mounds της Γεωργίας είναι το νεότερο εθνικό πάρκο της χώρας"
-   }
-  },
-  {
-   "source": "NYTIMES",
-   "title": "A Month’s Rain in a Few Days: What to Know About California’s Storm",
-   "url": "https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html",
-   "date": "2026-12-31T10:01:45+00:00",
-   "t": {
-    "pt": "Chuva de um mês em poucos dias: o que saber sobre a tempestade na Califórnia",
-    "es": "Un mes de lluvia en unos pocos días: lo que hay que saber sobre la tormenta de California",
-    "it": "Un mese di pioggia in pochi giorni: cosa sapere sulla tempesta in California",
-    "zh": "几天之内就下一个月的雨：关于加州风暴的了解",
-    "fr": "Un mois de pluie en quelques jours : ce qu’il faut savoir sur la tempête californienne",
-    "ar": "أمطار شهر في أيام قليلة: ما يجب معرفته عن عاصفة كاليفورنيا",
-    "de": "Ein Monat Regen in wenigen Tagen: Was Sie über den Sturm in Kalifornien wissen sollten",
-    "el": "Ένας μήνας βροχή σε λίγες μέρες: Τι πρέπει να γνωρίζετε για την καταιγίδα της Καλιφόρνια"
    }
   },
   {
@@ -277,22 +275,6 @@
     "ar": "هل يستطيع البيروفيون إجبار شركة الطاقة الألمانية العملاقة على تحمل تكاليف المخاطر المناخية؟",
     "de": "Können Peruaner einen deutschen Energieriesen zwingen, für Klimarisiken aufzukommen?",
     "el": "Μπορούν οι Περουβιανοί να αναγκάσουν έναν γερμανικό ενεργειακό γίγαντα να πληρώσει για τους κλιματικούς κινδύνους;"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Germany's energy transition boosted by first electricity highway",
-   "url": "https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-04T12:43:00+00:00",
-   "t": {
-    "pt": "Transição energética da Alemanha impulsionada pela primeira rodovia elétrica",
-    "es": "La transición energética de Alemania impulsada por la primera autopista eléctrica",
-    "it": "La transizione energetica della Germania potenziata dalla prima autostrada elettrica",
-    "zh": "首条电力高速公路推动德国能源转型",
-    "fr": "La transition énergétique de l'Allemagne stimulée par la première autoroute électrique",
-    "ar": "تم تعزيز تحول الطاقة في ألمانيا من خلال أول طريق سريع للكهرباء",
-    "de": "Deutschlands Energiewende wird durch die erste Stromautobahn vorangetrieben",
-    "el": "Η ενεργειακή μετάβαση της Γερμανίας ενισχύθηκε από τον πρώτο αυτοκινητόδρομο ηλεκτρικής ενέργειας"
    }
   }
  ]
