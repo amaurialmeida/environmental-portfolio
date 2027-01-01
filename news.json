@@ -1,133 +1,180 @@
 {
- "updated": "2027-01-01T00:29:16.630402+00:00",
+ "updated": "2027-01-01T08:12:25.202327+00:00",
  "items": [
+  {
+   "source": "GUARDIAN",
+   "title": "Week in wildlife: Rare white humpback whale, courting flamingos and a hungry fox",
+   "url": "https://www.theguardian.com/environment/gallery/2027/jan/01/week-in-wildlife-rare-white-humpback-whale-courting-flamingos-and-a-hungry-fox",
+   "date": "2027-01-01T08:00:14+00:00",
+   "t": {
+    "pt": "Semana na vida selvagem: rara baleia jubarte branca, flamingos cortejando e uma raposa faminta",
+    "es": "Semana en vida salvaje: rara ballena jorobada blanca, flamencos cortejando y un zorro hambriento",
+    "it": "Settimana nella fauna selvatica: la rara megattera bianca, il corteggiamento dei fenicotteri e una volpe affamata",
+    "zh": "野生动物周：稀有的白座头鲸、求爱的火烈鸟和饥饿的狐狸",
+    "fr": "Semaine consacrée à la vie sauvage : une baleine à bosse blanche rare, faisant la cour à des flamants roses et à un renard affamé",
+    "ar": "أسبوع في الحياة البرية: الحوت الأحدب الأبيض النادر، وطيور النحام، والثعلب الجائع",
+    "de": "Woche in der Tierwelt: Seltener weißer Buckelwal, balzende Flamingos und ein hungriger Fuchs",
+    "el": "Εβδομάδα στην άγρια ζωή: Σπάνια λευκή καμπουροφάλαινα, φλερτάρει με φλαμίνγκο και μια πεινασμένη αλεπού"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T07:50:49+00:00",
+   "t": {
+    "pt": "Mais de 30 mortos e dezenas de desaparecidos em avalanche na Caxemira que soterrou aldeia",
+    "es": "Más de 30 muertos y decenas de desaparecidos en una avalancha en Cachemira que sepultó un pueblo",
+    "it": "Più di 30 morti e decine di dispersi nella valanga del Kashmir che ha sepolto il villaggio",
+    "zh": "克什米尔雪崩掩埋村庄 造成30多人死亡、数十人失踪",
+    "fr": "Plus de 30 morts et des dizaines de disparus dans une avalanche au Cachemire qui a enseveli un village",
+    "ar": "أكثر من 30 قتيلاً وعشرات المفقودين في انهيار جليدي في كشمير دفن قرية",
+    "de": "Mehr als 30 Tote und Dutzende Vermisste in Kaschmir Lawine, die das Dorf begrub",
+    "el": "Περισσότεροι από 30 νεκροί και δεκάδες αγνοούμενοι από τη χιονοστιβάδα στο Κασμίρ που έθαψε το χωριό"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Trust hopes to return wild beavers to county in 2027",
+   "url": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T07:14:50+00:00",
+   "t": {
+    "pt": "Trust espera devolver castores selvagens ao condado em 2027",
+    "es": "Trust espera devolver los castores salvajes al condado en 2027",
+    "it": "Il Trust spera di riportare i castori selvatici nella contea nel 2027",
+    "zh": "信托公司希望在 2027 年将野生海狸带回县城",
+    "fr": "Trust espère ramener les castors sauvages dans le comté en 2027",
+    "ar": "تأمل شركة Trust في إعادة القنادس البرية إلى المقاطعة في عام 2027",
+    "de": "Der Trust hofft, im Jahr 2027 wilde Biber in den Landkreis zurückbringen zu können",
+    "el": "Η Trust ελπίζει να επιστρέψει άγριους κάστορες στην κομητεία το 2027"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "Could we fix the climate crisis by 2050? This is what it would take",
+   "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
+   "date": "2027-01-01T07:00:13+00:00",
+   "t": {
+    "pt": "Poderemos resolver a crise climática até 2050? Isto é o que seria necessário",
+    "es": "¿Podremos solucionar la crisis climática para 2050? Esto es lo que se necesitaría",
+    "it": "Riusciremo a risolvere la crisi climatica entro il 2050? Questo è quello che ci vorrebbe",
+    "zh": "我们能在 2050 年之前解决气候危机吗？这就是需要的",
+    "fr": "Pourrions-nous résoudre la crise climatique d’ici 2050 ? C'est ce qu'il faudrait",
+    "ar": "هل يمكننا حل أزمة المناخ بحلول عام 2050؟ هذا هو ما سوف يستغرق",
+    "de": "Können wir die Klimakrise bis 2050 lösen? Das ist es, was nötig wäre",
+    "el": "Θα μπορούσαμε να διορθώσουμε την κλιματική κρίση μέχρι το 2050; Αυτό θα χρειαζόταν"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
+   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T06:56:01+00:00",
+   "t": {
+    "pt": "A tempestade Eric traz neve e ventos fortes com avisos emitidos para partes do Reino Unido no dia de Ano Novo",
+    "es": "La tormenta Eric trae nieve y fuertes vientos y se emiten advertencias para partes del Reino Unido el día de Año Nuevo",
+    "it": "La tempesta Eric porta neve e forti venti con allerte emesse per alcune parti del Regno Unito il giorno di Capodanno",
+    "zh": "风暴埃里克带来降雪和强风，元旦英国部分地区发布警告",
+    "fr": "La tempête Eric apporte de la neige et des vents forts et des avertissements sont émis pour certaines parties du Royaume-Uni le jour du Nouvel An.",
+    "ar": "تجلب العاصفة إريك ثلوجًا ورياحًا قوية مع إصدار تحذيرات لأجزاء من المملكة المتحدة في يوم رأس السنة الجديدة",
+    "de": "Sturm Eric bringt Schnee und starken Wind mit sich und am Neujahrstag werden für Teile des Vereinigten Königreichs Warnungen ausgegeben",
+    "el": "Η καταιγίδα Eric φέρνει χιόνι και ισχυρούς ανέμους με προειδοποιήσεις που εκδόθηκαν για περιοχές του Ηνωμένου Βασιλείου την Πρωτοχρονιά"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Meteor shower to light up sky",
+   "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T06:39:03+00:00",
+   "t": {
+    "pt": "Chuva de meteoros iluminará o céu",
+    "es": "Lluvia de meteoritos iluminará el cielo",
+    "it": "Pioggia di meteoriti per illuminare il cielo",
+    "zh": "流星雨照亮天空",
+    "fr": "Une pluie de météores pour éclairer le ciel",
+    "ar": "دش النيزك لتضيء السماء",
+    "de": "Meteorschauer erhellt den Himmel",
+    "el": "Βροχή μετεωριτών για να φωτίσει τον ουρανό"
+   }
+  },
+  {
+   "source": "GUARDIAN",
+   "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
+   "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
+   "date": "2027-01-01T06:00:13+00:00",
+   "t": {
+    "pt": "VEs fazem com que o uso de eletricidade na Grã-Bretanha aumente pelo terceiro ano consecutivo",
+    "es": "Los vehículos eléctricos aumentan el consumo de electricidad en Gran Bretaña por tercer año consecutivo",
+    "it": "I veicoli elettrici causano un aumento del consumo di elettricità in Gran Bretagna per il terzo anno consecutivo",
+    "zh": "电动汽车导致英国用电量连续第三年攀升",
+    "fr": "Les véhicules électriques font grimper la consommation d’électricité en Grande-Bretagne pour la troisième année consécutive",
+    "ar": "تتسبب المركبات الكهربائية في ارتفاع استخدام الكهرباء في بريطانيا العظمى للعام الثالث على التوالي",
+    "de": "Elektrofahrzeuge lassen den Stromverbrauch in Großbritannien das dritte Jahr in Folge steigen",
+    "el": "Τα ηλεκτρικά ηλεκτρικά αυτοκίνητα προκαλούν άνοδο της χρήσης ηλεκτρικής ενέργειας στη Μεγάλη Βρετανία για τρίτη συνεχή χρονιά"
+   }
+  },
   {
    "source": "NYTIMES",
    "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
    "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
-   "date": "2026-12-31T22:59:52+00:00",
-   "t": {}
+   "date": "2027-01-01T03:51:20+00:00",
+   "t": {
+    "pt": "Trump escolhe E.P.A. Administrador Lee Zeldin como Embaixador Interino na ONU",
+    "es": "Trump elige a la E.P.A. El administrador Lee Zeldin como embajador interino ante la ONU.",
+    "it": "Trump sceglie l’E.P.A. L'amministratore Lee Zeldin come ambasciatore ad interim presso le Nazioni Unite",
+    "zh": "特朗普选择美国环保署署长李·泽尔丁 (Lee Zeldin) 担任驻联合国代理大使",
+    "fr": "Trump choisit l'E.P.A. L'administrateur Lee Zeldin en tant qu'ambassadeur par intérim auprès de l'ONU.",
+    "ar": "ترامب يختار وكالة حماية البيئة المدير لي زيلدين سفيرًا بالنيابة لدى الأمم المتحدة",
+    "de": "Trump wählt E.P.A. Administrator Lee Zeldin als amtierender Botschafter bei den Vereinten Nationen.",
+    "el": "Ο Τραμπ επιλέγει την E.P.A. Ο διαχειριστής Lee Zeldin ως Αναπληρωτής Πρέσβης στον ΟΗΕ."
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
    "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
    "date": "2026-12-31T22:48:10+00:00",
-   "t": {}
+   "t": {
+    "pt": "Trump nomeia chefe da EPA, Lee Zeldin, como embaixador interino dos EUA na ONU",
+    "es": "Trump nombra al jefe de la EPA, Lee Zeldin, embajador interino de Estados Unidos ante la ONU",
+    "it": "Trump nomina il capo dell’EPA Lee Zeldin ambasciatore ad interim degli Stati Uniti presso le Nazioni Unite",
+    "zh": "特朗普任命美国环保局局长李·泽尔丁为美国驻联合国代理大使",
+    "fr": "Trump nomme le chef de l'EPA, Lee Zeldin, ambassadeur américain par intérim à l'ONU",
+    "ar": "ترامب يعين رئيس وكالة حماية البيئة لي زيلدين سفيرا للولايات المتحدة بالوكالة لدى الأمم المتحدة",
+    "de": "Trump ernennt EPA-Chef Lee Zeldin zum amtierenden US-Botschafter bei den Vereinten Nationen",
+    "el": "Ο Τραμπ διορίζει τον επικεφαλής της EPA, Λι Ζέλντιν, ως αναπληρωτή πρεσβευτή των ΗΠΑ στον ΟΗΕ"
+   }
   },
   {
    "source": "NYTIMES",
    "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
    "url": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
-   "date": "2026-12-31T21:26:23+00:00",
-   "t": {}
+   "date": "2026-12-31T21:26:24+00:00",
+   "t": {
+    "pt": "A destruição do El Niño na Califórnia é “apenas o começo”, dizem os cientistas",
+    "es": "Los estragos de El Niño en California son “solo el comienzo”, dicen los científicos",
+    "it": "La devastazione di El Niño in California è “solo l’inizio”, dicono gli scienziati",
+    "zh": "科学家称，厄尔尼诺现象对加州造成的破坏“只是一个开始”",
+    "fr": "Les ravages provoqués par El Niño en Californie ne sont « que le début », selon les scientifiques",
+    "ar": "يقول العلماء إن الخراب الذي أحدثته ظاهرة النينيو في كاليفورنيا هو \"مجرد البداية\"",
+    "de": "Die Verwüstung durch El Niño in Kalifornien ist „erst der Anfang“, sagen Wissenschaftler",
+    "el": "Ο όλεθρος του Ελ Νίνιο στην Καλιφόρνια είναι «Μόνο η αρχή», λένε οι επιστήμονες"
+   }
   },
   {
    "source": "NPR",
    "title": "Georgia's Ocmulgee Mounds is the country's newest national park",
    "url": "https://www.npr.org/2026/12/31/nx-s1-6076860-e1/georgias-ocmulgee-mounds-is-the-countrys-newest-national-park",
    "date": "2026-12-31T21:22:58+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "BBC Inside Science",
-   "url": "https://www.bbc.co.uk/sounds/play/w3ct978t?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-31T21:00:00+00:00",
-   "t": {}
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "Lula excludes former environment minister from new cabinet",
-   "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
-   "date": "2026-12-31T20:56:00+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
-   "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-31T19:11:20+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "California's Rose Parade postponed for first time ever over relentless storm",
-   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-31T18:59:27+00:00",
    "t": {
-    "pt": "Desfile das Rosas da Califórnia adiado pela primeira vez devido a tempestade implacável",
-    "es": "El Desfile de las Rosas de California se pospone por primera vez debido a una tormenta implacable",
-    "it": "La Rose Parade in California è stata rinviata per la prima volta a causa di una tempesta implacabile",
-    "zh": "加州玫瑰花车游行因无情风暴首次推迟",
-    "fr": "La Rose Parade de Californie reportée pour la première fois en raison d'une tempête incessante",
-    "ar": "تم تأجيل عرض Rose Parade في كاليفورنيا للمرة الأولى على الإطلاق بسبب عاصفة لا هوادة فيها",
-    "de": "Die Rosenparade in Kalifornien wurde zum ersten Mal wegen unerbittlichen Sturms verschoben",
-    "el": "Η παρέλαση των τριαντάφυλλων στην Καλιφόρνια αναβλήθηκε για πρώτη φορά λόγω ανηλεούς καταιγίδας"
-   }
-  },
-  {
-   "source": "BBC",
-   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-31T17:53:40+00:00",
-   "t": {
-    "pt": "Pelo menos 31 mortos e dezenas de desaparecidos após avalanche enterrar vilarejo na Caxemira",
-    "es": "Al menos 31 muertos y decenas de desaparecidos tras una avalancha que sepulta una aldea en Cachemira",
-    "it": "Almeno 31 morti e decine di dispersi dopo che una valanga ha seppellito un villaggio del Kashmir",
-    "zh": "雪崩掩埋克什米尔村庄 至少31人死亡、数十人失踪",
-    "fr": "Au moins 31 morts et des dizaines de disparus après qu'une avalanche ait enseveli un village du Cachemire",
-    "ar": "مقتل 31 شخصًا على الأقل وفقد العشرات بعد أن دفن انهيار جليدي قرية في كشمير",
-    "de": "Mindestens 31 Tote und Dutzende Vermisste, nachdem eine Lawine das Dorf Kaschmir verschüttet hat",
-    "el": "Τουλάχιστον 31 νεκροί και δεκάδες αγνοούμενοι μετά από χιονοστιβάδα που έθαψε το χωριό του Κασμίρ"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
-   "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
-   "date": "2026-12-31T15:38:06+00:00",
-   "t": {
-    "pt": "Lado bom: a Espanha aposta tudo na energia solar, pois mantém os preços da eletricidade baixos",
-    "es": "Lado soleado: España apuesta por la energía solar mientras mantiene bajos los precios de la electricidad",
-    "it": "Il lato positivo è che la Spagna punta tutto sul solare poiché mantiene bassi i prezzi dell’elettricità",
-    "zh": "阳光明媚的一面：西班牙全力以赴发展太阳能，以保持低电价",
-    "fr": "Côté ensoleillé : l’Espagne mise sur l’énergie solaire pour maintenir les prix de l’électricité à un niveau bas",
-    "ar": "الجانب المشمس للأعلى: إسبانيا تبذل قصارى جهدها للطاقة الشمسية لأنها تحافظ على انخفاض أسعار الكهرباء",
-    "de": "Die Sonnenseite oben: Spanien setzt voll auf Solarenergie, um die Strompreise niedrig zu halten",
-    "el": "Sunny side up: Η Ισπανία καταβάλλει κάθε δυνατή προσπάθεια για την ηλιακή ενέργεια, καθώς διατηρεί τις τιμές του ηλεκτρικού ρεύματος χαμηλές"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
-   "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
-   "date": "2026-12-31T14:49:08+00:00",
-   "t": {
-    "pt": "Agricultores indianos pedem permissão para se matar depois que El Niño destrói plantações",
-    "es": "Agricultores indios piden permiso para suicidarse después de que El Niño arruinara sus cultivos",
-    "it": "Gli agricoltori indiani chiedono il permesso di suicidarsi dopo che El Niño ha rovinato i raccolti",
-    "zh": "厄尔尼诺现象毁坏农作物后，印度农民请求允许自杀",
-    "fr": "Des agriculteurs indiens demandent la permission de se suicider après qu'El Niño ait détruit leurs récoltes",
-    "ar": "المزارعون الهنود يطلبون الإذن بقتل أنفسهم بعد أن دمرت ظاهرة النينيو المحاصيل",
-    "de": "Indische Bauern bitten um Erlaubnis, sich das Leben zu nehmen, nachdem El Niño die Ernte ruiniert hat",
-    "el": "Ινδοί αγρότες ζητούν άδεια να αυτοκτονήσουν αφού το Ελ Νίνιο καταστρέψει τις καλλιέργειες"
-   }
-  },
-  {
-   "source": "GUARDIAN",
-   "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
-   "date": "2026-12-31T14:43:00+00:00",
-   "t": {
-    "pt": "Conservacionistas otimistas que flamingos da Flórida podem florescer após longa ausência",
-    "es": "Los conservacionistas son optimistas sobre que los flamencos de Florida puedan florecer después de una larga ausencia",
-    "it": "Gli ottimisti ambientalisti della Florida possono rifiorire dopo una lunga assenza",
-    "zh": "环保主义者乐观地认为佛罗里达火烈鸟在长期缺席后仍能繁衍生息",
-    "fr": "Les défenseurs de l'environnement sont optimistes quant à la capacité des flamants roses de Floride à prospérer après une longue absence",
-    "ar": "دعاة الحفاظ على البيئة متفائلون بأن طيور النحام في فلوريدا يمكن أن تزدهر بعد غياب طويل",
-    "de": "Naturschützer sind optimistisch, dass Florida-Flamingos nach langer Abwesenheit wieder gedeihen können",
-    "el": "Οι οικολόγοι αισιόδοξοι ότι τα φλαμίνγκο της Φλόριντα μπορούν να ανθίσουν μετά από μακρά απουσία"
+    "pt": "Ocmulgee Mounds, na Geórgia, é o mais novo parque nacional do país",
+    "es": "Ocmulgee Mounds de Georgia es el parque nacional más nuevo del país",
+    "it": "Gli Ocmulgee Mounds della Georgia sono il parco nazionale più recente del paese",
+    "zh": "佐治亚州的奥克马尔吉土墩是该国最新的国家公园",
+    "fr": "Les Ocmulgee Mounds de Géorgie sont le plus récent parc national du pays",
+    "ar": "تعد تلال أوكمولجي في جورجيا أحدث حديقة وطنية في البلاد",
+    "de": "Die Ocmulgee Mounds in Georgia sind der neueste Nationalpark des Landes",
+    "el": "Το Ocmulgee Mounds της Γεωργίας είναι το νεότερο εθνικό πάρκο της χώρας"
    }
   },
   {
@@ -144,22 +191,6 @@
     "ar": "أمطار شهر في أيام قليلة: ما يجب معرفته عن عاصفة كاليفورنيا",
     "de": "Ein Monat Regen in wenigen Tagen: Was Sie über den Sturm in Kalifornien wissen sollten",
     "el": "Ένας μήνας βροχή σε λίγες μέρες: Τι πρέπει να γνωρίζετε για την καταιγίδα της Καλιφόρνια"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "California storm forces historic Rose Parade postponement",
-   "url": "https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-31T06:20:00+00:00",
-   "t": {
-    "pt": "Tempestade na Califórnia força adiamento histórico da Rose Parade",
-    "es": "Tormenta en California obliga a aplazar el histórico Desfile de las Rosas",
-    "it": "La tempesta in California costringe la storica Rose Parade a rinviare",
-    "zh": "加州风暴迫使历史性的玫瑰花车游行推迟",
-    "fr": "La tempête californienne force le report historique de la Rose Parade",
-    "ar": "عاصفة كاليفورنيا تفرض تأجيلًا تاريخيًا لـ Rose Parade",
-    "de": "Der Sturm in Kalifornien erzwingt die historische Verschiebung der Rosenparade",
-    "el": "Η καταιγίδα στην Καλιφόρνια αναγκάζει την ιστορική αναβολή της Παρέλασης των Τριαντάφυλλων"
    }
   },
   {
