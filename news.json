@@ -1,89 +1,229 @@
 {
- "updated": "2027-01-01T22:44:03.334783+00:00",
+ "updated": "2027-01-02T03:26:34.725940+00:00",
  "items": [
+  {
+   "source": "AL JAZEERA",
+   "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+   "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+   "date": "2027-01-02T02:06:00+00:00",
+   "t": {
+    "pt": "A França cambaleia quando a tempestade ‘sem precedentes’ Eric deixa 550.000 pessoas sem energia",
+    "es": "Francia se tambalea tras la tormenta \"sin precedentes\" Eric que deja a 550.000 personas sin electricidad",
+    "it": "La Francia vacilla perché la tempesta Eric “senza precedenti” lascia 550.000 persone senza elettricità",
+    "zh": "法国遭遇“史无前例”的风暴埃里克，导致 55 万人断电",
+    "fr": "La France est sous le choc alors que la tempête « sans précédent » Eric laisse 550 000 personnes sans électricité",
+    "ar": "فرنسا تترنح بسبب العاصفة \"غير المسبوقة\" إيريك التي تترك 550 ألف شخص بدون كهرباء",
+    "de": "Frankreich gerät ins Wanken, als der „beispiellose“ Sturm Eric 550.000 Menschen ohne Strom zurücklässt",
+    "el": "Η Γαλλία τυλίγει ως «πρωτοφανής» καταιγίδα Eric αφήνει 550.000 χωρίς ρεύμα"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+   "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T01:17:07+00:00",
+   "t": {
+    "pt": "Outro eclipse solar? Cinco destaques celestiais para esperar em 2027",
+    "es": "¿Otro eclipse solar? Cinco aspectos destacados celestiales que esperar en 2027",
+    "it": "Un'altra eclissi solare? Cinque momenti celesti da aspettarsi nel 2027",
+    "zh": "又一次日食？ 2027 年值得期待的五个天象亮点",
+    "fr": "Une autre éclipse solaire ? Cinq temps forts célestes à espérer en 2027",
+    "ar": "كسوف شمسي آخر؟ خمسة معالم سماوية نتطلع إليها في عام 2027",
+    "de": "Noch eine Sonnenfinsternis? Fünf himmlische Highlights, auf die Sie sich im Jahr 2027 freuen können",
+    "el": "Άλλη μια έκλειψη ηλίου; Πέντε ουράνια στιγμιότυπα που πρέπει να περιμένουμε το 2027"
+   }
+  },
+  {
+   "source": "AL JAZEERA",
+   "title": "California hit by flash floods on New Year’s Day",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+   "date": "2027-01-02T01:07:09+00:00",
+   "t": {
+    "pt": "Califórnia atingida por inundações repentinas no dia de Ano Novo",
+    "es": "California afectada por inundaciones repentinas el día de Año Nuevo",
+    "it": "La California colpita da inondazioni improvvise il giorno di Capodanno",
+    "zh": "加州元旦遭遇山洪袭击",
+    "fr": "La Californie frappée par des crues éclair le jour du Nouvel An",
+    "ar": "ولاية كاليفورنيا تضربها فيضانات مفاجئة في يوم رأس السنة الجديدة",
+    "de": "Kalifornien wurde am Neujahrstag von Sturzfluten heimgesucht",
+    "el": "Η Καλιφόρνια χτυπήθηκε από πλημμύρες την Πρωτοχρονιά"
+   }
+  },
+  {
+   "source": "BBC",
+   "title": "Storm Eric brings snow and ice for parts of the UK",
+   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T00:36:58+00:00",
+   "t": {
+    "pt": "Tempestade Eric traz neve e gelo para partes do Reino Unido",
+    "es": "La tormenta Eric trae nieve y hielo a partes del Reino Unido",
+    "it": "La tempesta Eric porta neve e ghiaccio in alcune parti del Regno Unito",
+    "zh": "风暴埃里克为英国部分地区带来冰雪",
+    "fr": "La tempête Eric apporte de la neige et de la glace dans certaines parties du Royaume-Uni",
+    "ar": "تجلب العاصفة إيريك الثلوج والجليد إلى أجزاء من المملكة المتحدة",
+    "de": "Sturm Eric bringt Schnee und Eis für Teile des Vereinigten Königreichs",
+    "el": "Η καταιγίδα Eric φέρνει χιόνι και πάγο σε μέρη του Ηνωμένου Βασιλείου"
+   }
+  },
+  {
+   "source": "DW",
+   "title": "Severe storm washes out New Year celebrations across California",
+   "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf",
+   "date": "2027-01-01T22:38:00+00:00",
+   "t": {
+    "pt": "Forte tempestade anula as celebrações do Ano Novo em toda a Califórnia",
+    "es": "Una fuerte tormenta arrasa las celebraciones de Año Nuevo en California",
+    "it": "Forte tempesta spazza via i festeggiamenti di Capodanno in tutta la California",
+    "zh": "强风暴摧毁了加州的新年庆祝活动",
+    "fr": "Une violente tempête emporte les célébrations du Nouvel An en Californie",
+    "ar": "عاصفة شديدة تجرف احتفالات رأس السنة في جميع أنحاء كاليفورنيا",
+    "de": "Ein schwerer Sturm macht die Neujahrsfeierlichkeiten in ganz Kalifornien zunichte",
+    "el": "Σφοδρή καταιγίδα εξαλείφει τους εορτασμούς της Πρωτοχρονιάς σε όλη την Καλιφόρνια"
+   }
+  },
   {
    "source": "BBC",
    "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
    "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
    "date": "2027-01-01T22:23:24+00:00",
-   "t": {}
+   "t": {
+    "pt": "Moradores da Caxemira se tornam tábua de salvação para turistas presos na neve",
+    "es": "Los habitantes de Cachemira se convierten en un salvavidas para los turistas varados por la nieve",
+    "it": "Gli abitanti del Kashmir diventano un'ancora di salvezza per i turisti bloccati nelle nevicate",
+    "zh": "克什米尔当地人成为困在降雪中的游客的生命线",
+    "fr": "Les habitants du Cachemire deviennent une bouée de sauvetage pour les touristes bloqués par les chutes de neige",
+    "ar": "أصبح السكان المحليون في كشمير بمثابة شريان الحياة للسياح الذين تقطعت بهم السبل بسبب تساقط الثلوج",
+    "de": "Die Einwohner Kaschmirs werden zur Lebensader für Touristen, die im Schneefall gestrandet sind",
+    "el": "Οι ντόπιοι του Κασμίρ γίνονται σανίδα σωτηρίας για τους τουρίστες που έχουν εγκλωβιστεί στη χιονόπτωση"
+   }
   },
   {
    "source": "NYTIMES",
    "title": "As the Alps Get Warmer, Resorts Build New Lifts to Keep Skiing Alive",
    "url": "https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html",
    "date": "2027-01-01T21:51:22+00:00",
-   "t": {}
+   "t": {
+    "pt": "À medida que os Alpes ficam mais quentes, os resorts constroem novos elevadores para manter o esqui vivo",
+    "es": "A medida que los Alpes se calientan, los centros turísticos construyen nuevos remontes para mantener vivo el esquí",
+    "it": "Mentre le Alpi diventano più calde, le località costruiscono nuovi impianti di risalita per mantenere vivo lo sci",
+    "zh": "随着阿尔卑斯山变暖，度假村建造新缆车以保持滑雪活力",
+    "fr": "Alors que les Alpes se réchauffent, les stations construisent de nouvelles remontées mécaniques pour maintenir le ski en vie",
+    "ar": "مع ارتفاع درجات حرارة جبال الألب، تقوم المنتجعات ببناء مصاعد جديدة للحفاظ على نشاط التزلج",
+    "de": "Während die Alpen wärmer werden, bauen Skigebiete neue Lifte, um das Skifahren am Leben zu erhalten",
+    "el": "Καθώς οι Άλπεις θερμαίνονται, τα θέρετρα κατασκευάζουν νέους ανελκυστήρες για να συνεχίσουν το σκι ζωντανό"
+   }
   },
   {
    "source": "BBC",
    "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
    "date": "2027-01-01T21:48:47+00:00",
-   "t": {}
+   "t": {
+    "pt": "Rose Bowl foi interrompido pela primeira vez quando tornado e chuva forte atingiram Los Angeles",
+    "es": "El Rose Bowl se detuvo por primera vez cuando un tornado y fuertes lluvias azotaron Los Ángeles",
+    "it": "Il Rose Bowl si è fermato per la prima volta in assoluto mentre un tornado e una forte pioggia colpivano Los Angeles",
+    "zh": "龙卷风和大雨袭击洛杉矶，玫瑰碗比赛首次暂停",
+    "fr": "Le Rose Bowl s'est arrêté pour la première fois alors qu'une tornade et de fortes pluies frappent Los Angeles",
+    "ar": "توقف Rose Bowl لأول مرة على الإطلاق حيث ضرب الإعصار والأمطار الغزيرة لوس أنجلوس",
+    "de": "Rose Bowl kam zum ersten Mal überhaupt zum Stillstand, als ein Tornado und heftiger Regen Los Angeles heimsuchten",
+    "el": "Το Rose Bowl σταμάτησε για πρώτη φορά καθώς ανεμοστρόβιλος και έντονη βροχόπτωση έπληξαν το Λος Άντζελες"
+   }
   },
   {
    "source": "AL JAZEERA",
    "title": "New year storm hits California",
    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
    "date": "2027-01-01T21:46:06+00:00",
-   "t": {}
+   "t": {
+    "pt": "Tempestade de ano novo atinge a Califórnia",
+    "es": "Tormenta de Año Nuevo azota California",
+    "it": "La tempesta di Capodanno colpisce la California",
+    "zh": "新年风暴袭击加州",
+    "fr": "La tempête du Nouvel An frappe la Californie",
+    "ar": "عاصفة العام الجديد تضرب كاليفورنيا",
+    "de": "Neujahrssturm trifft Kalifornien",
+    "el": "Πρωτοχρονιάτικη καταιγίδα πλήττει την Καλιφόρνια"
+   }
   },
   {
    "source": "DW",
    "title": "Storm Eric disrupts New Year travel, cuts power across France",
    "url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf",
    "date": "2027-01-01T20:04:00+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Storm Eric brings snow and ice for parts of the UK",
-   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-01T19:31:21+00:00",
-   "t": {}
-  },
-  {
-   "source": "BBC",
-   "title": "Kashmir avalanches kill at least 72 people",
-   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "date": "2027-01-01T18:29:39+00:00",
-   "t": {}
-  },
-  {
-   "source": "AL JAZEERA",
-   "title": "New Year floods and landslides hit Indonesia",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-   "date": "2027-01-01T17:11:11+00:00",
-   "t": {}
+   "t": {
+    "pt": "Tempestade Eric interrompe viagens de Ano Novo e corta energia em França",
+    "es": "La tormenta Eric interrumpe los viajes de Año Nuevo y corta el suministro eléctrico en toda Francia",
+    "it": "La tempesta Eric interrompe i viaggi di Capodanno e interrompe l'elettricità in tutta la Francia",
+    "zh": "风暴埃里克扰乱了新年旅行，法国全境停电",
+    "fr": "La tempête Eric perturbe les voyages du Nouvel An et coupe le courant dans toute la France",
+    "ar": "تعطل العاصفة إريك السفر في العام الجديد وتقطع الكهرباء في جميع أنحاء فرنسا",
+    "de": "Sturm Eric stört Neujahrsreisen und unterbricht den Strom in ganz Frankreich",
+    "el": "Η καταιγίδα Eric διακόπτει τα ταξίδια της Πρωτοχρονιάς, διακόπτει το ρεύμα σε όλη τη Γαλλία"
+   }
   },
   {
    "source": "NYTIMES",
    "title": "Applying for Disaster Aid Will Be Easier in 2027",
    "url": "https://www.nytimes.com/2027/01/01/climate/disaster-aid-applications-fema.html",
    "date": "2027-01-01T10:01:21+00:00",
-   "t": {}
+   "t": {
+    "pt": "Solicitar ajuda para desastres será mais fácil em 2027",
+    "es": "Solicitar ayuda por desastre será más fácil en 2027",
+    "it": "Richiedere aiuti in caso di catastrofe sarà più semplice nel 2027",
+    "zh": "2027 年申请救灾援助将更加容易",
+    "fr": "Demander une aide en cas de catastrophe sera plus facile en 2027",
+    "ar": "سيكون التقدم بطلب للحصول على مساعدات الكوارث أسهل في عام 2027",
+    "de": "Die Beantragung von Katastrophenhilfe wird im Jahr 2027 einfacher",
+    "el": "Η υποβολή αίτησης για βοήθεια για καταστροφές θα είναι ευκολότερη το 2027"
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "Nature boys and girls – here’s your chance to get published in the Guardian",
    "url": "https://www.theguardian.com/environment/2021/aug/27/nature-lovers-guardian-young-country-diary-writers",
    "date": "2027-01-01T10:00:45+00:00",
-   "t": {}
+   "t": {
+    "pt": "Meninos e meninas da natureza – aqui está sua chance de ser publicado no Guardian",
+    "es": "Niños y niñas de la naturaleza: esta es su oportunidad de aparecer publicado en The Guardian",
+    "it": "Ragazzi e ragazze della natura: ecco la vostra occasione per essere pubblicati sul Guardian",
+    "zh": "自然男孩和女孩——这是您在《卫报》上发表文章的机会",
+    "fr": "Garçons et filles de la nature – voici votre chance d’être publié dans le Guardian",
+    "ar": "أولاد وبنات الطبيعة – ها هي فرصتك للنشر في صحيفة الغارديان",
+    "de": "Jungs und Mädels der Natur – hier ist Ihre Chance, im Guardian veröffentlicht zu werden",
+    "el": "Nature αγόρια και κορίτσια – ορίστε την ευκαιρία σας να δημοσιευτείτε στον Guardian"
+   }
   },
   {
    "source": "GUARDIAN",
    "title": "Heavy snow hampers rescue efforts after deadly Kashmir avalanche",
    "url": "https://www.theguardian.com/world/2027/jan/01/heavy-snow-hampers-rescue-efforts-after-deadly-kashmir-avalanche",
    "date": "2027-01-01T09:47:06+00:00",
-   "t": {}
+   "t": {
+    "pt": "Forte neve dificulta esforços de resgate após avalanche mortal na Caxemira",
+    "es": "Fuertes nevadas obstaculizan los esfuerzos de rescate tras una mortal avalancha en Cachemira",
+    "it": "La forte nevicata ostacola i soccorsi dopo la mortale valanga del Kashmir",
+    "zh": "克什米尔致命雪崩后大雪阻碍救援工作",
+    "fr": "De fortes chutes de neige entravent les efforts de secours après une avalanche meurtrière au Cachemire",
+    "ar": "الثلوج الكثيفة تعيق جهود الإنقاذ بعد الانهيار الجليدي المميت في كشمير",
+    "de": "Starker Schneefall erschwert Rettungsbemühungen nach tödlicher Lawine in Kaschmir",
+    "el": "Η σφοδρή χιονόπτωση εμποδίζει τις προσπάθειες διάσωσης μετά τη φονική χιονοστιβάδα στο Κασμίρ"
+   }
   },
   {
    "source": "NPR",
    "title": "Thousands of volunteers count birds for conservation over the holidays",
    "url": "https://www.npr.org/2027/01/01/nx-s1-6080235/thousands-of-volunteers-count-birds-for-conservation-over-the-holidays",
    "date": "2027-01-01T09:16:37+00:00",
-   "t": {}
+   "t": {
+    "pt": "Milhares de voluntários contam aves para conservação durante as férias",
+    "es": "Miles de voluntarios cuentan aves para la conservación durante las fiestas",
+    "it": "Migliaia di volontari contano gli uccelli per la conservazione durante le vacanze",
+    "zh": "数千名志愿者在假期期间清点鸟类以进行保护",
+    "fr": "Des milliers de bénévoles comptent les oiseaux pour leur conservation pendant les vacances",
+    "ar": "يقوم آلاف المتطوعين بإحصاء الطيور للحفاظ عليها خلال العطلات",
+    "de": "Tausende Freiwillige zählen über die Feiertage Vögel zum Schutz",
+    "el": "Χιλιάδες εθελοντές μετρούν τα πουλιά για διατήρηση κατά τη διάρκεια των εορτών"
+   }
   },
   {
    "source": "GUARDIAN",
@@ -243,38 +383,6 @@
     "ar": "تصحيح المؤلف: وحدات الطاقة الشمسية الترادفية من البيروفسكايت/السيليكون للخلايا الكهروضوئية في السيارات",
     "de": "Korrektur des Autors: Perowskit/Silizium-Tandem-Solarmodule für die Automobil-Photovoltaik",
     "el": "Διόρθωση συγγραφέα: Διαδοχικές ηλιακές μονάδες Perovskite/πυριτίου για φωτοβολταϊκά αυτοκίνητα"
-   }
-  },
-  {
-   "source": "NATURE",
-   "title": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
-   "url": "https://www.nature.com/articles/s41586-026-11435-1",
-   "date": "2026-12-23T00:00:00+00:00",
-   "t": {
-    "pt": "Mudanças rápidas na rede neocortical via plasticidade induzida pelo platô dendrítico",
-    "es": "Cambios rápidos en la red neocortical a través de la plasticidad inducida por la meseta dendrítica",
-    "it": "Rapidi cambiamenti della rete neocorticale attraverso la plasticità indotta dal plateau dendritico",
-    "zh": "通过树突平台诱导的可塑性快速改变新皮质网络",
-    "fr": "Modifications rapides du réseau néocortical via la plasticité induite par le plateau dendritique",
-    "ar": "تتغير الشبكة القشرية الحديثة السريعة عبر اللدونة الناجمة عن الهضبة الجذعية",
-    "de": "Schnelle Veränderungen des neokortikalen Netzwerks durch durch das dendritische Plateau induzierte Plastizität",
-    "el": "Γρήγορες αλλαγές νεοφλοιώδους δικτύου μέσω πλαστικότητας επαγόμενης από δενδριτικό οροπέδιο"
-   }
-  },
-  {
-   "source": "DW",
-   "title": "Can Peruvians force a German energy giant to pay for climate risks?",
-   "url": "https://www.dw.com/en/can-peruvians-force-a-german-energy-giant-to-pay-for-climate-risks/a-80255430?maca=en-rss-en-all-1573-rdf",
-   "date": "2026-12-17T15:14:00+00:00",
-   "t": {
-    "pt": "Poderão os peruanos forçar um gigante energético alemão a pagar pelos riscos climáticos?",
-    "es": "¿Pueden los peruanos obligar a un gigante energético alemán a pagar por los riesgos climáticos?",
-    "it": "Possono i peruviani costringere un gigante energetico tedesco a pagare per i rischi climatici?",
-    "zh": "秘鲁人能否迫使德国能源巨头为气候风险买单？",
-    "fr": "Les Péruviens peuvent-ils forcer un géant énergétique allemand à payer pour les risques climatiques ?",
-    "ar": "هل يستطيع البيروفيون إجبار شركة الطاقة الألمانية العملاقة على تحمل تكاليف المخاطر المناخية؟",
-    "de": "Können Peruaner einen deutschen Energieriesen zwingen, für Klimarisiken aufzukommen?",
-    "el": "Μπορούν οι Περουβιανοί να αναγκάσουν έναν γερμανικό ενεργειακό γίγαντα να πληρώσει για τους κλιματικούς κινδύνους;"
    }
   }
  ]
